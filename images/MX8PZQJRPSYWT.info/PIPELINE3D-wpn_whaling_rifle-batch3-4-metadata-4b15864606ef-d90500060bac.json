@@ -1,0 +1,663 @@
+{
+  "asset_id": "wpn_whaling_rifle",
+  "revision": "batch3-4",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "c281027ebfc9f9c04dce992633bdcb7e483f57a306bd6b107e29c92413e4d0cc",
+    "references/01-side.jpeg": "4b81b3fedf0d1717f340de71246482ac7044d40d43416c608e1dc69653ec496c",
+    "references/02-back.jpeg": "ecbddacf6e716f0b09860086917fd990ba4bddd8b6bcb89e10401c97094bc229",
+    "raw_model/00-a4f3311405f24da78699180b994e5b8e-0d6dcde6178420b0cb7574115faff27076ab28c7eb4fd212d6c6816835eb2592.glb": "0d6dcde6178420b0cb7574115faff27076ab28c7eb4fd212d6c6816835eb2592",
+    "blend/00-asset.blend": "ad52582963db7b05fdb1e768c1c7be028342f13db57a3f6dfaef98cd81d33653",
+    "preview/00-preview.png": "9c68316490cf502add3ac8b4831d11173dac05804b6080643406906d52c3ad8f",
+    "reimport_report/00-report.json": "49ed957475bfd6713b0d752dd7c208437aacd6ce08424149039229096b464373",
+    "reimport_report/01-blender.log": "6dde67ad6c576e905d1090242afe6f9afc1745435a20d2329e38d6f6e6ac8a1d",
+    "delivery/model.fbx": "41edc6111e4aa06f1013f5d69344c372cfe4e118b38d856f9e9c3f88816e06a9",
+    "delivery/textures/texture_00.png": "239268b1882214df96d2ca0fca057e9af164bec7c95269a60fd5c3acf3982616"
+  },
+  "contract_sha256": "cbfe4f43ff76cdf3c4b02079bdfcf59f4beeddceb45c49d2102cb0189a1478ca",
+  "specification": {
+    "asset_id": "wpn_whaling_rifle",
+    "revision": "batch3-4",
+    "asset_type": "prop",
+    "name": "Whaling rifle Changxu",
+    "use": "held weapon prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "whaling",
+      "rifle",
+      "changxu"
+    ],
+    "generation": {
+      "description": "A heavy long-barrelled bolt-action whaling rifle with a brass telescopic sight, a dark walnut stock worn smooth at the wrist, iron butt plate and a bolt handle worn bright. Exactly one rifle, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: every image must show the whole rifle lying LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right, buttstock at the left, bolt handle and telescopic sight on top. Do not draw the weapon pointing at the viewer, do not show the muzzle as a circle, and never stand it upright or place it diagonally. Third revision of the same design: keep the bolt-action rifle with the brass scope, and make the weapon fill the frame edge to edge.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy long-barrelled bolt-action whaling rifle with a brass telescopic sight, a dark walnut stock worn smooth at the wrist, iron butt plate and a bolt handle worn bright. Exactly one rifle, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: every image must show the whole rifle lying LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right, buttstock at the left, bolt handle and telescopic sight on top. Do not draw the weapon pointing at the viewer, do not show the muzzle as a circle, and never stand it upright or place it diagonally. Third revision of the same design: keep the bolt-action rifle with the brass scope, and make the weapon fill the frame edge to edge.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy long-barrelled bolt-action whaling rifle with a brass telescopic sight, a dark walnut stock worn smooth at the wrist, iron butt plate and a bolt handle worn bright. Exactly one rifle, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: every image must show the whole rifle lying LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right, buttstock at the left, bolt handle and telescopic sight on top. Do not draw the weapon pointing at the viewer, do not show the muzzle as a circle, and never stand it upright or place it diagonally. Third revision of the same design: keep the bolt-action rifle with the brass scope, and make the weapon fill the frame edge to edge.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy long-barrelled bolt-action whaling rifle with a brass telescopic sight, a dark walnut stock worn smooth at the wrist, iron butt plate and a bolt handle worn bright. Exactly one rifle, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: every image must show the whole rifle lying LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right, buttstock at the left, bolt handle and telescopic sight on top. Do not draw the weapon pointing at the viewer, do not show the muzzle as a circle, and never stand it upright or place it diagonally. Third revision of the same design: keep the bolt-action rifle with the brass scope, and make the weapon fill the frame edge to edge.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 5000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.2
+    },
+    "unity_use": "held weapon prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "0d6dcde6178420b0cb7574115faff27076ab28c7eb4fd212d6c6816835eb2592",
+    "transport": "download",
+    "remote": "/workspace/generate/94083bbd-bafc-4239-b971-0dfba054dc8d",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy long-barrelled bolt-action whaling rifle with a brass telescopic sight, a dark walnut stock worn smooth at the wrist, iron butt plate and a bolt handle worn bright. Exactly one rifle, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: every image must show the whole rifle lying LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right, buttstock at the left, bolt handle and telescopic sight on top. Do not draw the weapon pointing at the viewer, do not show the muzzle as a circle, and never stand it upright or place it diagonally. Third revision of the same design: keep the bolt-action rifle with the brass scope, and make the weapon fill the frame edge to edge.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/7c4dc4b5e2f4415497fa7306ae6b8438/reference-metrics.json",
+    "base": {
+      "operation_id": "64ca06e50f534169bf3827c4cdbf2b66",
+      "remote": "feed:8a982e482b0ac98a"
+    },
+    "multiview": {
+      "operation_id": "58797843af8748649c0aafd44d3d5bc0",
+      "remote": "multiview:feed:8a982e482b0ac98a",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/94083bbd-bafc-4239-b971-0dfba054dc8d",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "64ca06e50f534169bf3827c4cdbf2b66",
+      "job_id": "job_edffd782f83044c1950221253628e173",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/03698667ed394b7f9ac041161b9e6212/attachments-base.png",
+          "screenshot_sha256": "d80c169bfd51cf450972760a24e666ff8d5b22b162241dd580dc799ac574b8f2"
+        },
+        "attachment_evidence_sha256": "92428caea3c93336ef54cc4239fa6638d6c7d52059393101a30606b244e388f6",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy long-barrelled bolt-action whaling rifle with a brass telescopic sight, a dark walnut stock worn smooth at the wrist, iron butt plate and a bolt handle worn bright. Exactly one rifle, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: every image must show the whole rifle lying LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right, buttstock at the left, bolt handle and telescopic sight on top. Do not draw the weapon pointing at the viewer, do not show the muzzle as a circle, and never stand it upright or place it diagonally. Third revision of the same design: keep the bolt-action rifle with the brass scope, and make the weapon fill the frame edge to edge.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "7756a40b2fa82f3a7c67b71863d5294cd0dbc029ca0f1169aff0d63a305555f0",
+      "intent_utc": "2026-12-04T08:11:46.183667+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/03698667ed394b7f9ac041161b9e6212/before-base.json",
+      "remote": "feed:8a982e482b0ac98a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/be6b6c2cde674255a4b3afe357eae50f/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "58797843af8748649c0aafd44d3d5bc0",
+      "job_id": "job_edffd782f83044c1950221253628e173",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:8a982e482b0ac98a",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/inbox/front.jpeg",
+            "sha256": "c281027ebfc9f9c04dce992633bdcb7e483f57a306bd6b107e29c92413e4d0cc",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/inbox/side.jpeg",
+            "sha256": "4b81b3fedf0d1717f340de71246482ac7044d40d43416c608e1dc69653ec496c",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/inbox/back.jpeg",
+            "sha256": "ecbddacf6e716f0b09860086917fd990ba4bddd8b6bcb89e10401c97094bc229",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "7756a40b2fa82f3a7c67b71863d5294cd0dbc029ca0f1169aff0d63a305555f0",
+      "intent_utc": "2026-12-04T08:13:18.043548+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/be6b6c2cde674255a4b3afe357eae50f/before-multiview.json",
+      "remote": "multiview:feed:8a982e482b0ac98a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/be6b6c2cde674255a4b3afe357eae50f/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "a4f3311405f24da78699180b994e5b8e",
+      "job_id": "job_edffd782f83044c1950221253628e173",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/inbox/front.jpeg": "c281027ebfc9f9c04dce992633bdcb7e483f57a306bd6b107e29c92413e4d0cc"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0c8d3792-5521-4f81-9239-81a6d892d79e",
+          "/workspace/generate/2707b43c-5c35-4ceb-96e8-29466527c73f",
+          "/workspace/generate/3a3ef0b1-05ae-4f10-866a-f1dd367884a0",
+          "/workspace/generate/40dca745-d89a-42fd-9e03-4b91335b1e0a",
+          "/workspace/generate/59369321-6f3f-43f8-917a-1feb4c2970d4",
+          "/workspace/generate/5c616e95-7722-4200-82c0-b2b3e43f5aa3",
+          "/workspace/generate/688ad4aa-319f-461d-b1d1-c27bdde00e35",
+          "/workspace/generate/6b507e6c-5447-46eb-9724-323877598c4d",
+          "/workspace/generate/8f331535-7418-4775-a97c-478ab47914c8",
+          "/workspace/generate/a2cd2163-176c-4600-91c0-49f2dadd6747",
+          "/workspace/generate/b0af4927-6510-447a-8683-69eeea612bd4",
+          "/workspace/generate/b1dedf81-b032-4d4c-b1af-b4837aba6214",
+          "/workspace/generate/b4a45891-7255-4e26-916e-33b4cb2d4e39",
+          "/workspace/generate/c04f4509-7578-4d58-8702-da88a0f23f5b",
+          "/workspace/generate/c28345a6-d981-454b-ae68-fb62b4c79bd8",
+          "/workspace/generate/d44ab1f6-a017-42e7-8417-e92e26e519ca",
+          "/workspace/generate/dc17bf7d-cb4c-4d54-b16a-3c238ee1b606",
+          "/workspace/generate/dfd38531-87f9-4843-83c0-026174fce141",
+          "/workspace/generate/e50aaeae-56c5-437d-9ef4-62cd792dd09e",
+          "/workspace/generate/f6d10eeb-4f03-4e47-b28d-66341e5c7163",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "ccd23ea7ebd312642881adc741b0cf5b174cf6f2b255e5ac00950181a8ce254b",
+      "intent_utc": "2026-12-04T08:16:23.032521+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/model/ef34ebc54f3f4852baccc1c02ea28286/before-model.json",
+      "remote": "/workspace/generate/94083bbd-bafc-4239-b971-0dfba054dc8d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/model/ef34ebc54f3f4852baccc1c02ea28286/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/model/inbox/a4f3311405f24da78699180b994e5b8e-0d6dcde6178420b0cb7574115faff27076ab28c7eb4fd212d6c6816835eb2592.glb",
+        "sha256": "0d6dcde6178420b0cb7574115faff27076ab28c7eb4fd212d6c6816835eb2592"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 4500,
+        "before": 9647,
+        "ratio": 0.46647
+      },
+      "dims_m": [
+        1.0299947261810303,
+        1.2045687437057495,
+        0.45971767604351044
+      ],
+      "geometry_max_m": [
+        0.5149973630905151,
+        0.6045687794685364,
+        0.23036761581897736
+      ],
+      "geometry_min_m": [
+        -0.5149973630905151,
+        -0.5999999642372131,
+        -0.22935006022453308
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "b1858a20_17b4_45e5_acaa_82d868fa28fb"
+      ],
+      "texture_downscale": {
+        "bolt_action_rifle_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 4500,
+      "vertices": 6935
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.2
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.515,
+          -0.6,
+          -0.2289
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4500
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:bolt_action_rifle_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.2045687437057495
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.002284407615661621,
+          0.0005087777972221375
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "b1858a20_17b4_45e5_acaa_82d868fa28fb"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "b1858a20_17b4_45e5_acaa_82d868fa28fb"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.0299947261810303,
+        1.204568862915039,
+        0.45971788465976715
+      ],
+      "geometry_max_m": [
+        0.5149973630905151,
+        0.6045688390731812,
+        0.2303677201271057
+      ],
+      "geometry_min_m": [
+        -0.5149973630905151,
+        -0.6000000238418579,
+        -0.22935016453266144
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "b1858a20_17b4_45e5_acaa_82d868fa28fb"
+      ],
+      "textures": 1,
+      "triangles": 4500,
+      "vertices": 6935
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:bolt_action_rifle_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.204568862915039
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.002284407615661621,
+          0.0005087777972221375
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "b1858a20_17b4_45e5_acaa_82d868fa28fb"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "b1858a20_17b4_45e5_acaa_82d868fa28fb"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 4500,
+        "value": 4500
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.0299947261810303,
+          1.2045687437057495,
+          0.45971767604351044
+        ],
+        "value": [
+          1.0299947261810303,
+          1.204568862915039,
+          0.45971788465976715
+        ]
+      }
+    ],
+    "fbx_sha256": "41edc6111e4aa06f1013f5d69344c372cfe4e118b38d856f9e9c3f88816e06a9",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/blender_process/5082175d25954b24a49e9dcdc208faa6/textures/texture_00.png": "239268b1882214df96d2ca0fca057e9af164bec7c95269a60fd5c3acf3982616"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "7fe2d8cc48f4bd32dbd03e231b151b14ff68a4edff8105f43044f6dc495d0a57",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one bolt-action rifle: wooden buttstock with iron buttplate, straight receiver with bolt handle, long barrel with front sight and barrel band, and a brass telescopic sight on tall rings. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "9c68316490cf502add3ac8b4831d11173dac05804b6080643406906d52c3ad8f"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "Barrel along the model's forward axis, stock to the rear, scope on top, matching the declared -Y forward in the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "49ed957475bfd6713b0d752dd7c208437aacd6ce08424149039229096b464373"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot at the model centre as declared for this prop, so the weapon can be socketed and offset for the hand attachment.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "6ebd00dc73cbc639bbdd70096170b6999ce1cef110da3e77606bb6706f096659"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, inside the triangle budget, so it works as a held weapon prop; bolt cycling and scope adjustment would be authored in Unity.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "6ebd00dc73cbc639bbdd70096170b6999ce1cef110da3e77606bb6706f096659"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Worn walnut stock, patinated steel and a brass scope match the reference and the accepted weapon family. The bake is lighter than the reference and should be darkened in the Unity material.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "9c68316490cf502add3ac8b4831d11173dac05804b6080643406906d52c3ad8f"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped; wood, steel and brass are distinguishable with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "239268b1882214df96d2ca0fca057e9af164bec7c95269a60fd5c3acf3982616"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/model_review/acc3cad105cf45c9bec0cd9fe297e4d4/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/model_review/acc3cad105cf45c9bec0cd9fe297e4d4/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/model_review/acc3cad105cf45c9bec0cd9fe297e4d4/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/model_review/acc3cad105cf45c9bec0cd9fe297e4d4/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/model_review/acc3cad105cf45c9bec0cd9fe297e4d4/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/model_review/acc3cad105cf45c9bec0cd9fe297e4d4/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/model/inbox/a4f3311405f24da78699180b994e5b8e-0d6dcde6178420b0cb7574115faff27076ab28c7eb4fd212d6c6816835eb2592.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/blender_process/5082175d25954b24a49e9dcdc208faa6/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/blender_process/5082175d25954b24a49e9dcdc208faa6/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/fbx_check/9403f470c3ac40cf8e754d4b6644e859/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/fbx_check/9403f470c3ac40cf8e754d4b6644e859/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/blender_process/5082175d25954b24a49e9dcdc208faa6/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_edffd782f83044c1950221253628e173/blender_process/5082175d25954b24a49e9dcdc208faa6/textures/texture_00.png"
+  ]
+}

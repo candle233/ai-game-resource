@@ -1,0 +1,662 @@
+{
+  "asset_id": "wpn_anchor_knife",
+  "revision": "batch3-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "eb209e2e5e1e64433123b3777af5075a6908de9e8393b8f2d35678870500fe01",
+    "references/01-side.jpeg": "3fff35c311d1abcb1cc0c2aaac231c59eef97aa5fa28e34b2a69ef79cfb978d4",
+    "references/02-back.jpeg": "b37df508f0879c06dd707452567697a380a7accb05bc10ce5a1121609b257794",
+    "raw_model/00-86c6fd1d54cc4a66863a862996328e31-9bff575ba477aae02a187b9ed67c430939896db1d3e0b370013e51400a8b5bef.glb": "9bff575ba477aae02a187b9ed67c430939896db1d3e0b370013e51400a8b5bef",
+    "blend/00-asset.blend": "5c0d2f181196df531493eac5e6ef388bbb4d6538c84da01d8afedd68c532fa65",
+    "preview/00-preview.png": "c59ffd16da3678bb5ff5932a45883e6220a18c22b4096b487d1bb77cad72be13",
+    "reimport_report/00-report.json": "a7f7fd27e324414e4fd675252ee9c2639447a875ae347b011560ee209450d33e",
+    "reimport_report/01-blender.log": "204cd86bb0cc013343a47d96614f5af6f804bb265a3417d3b725d739df85a29d",
+    "delivery/model.fbx": "20be76d57f7a80b4077c9f601ed5f477aeed1e8d3451e34a13ad2617fb07ed49",
+    "delivery/textures/texture_00.png": "701b25e1d05a417b9943030c0961e59f5f6e4adb8a61ddad71d729606ba4e6d9"
+  },
+  "contract_sha256": "304191d91917aad29439bb789ad9ea377d9391afba6c381ee5c4d5595399df38",
+  "specification": {
+    "asset_id": "wpn_anchor_knife",
+    "revision": "batch3-2",
+    "asset_type": "prop",
+    "name": "Anchor-tooth knife",
+    "use": "melee weapon prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "anchor",
+      "tooth",
+      "knife"
+    ],
+    "generation": {
+      "description": "A heavy serrated ship's fighting knife: a thick spine with coarse saw teeth, a chipped dark blade, a plain iron guard and a worn rope-wrapped grip with a lanyard hole. Exactly one knife, blade level, no hand, no sheath, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. It must read as a SHORT fighting knife about 30 cm overall — a heavy single-edged blade with a serrated spine, a small iron guard and a short rope-wrapped grip — and NOT a cleaver or machete: keep the blade narrow, with a clear point. Lay the knife LEVEL and HORIZONTAL across the frame with the point to the right and the grip at the left, filling the width. Nothing else in the picture: no hand, no sheath, no second blade.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy serrated ship's fighting knife: a thick spine with coarse saw teeth, a chipped dark blade, a plain iron guard and a worn rope-wrapped grip with a lanyard hole. Exactly one knife, blade level, no hand, no sheath, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. It must read as a SHORT fighting knife about 30 cm overall — a heavy single-edged blade with a serrated spine, a small iron guard and a short rope-wrapped grip — and NOT a cleaver or machete: keep the blade narrow, with a clear point. Lay the knife LEVEL and HORIZONTAL across the frame with the point to the right and the grip at the left, filling the width. Nothing else in the picture: no hand, no sheath, no second blade.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy serrated ship's fighting knife: a thick spine with coarse saw teeth, a chipped dark blade, a plain iron guard and a worn rope-wrapped grip with a lanyard hole. Exactly one knife, blade level, no hand, no sheath, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. It must read as a SHORT fighting knife about 30 cm overall — a heavy single-edged blade with a serrated spine, a small iron guard and a short rope-wrapped grip — and NOT a cleaver or machete: keep the blade narrow, with a clear point. Lay the knife LEVEL and HORIZONTAL across the frame with the point to the right and the grip at the left, filling the width. Nothing else in the picture: no hand, no sheath, no second blade.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy serrated ship's fighting knife: a thick spine with coarse saw teeth, a chipped dark blade, a plain iron guard and a worn rope-wrapped grip with a lanyard hole. Exactly one knife, blade level, no hand, no sheath, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. It must read as a SHORT fighting knife about 30 cm overall — a heavy single-edged blade with a serrated spine, a small iron guard and a short rope-wrapped grip — and NOT a cleaver or machete: keep the blade narrow, with a clear point. Lay the knife LEVEL and HORIZONTAL across the frame with the point to the right and the grip at the left, filling the width. Nothing else in the picture: no hand, no sheath, no second blade.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.42
+    },
+    "unity_use": "melee weapon prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "9bff575ba477aae02a187b9ed67c430939896db1d3e0b370013e51400a8b5bef",
+    "transport": "download",
+    "remote": "/workspace/generate/dcbc3e92-beb7-428e-b58d-bff166bbed28",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy serrated ship's fighting knife: a thick spine with coarse saw teeth, a chipped dark blade, a plain iron guard and a worn rope-wrapped grip with a lanyard hole. Exactly one knife, blade level, no hand, no sheath, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. It must read as a SHORT fighting knife about 30 cm overall — a heavy single-edged blade with a serrated spine, a small iron guard and a short rope-wrapped grip — and NOT a cleaver or machete: keep the blade narrow, with a clear point. Lay the knife LEVEL and HORIZONTAL across the frame with the point to the right and the grip at the left, filling the width. Nothing else in the picture: no hand, no sheath, no second blade.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/768a4bbd59994cfd81b8430d103d5151/reference-metrics.json",
+    "base": {
+      "operation_id": "87e7fda4526b47e7977805e19eb441cd",
+      "remote": "feed:055c33f11ba6ca03"
+    },
+    "multiview": {
+      "operation_id": "c86e0dbc653046828f2202d2dff94034",
+      "remote": "multiview:feed:055c33f11ba6ca03",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/dcbc3e92-beb7-428e-b58d-bff166bbed28",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "87e7fda4526b47e7977805e19eb441cd",
+      "job_id": "job_bd11c234e2684bae9fe9b2f4441f3894",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot_error": "Playwright screenshot not confirmed"
+        },
+        "attachment_evidence_sha256": "e5fb412f5843d8cce154afd650602104235d25367ae3bf1881a3853280bfac37",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy serrated ship's fighting knife: a thick spine with coarse saw teeth, a chipped dark blade, a plain iron guard and a worn rope-wrapped grip with a lanyard hole. Exactly one knife, blade level, no hand, no sheath, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. It must read as a SHORT fighting knife about 30 cm overall — a heavy single-edged blade with a serrated spine, a small iron guard and a short rope-wrapped grip — and NOT a cleaver or machete: keep the blade narrow, with a clear point. Lay the knife LEVEL and HORIZONTAL across the frame with the point to the right and the grip at the left, filling the width. Nothing else in the picture: no hand, no sheath, no second blade.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d365a747b08932842ee5c419059f513b256cb053091cb4a27f73f7de60782270",
+      "intent_utc": "2026-12-04T09:36:40.465238+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/c5e62a2d6e094530839321a7865d60ce/before-base.json",
+      "remote": "feed:055c33f11ba6ca03",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/c8d3e7f33d2c4fbf9918551532c1a76b/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "c86e0dbc653046828f2202d2dff94034",
+      "job_id": "job_bd11c234e2684bae9fe9b2f4441f3894",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:055c33f11ba6ca03",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/inbox/front.jpeg",
+            "sha256": "eb209e2e5e1e64433123b3777af5075a6908de9e8393b8f2d35678870500fe01",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/inbox/side.jpeg",
+            "sha256": "3fff35c311d1abcb1cc0c2aaac231c59eef97aa5fa28e34b2a69ef79cfb978d4",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/inbox/back.jpeg",
+            "sha256": "b37df508f0879c06dd707452567697a380a7accb05bc10ce5a1121609b257794",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "d365a747b08932842ee5c419059f513b256cb053091cb4a27f73f7de60782270",
+      "intent_utc": "2026-12-04T09:38:16.177870+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/c8d3e7f33d2c4fbf9918551532c1a76b/before-multiview.json",
+      "remote": "multiview:feed:055c33f11ba6ca03",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/c8d3e7f33d2c4fbf9918551532c1a76b/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "86c6fd1d54cc4a66863a862996328e31",
+      "job_id": "job_bd11c234e2684bae9fe9b2f4441f3894",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/inbox/front.jpeg": "eb209e2e5e1e64433123b3777af5075a6908de9e8393b8f2d35678870500fe01"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0c8d3792-5521-4f81-9239-81a6d892d79e",
+          "/workspace/generate/15fc662a-90b7-4f4b-a183-a4f91270a945",
+          "/workspace/generate/1dde06e8-b24f-45dc-9a02-f3dcb181c155",
+          "/workspace/generate/35e8e3e4-cd54-4079-b037-ed3878b4db23",
+          "/workspace/generate/3a3ef0b1-05ae-4f10-866a-f1dd367884a0",
+          "/workspace/generate/40dca745-d89a-42fd-9e03-4b91335b1e0a",
+          "/workspace/generate/688c4623-5921-4a30-b613-f17060a312f2",
+          "/workspace/generate/6d0d6cd8-5f7b-4346-b0d0-b3c8e932e074",
+          "/workspace/generate/8bae58f6-ef17-450b-9219-79c6d96a8d5d",
+          "/workspace/generate/8cf2d7de-a56e-49a6-bdf4-54f452646bcc",
+          "/workspace/generate/94083bbd-bafc-4239-b971-0dfba054dc8d",
+          "/workspace/generate/9f176afa-cf8a-4068-878c-eaeb03d2c740",
+          "/workspace/generate/a2cd2163-176c-4600-91c0-49f2dadd6747",
+          "/workspace/generate/b0af4927-6510-447a-8683-69eeea612bd4",
+          "/workspace/generate/b4a45891-7255-4e26-916e-33b4cb2d4e39",
+          "/workspace/generate/d44ab1f6-a017-42e7-8417-e92e26e519ca",
+          "/workspace/generate/db97aa6f-7eba-42d7-8754-55c9acaecbd2",
+          "/workspace/generate/e92075a7-1a35-4c6a-bfe8-8395af657442",
+          "/workspace/generate/f6d10eeb-4f03-4e47-b28d-66341e5c7163",
+          "/workspace/generate/fea4ee64-30d8-44da-8fbf-c285292a9a35",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "a0c5064e04d5a3a885ae65cce3d332b7d8a123aeac28eddd8534106829386b41",
+      "intent_utc": "2026-12-04T09:42:00.953855+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/model/13eac99ab9d74542a074038947c8f85d/before-model.json",
+      "remote": "/workspace/generate/dcbc3e92-beb7-428e-b58d-bff166bbed28",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/model/13eac99ab9d74542a074038947c8f85d/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/model/inbox/86c6fd1d54cc4a66863a862996328e31-9bff575ba477aae02a187b9ed67c430939896db1d3e0b370013e51400a8b5bef.glb",
+        "sha256": "9bff575ba477aae02a187b9ed67c430939896db1d3e0b370013e51400a8b5bef"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 3150,
+        "before": 10751,
+        "ratio": 0.293
+      },
+      "dims_m": [
+        0.4208412915468216,
+        0.08598479256033897,
+        0.11314838007092476
+      ],
+      "geometry_max_m": [
+        0.21016311645507812,
+        0.04193558916449547,
+        0.05632144212722778
+      ],
+      "geometry_min_m": [
+        -0.21067817509174347,
+        -0.044049203395843506,
+        -0.056826937943696976
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "fcd47b73_9e2c_4619_b1b0_b9c4f3257633"
+      ],
+      "texture_downscale": {
+        "dagger_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 4164
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.42,
+        "value": 0.42
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.21,
+          -0.0422,
+          -0.0563
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:dagger_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.42,
+        "value": 0.4208412915468216
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0002575293183326721,
+          -0.0010568071156740189,
+          -0.00025274790823459625
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "fcd47b73_9e2c_4619_b1b0_b9c4f3257633"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "fcd47b73_9e2c_4619_b1b0_b9c4f3257633"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.4208412915468216,
+        0.08598480746150017,
+        0.11314839497208595
+      ],
+      "geometry_max_m": [
+        0.21016311645507812,
+        0.041935596615076065,
+        0.05632144957780838
+      ],
+      "geometry_min_m": [
+        -0.21067817509174347,
+        -0.0440492108464241,
+        -0.05682694539427757
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "fcd47b73_9e2c_4619_b1b0_b9c4f3257633"
+      ],
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 4164
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:dagger_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.42,
+        "value": 0.4208412915468216
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0002575293183326721,
+          -0.0010568071156740189,
+          -0.00025274790823459625
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "fcd47b73_9e2c_4619_b1b0_b9c4f3257633"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "fcd47b73_9e2c_4619_b1b0_b9c4f3257633"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3150,
+        "value": 3150
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.4208412915468216,
+          0.08598479256033897,
+          0.11314838007092476
+        ],
+        "value": [
+          0.4208412915468216,
+          0.08598480746150017,
+          0.11314839497208595
+        ]
+      }
+    ],
+    "fbx_sha256": "20be76d57f7a80b4077c9f601ed5f477aeed1e8d3451e34a13ad2617fb07ed49",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/blender_process/c8533e75e7c24aa4954b5c161bea80bf/textures/texture_00.png": "701b25e1d05a417b9943030c0961e59f5f6e4adb8a61ddad71d729606ba4e6d9"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "215116fe3c875ba8783695eecdd3ad025a41140dc2189cc25f4d323d2476f84f",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one short fighting knife: heavy single-edged blade with a serrated spine and a clear point, small iron guard, rope-wrapped grip and iron pommel. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "c59ffd16da3678bb5ff5932a45883e6220a18c22b4096b487d1bb77cad72be13"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The blade runs along the model's forward axis with the grip at the rear and the serrated spine on top, matching the declared -Y forward in the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "a7f7fd27e324414e4fd675252ee9c2639447a875ae347b011560ee209450d33e"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot at the model centre as declared, so the knife can be socketed and offset in the hand attachment.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "7257abc3868a9c77c154081fd87e2f9c519a1f2045350339f144c74fa262864c"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, inside the triangle budget, so it works as a held melee weapon.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "7257abc3868a9c77c154081fd87e2f9c519a1f2045350339f144c74fa262864c"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Patinated dark steel blade with chipped edges and a rope-wrapped grip match the reference's hand-painted design. The bake is lighter than the reference and should be darkened in the Unity material.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "c59ffd16da3678bb5ff5932a45883e6220a18c22b4096b487d1bb77cad72be13"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped; steel, rope fibre and iron guard read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "701b25e1d05a417b9943030c0961e59f5f6e4adb8a61ddad71d729606ba4e6d9"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/model_review/1e445d1be53f4cf09301a66206ef6f33/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/model_review/1e445d1be53f4cf09301a66206ef6f33/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/model_review/1e445d1be53f4cf09301a66206ef6f33/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/model_review/1e445d1be53f4cf09301a66206ef6f33/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/model_review/1e445d1be53f4cf09301a66206ef6f33/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/model_review/1e445d1be53f4cf09301a66206ef6f33/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/model/inbox/86c6fd1d54cc4a66863a862996328e31-9bff575ba477aae02a187b9ed67c430939896db1d3e0b370013e51400a8b5bef.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/blender_process/c8533e75e7c24aa4954b5c161bea80bf/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/blender_process/c8533e75e7c24aa4954b5c161bea80bf/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/fbx_check/2a644def12844ce1a8bf337153294e9c/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/fbx_check/2a644def12844ce1a8bf337153294e9c/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/blender_process/c8533e75e7c24aa4954b5c161bea80bf/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_bd11c234e2684bae9fe9b2f4441f3894/blender_process/c8533e75e7c24aa4954b5c161bea80bf/textures/texture_00.png"
+  ]
+}

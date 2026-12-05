@@ -1,0 +1,664 @@
+{
+  "asset_id": "prp_temple_mechanism",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "cbd2d2566eae5d83e189ae90cd2e2c7e6cd5c7b7e82f8182b5699b0aa3dd70a9",
+    "references/01-side.jpeg": "1ae4402fbf0d175c15047b6b43f0a3429f0c5584f3f72e74435602ed8f8c6d78",
+    "references/02-back.jpeg": "8adea484c654f8ea118a46161063d375b29dc7500827a2ecf164883349535a75",
+    "raw_model/00-2abb8df9540242ed944478a98c067242-70f34d8314d63e0a94c5d133c524cb42b6e5392b65580f5871375a6d2d539ea2.glb": "70f34d8314d63e0a94c5d133c524cb42b6e5392b65580f5871375a6d2d539ea2",
+    "blend/00-asset.blend": "82bf271d728bf5d5f64ab09c02bf70ab2f68ea3b5ee6515e9c9f518b2d6c88f7",
+    "preview/00-preview.png": "bf2d7614e119b2728ec7eaa5c510a992fa0d8b570277598af84598effbf79e16",
+    "reimport_report/00-report.json": "ceb894de8f998c0c61b17e347affb45de6a2664aaac0432f2a01297f70c9a0e8",
+    "reimport_report/01-blender.log": "f3c0cd4c523ce337030b16b8e3b44be66251c2f070f0ad0a3fe3d834e0c76893",
+    "delivery/model.fbx": "06f3fc524abdebbcfd3d7623180f50692bf47a695716d1b19541d319b6a54d6a",
+    "delivery/textures/texture_00.png": "e2cd85d39940f571777492b078a66d2a6cf59dc51f8fde0440bd0d9964549e0d"
+  },
+  "contract_sha256": "762e83f056eaece33319635c160db2f48e02016c00e935dc51feb0fe173bcd8d",
+  "specification": {
+    "asset_id": "prp_temple_mechanism",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Temple star dial mechanism",
+    "use": "puzzle mechanism prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "temple",
+      "star",
+      "dial",
+      "mechanism"
+    ],
+    "generation": {
+      "description": "An ancient stone puzzle assembly: a circular star-chart dial made of three nested rotatable rings set into a square base, beside a low stone pressure plate and a small carved altar block. One mechanism group only, concentric rings clearly separable, no characters, no glow, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn ancient stone puzzle assembly: a circular star-chart dial made of three nested rotatable rings set into a square base, beside a low stone pressure plate and a small carved altar block. One mechanism group only, concentric rings clearly separable, no characters, no glow, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn ancient stone puzzle assembly: a circular star-chart dial made of three nested rotatable rings set into a square base, beside a low stone pressure plate and a small carved altar block. One mechanism group only, concentric rings clearly separable, no characters, no glow, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn ancient stone puzzle assembly: a circular star-chart dial made of three nested rotatable rings set into a square base, beside a low stone pressure plate and a small carved altar block. One mechanism group only, concentric rings clearly separable, no characters, no glow, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 5000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.6
+    },
+    "unity_use": "puzzle mechanism prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "70f34d8314d63e0a94c5d133c524cb42b6e5392b65580f5871375a6d2d539ea2",
+    "transport": "download",
+    "remote": "/workspace/generate/2707b43c-5c35-4ceb-96e8-29466527c73f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn ancient stone puzzle assembly: a circular star-chart dial made of three nested rotatable rings set into a square base, beside a low stone pressure plate and a small carved altar block. One mechanism group only, concentric rings clearly separable, no characters, no glow, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/92aa313e1857489191d1931705ae40c5/reference-metrics.json",
+    "base": {
+      "operation_id": "43fba42e358c42d58612d21ac19c2d93",
+      "remote": "feed:ca4d4fcccbd1dfa2"
+    },
+    "multiview": {
+      "operation_id": "cc4603b00cf34fdb950c273563d3f95f",
+      "remote": "multiview:feed:ca4d4fcccbd1dfa2",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/2707b43c-5c35-4ceb-96e8-29466527c73f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "43fba42e358c42d58612d21ac19c2d93",
+      "job_id": "job_5a7ea56dd394416880ff8a02ba427a63",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/a499991122464e49aebe37f2c4db00c6/attachments-base.png",
+          "screenshot_sha256": "326b5fd32ac1d279f4a89908a7f0998160d1b62ef65d054c143b2b6c5b433815"
+        },
+        "attachment_evidence_sha256": "056a0107474899652d38272476c384bde7b6b40be539004875e087794b6dc9aa",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn ancient stone puzzle assembly: a circular star-chart dial made of three nested rotatable rings set into a square base, beside a low stone pressure plate and a small carved altar block. One mechanism group only, concentric rings clearly separable, no characters, no glow, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "4205e5b3053ef8333fb883394a5b0dd134c39c9f88f65d3f6d1c720c7a911168",
+      "intent_utc": "2026-12-04T02:19:35.514953+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/a499991122464e49aebe37f2c4db00c6/before-base.json",
+      "remote": "feed:ca4d4fcccbd1dfa2",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/6e767ddf57eb43c28e060a8be088f9d0/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "cc4603b00cf34fdb950c273563d3f95f",
+      "job_id": "job_5a7ea56dd394416880ff8a02ba427a63",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:ca4d4fcccbd1dfa2",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/inbox/front.jpeg",
+            "sha256": "cbd2d2566eae5d83e189ae90cd2e2c7e6cd5c7b7e82f8182b5699b0aa3dd70a9",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/inbox/side.jpeg",
+            "sha256": "1ae4402fbf0d175c15047b6b43f0a3429f0c5584f3f72e74435602ed8f8c6d78",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/inbox/back.jpeg",
+            "sha256": "8adea484c654f8ea118a46161063d375b29dc7500827a2ecf164883349535a75",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "4205e5b3053ef8333fb883394a5b0dd134c39c9f88f65d3f6d1c720c7a911168",
+      "intent_utc": "2026-12-04T02:21:14.028542+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/6e767ddf57eb43c28e060a8be088f9d0/before-multiview.json",
+      "remote": "multiview:feed:ca4d4fcccbd1dfa2",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/6e767ddf57eb43c28e060a8be088f9d0/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "2abb8df9540242ed944478a98c067242",
+      "job_id": "job_5a7ea56dd394416880ff8a02ba427a63",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/inbox/front.jpeg": "cbd2d2566eae5d83e189ae90cd2e2c7e6cd5c7b7e82f8182b5699b0aa3dd70a9"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0bb12a1a-59b6-4cdd-9310-0ff8db92dd35",
+          "/workspace/generate/0e496f46-728f-4596-89cb-dd543e483c09",
+          "/workspace/generate/15f577eb-02c8-40da-ab76-ee857aa383ec",
+          "/workspace/generate/2ca690cd-19be-4f08-9e06-31fd38010616",
+          "/workspace/generate/59369321-6f3f-43f8-917a-1feb4c2970d4",
+          "/workspace/generate/5c616e95-7722-4200-82c0-b2b3e43f5aa3",
+          "/workspace/generate/62bcb932-f7d7-40da-891f-34de4db3ed40",
+          "/workspace/generate/688ad4aa-319f-461d-b1d1-c27bdde00e35",
+          "/workspace/generate/9b6cc861-dbb5-46df-a8ac-590eb199eadb",
+          "/workspace/generate/a872b3c4-b17d-4bcc-b8e0-95b5d8064ac6",
+          "/workspace/generate/b54655d6-4bb6-47e9-8390-6d8b4ad90d85",
+          "/workspace/generate/bcca6ae5-c3fc-42ae-9428-f4449cdafb7a",
+          "/workspace/generate/c04f4509-7578-4d58-8702-da88a0f23f5b",
+          "/workspace/generate/c1761453-cf8d-47f8-9fb0-aa5c558fa0d5",
+          "/workspace/generate/c28345a6-d981-454b-ae68-fb62b4c79bd8",
+          "/workspace/generate/c7e563ff-4920-4a9e-be78-3af41a3af6d4",
+          "/workspace/generate/dc17bf7d-cb4c-4d54-b16a-3c238ee1b606",
+          "/workspace/generate/dfd38531-87f9-4843-83c0-026174fce141",
+          "/workspace/generate/e50aaeae-56c5-437d-9ef4-62cd792dd09e",
+          "/workspace/generate/f68b7b53-b656-424f-aaa0-67bec56248cb",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "f50a7fa9e2ea23f0253f1025d3b1ed388f849d11b44a7588053aab3969e2b309",
+      "intent_utc": "2026-12-04T02:27:04.541818+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/model/9f6be15f31ed45ab80da94e828524283/before-model.json",
+      "remote": "/workspace/generate/2707b43c-5c35-4ceb-96e8-29466527c73f",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/model/9f6be15f31ed45ab80da94e828524283/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/model/inbox/2abb8df9540242ed944478a98c067242-70f34d8314d63e0a94c5d133c524cb42b6e5392b65580f5871375a6d2d539ea2.glb",
+        "sha256": "70f34d8314d63e0a94c5d133c524cb42b6e5392b65580f5871375a6d2d539ea2"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 4499,
+        "before": 10478,
+        "ratio": 0.42947
+      },
+      "dims_m": [
+        1.5974090695381165,
+        1.3506844639778137,
+        1.453646183013916
+      ],
+      "geometry_max_m": [
+        0.8010210990905762,
+        0.6757428646087646,
+        0.7265266180038452
+      ],
+      "geometry_min_m": [
+        -0.7963879704475403,
+        -0.6749415993690491,
+        -0.7271195650100708
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_0886067b_7063_4eb8_88c3_69e020b18558"
+      ],
+      "texture_downscale": {
+        "ancient_stone_dial_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 4499,
+      "vertices": 5271
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 1.6,
+        "value": 1.6
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.8,
+          -0.6742,
+          -0.7265
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4499
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4499
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4499
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:ancient_stone_dial_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.6,
+        "value": 1.5974090695381165
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0023165643215179443,
+          0.0004006326198577881,
+          -0.00029647350311279297
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_0886067b_7063_4eb8_88c3_69e020b18558"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_0886067b_7063_4eb8_88c3_69e020b18558"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.5974090695381165,
+        1.3506847023963928,
+        1.4536464214324951
+      ],
+      "geometry_max_m": [
+        0.8010210990905762,
+        0.6757429838180542,
+        0.7265267372131348
+      ],
+      "geometry_min_m": [
+        -0.7963879704475403,
+        -0.6749417185783386,
+        -0.7271196842193604
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_0886067b_7063_4eb8_88c3_69e020b18558"
+      ],
+      "textures": 1,
+      "triangles": 4499,
+      "vertices": 5271
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4499
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4499
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:ancient_stone_dial_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.6,
+        "value": 1.5974090695381165
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0023165643215179443,
+          0.0004006326198577881,
+          -0.00029647350311279297
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_0886067b_7063_4eb8_88c3_69e020b18558"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_0886067b_7063_4eb8_88c3_69e020b18558"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 4499,
+        "value": 4499
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.5974090695381165,
+          1.3506844639778137,
+          1.453646183013916
+        ],
+        "value": [
+          1.5974090695381165,
+          1.3506847023963928,
+          1.4536464214324951
+        ]
+      }
+    ],
+    "fbx_sha256": "06f3fc524abdebbcfd3d7623180f50692bf47a695716d1b19541d319b6a54d6a",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/blender_process/355f81e9dc524a17aa4c1609b11d8064/textures/texture_00.png": "e2cd85d39940f571777492b078a66d2a6cf59dc51f8fde0440bd0d9964549e0d"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "8c85e9b60a1554865dd66b6994dcf57efb2d4fbd59fb97bd514b01875e4b7257",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one puzzle assembly: square stone base with corner blocks, three concentric rune rings with a wooden pointer, a round pressure plate at one corner and a small carved altar block at the other.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "bf2d7614e119b2728ec7eaa5c510a992fa0d8b570277598af84598effbf79e16"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The dial face looks up with the plate toward the viewer's left and the altar block right, base flat on the ground, matching the declared orientation in the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "ceb894de8f998c0c61b17e347affb45de6a2664aaac0432f2a01297f70c9a0e8"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot at the base centre, so the group stands exactly on the temple floor.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "90bb2cb2ba67790ab7fe3ef3bd859ca71055d3cf537414a72d3bf0db76c0f16c"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, inside the triangle budget. The rings are modelled in relief rather than as separate movable parts, so simulated rotation should be done by rotating a child transform in Unity rather than by expecting geometry animation here.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "90bb2cb2ba67790ab7fe3ef3bd859ca71055d3cf537414a72d3bf0db76c0f16c"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Pale weathered stone, verdigris-touched bronze rings, carved rune bands and a wooden pointer match the ancient mechanism brief. The bake is lighter than the reference and should be darkened in the Unity material.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "bf2d7614e119b2728ec7eaa5c510a992fa0d8b570277598af84598effbf79e16"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped; stone, bronze and rune carving read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "e2cd85d39940f571777492b078a66d2a6cf59dc51f8fde0440bd0d9964549e0d"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/model_review/1578cf8ef6394d4c8c2c24f8b7db6fc4/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/model_review/1578cf8ef6394d4c8c2c24f8b7db6fc4/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/model_review/1578cf8ef6394d4c8c2c24f8b7db6fc4/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/model_review/1578cf8ef6394d4c8c2c24f8b7db6fc4/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/model_review/1578cf8ef6394d4c8c2c24f8b7db6fc4/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/model_review/1578cf8ef6394d4c8c2c24f8b7db6fc4/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/model/inbox/2abb8df9540242ed944478a98c067242-70f34d8314d63e0a94c5d133c524cb42b6e5392b65580f5871375a6d2d539ea2.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/blender_process/355f81e9dc524a17aa4c1609b11d8064/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/blender_process/355f81e9dc524a17aa4c1609b11d8064/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/fbx_check/851c85f945064e3eaead7d45d69743cb/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/fbx_check/851c85f945064e3eaead7d45d69743cb/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/blender_process/355f81e9dc524a17aa4c1609b11d8064/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_5a7ea56dd394416880ff8a02ba427a63/blender_process/355f81e9dc524a17aa4c1609b11d8064/textures/texture_00.png"
+  ]
+}

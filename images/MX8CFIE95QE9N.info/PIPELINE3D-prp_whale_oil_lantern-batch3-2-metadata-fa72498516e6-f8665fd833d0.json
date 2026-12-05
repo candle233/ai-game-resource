@@ -1,0 +1,663 @@
+{
+  "asset_id": "prp_whale_oil_lantern",
+  "revision": "batch3-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "ce8889040a3500e9f8ef3d550220dc71f30a99988b7ffc49daf0d89642a151b0",
+    "references/01-side.jpeg": "080efc77fb43fd2788d543040ece62dc7b85b5c2fcf51b78e8a48af67fd542e2",
+    "references/02-back.jpeg": "162c614e68b3e1d145034a04c743c32ae470a3b76cf1287c77a49ea3628c0ffa",
+    "raw_model/00-f5fdf2643aa94bc090bfcb85112a530e-2938c08012e8d02f5b472e5cf12c18ba8448a0bd39a28c2c54bc5fd32a9c46a9.glb": "2938c08012e8d02f5b472e5cf12c18ba8448a0bd39a28c2c54bc5fd32a9c46a9",
+    "blend/00-asset.blend": "ac273fc08ddadec368b91b07c9b08042937bcf416a9b06362923b4b041239953",
+    "preview/00-preview.png": "72247914fe4e33fe1b66520b6da332bdfd285032e97d4f7e548ec7e748692641",
+    "reimport_report/00-report.json": "d2cb9b52e3c98166b189fe3b768347c7f1ff8c8f5c597cd0f798694038452de0",
+    "reimport_report/01-blender.log": "63b01a9e507aee1f004a6c9c506a27fd66d11afaee230cd1ab2edf33d28bc816",
+    "delivery/model.fbx": "2d7befee126843e32917543ed5890b2c9a7be239c5b976ce7b183b3009d47e33",
+    "delivery/textures/texture_00.png": "7d6edeedfdb06309b74e9d4934fd7bdc39a3e3460ee5b5b4acc36e6753500dc6"
+  },
+  "contract_sha256": "0d3bdf8890e0bc1cce0cd55288b7d1d62dbc93bd1c95fd01e6c92fe3cbb24100",
+  "specification": {
+    "asset_id": "prp_whale_oil_lantern",
+    "revision": "batch3-2",
+    "asset_type": "prop",
+    "name": "Whale oil lantern",
+    "use": "lighting prop with base",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "whale",
+      "oil",
+      "lantern"
+    ],
+    "generation": {
+      "description": "A heavy brass and glass hurricane lantern: ribbed glass globe protected by three vertical brass guards, a hinged top cap with a smoke vent, a broad weighted base plate for standing on the ground and a small carry ring. One lantern only, unlit glass, no flame effect, no hands, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no specular studio highlights, no glass refraction and no reflections on the brass. The side image must be a true 90-degree side profile and the back image a true rear view, each a different angle from the front rather than a repeat of the front framing. Treat the glass as stylised opaque panes with painted highlights.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy brass and glass hurricane lantern: ribbed glass globe protected by three vertical brass guards, a hinged top cap with a smoke vent, a broad weighted base plate for standing on the ground and a small carry ring. One lantern only, unlit glass, no flame effect, no hands, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no specular studio highlights, no glass refraction and no reflections on the brass. The side image must be a true 90-degree side profile and the back image a true rear view, each a different angle from the front rather than a repeat of the front framing. Treat the glass as stylised opaque panes with painted highlights.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy brass and glass hurricane lantern: ribbed glass globe protected by three vertical brass guards, a hinged top cap with a smoke vent, a broad weighted base plate for standing on the ground and a small carry ring. One lantern only, unlit glass, no flame effect, no hands, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no specular studio highlights, no glass refraction and no reflections on the brass. The side image must be a true 90-degree side profile and the back image a true rear view, each a different angle from the front rather than a repeat of the front framing. Treat the glass as stylised opaque panes with painted highlights.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy brass and glass hurricane lantern: ribbed glass globe protected by three vertical brass guards, a hinged top cap with a smoke vent, a broad weighted base plate for standing on the ground and a small carry ring. One lantern only, unlit glass, no flame effect, no hands, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no specular studio highlights, no glass refraction and no reflections on the brass. The side image must be a true 90-degree side profile and the back image a true rear view, each a different angle from the front rather than a repeat of the front framing. Treat the glass as stylised opaque panes with painted highlights.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.45
+    },
+    "unity_use": "lighting prop with base",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "2938c08012e8d02f5b472e5cf12c18ba8448a0bd39a28c2c54bc5fd32a9c46a9",
+    "transport": "download",
+    "remote": "/workspace/generate/59369321-6f3f-43f8-917a-1feb4c2970d4",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy brass and glass hurricane lantern: ribbed glass globe protected by three vertical brass guards, a hinged top cap with a smoke vent, a broad weighted base plate for standing on the ground and a small carry ring. One lantern only, unlit glass, no flame effect, no hands, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no specular studio highlights, no glass refraction and no reflections on the brass. The side image must be a true 90-degree side profile and the back image a true rear view, each a different angle from the front rather than a repeat of the front framing. Treat the glass as stylised opaque panes with painted highlights.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/17e1b588a55944b1b6531bb858569993/reference-metrics.json",
+    "base": {
+      "operation_id": "527a469937bf4df49a7b5dfdae613ebd",
+      "remote": "feed:b7a705aa7ab23d35"
+    },
+    "multiview": {
+      "operation_id": "6eaa680c7e4f4acda548858577c3b870",
+      "remote": "multiview:feed:b7a705aa7ab23d35",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/59369321-6f3f-43f8-917a-1feb4c2970d4",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "527a469937bf4df49a7b5dfdae613ebd",
+      "job_id": "job_4574831e7850471e9755674ff460767a",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/8c4134d4a8b848dea2a3c93e3fea422c/attachments-base.png",
+          "screenshot_sha256": "e0aae5cc4fee32625cbe485a50344133cd26eb1ce87d1d46ed5c17777eb539b1"
+        },
+        "attachment_evidence_sha256": "174635736cd189f821008213fd71c050db22bf18939c0e374735740dd027d554",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy brass and glass hurricane lantern: ribbed glass globe protected by three vertical brass guards, a hinged top cap with a smoke vent, a broad weighted base plate for standing on the ground and a small carry ring. One lantern only, unlit glass, no flame effect, no hands, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no specular studio highlights, no glass refraction and no reflections on the brass. The side image must be a true 90-degree side profile and the back image a true rear view, each a different angle from the front rather than a repeat of the front framing. Treat the glass as stylised opaque panes with painted highlights.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "f2dbfd4f238071dc3fa8e72cb471a803e3f388499de74cbdc1fd8bb756e1a2f5",
+      "intent_utc": "2026-12-04T01:49:41.024267+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/8c4134d4a8b848dea2a3c93e3fea422c/before-base.json",
+      "remote": "feed:b7a705aa7ab23d35",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/230e3f497d664bf5bb29057c596cc10f/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "6eaa680c7e4f4acda548858577c3b870",
+      "job_id": "job_4574831e7850471e9755674ff460767a",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:b7a705aa7ab23d35",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/inbox/front.jpeg",
+            "sha256": "ce8889040a3500e9f8ef3d550220dc71f30a99988b7ffc49daf0d89642a151b0",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/inbox/side.jpeg",
+            "sha256": "080efc77fb43fd2788d543040ece62dc7b85b5c2fcf51b78e8a48af67fd542e2",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/inbox/back.jpeg",
+            "sha256": "162c614e68b3e1d145034a04c743c32ae470a3b76cf1287c77a49ea3628c0ffa",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "f2dbfd4f238071dc3fa8e72cb471a803e3f388499de74cbdc1fd8bb756e1a2f5",
+      "intent_utc": "2026-12-04T01:51:23.443960+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/230e3f497d664bf5bb29057c596cc10f/before-multiview.json",
+      "remote": "multiview:feed:b7a705aa7ab23d35",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/230e3f497d664bf5bb29057c596cc10f/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "f5fdf2643aa94bc090bfcb85112a530e",
+      "job_id": "job_4574831e7850471e9755674ff460767a",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/inbox/front.jpeg": "ce8889040a3500e9f8ef3d550220dc71f30a99988b7ffc49daf0d89642a151b0"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0bb12a1a-59b6-4cdd-9310-0ff8db92dd35",
+          "/workspace/generate/0e496f46-728f-4596-89cb-dd543e483c09",
+          "/workspace/generate/15f577eb-02c8-40da-ab76-ee857aa383ec",
+          "/workspace/generate/2ca690cd-19be-4f08-9e06-31fd38010616",
+          "/workspace/generate/39b97fc2-b0be-474d-8ad9-a3888787d9e1",
+          "/workspace/generate/481a2d80-aae8-4843-9f65-ea60352bdc4a",
+          "/workspace/generate/50f4f4a3-04fc-423e-bcf2-cdc6f51523da",
+          "/workspace/generate/5c616e95-7722-4200-82c0-b2b3e43f5aa3",
+          "/workspace/generate/62bcb932-f7d7-40da-891f-34de4db3ed40",
+          "/workspace/generate/9b6cc861-dbb5-46df-a8ac-590eb199eadb",
+          "/workspace/generate/a6634398-e3e0-442a-812a-8fcd3a957cca",
+          "/workspace/generate/a872b3c4-b17d-4bcc-b8e0-95b5d8064ac6",
+          "/workspace/generate/b54655d6-4bb6-47e9-8390-6d8b4ad90d85",
+          "/workspace/generate/bcca6ae5-c3fc-42ae-9428-f4449cdafb7a",
+          "/workspace/generate/c04f4509-7578-4d58-8702-da88a0f23f5b",
+          "/workspace/generate/c1761453-cf8d-47f8-9fb0-aa5c558fa0d5",
+          "/workspace/generate/c7e563ff-4920-4a9e-be78-3af41a3af6d4",
+          "/workspace/generate/dc17bf7d-cb4c-4d54-b16a-3c238ee1b606",
+          "/workspace/generate/dfd38531-87f9-4843-83c0-026174fce141",
+          "/workspace/generate/f68b7b53-b656-424f-aaa0-67bec56248cb",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "45abeae1ef4282dcb1035fa569b9d10533cd1e3a059ff515cb29fa8574d85c71",
+      "intent_utc": "2026-12-04T01:57:01.002189+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/model/1cc2c4df9134441aaf55204dde8e2fae/before-model.json",
+      "remote": "/workspace/generate/59369321-6f3f-43f8-917a-1feb4c2970d4",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/model/1cc2c4df9134441aaf55204dde8e2fae/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/model/inbox/f5fdf2643aa94bc090bfcb85112a530e-2938c08012e8d02f5b472e5cf12c18ba8448a0bd39a28c2c54bc5fd32a9c46a9.glb",
+        "sha256": "2938c08012e8d02f5b472e5cf12c18ba8448a0bd39a28c2c54bc5fd32a9c46a9"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2700,
+        "before": 9635,
+        "ratio": 0.28023
+      },
+      "dims_m": [
+        0.27290014922618866,
+        0.27691513299942017,
+        0.4509735107421875
+      ],
+      "geometry_max_m": [
+        0.13657930493354797,
+        0.1389205902814865,
+        0.22597351670265198
+      ],
+      "geometry_min_m": [
+        -0.13632084429264069,
+        -0.13799454271793365,
+        -0.22499999403953552
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_9cb642b5_66f0_4a57_b818_53be65c3dd38"
+      ],
+      "texture_downscale": {
+        "vintage_lantern_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 3857
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.45,
+        "value": 0.45
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.1366,
+          -0.1375,
+          -0.225
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:vintage_lantern_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.45,
+        "value": 0.4509735107421875
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0001292303204536438,
+          0.0004630237817764282,
+          0.00048676133155822754
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9cb642b5_66f0_4a57_b818_53be65c3dd38"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9cb642b5_66f0_4a57_b818_53be65c3dd38"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.27290014922618866,
+        0.27691519260406494,
+        0.4509735703468323
+      ],
+      "geometry_max_m": [
+        0.13657930493354797,
+        0.1389206200838089,
+        0.22597354650497437
+      ],
+      "geometry_min_m": [
+        -0.13632084429264069,
+        -0.13799457252025604,
+        -0.2250000238418579
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_9cb642b5_66f0_4a57_b818_53be65c3dd38"
+      ],
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 3857
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:vintage_lantern_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.45,
+        "value": 0.4509735703468323
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0001292303204536438,
+          0.0004630237817764282,
+          0.00048676133155822754
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9cb642b5_66f0_4a57_b818_53be65c3dd38"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9cb642b5_66f0_4a57_b818_53be65c3dd38"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2700,
+        "value": 2700
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.27290014922618866,
+          0.27691513299942017,
+          0.4509735107421875
+        ],
+        "value": [
+          0.27290014922618866,
+          0.27691519260406494,
+          0.4509735703468323
+        ]
+      }
+    ],
+    "fbx_sha256": "2d7befee126843e32917543ed5890b2c9a7be239c5b976ce7b183b3009d47e33",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/blender_process/85f21b8bb02b4b17af102e5409bfb46d/textures/texture_00.png": "7d6edeedfdb06309b74e9d4934fd7bdc39a3e3460ee5b5b4acc36e6753500dc6"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "174e90778336c3bb24ab775befb9d920efea6bcfb912ccc84f5558d3a7774fcf",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one hurricane lantern: weighted base disc, ribbed glass globe, three brass guard bars, centre strap, domed vent cap and carry ring. The outline closes and nothing floats free.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "72247914fe4e33fe1b66520b6da332bdfd285032e97d4f7e548ec7e748692641"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The lantern stands upright with the vent cap and ring on top and the base disc on the ground, matching the declaration in the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "d2cb9b52e3c98166b189fe3b768347c7f1ff8c8f5c597cd0f798694038452de0"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot at the base centre of the disc, so the lantern stands exactly on the ground or a crate.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "c30d66f5669848ea10346c2ea18ce4146dd8df5b9aa4a1d97ab6fa890838d7c7"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, inside the triangle budget, so it works as a placeable light prop; the glass is solid geometry rather than a separate transparent shell, which suits the intended runtime light.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "c30d66f5669848ea10346c2ea18ce4146dd8df5b9aa4a1d97ab6fa890838d7c7"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Hand-painted brass with verdigris speckle and ribbed stylised glass matches the reference set. The bake is paler than the reference sheet and should be darkened in the Unity material.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "72247914fe4e33fe1b66520b6da332bdfd285032e97d4f7e548ec7e748692641"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped; brass, verdigris and glass panes read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "7d6edeedfdb06309b74e9d4934fd7bdc39a3e3460ee5b5b4acc36e6753500dc6"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/model_review/579cc16453274e48a026751f7d8c6307/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/model_review/579cc16453274e48a026751f7d8c6307/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/model_review/579cc16453274e48a026751f7d8c6307/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/model_review/579cc16453274e48a026751f7d8c6307/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/model_review/579cc16453274e48a026751f7d8c6307/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/model_review/579cc16453274e48a026751f7d8c6307/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/model/inbox/f5fdf2643aa94bc090bfcb85112a530e-2938c08012e8d02f5b472e5cf12c18ba8448a0bd39a28c2c54bc5fd32a9c46a9.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/blender_process/85f21b8bb02b4b17af102e5409bfb46d/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/blender_process/85f21b8bb02b4b17af102e5409bfb46d/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/fbx_check/62b98bdc22174ff9984e4e4673ba4fb7/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/fbx_check/62b98bdc22174ff9984e4e4673ba4fb7/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/blender_process/85f21b8bb02b4b17af102e5409bfb46d/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_4574831e7850471e9755674ff460767a/blender_process/85f21b8bb02b4b17af102e5409bfb46d/textures/texture_00.png"
+  ]
+}

@@ -1,0 +1,662 @@
+{
+  "asset_id": "prp_powder_barrel",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "c0a1af5b231668a7dc3d5cc47c312f807e3770db20489902d438c7b86fd517ae",
+    "references/01-side.jpeg": "7af4b517a038381fe3d34427064c81341279504c9f5a3c056d226d80a222b383",
+    "references/02-back.jpeg": "c5e42305e7beef34ad85cdd8d1defb2239fe52c5bfe1daaa08e11b91c04a034c",
+    "raw_model/00-33b7db4712d6407388230588cc7f215e-489f87e1f68bb76fff9fb4971ff4aa874f267a3775b7a8ec7810690904caf4e5.glb": "489f87e1f68bb76fff9fb4971ff4aa874f267a3775b7a8ec7810690904caf4e5",
+    "blend/00-asset.blend": "325d6ac2a9ebae5f6a9e5ec6f1f686ee1a69c58c6f879abaf69ddf333d54b973",
+    "preview/00-preview.png": "e7f72c6ea442457a4f2d6f5f4e575114b3c26e4a363a1073e305e1cf9abb10db",
+    "reimport_report/00-report.json": "6d4e04b513e339cc5101c7b22d3e0d527415dc7fd8d5db981a85d83598ac00b1",
+    "reimport_report/01-blender.log": "54e9dea0da2c3981c771c57d1a86b251c899998ae8a2cc0a84ef199c2334f3b4",
+    "delivery/model.fbx": "9213fb6dc4347e111708394904bcc9d1a67c7523beac05784987e3d71231c1c7",
+    "delivery/textures/texture_00.png": "f9a5c7eb58855ce32e3e2fdd1d0272ce37c81b3a09539a709cc2a1e43985475c"
+  },
+  "contract_sha256": "9862c038352cc5e55cddbd3ed52f8119e2cdaeec813fd4c90951523f1ae900d1",
+  "specification": {
+    "asset_id": "prp_powder_barrel",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Powder barrel",
+    "use": "explosive battlefield prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "powder",
+      "barrel"
+    ],
+    "generation": {
+      "description": "An iron-hooped wooden black powder barrel with a stencilled hazard mark burned into the staves, a wooden bung and a short fuse stub at the top. One barrel only, upright, no fire, no second barrel, no text beyond the symbol.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn iron-hooped wooden black powder barrel with a stencilled hazard mark burned into the staves, a wooden bung and a short fuse stub at the top. One barrel only, upright, no fire, no second barrel, no text beyond the symbol.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn iron-hooped wooden black powder barrel with a stencilled hazard mark burned into the staves, a wooden bung and a short fuse stub at the top. One barrel only, upright, no fire, no second barrel, no text beyond the symbol.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn iron-hooped wooden black powder barrel with a stencilled hazard mark burned into the staves, a wooden bung and a short fuse stub at the top. One barrel only, upright, no fire, no second barrel, no text beyond the symbol.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.8
+    },
+    "unity_use": "explosive battlefield prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "489f87e1f68bb76fff9fb4971ff4aa874f267a3775b7a8ec7810690904caf4e5",
+    "transport": "download",
+    "remote": "/workspace/generate/5b654ef9-0579-4db9-87a1-bafd4eae841f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn iron-hooped wooden black powder barrel with a stencilled hazard mark burned into the staves, a wooden bung and a short fuse stub at the top. One barrel only, upright, no fire, no second barrel, no text beyond the symbol.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/c547260da3e84045981ae15f9e2f8cfa/reference-metrics.json",
+    "base": {
+      "operation_id": "94e1578c50e643e0b77e937ea89e37a8",
+      "remote": "feed:f838132001434d86"
+    },
+    "multiview": {
+      "operation_id": "de44b1c546b04b2c9633432f38c03365",
+      "remote": "multiview:feed:f838132001434d86",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/5b654ef9-0579-4db9-87a1-bafd4eae841f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "94e1578c50e643e0b77e937ea89e37a8",
+      "job_id": "job_2694003651294da4b375e910f7a86b73",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/c1498977d90441edadf2cae9bca76039/attachments-base.png",
+          "screenshot_sha256": "f45c19738080dde022717725cb4b950c3b2caa268f819ebc906686ce618205f1"
+        },
+        "attachment_evidence_sha256": "c7f58af039450e91de1a523a5113fca8d067855c6c8cbf6e61e1961cfeaca911",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn iron-hooped wooden black powder barrel with a stencilled hazard mark burned into the staves, a wooden bung and a short fuse stub at the top. One barrel only, upright, no fire, no second barrel, no text beyond the symbol.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "e4c120ea3bf8a6d38f4fb841c6f622e2ac21dd4d53f6262bcbec9260bbf8faf2",
+      "intent_utc": "2026-12-03T22:13:22.699511+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/c1498977d90441edadf2cae9bca76039/before-base.json",
+      "remote": "feed:f838132001434d86",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/0b4122902df14737bd1501bb27fe8986/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "de44b1c546b04b2c9633432f38c03365",
+      "job_id": "job_2694003651294da4b375e910f7a86b73",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:f838132001434d86",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/inbox/front.jpeg",
+            "sha256": "c0a1af5b231668a7dc3d5cc47c312f807e3770db20489902d438c7b86fd517ae",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/inbox/side.jpeg",
+            "sha256": "7af4b517a038381fe3d34427064c81341279504c9f5a3c056d226d80a222b383",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/inbox/back.jpeg",
+            "sha256": "c5e42305e7beef34ad85cdd8d1defb2239fe52c5bfe1daaa08e11b91c04a034c",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "e4c120ea3bf8a6d38f4fb841c6f622e2ac21dd4d53f6262bcbec9260bbf8faf2",
+      "intent_utc": "2026-12-03T22:15:15.351761+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/0b4122902df14737bd1501bb27fe8986/before-multiview.json",
+      "remote": "multiview:feed:f838132001434d86",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/0b4122902df14737bd1501bb27fe8986/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "33b7db4712d6407388230588cc7f215e",
+      "job_id": "job_2694003651294da4b375e910f7a86b73",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/inbox/front.jpeg": "c0a1af5b231668a7dc3d5cc47c312f807e3770db20489902d438c7b86fd517ae"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/09b8b57f-717f-4084-9cc5-58b0b7d30093",
+          "/workspace/generate/0f2b4713-f319-4a0e-bf1d-ecaeb8fc679f",
+          "/workspace/generate/1679cb71-11c1-4557-be49-551d5f1ff93c",
+          "/workspace/generate/1b076f9b-001c-4f95-9013-7f1217712e02",
+          "/workspace/generate/1c531cf2-f766-41ec-9a42-e235e2ff6e55",
+          "/workspace/generate/496897fa-d2d5-4a56-be9a-9104f960fe33",
+          "/workspace/generate/4f5acdfb-8396-4a81-bf86-fdb8c132a388",
+          "/workspace/generate/5c366a84-70c9-4824-b407-4dd52f97871c",
+          "/workspace/generate/63ed78f7-0fd1-4922-b2d3-b0040c59409c",
+          "/workspace/generate/654f34e7-e9a1-4f2d-a4fa-b11ef3d5a74f",
+          "/workspace/generate/672acb4d-afc9-4e13-9850-9a0757b85664",
+          "/workspace/generate/6cfa0d9d-6272-431f-8984-875e8fc137e7",
+          "/workspace/generate/74d965a2-46a3-4370-ad3d-c446162e4ec6",
+          "/workspace/generate/878e30cf-ebe2-4c9b-ad4d-502b472401b9",
+          "/workspace/generate/916ca4fd-9900-46b5-9dad-fc4d0267cdf4",
+          "/workspace/generate/b0137208-d9a5-4eaf-b760-6f242e54c4a2",
+          "/workspace/generate/ca296f26-5bbd-4410-ac05-7cabe95eb264",
+          "/workspace/generate/e3936578-1673-4970-8a77-e279276249b6",
+          "/workspace/generate/f05ab28f-e6e8-4341-a73f-c51fa482bc61",
+          "/workspace/generate/fc4be06d-0717-4a1d-9085-66bb8ba41fdb",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "4b6054636895e66d76294469ea67992bce164f7521160e0b23bba83c3aab7e58",
+      "intent_utc": "2026-12-03T22:19:05.976823+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/model/f661cebf8ca34deb9be7c1cae1125732/before-model.json",
+      "remote": "/workspace/generate/5b654ef9-0579-4db9-87a1-bafd4eae841f",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/model/f661cebf8ca34deb9be7c1cae1125732/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/model/inbox/33b7db4712d6407388230588cc7f215e-489f87e1f68bb76fff9fb4971ff4aa874f267a3775b7a8ec7810690904caf4e5.glb",
+        "sha256": "489f87e1f68bb76fff9fb4971ff4aa874f267a3775b7a8ec7810690904caf4e5"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2250,
+        "before": 9194,
+        "ratio": 0.24472
+      },
+      "dims_m": [
+        0.5931775569915771,
+        0.6008565127849579,
+        0.8038292527198792
+      ],
+      "geometry_max_m": [
+        0.29494965076446533,
+        0.29803717136383057,
+        0.40025001764297485
+      ],
+      "geometry_min_m": [
+        -0.2982279062271118,
+        -0.3028193414211273,
+        -0.4035792350769043
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "e62abda5_1d2e_46b6_aa29_70d6fc6d1774"
+      ],
+      "texture_downscale": {
+        "5b654ef9-0579-4db9-87a1-bafd4eae841f_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 4042
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.8,
+        "value": 0.8
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.296,
+          -0.2988,
+          -0.4
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:5b654ef9-0579-4db9-87a1-bafd4eae841f_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.8,
+        "value": 0.8038292527198792
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0016391277313232422,
+          -0.0023910850286483765,
+          -0.0016646087169647217
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "e62abda5_1d2e_46b6_aa29_70d6fc6d1774"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "e62abda5_1d2e_46b6_aa29_70d6fc6d1774"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.5931775569915771,
+        0.6008566319942474,
+        0.8038293719291687
+      ],
+      "geometry_max_m": [
+        0.29494965076446533,
+        0.29803723096847534,
+        0.40025007724761963
+      ],
+      "geometry_min_m": [
+        -0.2982279062271118,
+        -0.3028194010257721,
+        -0.4035792946815491
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "e62abda5_1d2e_46b6_aa29_70d6fc6d1774"
+      ],
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 4042
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:5b654ef9-0579-4db9-87a1-bafd4eae841f_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.8,
+        "value": 0.8038293719291687
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0016391277313232422,
+          -0.0023910850286483765,
+          -0.0016646087169647217
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "e62abda5_1d2e_46b6_aa29_70d6fc6d1774"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "e62abda5_1d2e_46b6_aa29_70d6fc6d1774"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2250,
+        "value": 2250
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.5931775569915771,
+          0.6008565127849579,
+          0.8038292527198792
+        ],
+        "value": [
+          0.5931775569915771,
+          0.6008566319942474,
+          0.8038293719291687
+        ]
+      }
+    ],
+    "fbx_sha256": "9213fb6dc4347e111708394904bcc9d1a67c7523beac05784987e3d71231c1c7",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/blender_process/03becd843e1b4e29900800434f3e0778/textures/texture_00.png": "f9a5c7eb58855ce32e3e2fdd1d0272ce37c81b3a09539a709cc2a1e43985475c"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "6fd53b3decd89d3971d5bf4f7869500da5c908e5879d3cc237c3197137377b8c",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one hooped barrel: bulging staved body, three iron bands with rivets, a top bung and the fuse stub. No stray geometry and the outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "e7f72c6ea442457a4f2d6f5f4e575114b3c26e4a363a1073e305e1cf9abb10db"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The barrel stands upright on its base with the bung and fuse on top and forward -Y as declared, confirmed by the reimport report dimensions.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "6d4e04b513e339cc5101c7b22d3e0d527415dc7fd8d5db981a85d83598ac00b1"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot sits at the base centre, so the barrel stands exactly on the ground plane with no vertical offset.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "0967c97df1c7c0f0f5066b469132b06009e5ab358d8955b1bf9aefa38a27503f"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material, no armature and no moving parts, inside the 3000 triangle budget, so it works as a solid explosive prop with a mesh collider.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "0967c97df1c7c0f0f5066b469132b06009e5ab358d8955b1bf9aefa38a27503f"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Staved wooden body with iron hoops and rivets, the same design family as the reviewed reference. The baked colours are lighter and flatter than the reference sheet, so the Unity material should darken the wood and add rust to the bands.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "e7f72c6ea442457a4f2d6f5f4e575114b3c26e4a363a1073e305e1cf9abb10db"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped; wood grain and hoop metal read on the mesh with no white patches or black voids. The bake is low contrast and shows soft seam smearing around the hoops, which should be re-tinted or re-baked before it is treated as final art.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "f9a5c7eb58855ce32e3e2fdd1d0272ce37c81b3a09539a709cc2a1e43985475c"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/model_review/8e98683345b54e73959ec7e5a0f4324c/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/model_review/8e98683345b54e73959ec7e5a0f4324c/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/model_review/8e98683345b54e73959ec7e5a0f4324c/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/model_review/8e98683345b54e73959ec7e5a0f4324c/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/model_review/8e98683345b54e73959ec7e5a0f4324c/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/model_review/8e98683345b54e73959ec7e5a0f4324c/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/model/inbox/33b7db4712d6407388230588cc7f215e-489f87e1f68bb76fff9fb4971ff4aa874f267a3775b7a8ec7810690904caf4e5.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/blender_process/03becd843e1b4e29900800434f3e0778/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/blender_process/03becd843e1b4e29900800434f3e0778/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/fbx_check/183479f068f340b7af89b84e9fb8a53a/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/fbx_check/183479f068f340b7af89b84e9fb8a53a/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/blender_process/03becd843e1b4e29900800434f3e0778/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_2694003651294da4b375e910f7a86b73/blender_process/03becd843e1b4e29900800434f3e0778/textures/texture_00.png"
+  ]
+}

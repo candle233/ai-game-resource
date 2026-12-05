@@ -1,0 +1,661 @@
+{
+  "asset_id": "arm_pirate_breastplate",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "f0e77d1476f5048262355a664c15d5e051862164df71e79f460d948ee914b2b5",
+    "references/01-side.jpeg": "4d5beea1143a12ef2543020b99fc0d3eca03b0df16552db86954557815ea9833",
+    "references/02-back.jpeg": "16735756f15ec5bca449416e48aff447954d99636dae81512932feac8076db7f",
+    "raw_model/00-78a5f6a8dcf14a848c1f5337ca83e01c-f7a717b2714d7c052b4c06ab741abf6b16ed7266e19fd1627235b4397a327ad0.glb": "f7a717b2714d7c052b4c06ab741abf6b16ed7266e19fd1627235b4397a327ad0",
+    "blend/00-asset.blend": "4f9f4ad51654aeda899d68cc8507ea447f8c17e0dd104be24399e6b69ccb5aa9",
+    "preview/00-preview.png": "f5cd6f4bf152101029cfb414afda13d66c13e3ce58d4b7633b5596d8cbbcc972",
+    "reimport_report/00-report.json": "2baaee5f4affe0a5ad99000f22751b6df22c5f4ee06981cabc9a83b847b6c436",
+    "reimport_report/01-blender.log": "6676cadc4c3a9548df24e9a7e62bf18ec566e3161555809e18535e375fedf5ca",
+    "delivery/model.fbx": "e4feade68db21223f1039e916e995e84e7320c0cee600b01dc28aed87eef1e5d",
+    "delivery/textures/texture_00.png": "604cf93924eaf8a189f259892f8cfa729790352d2a3d1ee5d83b40102236a595"
+  },
+  "contract_sha256": "1108b4522812174b6a50f278c2d08275f47ef791b5a000308dd0aa90295f09cd",
+  "specification": {
+    "asset_id": "arm_pirate_breastplate",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Pirate breastplate",
+    "use": "medium armor wearable",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "pirate",
+      "breastplate"
+    ],
+    "generation": {
+      "description": "A battered dark steel breastplate with a pitted surface, seven clearly mended bullet holes across the front, leather shoulder straps and a rough patched inner lining visible at the neck. One breastplate only, front view, no wearer, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA battered dark steel breastplate with a pitted surface, seven clearly mended bullet holes across the front, leather shoulder straps and a rough patched inner lining visible at the neck. One breastplate only, front view, no wearer, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA battered dark steel breastplate with a pitted surface, seven clearly mended bullet holes across the front, leather shoulder straps and a rough patched inner lining visible at the neck. One breastplate only, front view, no wearer, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA battered dark steel breastplate with a pitted surface, seven clearly mended bullet holes across the front, leather shoulder straps and a rough patched inner lining visible at the neck. One breastplate only, front view, no wearer, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 4000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.7
+    },
+    "unity_use": "medium armor wearable",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "f7a717b2714d7c052b4c06ab741abf6b16ed7266e19fd1627235b4397a327ad0",
+    "transport": "download",
+    "remote": "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA battered dark steel breastplate with a pitted surface, seven clearly mended bullet holes across the front, leather shoulder straps and a rough patched inner lining visible at the neck. One breastplate only, front view, no wearer, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/b2fb78a4dc314d15823aae86b3d4d848/reference-metrics.json",
+    "base": {
+      "operation_id": "516f8df432cd471c901008afddafc111",
+      "remote": "feed:853cf5295f79f253"
+    },
+    "multiview": {
+      "operation_id": "1a30a04555fa4c839fec2f8f00e37488",
+      "remote": "multiview:feed:853cf5295f79f253",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "516f8df432cd471c901008afddafc111",
+      "job_id": "job_81c67bfc8e6f4660addce9f8046e9928",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot_error": "Playwright screenshot not confirmed"
+        },
+        "attachment_evidence_sha256": "6ffba442f51870ae154ed75a84dab9c93e8fe9c5921710fb02e7ad60bd3126bb",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA battered dark steel breastplate with a pitted surface, seven clearly mended bullet holes across the front, leather shoulder straps and a rough patched inner lining visible at the neck. One breastplate only, front view, no wearer, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "dc6f8d75784eb77cd8e17bc44aa27594768f2711db796b6ac3caae018a72b9b9",
+      "intent_utc": "2026-12-04T13:11:51.148869+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/60d8305dd74c4efe9a3febbfc2359a96/before-base.json",
+      "remote": "feed:853cf5295f79f253",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/ece004c6f4254e9e8d3785b5f256197d/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "1a30a04555fa4c839fec2f8f00e37488",
+      "job_id": "job_81c67bfc8e6f4660addce9f8046e9928",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:853cf5295f79f253",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/inbox/front.jpeg",
+            "sha256": "f0e77d1476f5048262355a664c15d5e051862164df71e79f460d948ee914b2b5",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/inbox/side.jpeg",
+            "sha256": "4d5beea1143a12ef2543020b99fc0d3eca03b0df16552db86954557815ea9833",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/inbox/back.jpeg",
+            "sha256": "16735756f15ec5bca449416e48aff447954d99636dae81512932feac8076db7f",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "dc6f8d75784eb77cd8e17bc44aa27594768f2711db796b6ac3caae018a72b9b9",
+      "intent_utc": "2026-12-04T13:13:48.984118+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/ece004c6f4254e9e8d3785b5f256197d/before-multiview.json",
+      "remote": "multiview:feed:853cf5295f79f253",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/ece004c6f4254e9e8d3785b5f256197d/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "78a5f6a8dcf14a848c1f5337ca83e01c",
+      "job_id": "job_81c67bfc8e6f4660addce9f8046e9928",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/inbox/front.jpeg": "f0e77d1476f5048262355a664c15d5e051862164df71e79f460d948ee914b2b5"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/086c5ba6-7e50-4097-9c5e-71c43573d173",
+          "/workspace/generate/09a77439-4bcc-439a-8979-4923bf6ccf13",
+          "/workspace/generate/09c28105-fe7d-4ce0-8d72-ce5f66ebda4e",
+          "/workspace/generate/0b996fdb-ab12-4b7d-9a15-23364ad31632",
+          "/workspace/generate/13df2177-9b54-46bf-8389-dba507e08d83",
+          "/workspace/generate/23a66a60-3885-4347-b29e-2caf232404cf",
+          "/workspace/generate/23ff31ec-a139-48a8-b112-968fb276d838",
+          "/workspace/generate/287a871f-58a0-4d64-b767-623f06fabb61",
+          "/workspace/generate/36291040-ef08-4d3b-9b99-820f446c28b7",
+          "/workspace/generate/36d6fe8b-7714-4ae2-8fca-f193da1d0926",
+          "/workspace/generate/496b4108-4cc3-479e-8fc6-ddfcac541f1a",
+          "/workspace/generate/6cc9d7d2-fefa-447e-9909-d1db12b6a3ff",
+          "/workspace/generate/78d23b54-aac5-4fb5-b0ff-d856870151bb",
+          "/workspace/generate/97b85bfe-6f72-4d6b-b036-34a2d9dc5f5a",
+          "/workspace/generate/a3c24729-6c05-4c23-97eb-5ebd2170a53e",
+          "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+          "/workspace/generate/cb68500f-c0b7-4b32-9289-9d8adddd36ab",
+          "/workspace/generate/cc7fa59f-0b5b-4031-9a57-0da15147338b",
+          "/workspace/generate/e9ed7d45-4cbf-461f-841e-e605233bfc35",
+          "/workspace/generate/fb62ca2c-00a8-476e-8060-23b0ccbbdd61",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d30dbc4de5f6595790dff8012bd37b0765e04de9951a62cacabe7d2d7a18fddc",
+      "intent_utc": "2026-12-04T13:17:20.358561+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/model/9576a9e233914360815bff01c16d03e4/before-model.json",
+      "remote": "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/model/9576a9e233914360815bff01c16d03e4/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/model/inbox/78a5f6a8dcf14a848c1f5337ca83e01c-f7a717b2714d7c052b4c06ab741abf6b16ed7266e19fd1627235b4397a327ad0.glb",
+        "sha256": "f7a717b2714d7c052b4c06ab741abf6b16ed7266e19fd1627235b4397a327ad0"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 3599,
+        "before": 9589,
+        "ratio": 0.37543
+      },
+      "dims_m": [
+        0.5930271744728088,
+        0.5431154668331146,
+        0.7016922831535339
+      ],
+      "geometry_max_m": [
+        0.29648080468177795,
+        0.2699238657951355,
+        0.3522094190120697
+      ],
+      "geometry_min_m": [
+        -0.2965463697910309,
+        -0.2731916010379791,
+        -0.34948286414146423
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_2f9acb50_41cf_4903_9e16_c3d9b28f10f6"
+      ],
+      "texture_downscale": {
+        "damaged_metal_armor_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 3599,
+      "vertices": 5252
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.7,
+        "value": 0.7
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.2963,
+          -0.2693,
+          -0.35
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3599
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3599
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3599
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:damaged_metal_armor_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.7,
+        "value": 0.7016922831535339
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -3.2782554626464844e-05,
+          -0.001633867621421814,
+          0.0013632774353027344
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_2f9acb50_41cf_4903_9e16_c3d9b28f10f6"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_2f9acb50_41cf_4903_9e16_c3d9b28f10f6"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.5930271744728088,
+        0.5431155860424042,
+        0.7016923427581787
+      ],
+      "geometry_max_m": [
+        0.29648080468177795,
+        0.2699239253997803,
+        0.3522094488143921
+      ],
+      "geometry_min_m": [
+        -0.2965463697910309,
+        -0.2731916606426239,
+        -0.3494828939437866
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_2f9acb50_41cf_4903_9e16_c3d9b28f10f6"
+      ],
+      "textures": 1,
+      "triangles": 3599,
+      "vertices": 5252
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3599
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3599
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:damaged_metal_armor_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.7,
+        "value": 0.7016923427581787
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -3.2782554626464844e-05,
+          -0.001633867621421814,
+          0.0013632774353027344
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_2f9acb50_41cf_4903_9e16_c3d9b28f10f6"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_2f9acb50_41cf_4903_9e16_c3d9b28f10f6"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3599,
+        "value": 3599
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.5930271744728088,
+          0.5431154668331146,
+          0.7016922831535339
+        ],
+        "value": [
+          0.5930271744728088,
+          0.5431155860424042,
+          0.7016923427581787
+        ]
+      }
+    ],
+    "fbx_sha256": "e4feade68db21223f1039e916e995e84e7320c0cee600b01dc28aed87eef1e5d",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/blender_process/44d37724b7e4443e99adb43604cf04a3/textures/texture_00.png": "604cf93924eaf8a189f259892f8cfa729790352d2a3d1ee5d83b40102236a595"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "e7e9b69fc6588f80995d1d82c1044f0a36bd75ffccbd51f9805f97596dc6247b",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one battered breastplate: a closed front steel shell with a wide neck opening, two arm cut-outs, a flared waist rim, two leather shoulder straps with buckles and riveted repair plates scattered over the bullet holes. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "f5cd6f4bf152101029cfb414afda13d66c13e3ce58d4b7633b5596d8cbbcc972"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The plate stands upright with the arm openings left and right, the neck opening on top, the straps running over the shoulders and the repaired steel face at the front, matching the reference's front view. Same import convention as the other accepted wearables.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "2baaee5f4affe0a5ad99000f22751b6df22c5f4ee06981cabc9a83b847b6c436"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The reimport report passes pivot_at_origin with residual offsets below 2e-3 m, so the plate parents to the chest armor socket without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "2baaee5f4affe0a5ad99000f22751b6df22c5f4ee06981cabc9a83b847b6c436"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, 3599 triangles inside the 4000 budget and 0.70 m tall as specified, so it works as a chest armor piece on the player rig.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "9240191e11bcdc2936cbb3c1515cf5dff6315574541ab00248230bf510f0e3f1"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "The pitted steel, rusted patches, riveted repair plates over the bullet holes and brown leather straps follow the reference's hand-painted design. The bake is much lighter than the reference's dark steel, so the Unity material must darken the metal and the lining.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "f5cd6f4bf152101029cfb414afda13d66c13e3ce58d4b7633b5596d8cbbcc972"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One 1024 baseColor texture is present, UV-mapped and shared by the single material; steel, rust, repair plates, leather and lining read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "604cf93924eaf8a189f259892f8cfa729790352d2a3d1ee5d83b40102236a595"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/model_review/58dd76370e3e49b89259b47ff24a4b9b/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/model_review/58dd76370e3e49b89259b47ff24a4b9b/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/model_review/58dd76370e3e49b89259b47ff24a4b9b/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/model_review/58dd76370e3e49b89259b47ff24a4b9b/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/model_review/58dd76370e3e49b89259b47ff24a4b9b/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/model_review/58dd76370e3e49b89259b47ff24a4b9b/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/model/inbox/78a5f6a8dcf14a848c1f5337ca83e01c-f7a717b2714d7c052b4c06ab741abf6b16ed7266e19fd1627235b4397a327ad0.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/blender_process/44d37724b7e4443e99adb43604cf04a3/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/blender_process/44d37724b7e4443e99adb43604cf04a3/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/fbx_check/94c0a3d6865642d1b3c42d5b7f12410f/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/fbx_check/94c0a3d6865642d1b3c42d5b7f12410f/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/blender_process/44d37724b7e4443e99adb43604cf04a3/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_81c67bfc8e6f4660addce9f8046e9928/blender_process/44d37724b7e4443e99adb43604cf04a3/textures/texture_00.png"
+  ]
+}

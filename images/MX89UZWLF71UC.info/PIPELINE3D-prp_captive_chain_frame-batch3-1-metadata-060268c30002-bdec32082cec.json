@@ -1,0 +1,663 @@
+{
+  "asset_id": "prp_captive_chain_frame",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "75cd04875329389ccaeadd8d8041017a9b32363e039a3101c9341ba49b27fbc4",
+    "references/01-side.jpeg": "746f135bbcf43ea6094b8cf4e91a0d89d4e6ae4db6dae318ed7a744ffd77b9ff",
+    "references/02-back.jpeg": "5143dca1bb375e458c1c2b696221451634e73ce700d466fe09c0bad39439d258",
+    "raw_model/00-092a1b35877845ceabec9e5ca4770744-9f3a23f9447e0f08475a653195960ab01acc7e16e638e84c8628b0a45d4be1f3.glb": "9f3a23f9447e0f08475a653195960ab01acc7e16e638e84c8628b0a45d4be1f3",
+    "blend/00-asset.blend": "993ad591b9e5587292b25f7a098409647065825057b562aa24228dcc2a81af6b",
+    "preview/00-preview.png": "e3fc33d97b5176540c8f05e7fba0feb3798c010fc610639c31657d6441da4be9",
+    "reimport_report/00-report.json": "0a17545247ffce670b3f4e31675a14531b9f7251e41f0d8a1c9a2607c34583ca",
+    "reimport_report/01-blender.log": "bcc9665eed700f094e03b82b051bbc0633131fa6ac15d972cbec162602968ddc",
+    "delivery/model.fbx": "e8f218c735b13addd1b3f4c4a17d20dc40ca9413ef735f29e125d905c7ca0215",
+    "delivery/textures/texture_00.png": "12a8d6971a9bf803968f599d4d4e990c8d7be817e49f8cdb362ccafb8fca344f"
+  },
+  "contract_sha256": "3081a2b8394a5d662f1078611f5a8bd630dd4b218e80c07e69854b9163921edf",
+  "specification": {
+    "asset_id": "prp_captive_chain_frame",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Captive chain frame",
+    "use": "camp scene structure",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "captive",
+      "chain",
+      "frame"
+    ],
+    "generation": {
+      "description": "A crude timber gallows frame: two thick posts and a crossbeam with heavy rusted chains and iron shackles hanging from it, rope bindings at the joints. One frame only, no prisoner, no tent, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA crude timber gallows frame: two thick posts and a crossbeam with heavy rusted chains and iron shackles hanging from it, rope bindings at the joints. One frame only, no prisoner, no tent, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA crude timber gallows frame: two thick posts and a crossbeam with heavy rusted chains and iron shackles hanging from it, rope bindings at the joints. One frame only, no prisoner, no tent, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA crude timber gallows frame: two thick posts and a crossbeam with heavy rusted chains and iron shackles hanging from it, rope bindings at the joints. One frame only, no prisoner, no tent, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 4000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 3.0
+    },
+    "unity_use": "camp scene structure",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "9f3a23f9447e0f08475a653195960ab01acc7e16e638e84c8628b0a45d4be1f3",
+    "transport": "download",
+    "remote": "/workspace/generate/0bb12a1a-59b6-4cdd-9310-0ff8db92dd35",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA crude timber gallows frame: two thick posts and a crossbeam with heavy rusted chains and iron shackles hanging from it, rope bindings at the joints. One frame only, no prisoner, no tent, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/f8d02c6e8f7c4696982d99fcb7412cfe/reference-metrics.json",
+    "base": {
+      "operation_id": "513208e8a18342a4bdf2a0dc8cc99a8e",
+      "remote": "feed:9cb18cc11f91bb26"
+    },
+    "multiview": {
+      "operation_id": "5c0bcc5c76a74e05a388920f5c2b9dc0",
+      "remote": "multiview:feed:9cb18cc11f91bb26",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/0bb12a1a-59b6-4cdd-9310-0ff8db92dd35",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "513208e8a18342a4bdf2a0dc8cc99a8e",
+      "job_id": "job_f35a3c491d11434992fde0dbdc0c6433",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/2988d2a4ba964bfb9cd142ae685058c3/attachments-base.png",
+          "screenshot_sha256": "5193b31cc2b8d62ff9532e7d3f7a42c4928c450de511bac5f44e433a2dbed769"
+        },
+        "attachment_evidence_sha256": "14b6bdad6e0351db6f087399a0eb802de85725e437613d8f00993d59ea6ab574",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA crude timber gallows frame: two thick posts and a crossbeam with heavy rusted chains and iron shackles hanging from it, rope bindings at the joints. One frame only, no prisoner, no tent, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "09191c7b2120ad3d713af00604b4a6d6e7ccf5eac3202eb55c2134f968faea12",
+      "intent_utc": "2026-12-04T00:39:26.443998+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/2988d2a4ba964bfb9cd142ae685058c3/before-base.json",
+      "remote": "feed:9cb18cc11f91bb26",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/db714dbee7404cd8b4b517eb2cd057f5/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "5c0bcc5c76a74e05a388920f5c2b9dc0",
+      "job_id": "job_f35a3c491d11434992fde0dbdc0c6433",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:9cb18cc11f91bb26",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/inbox/front.jpeg",
+            "sha256": "75cd04875329389ccaeadd8d8041017a9b32363e039a3101c9341ba49b27fbc4",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/inbox/side.jpeg",
+            "sha256": "746f135bbcf43ea6094b8cf4e91a0d89d4e6ae4db6dae318ed7a744ffd77b9ff",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/inbox/back.jpeg",
+            "sha256": "5143dca1bb375e458c1c2b696221451634e73ce700d466fe09c0bad39439d258",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "09191c7b2120ad3d713af00604b4a6d6e7ccf5eac3202eb55c2134f968faea12",
+      "intent_utc": "2026-12-04T00:41:01.024606+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/db714dbee7404cd8b4b517eb2cd057f5/before-multiview.json",
+      "remote": "multiview:feed:9cb18cc11f91bb26",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/db714dbee7404cd8b4b517eb2cd057f5/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "092a1b35877845ceabec9e5ca4770744",
+      "job_id": "job_f35a3c491d11434992fde0dbdc0c6433",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/inbox/front.jpeg": "75cd04875329389ccaeadd8d8041017a9b32363e039a3101c9341ba49b27fbc4"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0e496f46-728f-4596-89cb-dd543e483c09",
+          "/workspace/generate/15f577eb-02c8-40da-ab76-ee857aa383ec",
+          "/workspace/generate/279b5f12-67c1-466a-9ec5-0eae2d1b5c16",
+          "/workspace/generate/2ca690cd-19be-4f08-9e06-31fd38010616",
+          "/workspace/generate/39b97fc2-b0be-474d-8ad9-a3888787d9e1",
+          "/workspace/generate/4170fc79-deb2-4227-88d4-118ad5be925b",
+          "/workspace/generate/481a2d80-aae8-4843-9f65-ea60352bdc4a",
+          "/workspace/generate/503ace1c-2b4b-4260-9354-a6693a3a2f80",
+          "/workspace/generate/50f4f4a3-04fc-423e-bcf2-cdc6f51523da",
+          "/workspace/generate/5b654ef9-0579-4db9-87a1-bafd4eae841f",
+          "/workspace/generate/62bcb932-f7d7-40da-891f-34de4db3ed40",
+          "/workspace/generate/8417c591-cf32-4b99-879f-ff399648977f",
+          "/workspace/generate/845ced25-5bc4-4668-9ee2-0cdcdb1a7089",
+          "/workspace/generate/9b6cc861-dbb5-46df-a8ac-590eb199eadb",
+          "/workspace/generate/a6634398-e3e0-442a-812a-8fcd3a957cca",
+          "/workspace/generate/a872b3c4-b17d-4bcc-b8e0-95b5d8064ac6",
+          "/workspace/generate/b2264b56-150f-40d0-910f-8fb2eacced39",
+          "/workspace/generate/c1761453-cf8d-47f8-9fb0-aa5c558fa0d5",
+          "/workspace/generate/c5cf9183-c2cf-4992-8004-f1c2907b04fb",
+          "/workspace/generate/f68b7b53-b656-424f-aaa0-67bec56248cb",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "48fbd89f26880e112d72b38b9b198c6f95c51c854a5ae86b786e50b1323df43e",
+      "intent_utc": "2026-12-04T00:45:34.934762+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/model/3b89413710c44ecba824486a9b45b3d6/before-model.json",
+      "remote": "/workspace/generate/0bb12a1a-59b6-4cdd-9310-0ff8db92dd35",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/model/3b89413710c44ecba824486a9b45b3d6/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/model/inbox/092a1b35877845ceabec9e5ca4770744-9f3a23f9447e0f08475a653195960ab01acc7e16e638e84c8628b0a45d4be1f3.glb",
+        "sha256": "9f3a23f9447e0f08475a653195960ab01acc7e16e638e84c8628b0a45d4be1f3"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 3600,
+        "before": 10252,
+        "ratio": 0.35115
+      },
+      "dims_m": [
+        3.0036230087280273,
+        0.6481970846652985,
+        2.878619432449341
+      ],
+      "geometry_max_m": [
+        1.5045008659362793,
+        0.32291534543037415,
+        1.4432032108306885
+      ],
+      "geometry_min_m": [
+        -1.499122142791748,
+        -0.3252817392349243,
+        -1.4354162216186523
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_43b5c861_d3df_4e0e_ae7b_3252ac1db64b"
+      ],
+      "texture_downscale": {
+        "wooden_stocks_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 3600,
+      "vertices": 6231
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 3.0,
+        "value": 3.0
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -1.5,
+          -0.3188,
+          -1.4384
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3600
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3600
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3600
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:wooden_stocks_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 3.0,
+        "value": 3.0036230087280273
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.002689361572265625,
+          -0.0011831969022750854,
+          0.0038934946060180664
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_43b5c861_d3df_4e0e_ae7b_3252ac1db64b"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_43b5c861_d3df_4e0e_ae7b_3252ac1db64b"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        3.0036230087280273,
+        0.6481975615024567,
+        2.878619432449341
+      ],
+      "geometry_max_m": [
+        1.5045008659362793,
+        0.32291558384895325,
+        1.4432032108306885
+      ],
+      "geometry_min_m": [
+        -1.499122142791748,
+        -0.3252819776535034,
+        -1.4354162216186523
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_43b5c861_d3df_4e0e_ae7b_3252ac1db64b"
+      ],
+      "textures": 1,
+      "triangles": 3600,
+      "vertices": 6231
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3600
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3600
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:wooden_stocks_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 3.0,
+        "value": 3.0036230087280273
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.002689361572265625,
+          -0.0011831969022750854,
+          0.0038934946060180664
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_43b5c861_d3df_4e0e_ae7b_3252ac1db64b"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_43b5c861_d3df_4e0e_ae7b_3252ac1db64b"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3600,
+        "value": 3600
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          3.0036230087280273,
+          0.6481970846652985,
+          2.878619432449341
+        ],
+        "value": [
+          3.0036230087280273,
+          0.6481975615024567,
+          2.878619432449341
+        ]
+      }
+    ],
+    "fbx_sha256": "e8f218c735b13addd1b3f4c4a17d20dc40ca9413ef735f29e125d905c7ca0215",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/blender_process/10cb5d9a34e64b9db79fa9aa07f908b6/textures/texture_00.png": "12a8d6971a9bf803968f599d4d4e990c8d7be817e49f8cdb362ccafb8fca344f"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "f37459d61a4b97dce8a01abe0e1dad930e69157fac1655fb531671895ae0848a",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one timber punishment frame: two squared posts, a log crossbeam, four rope lashings and three hanging chains ending in shackles. The silhouette closes and the chains hang free as intended.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "e3fc33d97b5176540c8f05e7fba0feb3798c010fc610639c31657d6441da4be9"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The frame faces along -Y with both posts vertical on the ground plane and the chains hanging below the beam, matching the declaration in the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "0a17545247ffce670b3f4e31675a14531b9f7251e41f0d8a1c9a2607c34583ca"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot sits at the base centre between the two posts, so the frame stands on the ground without an offset.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "a98dfa1d7fe4b5b8ef929b968bbb58ad0cfbdb5b6d3c84bb3dd63e7d10425683"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, inside the triangle budget, so it works as solid camp scenery that the player can walk around.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "a98dfa1d7fe4b5b8ef929b968bbb58ad0cfbdb5b6d3c84bb3dd63e7d10425683"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Weathered split timber, coarse rope wraps and rusted chain with shackles match the camp structure brief and the accepted prop style. The bake is lighter than the reference and should be darkened in the Unity material.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "e3fc33d97b5176540c8f05e7fba0feb3798c010fc610639c31657d6441da4be9"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped; wood grain, rope fibre and rusted chain read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "12a8d6971a9bf803968f599d4d4e990c8d7be817e49f8cdb362ccafb8fca344f"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/model_review/d1ba294a895d413aa3076e19f16b0808/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/model_review/d1ba294a895d413aa3076e19f16b0808/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/model_review/d1ba294a895d413aa3076e19f16b0808/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/model_review/d1ba294a895d413aa3076e19f16b0808/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/model_review/d1ba294a895d413aa3076e19f16b0808/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/model_review/d1ba294a895d413aa3076e19f16b0808/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/model/inbox/092a1b35877845ceabec9e5ca4770744-9f3a23f9447e0f08475a653195960ab01acc7e16e638e84c8628b0a45d4be1f3.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/blender_process/10cb5d9a34e64b9db79fa9aa07f908b6/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/blender_process/10cb5d9a34e64b9db79fa9aa07f908b6/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/fbx_check/3a3993b88c3c402c94fb5a7943a58f87/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/fbx_check/3a3993b88c3c402c94fb5a7943a58f87/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/blender_process/10cb5d9a34e64b9db79fa9aa07f908b6/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_f35a3c491d11434992fde0dbdc0c6433/blender_process/10cb5d9a34e64b9db79fa9aa07f908b6/textures/texture_00.png"
+  ]
+}

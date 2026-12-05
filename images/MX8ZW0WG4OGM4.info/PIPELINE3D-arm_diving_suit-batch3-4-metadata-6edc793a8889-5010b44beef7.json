@@ -1,0 +1,664 @@
+{
+  "asset_id": "arm_diving_suit",
+  "revision": "batch3-4",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "8f565e1ca024e6a22ef31427498cbd2c89e1426cb7427e902784d502a2a46f99",
+    "references/01-side.jpeg": "2ce73b1c739e8657b9706d3be741c70b3ded335f911c7cabb93405815053ce08",
+    "references/02-back.jpeg": "303511f9ef317ed13939f15c102cf7eb8f39ae56ac472d862fed6e8549ad0272",
+    "raw_model/00-11d27de718e34ac6adbe0c0d43397832-c47ade5a4b4b06d45f066731882da9b7bc083d7b56dba32306e76cb1f20aef00.glb": "c47ade5a4b4b06d45f066731882da9b7bc083d7b56dba32306e76cb1f20aef00",
+    "blend/00-asset.blend": "239b0f3cb4f45152f9ac421e23255c45e7fe7c6926a28b16dd06925be0c5f68a",
+    "preview/00-preview.png": "abc51dd3a5e2d2bf2aa7b15de640e116ce6a673f022a568d5b13604d3474b5be",
+    "reimport_report/00-report.json": "0befba6b7df348f39985f0bb37531751be342e999f3da4bf3a3b5953046e8e6e",
+    "reimport_report/01-blender.log": "a76438e952793fc5495656274eedad055327e6bb11a457d9939b1915b4b0e55b",
+    "delivery/model.fbx": "7f2d4b305f5a8f89add4e201e6d4f9461d827c43e81c77650b7e177157f6bb6f",
+    "delivery/textures/texture_00.png": "b7f6be27482462280771162d1ae22e3ed0f34a261cef2b2edd79bb27eb5f28a4"
+  },
+  "contract_sha256": "4cb1f4bb18a85993906488c8e6f275e6c3eef89cb5550283327be3594f9529dd",
+  "specification": {
+    "asset_id": "arm_diving_suit",
+    "revision": "batch3-4",
+    "asset_type": "prop",
+    "name": "Deep-sea diving suit",
+    "use": "heavy armor wearable",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "deep",
+      "sea",
+      "diving",
+      "suit"
+    ],
+    "generation": {
+      "description": "A vintage heavy deep-sea diving suit: a spherical riveted brass helmet with a barred round viewport, a thick canvas pressure body, brass shoulder plates, weighted lead-soled boots and a short air hose stub at the back. One suit only, standing empty, no diver, no background, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: keep the same empty suit and the true rear view with the twin tanks centred on the back. This time the whole sheet must be drawn in the set style: hand-painted concept art with ink outlines and flat colour, not a photoreal render, with no studio lighting, no glossy photographic brass, no fabric weave and no cast shadow on the backdrop. The front faces the viewer, the side is a true left profile, the back is a true rear view, and there is no diver, stand or text anywhere.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA vintage heavy deep-sea diving suit: a spherical riveted brass helmet with a barred round viewport, a thick canvas pressure body, brass shoulder plates, weighted lead-soled boots and a short air hose stub at the back. One suit only, standing empty, no diver, no background, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: keep the same empty suit and the true rear view with the twin tanks centred on the back. This time the whole sheet must be drawn in the set style: hand-painted concept art with ink outlines and flat colour, not a photoreal render, with no studio lighting, no glossy photographic brass, no fabric weave and no cast shadow on the backdrop. The front faces the viewer, the side is a true left profile, the back is a true rear view, and there is no diver, stand or text anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA vintage heavy deep-sea diving suit: a spherical riveted brass helmet with a barred round viewport, a thick canvas pressure body, brass shoulder plates, weighted lead-soled boots and a short air hose stub at the back. One suit only, standing empty, no diver, no background, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: keep the same empty suit and the true rear view with the twin tanks centred on the back. This time the whole sheet must be drawn in the set style: hand-painted concept art with ink outlines and flat colour, not a photoreal render, with no studio lighting, no glossy photographic brass, no fabric weave and no cast shadow on the backdrop. The front faces the viewer, the side is a true left profile, the back is a true rear view, and there is no diver, stand or text anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA vintage heavy deep-sea diving suit: a spherical riveted brass helmet with a barred round viewport, a thick canvas pressure body, brass shoulder plates, weighted lead-soled boots and a short air hose stub at the back. One suit only, standing empty, no diver, no background, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: keep the same empty suit and the true rear view with the twin tanks centred on the back. This time the whole sheet must be drawn in the set style: hand-painted concept art with ink outlines and flat colour, not a photoreal render, with no studio lighting, no glossy photographic brass, no fabric weave and no cast shadow on the backdrop. The front faces the viewer, the side is a true left profile, the back is a true rear view, and there is no diver, stand or text anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 8000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.9
+    },
+    "unity_use": "heavy armor wearable",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "c47ade5a4b4b06d45f066731882da9b7bc083d7b56dba32306e76cb1f20aef00",
+    "transport": "download",
+    "remote": "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA vintage heavy deep-sea diving suit: a spherical riveted brass helmet with a barred round viewport, a thick canvas pressure body, brass shoulder plates, weighted lead-soled boots and a short air hose stub at the back. One suit only, standing empty, no diver, no background, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: keep the same empty suit and the true rear view with the twin tanks centred on the back. This time the whole sheet must be drawn in the set style: hand-painted concept art with ink outlines and flat colour, not a photoreal render, with no studio lighting, no glossy photographic brass, no fabric weave and no cast shadow on the backdrop. The front faces the viewer, the side is a true left profile, the back is a true rear view, and there is no diver, stand or text anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/7084c021bf984cd18f4424f641394af0/reference-metrics.json",
+    "base": {
+      "operation_id": "4309750dc5614cbdbc3f8f32aa4f5ef9",
+      "remote": "feed:f746891d2fc271ce"
+    },
+    "multiview": {
+      "operation_id": "4134d348de3b4f91a1c8c822414f5194",
+      "remote": "multiview:feed:f746891d2fc271ce",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "4309750dc5614cbdbc3f8f32aa4f5ef9",
+      "job_id": "job_4c87f46d740141e494f1e4af82bacca2",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/78ccc0d4f27f452da1a08abcf44c92cd/attachments-base.png",
+          "screenshot_sha256": "1ba3ed104554b670968ee2b6ac013247751b3d109fb3408679655a41bc22dba7"
+        },
+        "attachment_evidence_sha256": "be4852f539f444aa27803453d8f1632d57fbcecd06d5c0843034a713004eea5f",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA vintage heavy deep-sea diving suit: a spherical riveted brass helmet with a barred round viewport, a thick canvas pressure body, brass shoulder plates, weighted lead-soled boots and a short air hose stub at the back. One suit only, standing empty, no diver, no background, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: keep the same empty suit and the true rear view with the twin tanks centred on the back. This time the whole sheet must be drawn in the set style: hand-painted concept art with ink outlines and flat colour, not a photoreal render, with no studio lighting, no glossy photographic brass, no fabric weave and no cast shadow on the backdrop. The front faces the viewer, the side is a true left profile, the back is a true rear view, and there is no diver, stand or text anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "b128812c85ae3ac55f752e29fc186bf9748fcfd09c92b6bd9822b613d3252195",
+      "intent_utc": "2026-12-04T12:41:39.823849+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/78ccc0d4f27f452da1a08abcf44c92cd/before-base.json",
+      "remote": "feed:f746891d2fc271ce",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/6fc2cc8d3bb24e1cba431e232a1ba0c3/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "4134d348de3b4f91a1c8c822414f5194",
+      "job_id": "job_4c87f46d740141e494f1e4af82bacca2",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:f746891d2fc271ce",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/inbox/front.jpeg",
+            "sha256": "8f565e1ca024e6a22ef31427498cbd2c89e1426cb7427e902784d502a2a46f99",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/inbox/side.jpeg",
+            "sha256": "2ce73b1c739e8657b9706d3be741c70b3ded335f911c7cabb93405815053ce08",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/inbox/back.jpeg",
+            "sha256": "303511f9ef317ed13939f15c102cf7eb8f39ae56ac472d862fed6e8549ad0272",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "b128812c85ae3ac55f752e29fc186bf9748fcfd09c92b6bd9822b613d3252195",
+      "intent_utc": "2026-12-04T12:43:26.468933+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/6fc2cc8d3bb24e1cba431e232a1ba0c3/before-multiview.json",
+      "remote": "multiview:feed:f746891d2fc271ce",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/6fc2cc8d3bb24e1cba431e232a1ba0c3/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "11d27de718e34ac6adbe0c0d43397832",
+      "job_id": "job_4c87f46d740141e494f1e4af82bacca2",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/inbox/front.jpeg": "8f565e1ca024e6a22ef31427498cbd2c89e1426cb7427e902784d502a2a46f99"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/086c5ba6-7e50-4097-9c5e-71c43573d173",
+          "/workspace/generate/09a77439-4bcc-439a-8979-4923bf6ccf13",
+          "/workspace/generate/09c28105-fe7d-4ce0-8d72-ce5f66ebda4e",
+          "/workspace/generate/0b996fdb-ab12-4b7d-9a15-23364ad31632",
+          "/workspace/generate/124ec722-69c9-4372-b3b6-05386ef9c391",
+          "/workspace/generate/13df2177-9b54-46bf-8389-dba507e08d83",
+          "/workspace/generate/23a66a60-3885-4347-b29e-2caf232404cf",
+          "/workspace/generate/23ff31ec-a139-48a8-b112-968fb276d838",
+          "/workspace/generate/287a871f-58a0-4d64-b767-623f06fabb61",
+          "/workspace/generate/36291040-ef08-4d3b-9b99-820f446c28b7",
+          "/workspace/generate/496b4108-4cc3-479e-8fc6-ddfcac541f1a",
+          "/workspace/generate/5efeb0d2-2941-47b6-bc50-6e6e99ae5b94",
+          "/workspace/generate/6cc9d7d2-fefa-447e-9909-d1db12b6a3ff",
+          "/workspace/generate/81ee0a05-1d40-4a1d-a967-0bf52c32ea52",
+          "/workspace/generate/8410d3b7-cdc6-40dd-a940-711419fe6517",
+          "/workspace/generate/97b85bfe-6f72-4d6b-b036-34a2d9dc5f5a",
+          "/workspace/generate/a3c24729-6c05-4c23-97eb-5ebd2170a53e",
+          "/workspace/generate/cc7fa59f-0b5b-4031-9a57-0da15147338b",
+          "/workspace/generate/e9ed7d45-4cbf-461f-841e-e605233bfc35",
+          "/workspace/generate/fb62ca2c-00a8-476e-8060-23b0ccbbdd61",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "6aa5d74ca411abdbc1a181165132f965c7526a4e47c5df6770fe5e35bd24625e",
+      "intent_utc": "2026-12-04T12:46:51.383570+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/model/900d490f1f6e4f4d8a273ffeb2c9e409/before-model.json",
+      "remote": "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/model/900d490f1f6e4f4d8a273ffeb2c9e409/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/model/inbox/11d27de718e34ac6adbe0c0d43397832-c47ade5a4b4b06d45f066731882da9b7bc083d7b56dba32306e76cb1f20aef00.glb",
+        "sha256": "c47ade5a4b4b06d45f066731882da9b7bc083d7b56dba32306e76cb1f20aef00"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 7200,
+        "before": 10117,
+        "ratio": 0.71167
+      },
+      "dims_m": [
+        1.2975465059280396,
+        0.7639382481575012,
+        1.908700942993164
+      ],
+      "geometry_max_m": [
+        0.6487059593200684,
+        0.38217824697494507,
+        0.9529575705528259
+      ],
+      "geometry_min_m": [
+        -0.6488405466079712,
+        -0.38176000118255615,
+        -0.9557433724403381
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_9a250dfc_159c_4609_ac70_15c1aa54b3db"
+      ],
+      "texture_downscale": {
+        "diver_suit_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 7200,
+      "vertices": 10386
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 1.9,
+        "value": 1.9
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.6493,
+          -0.3792,
+          -0.95
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 8000,
+        "value": 7200
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 7200
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 8000,
+        "value": 7200
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:diver_suit_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.9,
+        "value": 1.908700942993164
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -6.729364395141602e-05,
+          0.000209122896194458,
+          -0.0013929009437561035
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9a250dfc_159c_4609_ac70_15c1aa54b3db"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9a250dfc_159c_4609_ac70_15c1aa54b3db"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.2975465059280396,
+        0.7639385461807251,
+        1.9087010622024536
+      ],
+      "geometry_max_m": [
+        0.6487059593200684,
+        0.382178395986557,
+        0.9529576301574707
+      ],
+      "geometry_min_m": [
+        -0.6488405466079712,
+        -0.3817601501941681,
+        -0.9557434320449829
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_9a250dfc_159c_4609_ac70_15c1aa54b3db"
+      ],
+      "textures": 1,
+      "triangles": 7200,
+      "vertices": 10386
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 7200
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 8000,
+        "value": 7200
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:diver_suit_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.9,
+        "value": 1.9087010622024536
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -6.729364395141602e-05,
+          0.000209122896194458,
+          -0.0013929009437561035
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9a250dfc_159c_4609_ac70_15c1aa54b3db"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9a250dfc_159c_4609_ac70_15c1aa54b3db"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 7200,
+        "value": 7200
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.2975465059280396,
+          0.7639382481575012,
+          1.908700942993164
+        ],
+        "value": [
+          1.2975465059280396,
+          0.7639385461807251,
+          1.9087010622024536
+        ]
+      }
+    ],
+    "fbx_sha256": "7f2d4b305f5a8f89add4e201e6d4f9461d827c43e81c77650b7e177157f6bb6f",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/blender_process/c8cdff46f31141cd9c389a0f7237e46c/textures/texture_00.png": "b7f6be27482462280771162d1ae22e3ed0f34a261cef2b2edd79bb27eb5f28a4"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "b92fff3f622c52779431930ad477c0e10850bf2e53a18a0b36a539418524bd79",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one empty deep-sea suit standing on both lead-soled boots: rounded brass helmet with two barred side ports, riveted chest yoke, canvas pressure body, belt with side canisters, gauntlets and heavy boots. The 0.76 m depth confirms the twin rear tank pack is modelled behind the torso; the preview angle simply looks from the front.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "abc51dd3a5e2d2bf2aa7b15de640e116ce6a673f022a568d5b13604d3474b5be"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The suit stands upright and centred on its feet with the helmet ports left and right and the chest yoke at the front, matching the reference's front view. Same import convention as the other accepted assets; the Unity prefab applies the declared -Y forward.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "0befba6b7df348f39985f0bb37531751be342e999f3da4bf3a3b5953046e8e6e"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The reimport report passes pivot_at_origin with residual offsets below 2e-3 m, so the suit can be parented to a mannequin or armor socket without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "0befba6b7df348f39985f0bb37531751be342e999f3da4bf3a3b5953046e8e6e"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, 7200 triangles inside the 8000 budget and 1.91 m tall as specified, so it works as a wearable heavy armor asset on a humanoid rig.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "8b5630466b7188d0ef7149d5aefe344049874c5637c3f513961c3dd7d01fa880"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Patinated brass helmet and yoke, olive canvas body and dark leather belt and boots match the hand-painted reference's palette and ink-outline design. The bake is paler and flatter than the reference, so the Unity material should deepen the brass and canvas.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "abc51dd3a5e2d2bf2aa7b15de640e116ce6a673f022a568d5b13604d3474b5be"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One 1024 baseColor texture is present, UV-mapped and shared by the single material; brass, canvas, leather straps and the barred ports read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "b7f6be27482462280771162d1ae22e3ed0f34a261cef2b2edd79bb27eb5f28a4"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/model_review/a079fb0b6d894c99b72ee338155f5499/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/model_review/a079fb0b6d894c99b72ee338155f5499/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/model_review/a079fb0b6d894c99b72ee338155f5499/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/model_review/a079fb0b6d894c99b72ee338155f5499/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/model_review/a079fb0b6d894c99b72ee338155f5499/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/model_review/a079fb0b6d894c99b72ee338155f5499/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/model/inbox/11d27de718e34ac6adbe0c0d43397832-c47ade5a4b4b06d45f066731882da9b7bc083d7b56dba32306e76cb1f20aef00.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/blender_process/c8cdff46f31141cd9c389a0f7237e46c/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/blender_process/c8cdff46f31141cd9c389a0f7237e46c/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/fbx_check/297430c9ee5a4042b63e2e734ff5f550/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/fbx_check/297430c9ee5a4042b63e2e734ff5f550/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/blender_process/c8cdff46f31141cd9c389a0f7237e46c/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_4c87f46d740141e494f1e4af82bacca2/blender_process/c8cdff46f31141cd9c389a0f7237e46c/textures/texture_00.png"
+  ]
+}

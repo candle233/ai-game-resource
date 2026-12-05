@@ -1,0 +1,663 @@
+{
+  "asset_id": "wpn_nail_driver",
+  "revision": "batch3-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "3aa041e78a264f978bb5a08873b96104b4915d59b1b15603682edba114a269d2",
+    "references/01-side.jpeg": "c6b1e25dbf034a5315922412a628dcaa34c849c93b4c5d3f1c3199cde56013d2",
+    "references/02-back.jpeg": "bedbf0c90b4b90a9c46189507408efbf383513e77d7728af30ce8d45466b26ec",
+    "raw_model/00-815c4db711294f7ab13287b76096400a-4a7cc94719bf4ffeaa5e2ad4e7fafe650017532aec0918ccf22f1c7e2a4b5801.glb": "4a7cc94719bf4ffeaa5e2ad4e7fafe650017532aec0918ccf22f1c7e2a4b5801",
+    "blend/00-asset.blend": "ecc0df9284f6472b96e402676e9ba6c4c19011df05b2ad62ce3e9130bbd84ccc",
+    "preview/00-preview.png": "a490352e443637a95c853f2457ed79c498a878f05c846f1daee9713983f6c34e",
+    "reimport_report/00-report.json": "713926da41a95fe8ef76e8c213f63bbdc73a1d737a8d672cbd269b5835f3c1a6",
+    "reimport_report/01-blender.log": "0dbdabdc0ca3d2b367a24f75dd4514aa53a2b2c52baea9313c0422cf90378574",
+    "delivery/model.fbx": "7442e009b869c86444da3088f6ad544ead86754cf2fb92e490e58c1b6dfece0a",
+    "delivery/textures/texture_00.png": "56f1fd93414102bb954de701a4d9c2f482e2a28430fbf74b7e0a4dfeb6721ed7"
+  },
+  "contract_sha256": "aa07b29956698bd5a63d3308524183d7e801298e349c67d85b48c46d10b9f0f9",
+  "specification": {
+    "asset_id": "wpn_nail_driver",
+    "revision": "batch3-2",
+    "asset_type": "prop",
+    "name": "Nail driver Fenghe",
+    "use": "held weapon prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "nail",
+      "driver",
+      "fenghe"
+    ],
+    "generation": {
+      "description": "A 1930s industrial powder-actuated nail driver: a boxy welded metal receiver, a side-mounted nail magazine, a short reinforced muzzle guide and a heavy pistol grip with a hose stub at the base. One tool only, level with muzzle left, no hand, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. Lay the tool DOWN ON ITS SIDE so it is horizontal across the frame: the nose points right, the pistol grip hangs below the body, and the full side of the body is visible — not the muzzle face. Do not stand it upright, do not point it at the viewer and do not make a circular muzzle the main shape. Keep the riveted side plate, the three round bolt heads and the short hose stub at the grip base.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s industrial powder-actuated nail driver: a boxy welded metal receiver, a side-mounted nail magazine, a short reinforced muzzle guide and a heavy pistol grip with a hose stub at the base. One tool only, level with muzzle left, no hand, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. Lay the tool DOWN ON ITS SIDE so it is horizontal across the frame: the nose points right, the pistol grip hangs below the body, and the full side of the body is visible — not the muzzle face. Do not stand it upright, do not point it at the viewer and do not make a circular muzzle the main shape. Keep the riveted side plate, the three round bolt heads and the short hose stub at the grip base.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s industrial powder-actuated nail driver: a boxy welded metal receiver, a side-mounted nail magazine, a short reinforced muzzle guide and a heavy pistol grip with a hose stub at the base. One tool only, level with muzzle left, no hand, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. Lay the tool DOWN ON ITS SIDE so it is horizontal across the frame: the nose points right, the pistol grip hangs below the body, and the full side of the body is visible — not the muzzle face. Do not stand it upright, do not point it at the viewer and do not make a circular muzzle the main shape. Keep the riveted side plate, the three round bolt heads and the short hose stub at the grip base.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s industrial powder-actuated nail driver: a boxy welded metal receiver, a side-mounted nail magazine, a short reinforced muzzle guide and a heavy pistol grip with a hose stub at the base. One tool only, level with muzzle left, no hand, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. Lay the tool DOWN ON ITS SIDE so it is horizontal across the frame: the nose points right, the pistol grip hangs below the body, and the full side of the body is visible — not the muzzle face. Do not stand it upright, do not point it at the viewer and do not make a circular muzzle the main shape. Keep the riveted side plate, the three round bolt heads and the short hose stub at the grip base.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 4500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.55
+    },
+    "unity_use": "held weapon prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "4a7cc94719bf4ffeaa5e2ad4e7fafe650017532aec0918ccf22f1c7e2a4b5801",
+    "transport": "download",
+    "remote": "/workspace/generate/5efeb0d2-2941-47b6-bc50-6e6e99ae5b94",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s industrial powder-actuated nail driver: a boxy welded metal receiver, a side-mounted nail magazine, a short reinforced muzzle guide and a heavy pistol grip with a hose stub at the base. One tool only, level with muzzle left, no hand, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. Lay the tool DOWN ON ITS SIDE so it is horizontal across the frame: the nose points right, the pistol grip hangs below the body, and the full side of the body is visible — not the muzzle face. Do not stand it upright, do not point it at the viewer and do not make a circular muzzle the main shape. Keep the riveted side plate, the three round bolt heads and the short hose stub at the grip base.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/e904ad66ec33459a86eecf0058bc2ed1/reference-metrics.json",
+    "base": {
+      "operation_id": "e724cf9bdcec44e4ab770d0d0a549c6e",
+      "remote": "feed:193755abfc37e00d"
+    },
+    "multiview": {
+      "operation_id": "6b0d8f0bac124e438e3298212a85b55c",
+      "remote": "multiview:feed:193755abfc37e00d",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/5efeb0d2-2941-47b6-bc50-6e6e99ae5b94",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "e724cf9bdcec44e4ab770d0d0a549c6e",
+      "job_id": "job_4f9cdf1098374d4daed15ef2e599e615",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/05c201f352fa44a4bfb5f3700c68c6bf/attachments-base.png",
+          "screenshot_sha256": "340ce685741c12ad7b873ca89b7439ed55703c00e21f342362bfe53d2d22b60e"
+        },
+        "attachment_evidence_sha256": "37b78effa488fe3353e4e6fe0bbab2ade97ca629d4f3726b8b51e9725b9e3039",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s industrial powder-actuated nail driver: a boxy welded metal receiver, a side-mounted nail magazine, a short reinforced muzzle guide and a heavy pistol grip with a hose stub at the base. One tool only, level with muzzle left, no hand, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. Lay the tool DOWN ON ITS SIDE so it is horizontal across the frame: the nose points right, the pistol grip hangs below the body, and the full side of the body is visible — not the muzzle face. Do not stand it upright, do not point it at the viewer and do not make a circular muzzle the main shape. Keep the riveted side plate, the three round bolt heads and the short hose stub at the grip base.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "5b9cdc9410e42913a1382d31d0328a62ab1ea851c0eb4f1f34793eedfca08b88",
+      "intent_utc": "2026-12-04T10:07:00.288735+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/05c201f352fa44a4bfb5f3700c68c6bf/before-base.json",
+      "remote": "feed:193755abfc37e00d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/ecac72ac16d04e2eac7fbece1f96a69e/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "6b0d8f0bac124e438e3298212a85b55c",
+      "job_id": "job_4f9cdf1098374d4daed15ef2e599e615",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:193755abfc37e00d",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/inbox/front.jpeg",
+            "sha256": "3aa041e78a264f978bb5a08873b96104b4915d59b1b15603682edba114a269d2",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/inbox/side.jpeg",
+            "sha256": "c6b1e25dbf034a5315922412a628dcaa34c849c93b4c5d3f1c3199cde56013d2",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/inbox/back.jpeg",
+            "sha256": "bedbf0c90b4b90a9c46189507408efbf383513e77d7728af30ce8d45466b26ec",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "5b9cdc9410e42913a1382d31d0328a62ab1ea851c0eb4f1f34793eedfca08b88",
+      "intent_utc": "2026-12-04T10:08:44.122143+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/ecac72ac16d04e2eac7fbece1f96a69e/before-multiview.json",
+      "remote": "multiview:feed:193755abfc37e00d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/ecac72ac16d04e2eac7fbece1f96a69e/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "815c4db711294f7ab13287b76096400a",
+      "job_id": "job_4f9cdf1098374d4daed15ef2e599e615",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/inbox/front.jpeg": "3aa041e78a264f978bb5a08873b96104b4915d59b1b15603682edba114a269d2"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0c8d3792-5521-4f81-9239-81a6d892d79e",
+          "/workspace/generate/15fc662a-90b7-4f4b-a183-a4f91270a945",
+          "/workspace/generate/1dde06e8-b24f-45dc-9a02-f3dcb181c155",
+          "/workspace/generate/35e8e3e4-cd54-4079-b037-ed3878b4db23",
+          "/workspace/generate/40dca745-d89a-42fd-9e03-4b91335b1e0a",
+          "/workspace/generate/60d78664-4029-4540-b869-0a09d10cff9f",
+          "/workspace/generate/688c4623-5921-4a30-b613-f17060a312f2",
+          "/workspace/generate/6d0d6cd8-5f7b-4346-b0d0-b3c8e932e074",
+          "/workspace/generate/8bae58f6-ef17-450b-9219-79c6d96a8d5d",
+          "/workspace/generate/8cf2d7de-a56e-49a6-bdf4-54f452646bcc",
+          "/workspace/generate/94083bbd-bafc-4239-b971-0dfba054dc8d",
+          "/workspace/generate/9f176afa-cf8a-4068-878c-eaeb03d2c740",
+          "/workspace/generate/b4a45891-7255-4e26-916e-33b4cb2d4e39",
+          "/workspace/generate/d44ab1f6-a017-42e7-8417-e92e26e519ca",
+          "/workspace/generate/db97aa6f-7eba-42d7-8754-55c9acaecbd2",
+          "/workspace/generate/dcbc3e92-beb7-428e-b58d-bff166bbed28",
+          "/workspace/generate/e0385e13-8f57-4110-8b2b-998976a92799",
+          "/workspace/generate/e08efd42-4dfc-4901-a8ec-4f6f1a90a551",
+          "/workspace/generate/e92075a7-1a35-4c6a-bfe8-8395af657442",
+          "/workspace/generate/fea4ee64-30d8-44da-8fbf-c285292a9a35",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "5a436451b26144e1151d823c372217d31c3e875501548a5ad1be9deab1280f69",
+      "intent_utc": "2026-12-04T10:11:58.352949+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/model/198d1eb6680847838cc1c1f624579b00/before-model.json",
+      "remote": "/workspace/generate/5efeb0d2-2941-47b6-bc50-6e6e99ae5b94",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/model/198d1eb6680847838cc1c1f624579b00/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/model/inbox/815c4db711294f7ab13287b76096400a-4a7cc94719bf4ffeaa5e2ad4e7fafe650017532aec0918ccf22f1c7e2a4b5801.glb",
+        "sha256": "4a7cc94719bf4ffeaa5e2ad4e7fafe650017532aec0918ccf22f1c7e2a4b5801"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 4049,
+        "before": 9127,
+        "ratio": 0.44374
+      },
+      "dims_m": [
+        0.5502484440803528,
+        0.20827333629131317,
+        0.4640970826148987
+      ],
+      "geometry_max_m": [
+        0.2751428484916687,
+        0.104115791618824,
+        0.2345162332057953
+      ],
+      "geometry_min_m": [
+        -0.2751055955886841,
+        -0.10415754467248917,
+        -0.2295808494091034
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_5df6be4d_bf7c_424b_a74b_26c5e0a9640d"
+      ],
+      "texture_downscale": {
+        "5efeb0d2-2941-47b6-bc50-6e6e99ae5b94_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 4049,
+      "vertices": 3267
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.55,
+        "value": 0.55
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.275,
+          -0.1041,
+          -0.2347
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 4500,
+        "value": 4049
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4049
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4500,
+        "value": 4049
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:5efeb0d2-2941-47b6-bc50-6e6e99ae5b94_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.55,
+        "value": 0.5502484440803528
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          1.862645149230957e-05,
+          -2.0876526832580566e-05,
+          0.0024676918983459473
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_5df6be4d_bf7c_424b_a74b_26c5e0a9640d"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_5df6be4d_bf7c_424b_a74b_26c5e0a9640d"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.5502484440803528,
+        0.20827341079711914,
+        0.46409711241722107
+      ],
+      "geometry_max_m": [
+        0.2751428484916687,
+        0.10411582887172699,
+        0.23451624810695648
+      ],
+      "geometry_min_m": [
+        -0.2751055955886841,
+        -0.10415758192539215,
+        -0.2295808643102646
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_5df6be4d_bf7c_424b_a74b_26c5e0a9640d"
+      ],
+      "textures": 1,
+      "triangles": 4049,
+      "vertices": 3267
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4049
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4500,
+        "value": 4049
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:5efeb0d2-2941-47b6-bc50-6e6e99ae5b94_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.55,
+        "value": 0.5502484440803528
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          1.862645149230957e-05,
+          -2.0876526832580566e-05,
+          0.0024676918983459473
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_5df6be4d_bf7c_424b_a74b_26c5e0a9640d"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_5df6be4d_bf7c_424b_a74b_26c5e0a9640d"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 4049,
+        "value": 4049
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.5502484440803528,
+          0.20827333629131317,
+          0.4640970826148987
+        ],
+        "value": [
+          0.5502484440803528,
+          0.20827341079711914,
+          0.46409711241722107
+        ]
+      }
+    ],
+    "fbx_sha256": "7442e009b869c86444da3088f6ad544ead86754cf2fb92e490e58c1b6dfece0a",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/blender_process/31d1fea636e84230921ce59a961fa7b4/textures/texture_00.png": "56f1fd93414102bb954de701a4d9c2f482e2a28430fbf74b7e0a4dfeb6721ed7"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "b8ffde7120a0f69cf8534d3e65a7e0160997ef88d891c6ed4e1cd0b84ea4b0d5",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one industrial nail driver: boxy receiver, riveted side plate with three bolt heads, stepped nose, pistol grip with brass rivets and a short ribbed hose stub. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "a490352e443637a95c853f2457ed79c498a878f05c846f1daee9713983f6c34e"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The nose points along the model's forward axis with the grip hanging below, matching the declared -Y forward in the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "713926da41a95fe8ef76e8c213f63bbdc73a1d737a8d672cbd269b5835f3c1a6"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot at the model centre as declared, so the tool can be socketed in the hand attachment.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "ab12198520dc1af7df90908345f542704d89bf4de2310fbf46130d90c5b78d78"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, inside the triangle budget, so it works as a held tool; the hose is a stub, so the runtime feed can be faked or attached in Unity.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "ab12198520dc1af7df90908345f542704d89bf4de2310fbf46130d90c5b78d78"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Pitted steel body, brass rivets and a worn dark grip match the reference's industrial design. The bake is lighter than the reference and should be darkened in the Unity material.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "a490352e443637a95c853f2457ed79c498a878f05c846f1daee9713983f6c34e"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped; steel, rivets and grip read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "56f1fd93414102bb954de701a4d9c2f482e2a28430fbf74b7e0a4dfeb6721ed7"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/model_review/de2ca959be5e4b9083aa159b113e1546/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/model_review/de2ca959be5e4b9083aa159b113e1546/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/model_review/de2ca959be5e4b9083aa159b113e1546/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/model_review/de2ca959be5e4b9083aa159b113e1546/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/model_review/de2ca959be5e4b9083aa159b113e1546/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/model_review/de2ca959be5e4b9083aa159b113e1546/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/model/inbox/815c4db711294f7ab13287b76096400a-4a7cc94719bf4ffeaa5e2ad4e7fafe650017532aec0918ccf22f1c7e2a4b5801.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/blender_process/31d1fea636e84230921ce59a961fa7b4/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/blender_process/31d1fea636e84230921ce59a961fa7b4/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/fbx_check/1e14310744084f26aa635541c0f43c6a/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/fbx_check/1e14310744084f26aa635541c0f43c6a/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/blender_process/31d1fea636e84230921ce59a961fa7b4/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f9cdf1098374d4daed15ef2e599e615/blender_process/31d1fea636e84230921ce59a961fa7b4/textures/texture_00.png"
+  ]
+}

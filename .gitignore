@@ -1,6 +1,7 @@
 # 本机会话状态与 AI 搜索索引（可自动重建）
 .mimosa/
 vector-db/
+.video_agent/
 
 # Eagle 自动备份（历史版本已由 git 承担）
 backup/

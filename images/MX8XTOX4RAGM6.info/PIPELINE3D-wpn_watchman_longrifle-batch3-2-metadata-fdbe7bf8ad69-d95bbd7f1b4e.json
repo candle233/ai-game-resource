@@ -1,0 +1,664 @@
+{
+  "asset_id": "wpn_watchman_longrifle",
+  "revision": "batch3-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "c642f6ddf29f44a31d348569a71ef87d8f0d7d557e5c8e4289d95b105ef0ebe1",
+    "references/01-side.jpeg": "5995cf452d5473f3619656bb64829cb7665dcc4ea3d4cb5316659a0f900ea86b",
+    "references/02-back.jpeg": "e7f5d7120f436991d89c724033b78bcc06acb22b3dab7d2947becf6d1b9fee2d",
+    "raw_model/00-6a58a4bc95f34e32ab7ec945fadc6375-fe4db499d660d1b53b14eed23f4618e254f931aa94f85b96f567a1fdcabd03db.glb": "fe4db499d660d1b53b14eed23f4618e254f931aa94f85b96f567a1fdcabd03db",
+    "blend/00-asset.blend": "44921bd3f53d255faa840eb204980f8c157fec9ed9e555ace0594cabae5e1ff1",
+    "preview/00-preview.png": "3342f2da0698ea35c5867ba1fdbaa14f8f0202a40f442d0381bcd90cb707e246",
+    "reimport_report/00-report.json": "48d176aa2082039c9a8b73dd173fef691a3d9bb2628baf5fdde96bdf4369c8b3",
+    "reimport_report/01-blender.log": "7ccbf42ae4928863ba8e45d4d05f32de2b66ca9db0e8c25f6b073038c213bd8c",
+    "delivery/model.fbx": "97bff9cb530443a407f3c24123a90572d17c8d5e940e9be8d9c46320681bd3a5",
+    "delivery/textures/texture_00.png": "95c584570b1dd7e8a6bbd788f9017bf76ed1eb1f1cae52e6547189353731f430"
+  },
+  "contract_sha256": "06d7a9f1e4ca94941884ed63197bc79f24a2c192e21a0b66a172fc109f678282",
+  "specification": {
+    "asset_id": "wpn_watchman_longrifle",
+    "revision": "batch3-2",
+    "asset_type": "prop",
+    "name": "Watchman long rifle Seventh Toll",
+    "use": "legendary weapon prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "watchman",
+      "long",
+      "rifle",
+      "seventh",
+      "toll"
+    ],
+    "generation": {
+      "description": "An extremely long single-shot ceremonial rifle with fine metal banding along a dark stock, an ornate trigger guard and a long barrel whose top flat carries seven small engraved name plates, the first six struck through with scratches. One rifle only, level with muzzle left, no hand, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the rifle must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and dark buttstock at the left, filling the width of the picture. Keep the barrel extremely long and slender with fine iron bands at intervals, an ornate trigger guard and a row of seven small rectangular name plates along the top flat of the barrel, the first six scratched through and only the seventh clean. Never point the rifle at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal. There must be exactly one rifle, with no hand and no text anywhere in the picture. Second revision: the previous multiview side view collapsed into a pencil-thin end-on line with no readable body, so the rifle failed the reference framing gate. Present it at a shallow three-quarter yaw instead of a flat profile: the rifle still lies level across the frame with the muzzle to the right and the dark buttstock to the left, but the muzzle turns slightly away from the viewer and the buttstock slightly toward the viewer, so the body keeps visible width from every angle. Keep the whole rifle inside the frame and as large as the frame allows, with the seven name plates, the iron bands and the ornate trigger guard unchanged. One rifle only, no hand, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn extremely long single-shot ceremonial rifle with fine metal banding along a dark stock, an ornate trigger guard and a long barrel whose top flat carries seven small engraved name plates, the first six struck through with scratches. One rifle only, level with muzzle left, no hand, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the rifle must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and dark buttstock at the left, filling the width of the picture. Keep the barrel extremely long and slender with fine iron bands at intervals, an ornate trigger guard and a row of seven small rectangular name plates along the top flat of the barrel, the first six scratched through and only the seventh clean. Never point the rifle at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal. There must be exactly one rifle, with no hand and no text anywhere in the picture. Second revision: the previous multiview side view collapsed into a pencil-thin end-on line with no readable body, so the rifle failed the reference framing gate. Present it at a shallow three-quarter yaw instead of a flat profile: the rifle still lies level across the frame with the muzzle to the right and the dark buttstock to the left, but the muzzle turns slightly away from the viewer and the buttstock slightly toward the viewer, so the body keeps visible width from every angle. Keep the whole rifle inside the frame and as large as the frame allows, with the seven name plates, the iron bands and the ornate trigger guard unchanged. One rifle only, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn extremely long single-shot ceremonial rifle with fine metal banding along a dark stock, an ornate trigger guard and a long barrel whose top flat carries seven small engraved name plates, the first six struck through with scratches. One rifle only, level with muzzle left, no hand, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the rifle must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and dark buttstock at the left, filling the width of the picture. Keep the barrel extremely long and slender with fine iron bands at intervals, an ornate trigger guard and a row of seven small rectangular name plates along the top flat of the barrel, the first six scratched through and only the seventh clean. Never point the rifle at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal. There must be exactly one rifle, with no hand and no text anywhere in the picture. Second revision: the previous multiview side view collapsed into a pencil-thin end-on line with no readable body, so the rifle failed the reference framing gate. Present it at a shallow three-quarter yaw instead of a flat profile: the rifle still lies level across the frame with the muzzle to the right and the dark buttstock to the left, but the muzzle turns slightly away from the viewer and the buttstock slightly toward the viewer, so the body keeps visible width from every angle. Keep the whole rifle inside the frame and as large as the frame allows, with the seven name plates, the iron bands and the ornate trigger guard unchanged. One rifle only, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn extremely long single-shot ceremonial rifle with fine metal banding along a dark stock, an ornate trigger guard and a long barrel whose top flat carries seven small engraved name plates, the first six struck through with scratches. One rifle only, level with muzzle left, no hand, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the rifle must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and dark buttstock at the left, filling the width of the picture. Keep the barrel extremely long and slender with fine iron bands at intervals, an ornate trigger guard and a row of seven small rectangular name plates along the top flat of the barrel, the first six scratched through and only the seventh clean. Never point the rifle at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal. There must be exactly one rifle, with no hand and no text anywhere in the picture. Second revision: the previous multiview side view collapsed into a pencil-thin end-on line with no readable body, so the rifle failed the reference framing gate. Present it at a shallow three-quarter yaw instead of a flat profile: the rifle still lies level across the frame with the muzzle to the right and the dark buttstock to the left, but the muzzle turns slightly away from the viewer and the buttstock slightly toward the viewer, so the body keeps visible width from every angle. Keep the whole rifle inside the frame and as large as the frame allows, with the seven name plates, the iron bands and the ornate trigger guard unchanged. One rifle only, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 5000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.45
+    },
+    "unity_use": "legendary weapon prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "fe4db499d660d1b53b14eed23f4618e254f931aa94f85b96f567a1fdcabd03db",
+    "transport": "download",
+    "remote": "/workspace/generate/cc7fa59f-0b5b-4031-9a57-0da15147338b",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn extremely long single-shot ceremonial rifle with fine metal banding along a dark stock, an ornate trigger guard and a long barrel whose top flat carries seven small engraved name plates, the first six struck through with scratches. One rifle only, level with muzzle left, no hand, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the rifle must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and dark buttstock at the left, filling the width of the picture. Keep the barrel extremely long and slender with fine iron bands at intervals, an ornate trigger guard and a row of seven small rectangular name plates along the top flat of the barrel, the first six scratched through and only the seventh clean. Never point the rifle at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal. There must be exactly one rifle, with no hand and no text anywhere in the picture. Second revision: the previous multiview side view collapsed into a pencil-thin end-on line with no readable body, so the rifle failed the reference framing gate. Present it at a shallow three-quarter yaw instead of a flat profile: the rifle still lies level across the frame with the muzzle to the right and the dark buttstock to the left, but the muzzle turns slightly away from the viewer and the buttstock slightly toward the viewer, so the body keeps visible width from every angle. Keep the whole rifle inside the frame and as large as the frame allows, with the seven name plates, the iron bands and the ornate trigger guard unchanged. One rifle only, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/da94683543c14630baabb3788674c69c/reference-metrics.json",
+    "base": {
+      "operation_id": "d15f7fcf4497428eb46c9b7df946ef8f",
+      "remote": "feed:d72fe58629096377"
+    },
+    "multiview": {
+      "operation_id": "95c53dfff2ba440d86bd57e388f56818",
+      "remote": "multiview:feed:d72fe58629096377",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/cc7fa59f-0b5b-4031-9a57-0da15147338b",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "d15f7fcf4497428eb46c9b7df946ef8f",
+      "job_id": "job_8875af5b48e244a1b37bab4f3fa2d11a",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot_error": "Playwright screenshot not confirmed"
+        },
+        "attachment_evidence_sha256": "fc87ef96351968f90304a5075951d01ed65030769acd45dc94016c8607e9b265",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn extremely long single-shot ceremonial rifle with fine metal banding along a dark stock, an ornate trigger guard and a long barrel whose top flat carries seven small engraved name plates, the first six struck through with scratches. One rifle only, level with muzzle left, no hand, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the rifle must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and dark buttstock at the left, filling the width of the picture. Keep the barrel extremely long and slender with fine iron bands at intervals, an ornate trigger guard and a row of seven small rectangular name plates along the top flat of the barrel, the first six scratched through and only the seventh clean. Never point the rifle at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal. There must be exactly one rifle, with no hand and no text anywhere in the picture. Second revision: the previous multiview side view collapsed into a pencil-thin end-on line with no readable body, so the rifle failed the reference framing gate. Present it at a shallow three-quarter yaw instead of a flat profile: the rifle still lies level across the frame with the muzzle to the right and the dark buttstock to the left, but the muzzle turns slightly away from the viewer and the buttstock slightly toward the viewer, so the body keeps visible width from every angle. Keep the whole rifle inside the frame and as large as the frame allows, with the seven name plates, the iron bands and the ornate trigger guard unchanged. One rifle only, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "a8fb6566c11ac2892c9b24251d0a6e7be536bf6e58463da40a9272728d24e7d6",
+      "intent_utc": "2026-12-04T11:54:38.379414+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/365a32005d0c4e02b8013d303c19fc8b/before-base.json",
+      "remote": "feed:d72fe58629096377",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/6fa23bc507b94159b08f06c46b688493/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "95c53dfff2ba440d86bd57e388f56818",
+      "job_id": "job_8875af5b48e244a1b37bab4f3fa2d11a",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:d72fe58629096377",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/inbox/front.jpeg",
+            "sha256": "c642f6ddf29f44a31d348569a71ef87d8f0d7d557e5c8e4289d95b105ef0ebe1",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/inbox/side.jpeg",
+            "sha256": "5995cf452d5473f3619656bb64829cb7665dcc4ea3d4cb5316659a0f900ea86b",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/inbox/back.jpeg",
+            "sha256": "e7f5d7120f436991d89c724033b78bcc06acb22b3dab7d2947becf6d1b9fee2d",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "a8fb6566c11ac2892c9b24251d0a6e7be536bf6e58463da40a9272728d24e7d6",
+      "intent_utc": "2026-12-04T11:56:17.588519+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/6fa23bc507b94159b08f06c46b688493/before-multiview.json",
+      "remote": "multiview:feed:d72fe58629096377",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/6fa23bc507b94159b08f06c46b688493/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "6a58a4bc95f34e32ab7ec945fadc6375",
+      "job_id": "job_8875af5b48e244a1b37bab4f3fa2d11a",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/inbox/front.jpeg": "c642f6ddf29f44a31d348569a71ef87d8f0d7d557e5c8e4289d95b105ef0ebe1"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/09a77439-4bcc-439a-8979-4923bf6ccf13",
+          "/workspace/generate/09c28105-fe7d-4ce0-8d72-ce5f66ebda4e",
+          "/workspace/generate/0b996fdb-ab12-4b7d-9a15-23364ad31632",
+          "/workspace/generate/124ec722-69c9-4372-b3b6-05386ef9c391",
+          "/workspace/generate/13df2177-9b54-46bf-8389-dba507e08d83",
+          "/workspace/generate/23ff31ec-a139-48a8-b112-968fb276d838",
+          "/workspace/generate/287a871f-58a0-4d64-b767-623f06fabb61",
+          "/workspace/generate/36291040-ef08-4d3b-9b99-820f446c28b7",
+          "/workspace/generate/5efeb0d2-2941-47b6-bc50-6e6e99ae5b94",
+          "/workspace/generate/60d78664-4029-4540-b869-0a09d10cff9f",
+          "/workspace/generate/6cc9d7d2-fefa-447e-9909-d1db12b6a3ff",
+          "/workspace/generate/81ee0a05-1d40-4a1d-a967-0bf52c32ea52",
+          "/workspace/generate/8410d3b7-cdc6-40dd-a940-711419fe6517",
+          "/workspace/generate/97b85bfe-6f72-4d6b-b036-34a2d9dc5f5a",
+          "/workspace/generate/a3c24729-6c05-4c23-97eb-5ebd2170a53e",
+          "/workspace/generate/dcbc3e92-beb7-428e-b58d-bff166bbed28",
+          "/workspace/generate/e0385e13-8f57-4110-8b2b-998976a92799",
+          "/workspace/generate/e08efd42-4dfc-4901-a8ec-4f6f1a90a551",
+          "/workspace/generate/e9ed7d45-4cbf-461f-841e-e605233bfc35",
+          "/workspace/generate/fb62ca2c-00a8-476e-8060-23b0ccbbdd61",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "56dff651b3d87990980d3f1b089e61de7c14922f3e487fa44acf1dd254ca461c",
+      "intent_utc": "2026-12-04T11:58:58.365410+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/model/6fecfbdca28e4137882f3eb933bbd0ee/before-model.json",
+      "remote": "/workspace/generate/cc7fa59f-0b5b-4031-9a57-0da15147338b",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/model/6fecfbdca28e4137882f3eb933bbd0ee/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/model/inbox/6a58a4bc95f34e32ab7ec945fadc6375-fe4db499d660d1b53b14eed23f4618e254f931aa94f85b96f567a1fdcabd03db.glb",
+        "sha256": "fe4db499d660d1b53b14eed23f4618e254f931aa94f85b96f567a1fdcabd03db"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 4500,
+        "before": 10085,
+        "ratio": 0.44621
+      },
+      "dims_m": [
+        1.4494813084602356,
+        0.11933834105730057,
+        0.30426622927188873
+      ],
+      "geometry_max_m": [
+        0.7253895998001099,
+        0.05914750322699547,
+        0.15280497074127197
+      ],
+      "geometry_min_m": [
+        -0.7240917086601257,
+        -0.0601908378303051,
+        -0.15146125853061676
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_10aef665_4dd7_48a2_a5e0_8114b5daae94"
+      ],
+      "texture_downscale": {
+        "ancient_rifle_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 4500,
+      "vertices": 6454
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 1.45,
+        "value": 1.45
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.725,
+          -0.0591,
+          -0.1519
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4500
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:ancient_rifle_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.45,
+        "value": 1.4494813084602356
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0006489455699920654,
+          -0.0005216673016548157,
+          0.0006718561053276062
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_10aef665_4dd7_48a2_a5e0_8114b5daae94"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_10aef665_4dd7_48a2_a5e0_8114b5daae94"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.4494813084602356,
+        0.11933839321136475,
+        0.3042662590742111
+      ],
+      "geometry_max_m": [
+        0.7253895998001099,
+        0.05914752930402756,
+        0.15280498564243317
+      ],
+      "geometry_min_m": [
+        -0.7240917086601257,
+        -0.06019086390733719,
+        -0.15146127343177795
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_10aef665_4dd7_48a2_a5e0_8114b5daae94"
+      ],
+      "textures": 1,
+      "triangles": 4500,
+      "vertices": 6454
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:ancient_rifle_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.45,
+        "value": 1.4494813084602356
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0006489455699920654,
+          -0.0005216673016548157,
+          0.0006718561053276062
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_10aef665_4dd7_48a2_a5e0_8114b5daae94"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_10aef665_4dd7_48a2_a5e0_8114b5daae94"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 4500,
+        "value": 4500
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.4494813084602356,
+          0.11933834105730057,
+          0.30426622927188873
+        ],
+        "value": [
+          1.4494813084602356,
+          0.11933839321136475,
+          0.3042662590742111
+        ]
+      }
+    ],
+    "fbx_sha256": "97bff9cb530443a407f3c24123a90572d17c8d5e940e9be8d9c46320681bd3a5",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/blender_process/ff3aea08426c499e96784d785f349dfc/textures/texture_00.png": "95c584570b1dd7e8a6bbd788f9017bf76ed1eb1f1cae52e6547189353731f430"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "34a6408d77e143527258e5b2e93a278b4ae8b9786344e26e3101fa90bc2fbb74",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one long single-shot rifle: long slender barrel with a row of rectangular plates along its top flat, iron bands at intervals, a dark buttstock, an ornate trigger guard and a small under-barrel ring near the muzzle. The outline closes from butt plate to muzzle.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "3342f2da0698ea35c5867ba1fdbaa14f8f0202a40f442d0381bcd90cb707e246"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The rifle lies straight along a single horizontal axis with the barrel and muzzle at one end and the buttstock at the other, the plate row on top and the trigger guard below as drawn. Same import convention as the other accepted weapons in this batch; the Unity socket applies the declared -Y forward.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "48d176aa2082039c9a8b73dd173fef691a3d9bb2628baf5fdde96bdf4369c8b3"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The reimport report passes pivot_at_origin with residual offsets below 1e-3 m, so the prefab grips the rifle at its centre and it can be shouldered from a first-person weapon socket.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "48d176aa2082039c9a8b73dd173fef691a3d9bb2628baf5fdde96bdf4369c8b3"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, 4500 triangles inside the 5000 budget and 1.449 m long as specified, so it works as a held legendary weapon; bolt and trigger animation would be authored in Unity.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "baa4d2486f00845bee7fa51e6eb205c71abb579f04534f1382959261dd42dc86"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Cracked dark wood, banded iron and small brass fittings match the reference's hand-painted ink-outline design. The bake is greyer and lighter than the near-black reference stock, so the Unity material should darken the wood and metal.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "3342f2da0698ea35c5867ba1fdbaa14f8f0202a40f442d0381bcd90cb707e246"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One 1024 baseColor texture is present, UV-mapped and shared by the single material; wood grain, iron banding, plate row and brass accent read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "95c584570b1dd7e8a6bbd788f9017bf76ed1eb1f1cae52e6547189353731f430"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/model_review/4b1a98107f334fa5ad43ccd80b9cd258/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/model_review/4b1a98107f334fa5ad43ccd80b9cd258/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/model_review/4b1a98107f334fa5ad43ccd80b9cd258/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/model_review/4b1a98107f334fa5ad43ccd80b9cd258/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/model_review/4b1a98107f334fa5ad43ccd80b9cd258/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/model_review/4b1a98107f334fa5ad43ccd80b9cd258/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/model/inbox/6a58a4bc95f34e32ab7ec945fadc6375-fe4db499d660d1b53b14eed23f4618e254f931aa94f85b96f567a1fdcabd03db.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/blender_process/ff3aea08426c499e96784d785f349dfc/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/blender_process/ff3aea08426c499e96784d785f349dfc/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/fbx_check/995fa5e4f8d14e438137845f0dd58638/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/fbx_check/995fa5e4f8d14e438137845f0dd58638/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/blender_process/ff3aea08426c499e96784d785f349dfc/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_8875af5b48e244a1b37bab4f3fa2d11a/blender_process/ff3aea08426c499e96784d785f349dfc/textures/texture_00.png"
+  ]
+}

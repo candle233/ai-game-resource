@@ -1,0 +1,662 @@
+{
+  "asset_id": "arm_ritual_robe_fragment",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "ba0d1a8c7ee67e394bf796761e9e89984fcf3421346d118e4616b07fe29bdd5f",
+    "references/01-side.jpeg": "b539d02007e6edbce4bd764a1c6c8c428604ea7b99794f7fc4179df02b02b76d",
+    "references/02-back.jpeg": "25bfde28627e4f6da8aee25c4ade0985859b8049570569684c9925d1adf41fb3",
+    "raw_model/00-0456da96f361443aa624f7e527679dde-2e33cd0d0148a13692c592e6db8ee914fece69e54706657c51d8da0965fcce2a.glb": "2e33cd0d0148a13692c592e6db8ee914fece69e54706657c51d8da0965fcce2a",
+    "blend/00-asset.blend": "7aa5531186cdcd5eb33be91690558b012eccc0894a51e20feaf84f8687658b9d",
+    "preview/00-preview.png": "fc1acbb15c573a8a747a7d1957876bab7685424ad66ffb1cae68b3c2da1822ba",
+    "reimport_report/00-report.json": "94d46671066fe3e8c7e7bbf1aff1959e8195a284f6a08606ff4909dedfc7ec39",
+    "reimport_report/01-blender.log": "7f54072bf5b79be4ae170c5edb2f6521bc837a16849a13f2422db99d5374deb7",
+    "delivery/model.fbx": "fd82b2a584f5e14cf637142fcc02be95b76c72f37468ebf4b14e6db973a2acb0",
+    "delivery/textures/texture_00.png": "1745dd616d4798afa8af491eb089cfcca799616b0200beea3f3ec598182e1fe1"
+  },
+  "contract_sha256": "62be1e6ba117832b84b9fc755713efb15534a331560c528cb8e77b9ab53daf1a",
+  "specification": {
+    "asset_id": "arm_ritual_robe_fragment",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Ritual robe fragment",
+    "use": "occult armor fragment",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "ritual",
+      "robe",
+      "fragment"
+    ],
+    "generation": {
+      "description": "A torn waterlogged dark ceremonial robe fragment with frayed edges, faded tidal rune embroidery along the hem and a cracked shoulder seam, shown as a hanging cloth piece. One fragment only, no wearer, no background, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA torn waterlogged dark ceremonial robe fragment with frayed edges, faded tidal rune embroidery along the hem and a cracked shoulder seam, shown as a hanging cloth piece. One fragment only, no wearer, no background, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA torn waterlogged dark ceremonial robe fragment with frayed edges, faded tidal rune embroidery along the hem and a cracked shoulder seam, shown as a hanging cloth piece. One fragment only, no wearer, no background, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA torn waterlogged dark ceremonial robe fragment with frayed edges, faded tidal rune embroidery along the hem and a cracked shoulder seam, shown as a hanging cloth piece. One fragment only, no wearer, no background, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 5000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.2
+    },
+    "unity_use": "occult armor fragment",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "2e33cd0d0148a13692c592e6db8ee914fece69e54706657c51d8da0965fcce2a",
+    "transport": "download",
+    "remote": "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA torn waterlogged dark ceremonial robe fragment with frayed edges, faded tidal rune embroidery along the hem and a cracked shoulder seam, shown as a hanging cloth piece. One fragment only, no wearer, no background, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/eb0f78f841e744de8e912cd3763c6634/reference-metrics.json",
+    "base": {
+      "operation_id": "e9fd83f00e6647848f1f804c1adc4f65",
+      "remote": "feed:396a00179f1e95e0"
+    },
+    "multiview": {
+      "operation_id": "480957c88c61402aa21dc4036118f1ef",
+      "remote": "multiview:feed:396a00179f1e95e0",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "e9fd83f00e6647848f1f804c1adc4f65",
+      "job_id": "job_d582d96f53d04cf2a1bf4d5e5c7abf57",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot_error": "Playwright screenshot not confirmed"
+        },
+        "attachment_evidence_sha256": "2cddcc7e3f25473caeda847f229a5e290c7f9b0a05da6e856258cb1865709f4c",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA torn waterlogged dark ceremonial robe fragment with frayed edges, faded tidal rune embroidery along the hem and a cracked shoulder seam, shown as a hanging cloth piece. One fragment only, no wearer, no background, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "02cf17bc2210d3c4f9775fdbf35a462551a84fd8e6a834d23347c1aeb69fbf81",
+      "intent_utc": "2026-12-04T13:41:22.437043+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/74ded035033b4bfea54a522126e22992/before-base.json",
+      "remote": "feed:396a00179f1e95e0",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/01093241e7f843a5b1c47d25672f4677/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "480957c88c61402aa21dc4036118f1ef",
+      "job_id": "job_d582d96f53d04cf2a1bf4d5e5c7abf57",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:396a00179f1e95e0",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/inbox/front.jpeg",
+            "sha256": "ba0d1a8c7ee67e394bf796761e9e89984fcf3421346d118e4616b07fe29bdd5f",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/inbox/side.jpeg",
+            "sha256": "b539d02007e6edbce4bd764a1c6c8c428604ea7b99794f7fc4179df02b02b76d",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/inbox/back.jpeg",
+            "sha256": "25bfde28627e4f6da8aee25c4ade0985859b8049570569684c9925d1adf41fb3",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "02cf17bc2210d3c4f9775fdbf35a462551a84fd8e6a834d23347c1aeb69fbf81",
+      "intent_utc": "2026-12-04T13:43:03.096513+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/01093241e7f843a5b1c47d25672f4677/before-multiview.json",
+      "remote": "multiview:feed:396a00179f1e95e0",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/01093241e7f843a5b1c47d25672f4677/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "0456da96f361443aa624f7e527679dde",
+      "job_id": "job_d582d96f53d04cf2a1bf4d5e5c7abf57",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/inbox/front.jpeg": "ba0d1a8c7ee67e394bf796761e9e89984fcf3421346d118e4616b07fe29bdd5f"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/086c5ba6-7e50-4097-9c5e-71c43573d173",
+          "/workspace/generate/09a77439-4bcc-439a-8979-4923bf6ccf13",
+          "/workspace/generate/09c28105-fe7d-4ce0-8d72-ce5f66ebda4e",
+          "/workspace/generate/13df2177-9b54-46bf-8389-dba507e08d83",
+          "/workspace/generate/23a66a60-3885-4347-b29e-2caf232404cf",
+          "/workspace/generate/23ff31ec-a139-48a8-b112-968fb276d838",
+          "/workspace/generate/287a871f-58a0-4d64-b767-623f06fabb61",
+          "/workspace/generate/36d6fe8b-7714-4ae2-8fca-f193da1d0926",
+          "/workspace/generate/496b4108-4cc3-479e-8fc6-ddfcac541f1a",
+          "/workspace/generate/676d4fa5-513b-427e-9dc0-6e8d4cee38ad",
+          "/workspace/generate/6cc9d7d2-fefa-447e-9909-d1db12b6a3ff",
+          "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+          "/workspace/generate/78d23b54-aac5-4fb5-b0ff-d856870151bb",
+          "/workspace/generate/97b85bfe-6f72-4d6b-b036-34a2d9dc5f5a",
+          "/workspace/generate/98dce04b-70be-4527-80a3-61bd2b47e699",
+          "/workspace/generate/af59a816-6133-4002-9df9-1ff43e5a28b7",
+          "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+          "/workspace/generate/cb68500f-c0b7-4b32-9289-9d8adddd36ab",
+          "/workspace/generate/cc7fa59f-0b5b-4031-9a57-0da15147338b",
+          "/workspace/generate/e9ed7d45-4cbf-461f-841e-e605233bfc35",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "2182759d0d2f540c9626911f6aa0027dc3110aca9c82a61ad3f583e8ccdce737",
+      "intent_utc": "2026-12-04T13:47:10.880976+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/model/7609aec741df4de9a72e8f7d857c8a52/before-model.json",
+      "remote": "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/model/7609aec741df4de9a72e8f7d857c8a52/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/model/inbox/0456da96f361443aa624f7e527679dde-2e33cd0d0148a13692c592e6db8ee914fece69e54706657c51d8da0965fcce2a.glb",
+        "sha256": "2e33cd0d0148a13692c592e6db8ee914fece69e54706657c51d8da0965fcce2a"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 4500,
+        "before": 9957,
+        "ratio": 0.45194
+      },
+      "dims_m": [
+        1.1788959503173828,
+        0.7835405468940735,
+        1.1991530656814575
+      ],
+      "geometry_max_m": [
+        0.5894479751586914,
+        0.39123010635375977,
+        0.5991530418395996
+      ],
+      "geometry_min_m": [
+        -0.5894479751586914,
+        -0.3923104405403137,
+        -0.6000000238418579
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_70b9b1c7_19da_4217_a4ff_55e619546748"
+      ],
+      "texture_downscale": {
+        "tattered_cloak_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 4500,
+      "vertices": 6843
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.2
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.5894,
+          -0.3901,
+          -0.6
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4500
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:tattered_cloak_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.1991530656814575
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          -0.0005401670932769775,
+          -0.0004234910011291504
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_70b9b1c7_19da_4217_a4ff_55e619546748"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_70b9b1c7_19da_4217_a4ff_55e619546748"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.1788959503173828,
+        0.7835407257080078,
+        1.199153184890747
+      ],
+      "geometry_max_m": [
+        0.5894479751586914,
+        0.39123019576072693,
+        0.5991531014442444
+      ],
+      "geometry_min_m": [
+        -0.5894479751586914,
+        -0.3923105299472809,
+        -0.6000000834465027
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_70b9b1c7_19da_4217_a4ff_55e619546748"
+      ],
+      "textures": 1,
+      "triangles": 4500,
+      "vertices": 6843
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:tattered_cloak_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.199153184890747
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          -0.0005401670932769775,
+          -0.0004234910011291504
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_70b9b1c7_19da_4217_a4ff_55e619546748"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_70b9b1c7_19da_4217_a4ff_55e619546748"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 4500,
+        "value": 4500
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.1788959503173828,
+          0.7835405468940735,
+          1.1991530656814575
+        ],
+        "value": [
+          1.1788959503173828,
+          0.7835407257080078,
+          1.199153184890747
+        ]
+      }
+    ],
+    "fbx_sha256": "fd82b2a584f5e14cf637142fcc02be95b76c72f37468ebf4b14e6db973a2acb0",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/blender_process/31c2e91c545344db957cf708e36b9201/textures/texture_00.png": "1745dd616d4798afa8af491eb089cfcca799616b0200beea3f3ec598182e1fe1"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "32a977fcee00a17fedc64f94677b274b5ebdaaf62670bfd7753e78d47a223e57",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one torn ceremonial robe fragment: a draped poncho shape with a wide neck opening, long hanging panels, a frayed jagged hem and a cracked shoulder seam. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "fc1acbb15c573a8a747a7d1957876bab7685424ad66ffb1cae68b3c2da1822ba"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The fragment hangs with the neck opening on top, the shoulders left and right and the hem below, matching the reference's hanging presentation. Same import convention as the other accepted wearables.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "94d46671066fe3e8c7e7bbf1aff1959e8195a284f6a08606ff4909dedfc7ec39"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The reimport report passes pivot_at_origin with residual offsets below 6e-4 m, so the fragment parents to the shoulder or back slot without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "94d46671066fe3e8c7e7bbf1aff1959e8195a284f6a08606ff4909dedfc7ec39"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, 4500 triangles inside the 5000 budget and 1.20 m long as specified, so it works as an occult armor fragment; cloth sway would be authored in Unity.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "c00ac3770713269c9cf435a3d9fa6fd42a2ab8d9a1a395da0f2bacf5a2eaeaa5"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "The waterlogged teal cloth, brown water stains, cracked seam and pale-blue rune bands along the hem match the reference's hand-painted design. The bake is slightly flatter, so the Unity material can deepen the cloth folds.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "fc1acbb15c573a8a747a7d1957876bab7685424ad66ffb1cae68b3c2da1822ba"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One 1024 baseColor texture is present, UV-mapped and shared by the single material; teal cloth, stains and rune embroidery read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "1745dd616d4798afa8af491eb089cfcca799616b0200beea3f3ec598182e1fe1"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/model_review/05cab83c52c74b528fd56dc391ea17f7/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/model_review/05cab83c52c74b528fd56dc391ea17f7/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/model_review/05cab83c52c74b528fd56dc391ea17f7/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/model_review/05cab83c52c74b528fd56dc391ea17f7/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/model_review/05cab83c52c74b528fd56dc391ea17f7/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/model_review/05cab83c52c74b528fd56dc391ea17f7/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/model/inbox/0456da96f361443aa624f7e527679dde-2e33cd0d0148a13692c592e6db8ee914fece69e54706657c51d8da0965fcce2a.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/blender_process/31c2e91c545344db957cf708e36b9201/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/blender_process/31c2e91c545344db957cf708e36b9201/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/fbx_check/ece80d1ab56d43f598cc6a657f13f074/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/fbx_check/ece80d1ab56d43f598cc6a657f13f074/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/blender_process/31c2e91c545344db957cf708e36b9201/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_d582d96f53d04cf2a1bf4d5e5c7abf57/blender_process/31c2e91c545344db957cf708e36b9201/textures/texture_00.png"
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "asset_id": "fac_hunting_trap",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "bc3112bbcf4435d613cd92cd18823bffb54b17941cc4b86c84d3ddf9c0177153",
+    "references/01-side.jpeg": "b481edac34ccef9a83e33d8aa91753fdbc9998580111bcfe2eab2576f556b871",
+    "references/02-back.jpeg": "4f18a84fdf05df391f19e52a3ff5ff856a1e870866262027ebfe33f590a1182b",
+    "raw_model/00-5e1f5567440e4e1ab829435a0884f556-36a348058b59b09c6e985df30d5746facf9467a6d9006389140885ab659dc1f2.glb": "36a348058b59b09c6e985df30d5746facf9467a6d9006389140885ab659dc1f2",
+    "blend/00-asset.blend": "b0772744accfb06fb34790043e8534a494e9b63a4fff2194dd350f22c6be06e9",
+    "preview/00-preview.png": "2260cd33aabefdce68ac0a8397af1720a3997f1bd3c6b8226a090d72475753cc",
+    "reimport_report/00-report.json": "4d66ee232ae56fdd1ae87c46cf8289124f3a9e846412084b66388c71dd434b08",
+    "reimport_report/01-blender.log": "942240be142b9e5a4adb30f6259da0db6b00eecd878f52986503082612fcdec8",
+    "delivery/model.fbx": "fccc49ba441a19ad7ce13f8334ec5e11d09fb5cf13c116d183bfa2844fa3dac1",
+    "delivery/textures/texture_00.png": "aea07f6d1b64e3d17b7ff5a783860199c8e4d4f40287f364b0311bcb52d25d93"
+  },
+  "contract_sha256": "37fb5aebb1db441745bd415e8494dbd9a86dea74ec1bcb8a5674462226658c65",
+  "specification": {
+    "asset_id": "fac_hunting_trap",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Hunting bear trap",
+    "use": "hunter trap prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "hunting",
+      "bear",
+      "trap"
+    ],
+    "generation": {
+      "description": "A heavy iron hunting trap: two serrated jaw arcs open in a circle, a coiled spring mechanism at each side, a central pressure plate and a thick chain ending in a stake ring. One open trap only, jaws clearly visible, no animal, no ground, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy iron hunting trap: two serrated jaw arcs open in a circle, a coiled spring mechanism at each side, a central pressure plate and a thick chain ending in a stake ring. One open trap only, jaws clearly visible, no animal, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy iron hunting trap: two serrated jaw arcs open in a circle, a coiled spring mechanism at each side, a central pressure plate and a thick chain ending in a stake ring. One open trap only, jaws clearly visible, no animal, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy iron hunting trap: two serrated jaw arcs open in a circle, a coiled spring mechanism at each side, a central pressure plate and a thick chain ending in a stake ring. One open trap only, jaws clearly visible, no animal, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.6
+    },
+    "unity_use": "hunter trap prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "36a348058b59b09c6e985df30d5746facf9467a6d9006389140885ab659dc1f2",
+    "transport": "download",
+    "remote": "/workspace/generate/a2cd2163-176c-4600-91c0-49f2dadd6747",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy iron hunting trap: two serrated jaw arcs open in a circle, a coiled spring mechanism at each side, a central pressure plate and a thick chain ending in a stake ring. One open trap only, jaws clearly visible, no animal, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/acc5d5021824460b9d73f6c301f38cd3/reference-metrics.json",
+    "base": {
+      "operation_id": "8beb080031d34e87b2777a4d2c70f236",
+      "remote": "feed:8c8b6103737c99d9"
+    },
+    "multiview": {
+      "operation_id": "ce01370ef3714b1bb62ba7dd25cf54e9",
+      "remote": "multiview:feed:8c8b6103737c99d9",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/a2cd2163-176c-4600-91c0-49f2dadd6747",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "8beb080031d34e87b2777a4d2c70f236",
+      "job_id": "job_994f54f374de438887aaecf876b91b53",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/3bfac91e533f490292868246653cbc67/attachments-base.png",
+          "screenshot_sha256": "7b7457157afda18329f47f6477771f14f7b5805c4765a2fd6c41b097c3d7639f"
+        },
+        "attachment_evidence_sha256": "41b5f3a8bf0116762dbbf8e590b7e0c66c202702e65b8b1783d301d17ecb4dab",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy iron hunting trap: two serrated jaw arcs open in a circle, a coiled spring mechanism at each side, a central pressure plate and a thick chain ending in a stake ring. One open trap only, jaws clearly visible, no animal, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "1c72d2680b0a8beb3afbfeb7ea06ddb301c8a55ce26fe8e47ea816d2765cfe18",
+      "intent_utc": "2026-12-04T05:45:39.768431+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/3bfac91e533f490292868246653cbc67/before-base.json",
+      "remote": "feed:8c8b6103737c99d9",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/c3dcd1ee6f3149c8adaad3e1e260a498/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "ce01370ef3714b1bb62ba7dd25cf54e9",
+      "job_id": "job_994f54f374de438887aaecf876b91b53",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:8c8b6103737c99d9",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/inbox/front.jpeg",
+            "sha256": "bc3112bbcf4435d613cd92cd18823bffb54b17941cc4b86c84d3ddf9c0177153",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/inbox/side.jpeg",
+            "sha256": "b481edac34ccef9a83e33d8aa91753fdbc9998580111bcfe2eab2576f556b871",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/inbox/back.jpeg",
+            "sha256": "4f18a84fdf05df391f19e52a3ff5ff856a1e870866262027ebfe33f590a1182b",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "1c72d2680b0a8beb3afbfeb7ea06ddb301c8a55ce26fe8e47ea816d2765cfe18",
+      "intent_utc": "2026-12-04T05:49:51.216339+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/c3dcd1ee6f3149c8adaad3e1e260a498/before-multiview.json",
+      "remote": "multiview:feed:8c8b6103737c99d9",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/c3dcd1ee6f3149c8adaad3e1e260a498/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "5e1f5567440e4e1ab829435a0884f556",
+      "job_id": "job_994f54f374de438887aaecf876b91b53",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/inbox/front.jpeg": "bc3112bbcf4435d613cd92cd18823bffb54b17941cc4b86c84d3ddf9c0177153"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0bb12a1a-59b6-4cdd-9310-0ff8db92dd35",
+          "/workspace/generate/15f577eb-02c8-40da-ab76-ee857aa383ec",
+          "/workspace/generate/2707b43c-5c35-4ceb-96e8-29466527c73f",
+          "/workspace/generate/2ca690cd-19be-4f08-9e06-31fd38010616",
+          "/workspace/generate/59369321-6f3f-43f8-917a-1feb4c2970d4",
+          "/workspace/generate/5c616e95-7722-4200-82c0-b2b3e43f5aa3",
+          "/workspace/generate/62bcb932-f7d7-40da-891f-34de4db3ed40",
+          "/workspace/generate/688ad4aa-319f-461d-b1d1-c27bdde00e35",
+          "/workspace/generate/6b507e6c-5447-46eb-9724-323877598c4d",
+          "/workspace/generate/8f331535-7418-4775-a97c-478ab47914c8",
+          "/workspace/generate/b1dedf81-b032-4d4c-b1af-b4837aba6214",
+          "/workspace/generate/b54655d6-4bb6-47e9-8390-6d8b4ad90d85",
+          "/workspace/generate/bcca6ae5-c3fc-42ae-9428-f4449cdafb7a",
+          "/workspace/generate/c04f4509-7578-4d58-8702-da88a0f23f5b",
+          "/workspace/generate/c28345a6-d981-454b-ae68-fb62b4c79bd8",
+          "/workspace/generate/c7e563ff-4920-4a9e-be78-3af41a3af6d4",
+          "/workspace/generate/dc17bf7d-cb4c-4d54-b16a-3c238ee1b606",
+          "/workspace/generate/dfd38531-87f9-4843-83c0-026174fce141",
+          "/workspace/generate/e50aaeae-56c5-437d-9ef4-62cd792dd09e",
+          "/workspace/generate/f68b7b53-b656-424f-aaa0-67bec56248cb",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "e155eebf253f1df0058581e7329b938b6f376dabec6390c245c9a8f04bb9731d",
+      "intent_utc": "2026-12-04T06:26:16.508457+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/model/8599a79f0c9249dbb1067550bdf37592/before-model.json",
+      "remote": "/workspace/generate/a2cd2163-176c-4600-91c0-49f2dadd6747",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/model/8599a79f0c9249dbb1067550bdf37592/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/model/inbox/5e1f5567440e4e1ab829435a0884f556-36a348058b59b09c6e985df30d5746facf9467a6d9006389140885ab659dc1f2.glb",
+        "sha256": "36a348058b59b09c6e985df30d5746facf9467a6d9006389140885ab659dc1f2"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 3150,
+        "before": 10298,
+        "ratio": 0.30588
+      },
+      "dims_m": [
+        0.5751850605010986,
+        0.603974312543869,
+        0.2218833789229393
+      ],
+      "geometry_max_m": [
+        0.28758788108825684,
+        0.30300578474998474,
+        0.1126510351896286
+      ],
+      "geometry_min_m": [
+        -0.2875971794128418,
+        -0.3009685277938843,
+        -0.1092323437333107
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "a4e806be_a0d0_48ae_b185_965aa97e067d"
+      ],
+      "texture_downscale": {
+        "bear_trap_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 5378
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.6,
+        "value": 0.6
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.2845,
+          -0.3,
+          -0.1095
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:bear_trap_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.6,
+        "value": 0.603974312543869
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -4.649162292480469e-06,
+          0.001018628478050232,
+          0.0017093457281589508
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "a4e806be_a0d0_48ae_b185_965aa97e067d"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "a4e806be_a0d0_48ae_b185_965aa97e067d"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.5751850605010986,
+        0.6039743721485138,
+        0.22188348323106766
+      ],
+      "geometry_max_m": [
+        0.28758788108825684,
+        0.30300581455230713,
+        0.11265108734369278
+      ],
+      "geometry_min_m": [
+        -0.2875971794128418,
+        -0.30096855759620667,
+        -0.10923239588737488
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "a4e806be_a0d0_48ae_b185_965aa97e067d"
+      ],
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 5378
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:bear_trap_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.6,
+        "value": 0.6039743721485138
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -4.649162292480469e-06,
+          0.001018628478050232,
+          0.0017093457281589508
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "a4e806be_a0d0_48ae_b185_965aa97e067d"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "a4e806be_a0d0_48ae_b185_965aa97e067d"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3150,
+        "value": 3150
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.5751850605010986,
+          0.603974312543869,
+          0.2218833789229393
+        ],
+        "value": [
+          0.5751850605010986,
+          0.6039743721485138,
+          0.22188348323106766
+        ]
+      }
+    ],
+    "fbx_sha256": "fccc49ba441a19ad7ce13f8334ec5e11d09fb5cf13c116d183bfa2844fa3dac1",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/blender_process/3eb661a3905b440092b396e32d01963c/textures/texture_00.png": "aea07f6d1b64e3d17b7ff5a783860199c8e4d4f40287f364b0311bcb52d25d93"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "7c9c5c5e5840d085b314187a4a7fae200071eb5eebf760f3fd77de300b54b417",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one open iron trap: two serrated jaw arcs forming a ring, a central round plate on two cross bars, side spring drums and a trailing chain. The outline closes and the chain lies free.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "2260cd33aabefdce68ac0a8397af1720a3997f1bd3c6b8226a090d72475753cc"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The trap lies flat with the jaws opening upward and the chain toward the camera's front, matching the declared -Y forward in the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "4d66ee232ae56fdd1ae87c46cf8289124f3a9e846412084b66388c71dd434b08"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot at the base centre, so the trap sits exactly on the ground plane when deployed.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "f5d799b72eeb1b2f8ddab6a1ddb45416aff0bb41b727793182d2e6b66cfde825"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, inside the triangle budget, so it works as a deployed trap prop with a mesh collider; the jaw closing animation should be done by rotating the jaw sub-object in Unity rather than from this mesh.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "f5d799b72eeb1b2f8ddab6a1ddb45416aff0bb41b727793182d2e6b66cfde825"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Pitted grey iron jaws, brass spring drums and a stout chain match the reference and the accepted prop style. The bake is lighter than the reference and should be darkened in the Unity material.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "2260cd33aabefdce68ac0a8397af1720a3997f1bd3c6b8226a090d72475753cc"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped; iron, brass drums and chain read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "aea07f6d1b64e3d17b7ff5a783860199c8e4d4f40287f364b0311bcb52d25d93"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/model_review/967ab0530b2f440dabde4dfbb8980ac1/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/model_review/967ab0530b2f440dabde4dfbb8980ac1/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/model_review/967ab0530b2f440dabde4dfbb8980ac1/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/model_review/967ab0530b2f440dabde4dfbb8980ac1/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/model_review/967ab0530b2f440dabde4dfbb8980ac1/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/model_review/967ab0530b2f440dabde4dfbb8980ac1/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/model/inbox/5e1f5567440e4e1ab829435a0884f556-36a348058b59b09c6e985df30d5746facf9467a6d9006389140885ab659dc1f2.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/blender_process/3eb661a3905b440092b396e32d01963c/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/blender_process/3eb661a3905b440092b396e32d01963c/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/fbx_check/cd11b690cde94ae087228021b6936c57/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/fbx_check/cd11b690cde94ae087228021b6936c57/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/blender_process/3eb661a3905b440092b396e32d01963c/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_994f54f374de438887aaecf876b91b53/blender_process/3eb661a3905b440092b396e32d01963c/textures/texture_00.png"
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "asset_id": "con_first_aid_kit",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "7d07bdcb93131cc9d6c0b1882cc469abf4e21d675a867fc8ff6e769442545995",
+    "references/01-side.jpeg": "6976ab11d1ffce61ca82332fd8e591ee4000bd61c3ae5ce8041a622f52e641f9",
+    "references/02-back.jpeg": "91715d4d8e48e9d06ace4702862311830f65c081955c7119f83d342444c7091d",
+    "raw_model/00-97356aa54f74494498253241dbf1da0f-860f29d1fbc9bc274219dadfdc460fb958dc88a4d526a766a68f5162478cfe9c.glb": "860f29d1fbc9bc274219dadfdc460fb958dc88a4d526a766a68f5162478cfe9c",
+    "blend/00-asset.blend": "cf6d0656f199b0fb87a4cdcaa779e9d1ffb95eb9a63a7da07b5c009948a8f805",
+    "preview/00-preview.png": "35822fcdc22a268c890e60e0823a7b51553c790dbc8e45e31c26b7b35701b0b7",
+    "reimport_report/00-report.json": "02b5bc7c1f0e57b2c95990cd3edd2bb3e9a4db379447b8ee767cde8102b8ca45",
+    "reimport_report/01-blender.log": "04fc1a895ed2d8e5ed6bcb544fa331db957b5b8ae580653e69d96cb794949343",
+    "delivery/model.fbx": "2c648ab8ee947b5b87b23ea8e42a95973fe1159fa005a174566285eb46897fc7",
+    "delivery/textures/texture_00.png": "de7cff9020ec89ae4d2113f6937ac5e59f1e5e069b34dc4dba5e3996eff1c5fd"
+  },
+  "contract_sha256": "31f8416cb456bd651218a3f2086def1d7f6b9228029dd5e6f4dcd2d75a1d7362",
+  "specification": {
+    "asset_id": "con_first_aid_kit",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "First aid kit",
+    "use": "consumable container",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "first",
+      "aid",
+      "kit"
+    ],
+    "generation": {
+      "description": "A small old tin and leather field medical case with a simple painted medical cross on the lid, a leather carry strap, two latch clasps and a hinged lid shown slightly open over small inner compartments. One closed case only, no bottles, no hand, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small old tin and leather field medical case with a simple painted medical cross on the lid, a leather carry strap, two latch clasps and a hinged lid shown slightly open over small inner compartments. One closed case only, no bottles, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small old tin and leather field medical case with a simple painted medical cross on the lid, a leather carry strap, two latch clasps and a hinged lid shown slightly open over small inner compartments. One closed case only, no bottles, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small old tin and leather field medical case with a simple painted medical cross on the lid, a leather carry strap, two latch clasps and a hinged lid shown slightly open over small inner compartments. One closed case only, no bottles, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.28
+    },
+    "unity_use": "consumable container",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "860f29d1fbc9bc274219dadfdc460fb958dc88a4d526a766a68f5162478cfe9c",
+    "transport": "download",
+    "remote": "/workspace/generate/15f577eb-02c8-40da-ab76-ee857aa383ec",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small old tin and leather field medical case with a simple painted medical cross on the lid, a leather carry strap, two latch clasps and a hinged lid shown slightly open over small inner compartments. One closed case only, no bottles, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/1e816bb85a4142ea865a56ef625662c2/reference-metrics.json",
+    "base": {
+      "operation_id": "9039eb2eedfd405987612ed5e1b6f0e3",
+      "remote": "feed:f51e2840a45bcbed"
+    },
+    "multiview": {
+      "operation_id": "13f6b1a83ed24dcf9c3d496149064c0b",
+      "remote": "multiview:feed:f51e2840a45bcbed",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/15f577eb-02c8-40da-ab76-ee857aa383ec",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "9039eb2eedfd405987612ed5e1b6f0e3",
+      "job_id": "job_7f3d49d76d29439fa9417366051b1ecb",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/d1f206d59b954e6f960c53dd2b5eb88a/attachments-base.png",
+          "screenshot_sha256": "50218809ccd2091d3a010fcf220a1867e2c2c16c7e969c8ec3ec56422c350c8e"
+        },
+        "attachment_evidence_sha256": "979551bf43bc9661ad92911b60bd74ba4934f6e9f9f05f499fcb7bbec1ff4d8d",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small old tin and leather field medical case with a simple painted medical cross on the lid, a leather carry strap, two latch clasps and a hinged lid shown slightly open over small inner compartments. One closed case only, no bottles, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "4fdc343b61af0c016592350be729a23f0221b81a9cf72c3bf146c99b552d88c7",
+      "intent_utc": "2026-12-04T00:08:37.909078+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/d1f206d59b954e6f960c53dd2b5eb88a/before-base.json",
+      "remote": "feed:f51e2840a45bcbed",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/db883edd8c194b938a29706cdce1aa95/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "13f6b1a83ed24dcf9c3d496149064c0b",
+      "job_id": "job_7f3d49d76d29439fa9417366051b1ecb",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:f51e2840a45bcbed",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/inbox/front.jpeg",
+            "sha256": "7d07bdcb93131cc9d6c0b1882cc469abf4e21d675a867fc8ff6e769442545995",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/inbox/side.jpeg",
+            "sha256": "6976ab11d1ffce61ca82332fd8e591ee4000bd61c3ae5ce8041a622f52e641f9",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/inbox/back.jpeg",
+            "sha256": "91715d4d8e48e9d06ace4702862311830f65c081955c7119f83d342444c7091d",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "4fdc343b61af0c016592350be729a23f0221b81a9cf72c3bf146c99b552d88c7",
+      "intent_utc": "2026-12-04T00:10:10.999278+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/db883edd8c194b938a29706cdce1aa95/before-multiview.json",
+      "remote": "multiview:feed:f51e2840a45bcbed",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/db883edd8c194b938a29706cdce1aa95/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "97356aa54f74494498253241dbf1da0f",
+      "job_id": "job_7f3d49d76d29439fa9417366051b1ecb",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/inbox/front.jpeg": "7d07bdcb93131cc9d6c0b1882cc469abf4e21d675a867fc8ff6e769442545995"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0e496f46-728f-4596-89cb-dd543e483c09",
+          "/workspace/generate/1b076f9b-001c-4f95-9013-7f1217712e02",
+          "/workspace/generate/279b5f12-67c1-466a-9ec5-0eae2d1b5c16",
+          "/workspace/generate/39b97fc2-b0be-474d-8ad9-a3888787d9e1",
+          "/workspace/generate/4170fc79-deb2-4227-88d4-118ad5be925b",
+          "/workspace/generate/481a2d80-aae8-4843-9f65-ea60352bdc4a",
+          "/workspace/generate/503ace1c-2b4b-4260-9354-a6693a3a2f80",
+          "/workspace/generate/50f4f4a3-04fc-423e-bcf2-cdc6f51523da",
+          "/workspace/generate/5b654ef9-0579-4db9-87a1-bafd4eae841f",
+          "/workspace/generate/74d965a2-46a3-4370-ad3d-c446162e4ec6",
+          "/workspace/generate/8417c591-cf32-4b99-879f-ff399648977f",
+          "/workspace/generate/845ced25-5bc4-4668-9ee2-0cdcdb1a7089",
+          "/workspace/generate/9b6cc861-dbb5-46df-a8ac-590eb199eadb",
+          "/workspace/generate/a6634398-e3e0-442a-812a-8fcd3a957cca",
+          "/workspace/generate/a872b3c4-b17d-4bcc-b8e0-95b5d8064ac6",
+          "/workspace/generate/b2264b56-150f-40d0-910f-8fb2eacced39",
+          "/workspace/generate/c1761453-cf8d-47f8-9fb0-aa5c558fa0d5",
+          "/workspace/generate/c5cf9183-c2cf-4992-8004-f1c2907b04fb",
+          "/workspace/generate/ca296f26-5bbd-4410-ac05-7cabe95eb264",
+          "/workspace/generate/fc4be06d-0717-4a1d-9085-66bb8ba41fdb",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "a15f2a6304b282bb93f5e4c433be4ef72c0f946f03f3c7d6664a495e0712debc",
+      "intent_utc": "2026-12-04T00:14:43.461650+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/model/2175942be16c478eabe8e99ae7fa89d1/before-model.json",
+      "remote": "/workspace/generate/15f577eb-02c8-40da-ab76-ee857aa383ec",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/model/2175942be16c478eabe8e99ae7fa89d1/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/model/inbox/97356aa54f74494498253241dbf1da0f-860f29d1fbc9bc274219dadfdc460fb958dc88a4d526a766a68f5162478cfe9c.glb",
+        "sha256": "860f29d1fbc9bc274219dadfdc460fb958dc88a4d526a766a68f5162478cfe9c"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2699,
+        "before": 9574,
+        "ratio": 0.28201
+      },
+      "dims_m": [
+        0.28019461035728455,
+        0.19978498667478561,
+        0.245335154235363
+      ],
+      "geometry_max_m": [
+        0.14021223783493042,
+        0.09968944638967514,
+        0.12264784425497055
+      ],
+      "geometry_min_m": [
+        -0.13998237252235413,
+        -0.10009554028511047,
+        -0.12268730998039246
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_653960c1_f2c4_4b77_b469_ac96932e155a"
+      ],
+      "texture_downscale": {
+        "15f577eb-02c8-40da-ab76-ee857aa383ec_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2699,
+      "vertices": 4061
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.28,
+        "value": 0.28
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.14,
+          -0.0992,
+          -0.1228
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2699
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2699
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2699
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:15f577eb-02c8-40da-ab76-ee857aa383ec_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.28,
+        "value": 0.28019461035728455
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00011493265628814697,
+          -0.00020304694771766663,
+          -1.973286271095276e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_653960c1_f2c4_4b77_b469_ac96932e155a"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_653960c1_f2c4_4b77_b469_ac96932e155a"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.28019461035728455,
+        0.1997850313782692,
+        0.2453351840376854
+      ],
+      "geometry_max_m": [
+        0.14021223783493042,
+        0.09968946874141693,
+        0.12264785915613174
+      ],
+      "geometry_min_m": [
+        -0.13998237252235413,
+        -0.10009556263685226,
+        -0.12268732488155365
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_653960c1_f2c4_4b77_b469_ac96932e155a"
+      ],
+      "textures": 1,
+      "triangles": 2699,
+      "vertices": 4061
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2699
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2699
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:15f577eb-02c8-40da-ab76-ee857aa383ec_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.28,
+        "value": 0.28019461035728455
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00011493265628814697,
+          -0.00020304694771766663,
+          -1.973286271095276e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_653960c1_f2c4_4b77_b469_ac96932e155a"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_653960c1_f2c4_4b77_b469_ac96932e155a"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2699,
+        "value": 2699
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.28019461035728455,
+          0.19978498667478561,
+          0.245335154235363
+        ],
+        "value": [
+          0.28019461035728455,
+          0.1997850313782692,
+          0.2453351840376854
+        ]
+      }
+    ],
+    "fbx_sha256": "2c648ab8ee947b5b87b23ea8e42a95973fe1159fa005a174566285eb46897fc7",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/blender_process/3a4e36c1f63b4594a2aa81aef71c0c5f/textures/texture_00.png": "de7cff9020ec89ae4d2113f6937ac5e59f1e5e069b34dc4dba5e3996eff1c5fd"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "6a7492ae2af8c543e601245ae5126e217947b10c6f7f516238fa8212c1c09eac",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one field medical case: teal tin box, domed lid propped open, iron corner plates with rivets, two clasps and a thick leather carry strap. The outline closes and no parts float.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "35822fcdc22a268c890e60e0823a7b51553c790dbc8e45e31c26b7b35701b0b7"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The clasp face looks along -Y with the lid opening upward, matching the declaration in the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "02b5bc7c1f0e57b2c95990cd3edd2bb3e9a4db379447b8ee767cde8102b8ca45"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot at the base centre, so the case stands exactly on the ground or a table.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "10dfaadb82de9071998df877c52675e72b5d2176bbebc54944b6f497297d99ba"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, inside the triangle budget; the open lid gives a readable interior for a consumable container.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "10dfaadb82de9071998df877c52675e72b5d2176bbebc54944b6f497297d99ba"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Salt-stained teal paint, white medical cross, rusted iron fittings, brass rivets and leather straps reproduce the brief and match the accepted prop style.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "35822fcdc22a268c890e60e0823a7b51553c790dbc8e45e31c26b7b35701b0b7"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped: teal enamel with wear, the cross, leather tone and metal fittings all read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "de7cff9020ec89ae4d2113f6937ac5e59f1e5e069b34dc4dba5e3996eff1c5fd"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/model_review/693e6f64f4d84d56b295891c7195b2bc/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/model_review/693e6f64f4d84d56b295891c7195b2bc/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/model_review/693e6f64f4d84d56b295891c7195b2bc/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/model_review/693e6f64f4d84d56b295891c7195b2bc/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/model_review/693e6f64f4d84d56b295891c7195b2bc/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/model_review/693e6f64f4d84d56b295891c7195b2bc/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/model/inbox/97356aa54f74494498253241dbf1da0f-860f29d1fbc9bc274219dadfdc460fb958dc88a4d526a766a68f5162478cfe9c.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/blender_process/3a4e36c1f63b4594a2aa81aef71c0c5f/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/blender_process/3a4e36c1f63b4594a2aa81aef71c0c5f/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/fbx_check/c84db7c1059d4f1c96807bacabcf6e1a/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/fbx_check/c84db7c1059d4f1c96807bacabcf6e1a/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/blender_process/3a4e36c1f63b4594a2aa81aef71c0c5f/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_7f3d49d76d29439fa9417366051b1ecb/blender_process/3a4e36c1f63b4594a2aa81aef71c0c5f/textures/texture_00.png"
+  ]
+}

@@ -1,0 +1,856 @@
+{
+  "asset_id": "char_tidepicker_alan",
+  "revision": "batch1-7",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpg": "4f50fef70dbd61d739ad474da760c1de18b61f6ca4de4365fa929165f767d530",
+    "references/01-side-left.jpg": "70de06577f2f654537cd7eb33b25b454788e00ec2e3c01c95d422d9247c92acd",
+    "references/02-back.jpg": "822656bfd030e03e600667c810bf9ea6f83389c03424fa86c0731b6aecdb656f",
+    "raw_model/00-raw_model.glb": "d2c7b0f632b93b6ef5f5cc298a1f8428557d4e2742d849eddbf47704d8137128",
+    "blend/00-asset.blend": "daf05a1452ccce9987792195bac314e49898e5169992b919d8dde6b7c2ca71cd",
+    "preview/00-preview.png": "7ab75a6bd2603e207771008e734bbb1b88fea3de544d1832d800cadeed41d9a3",
+    "reimport_report/00-report.json": "6626998c493ab7ba1a5da2fbb1c938ab0641b20acf408de72dc75c8e00fdcccc",
+    "reimport_report/01-blender.log": "0f044f1c63c1f0aaae5e5dd9a89ac3d05bfe1b444e50f91462e51773955f88ab",
+    "delivery/model.fbx": "64446b12b2e26566e916073fe534edf5c34cd29c08674220c43d750d7eb68df9",
+    "delivery/textures/tex_fisherman_character_3d_model_basecolor.jpg.png": "fd4221fbb3e9ef0dbb4c44a09d5002f81e0182a20daeb0ccabf9c4d029bd208f",
+    "delivery/textures/tex_fisherman_character_3d_model_normal.png.png": "0f0220a7e8be7b0dc572e1feca4a5cf20d125cb5fd5c8bb710c6587c5c4cda4c",
+    "delivery/textures/tex_fisherman_character_3d_model_rm.jpg.png": "89fe9d687c161dc0be39b40b8a01803fd2383d26227986a9e0541b36dd6f0ab0"
+  },
+  "contract_sha256": "55feea43dcb275893ef1ccf72920c448db4bc5a4089d8a5e3c3f8cbd0d8f5ab5",
+  "specification": {
+    "asset_id": "char_tidepicker_alan",
+    "revision": "batch1-7",
+    "asset_type": "character",
+    "name": "A Lan, tide picker",
+    "use": "Unlockable investigator 6 of 6; third-person gameplay character for the island survival prototype",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; silhouette and profession must read at gameplay distance",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch-01",
+    "synonyms": [
+      "tide picker",
+      "beachcomber",
+      "salt charms",
+      "barefoot",
+      "1930s"
+    ],
+    "generation": {
+      "description": "young Chinese tide-picker: loose salt-stained linen shirt and rolled trousers, no firearms — a woven net bag with tide-mark stones and salt charms at the waist, thin rope belt with small bone fetishes, bare feet with salt crust, wind-tangled short hair under a straw headscarf, sharp watchful eyes, light agile frame Multiview regeneration: one consistent character design, palette and props across all views.",
+      "pose": "standing in a neutral A-pose facing forward, arms slightly away from the body, bare feet together",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nyoung Chinese tide-picker: loose salt-stained linen shirt and rolled trousers, no firearms — a woven net bag with tide-mark stones and salt charms at the waist, thin rope belt with small bone fetishes, bare feet with salt crust, wind-tangled short hair under a straw headscarf, sharp watchful eyes, light agile frame Multiview regeneration: one consistent character design, palette and props across all views.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, bare feet together\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nyoung Chinese tide-picker: loose salt-stained linen shirt and rolled trousers, no firearms — a woven net bag with tide-mark stones and salt charms at the waist, thin rope belt with small bone fetishes, bare feet with salt crust, wind-tangled short hair under a straw headscarf, sharp watchful eyes, light agile frame Multiview regeneration: one consistent character design, palette and props across all views.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, bare feet together\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nyoung Chinese tide-picker: loose salt-stained linen shirt and rolled trousers, no firearms — a woven net bag with tide-mark stones and salt charms at the waist, thin rope belt with small bone fetishes, bare feet with salt crust, wind-tangled short hair under a straw headscarf, sharp watchful eyes, light agile frame Multiview regeneration: one consistent character design, palette and props across all views.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, bare feet together\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 15000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "walk",
+        "attack",
+        "death"
+      ],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.7
+    },
+    "unity_use": "player character prefab",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "d2c7b0f632b93b6ef5f5cc298a1f8428557d4e2742d849eddbf47704d8137128",
+    "transport": "download",
+    "remote": "/workspace/generate/673a1237-b43e-4b46-be19-8e4637a3e7f6",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/inbox/front.jpg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/inbox/front.jpg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/inbox/side-left.jpg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/inbox/back.jpg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nyoung Chinese tide-picker: loose salt-stained linen shirt and rolled trousers, no firearms — a woven net bag with tide-mark stones and salt charms at the waist, thin rope belt with small bone fetishes, bare feet with salt crust, wind-tangled short hair under a straw headscarf, sharp watchful eyes, light agile frame Multiview regeneration: one consistent character design, palette and props across all views.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, bare feet together\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "right",
+      "back": "back"
+    },
+    "base": {
+      "operation_id": "571d6d25151b4d20b000b54a4d8b4371",
+      "remote": "feed:e6fd20b62d71ed0a"
+    },
+    "multiview": {
+      "operation_id": "3bb959e13bb446a0a4675071957874f0",
+      "remote": "multiview:feed:e6fd20b62d71ed0a",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/673a1237-b43e-4b46-be19-8e4637a3e7f6",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/inbox/front.jpg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "571d6d25151b4d20b000b54a4d8b4371",
+      "job_id": "job_a61a8d0c5f9a4747a03b6c13a70485c3",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/8b7c31a37ce04794b6892a1ddb999bb8/attachments-base.png",
+          "screenshot_sha256": "9719493299fb860baaf23bcdaa31797a7e47175a6ef8f04c5d501c466e32f05f"
+        },
+        "attachment_evidence_sha256": "71fadc1c2fd1483f68c0447ffba6ef079ba63dc0f4d79c6128ad270f30791aab",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nyoung Chinese tide-picker: loose salt-stained linen shirt and rolled trousers, no firearms — a woven net bag with tide-mark stones and salt charms at the waist, thin rope belt with small bone fetishes, bare feet with salt crust, wind-tangled short hair under a straw headscarf, sharp watchful eyes, light agile frame Multiview regeneration: one consistent character design, palette and props across all views.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, bare feet together\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One riggable figure in a neutral pose Readable silhouettes, large rounded primar",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "425a50fa65d1aea30ca7c20c81d932ae444e532c1c887063e4fcc535c54a9894",
+      "intent_utc": "2026-11-23T03:38:52.574822+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/8b7c31a37ce04794b6892a1ddb999bb8/before-base.json",
+      "remote": "feed:e6fd20b62d71ed0a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/d3d181a83fae4babb4895682810b6290/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "3bb959e13bb446a0a4675071957874f0",
+      "job_id": "job_a61a8d0c5f9a4747a03b6c13a70485c3",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:e6fd20b62d71ed0a",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/inbox/front.jpg",
+            "sha256": "4f50fef70dbd61d739ad474da760c1de18b61f6ca4de4365fa929165f767d530",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/inbox/side-left.jpg",
+            "sha256": "70de06577f2f654537cd7eb33b25b454788e00ec2e3c01c95d422d9247c92acd",
+            "slot": "right"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/inbox/back.jpg",
+            "sha256": "822656bfd030e03e600667c810bf9ea6f83389c03424fa86c0731b6aecdb656f",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "425a50fa65d1aea30ca7c20c81d932ae444e532c1c887063e4fcc535c54a9894",
+      "intent_utc": "2026-11-23T03:57:08.543284+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/44277b196dc4461cb4523e5c808432e9/before-multiview.json",
+      "remote": "multiview:feed:e6fd20b62d71ed0a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/3ce120599e224e72806019c3b4f34119/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "e33fc257c35340b3859a965081717741",
+      "job_id": "job_a61a8d0c5f9a4747a03b6c13a70485c3",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/inbox/front.jpg": "4f50fef70dbd61d739ad474da760c1de18b61f6ca4de4365fa929165f767d530"
+        },
+        "model": "H3.1",
+        "button": "Generate 45",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/3d18e5a5-2b77-4d20-9765-5f5760b67f9f",
+          "/workspace/generate/3dc4aea8-e8d6-4c7a-978d-ca7996267fd3",
+          "/workspace/generate/85db8b20-a766-48da-a027-6b92685b4371",
+          "/workspace/generate/a-glass-vial-containing-a-swirling-glowing-red-liquid-featuring-an-o-29657553-20da-43af-8122-ad8c4a049e9b",
+          "/workspace/generate/ec5adb96-9f4d-4d9b-a72e-98256d9ea7a6",
+          "/workspace/generate/f6bd5ffe-b4b6-4f8f-a96f-ac264867a433",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "63cda9960fc7d4fe39e3b1d71735fc4a184c767937ac9eea3aaec79828a84a11",
+      "intent_utc": "2026-11-23T11:00:56.809162+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/model/58550938f63641709f4c6d8ad86dc7df/before-model.json",
+      "remote": "/workspace/generate/673a1237-b43e-4b46-be19-8e4637a3e7f6",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/model/58550938f63641709f4c6d8ad86dc7df/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/model/inbox/raw_model.glb",
+        "sha256": "d2c7b0f632b93b6ef5f5cc298a1f8428557d4e2742d849eddbf47704d8137128"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        0.8309894800186157,
+        0.4473419785499573,
+        1.6999999284744263
+      ],
+      "geometry_max_m": [
+        0.41549474000930786,
+        0.22367098927497864,
+        1.6999999284744263
+      ],
+      "geometry_min_m": [
+        -0.41549474000930786,
+        -0.22367098927497864,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_5ffe6a96-1102-4574-bd55-aaf8c78601b1"
+      ],
+      "texture_downscale": {
+        "fisherman_character_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "fisherman_character_3d_model_normal.png": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "fisherman_character_3d_model_rm.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "textures": 3,
+      "triangles": 3821,
+      "vertices": 3470
+    },
+    "checks": [
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 1.7,
+        "value": 1.7
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -0.4155,
+          -0.2237,
+          0.0
+        ]
+      },
+      {
+        "name": "rig_deferred",
+        "note": "skeleton, skin weights and clips are produced by the RIG stage",
+        "status": "pass",
+        "threshold": "RIG",
+        "value": "humanoid"
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3821
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 15000,
+        "value": 3821
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 3
+      },
+      {
+        "name": "image:fisherman_character_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fisherman_character_3d_model_normal.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fisherman_character_3d_model_rm.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.7,
+        "value": 1.6999999284744263
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_5ffe6a96-1102-4574-bd55-aaf8c78601b1"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_5ffe6a96-1102-4574-bd55-aaf8c78601b1"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.8309893608093262,
+        0.447342112660408,
+        1.6999999548424185
+      ],
+      "geometry_max_m": [
+        0.4154946804046631,
+        0.22367115318775177,
+        1.6999999284744263
+      ],
+      "geometry_min_m": [
+        -0.4154946804046631,
+        -0.22367095947265625,
+        -2.6367992234099802e-08
+      ],
+      "materials": 1,
+      "names": [
+        "Armature",
+        "tripo_node_5ffe6a96-1102-4574-bd55-aaf8c78601b1"
+      ],
+      "textures": 2,
+      "triangles": 3821,
+      "vertices": 3470
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3821
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 15000,
+        "value": 3821
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 2
+      },
+      {
+        "name": "image:fisherman_character_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fisherman_character_3d_model_normal.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.7,
+        "value": 1.6999999548424185
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          9.685754776000977e-08,
+          -2.6367992234099802e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_5ffe6a96-1102-4574-bd55-aaf8c78601b1"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_5ffe6a96-1102-4574-bd55-aaf8c78601b1"
+        ]
+      },
+      {
+        "name": "armature",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "deform_weights:tripo_node_5ffe6a96-1102-4574-bd55-aaf8c78601b1",
+        "status": "pass",
+        "threshold": 0,
+        "value": 0
+      },
+      {
+        "name": "clip_file:idle",
+        "status": "pass",
+        "threshold": "duration 60 frames",
+        "value": [
+          [
+            2.0,
+            62.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:walk",
+        "status": "pass",
+        "threshold": "duration 32 frames",
+        "value": [
+          [
+            2.0,
+            34.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:attack",
+        "status": "pass",
+        "threshold": "duration 24 frames",
+        "value": [
+          [
+            2.0,
+            26.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:death",
+        "status": "pass",
+        "threshold": "duration 48 frames",
+        "value": [
+          [
+            2.0,
+            50.0
+          ]
+        ]
+      },
+      {
+        "name": "required_animations",
+        "status": "pass",
+        "threshold": [
+          "idle",
+          "walk",
+          "attack",
+          "death"
+        ],
+        "value": {
+          "attack": [
+            [
+              2.0,
+              26.0
+            ]
+          ],
+          "death": [
+            [
+              2.0,
+              50.0
+            ]
+          ],
+          "idle": [
+            [
+              2.0,
+              62.0
+            ]
+          ],
+          "walk": [
+            [
+              2.0,
+              34.0
+            ]
+          ]
+        }
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3821,
+        "value": 3821
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 2,
+        "value": 2
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.8309893608093262,
+          0.447342112660408,
+          1.6999999548424185
+        ],
+        "value": [
+          0.8309893608093262,
+          0.447342112660408,
+          1.6999999548424185
+        ]
+      }
+    ],
+    "fbx_sha256": "64446b12b2e26566e916073fe534edf5c34cd29c08674220c43d750d7eb68df9",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/rig/2c1f4445c0cf4420adae8ca3c1ee1d28/textures/tex_fisherman_character_3d_model_basecolor.jpg.png": "fd4221fbb3e9ef0dbb4c44a09d5002f81e0182a20daeb0ccabf9c4d029bd208f",
+      "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/rig/2c1f4445c0cf4420adae8ca3c1ee1d28/textures/tex_fisherman_character_3d_model_normal.png.png": "0f0220a7e8be7b0dc572e1feca4a5cf20d125cb5fd5c8bb710c6587c5c4cda4c",
+      "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/rig/2c1f4445c0cf4420adae8ca3c1ee1d28/textures/tex_fisherman_character_3d_model_rm.jpg.png": "89fe9d687c161dc0be39b40b8a01803fd2383d26227986a9e0541b36dd6f0ab0"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "3cb52df796ba238f907936b4a6a7a35fa88e71aea9a46a07d7d78e570d023fba",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "Measured on the current rig preview (1280x720): the figure spans x 534-752 and y 99-622, so the cap crown clears the top edge by 99 px and the feet the bottom edge by 97 px, with 534/527 px side margins; the 1.70 m body occupies 524 px = 72.8% of frame height. The outline reads as the concept: straw headscarf crown, loose off-white shirt with elbow sleeves, rolled patched indigo trousers, net bag at one hip, bare feet - matching reference/inbox/front.jpg, and readable at the third-person gameplay camera the request names. The whole-subject framing comes from bp_common.preview_distance (bounding-sphere fit), so the earlier crop no longer occurs.",
+        "evidence": "rig-preview.png",
+        "sha256": "5960c6454cacedac4f89d25870b05598b1506141d0459da1118581f36e5fb0c4"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "Up is +Z from the delivered reports: geometry_min z = 0.0000 and geometry_max z = 1.7000 (blender_process-report.json), confirmed by the FBX reimport roundtrip dims z = 1.69999995 with pivot z = -2.64e-08 (fbx_check-report.json), i.e. feet on the ground plane, head up. Facing: the rig preview renders the face, V-neck shirt front and toes toward the preview camera (bp_common.render_preview places the camera at azimuth 35 deg on the +X/-Y side), and the net bag projects to screen-left exactly as in reference-front.jpg; a +Y-facing asset would show the back of the head and the bag on screen-right. Honest limit: no delivered report asserts a numeric forward axis, so this rests on the camera convention plus the visible landmarks.",
+        "evidence": "rig-preview.png",
+        "sha256": "5960c6454cacedac4f89d25870b05598b1506141d0459da1118581f36e5fb0c4",
+        "evidence_extra": [
+          {
+            "file": "reference-front.jpg",
+            "sha256": "4f50fef70dbd61d739ad474da760c1de18b61f6ca4de4365fa929165f767d530"
+          }
+        ]
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The origin sits on the feet plane at the horizontal bounding-box centre: blender_process-report.json origin_feet_center passes with bbox_min [-0.4155, -0.2237, 0.0000] against symmetric +max and dims 0.8310 x 0.4473 x 1.7000 m (X/Y centre = 0, min z = 0), and its pivot_at_origin check reads [0.0, 0.0, 0.0]. The independent FBX reimport measures pivot_at_origin [0.0, 9.686e-08, -2.637e-08] with roundtrip dims 0.8309894 x 0.4473421 x 1.6999999 m identical to the source - sub-micrometre drift only. Centring is the bounding-box centre, not a between-feet midpoint measurement.",
+        "evidence": "blender_process-report.json",
+        "sha256": "dc0369ce789191d9b53ac31a4f78a6902d10530ee53c47222636846afc5121d7",
+        "evidence_extra": [
+          {
+            "file": "fbx_check-report.json",
+            "sha256": "6626998c493ab7ba1a5da2fbb1c938ab0641b20acf408de72dc75c8e00fdcccc"
+          }
+        ]
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "Coverage is complete in the re-rig (rig-report.json, status PASS 2026-11-29T10:31:46Z): 21/21 unity_humanoid_v1 bones present and weighted (profile scaled x0.9884), 3470/3470 vertices weighted, zero_bones empty. The independent FBX reimport (fbx_check-report.json) sees exactly 1 armature, 0 vertices without deform weights, and verifies all four clips from their own exported FBX files (idle 60, walk 32, attack 24, death 48 frames; 87 fcurves each). Caveats, recorded honestly: skin_method is distance_fallback, and the rest skeleton is the profile's T-pose while the mesh is an A-pose - pose-report.json's nearest_vertex_to_left/right_hand 0.3247/0.3124 m measures distance to the T-pose static hand-bone positions and is expected for that mismatch, not a defect; actual bone-to-limb alignment is judged by the deformation probe under 'deformation'.",
+        "evidence": "rig-report.json",
+        "sha256": "6df297eb38802d6877fd1d9645841ec66972e649967deb9c91b680c04e0c3b9f",
+        "evidence_extra": [
+          {
+            "file": "fbx_check-report.json",
+            "sha256": "6626998c493ab7ba1a5da2fbb1c938ab0641b20acf408de72dc75c8e00fdcccc"
+          }
+        ]
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "The rebind fixes the defect the probe exposed. Before: the offline probe recorded A-pose hand-region vertex displacement median 0.067-0.080 m while the hand bone tails travel 0.6436 m (recorded in the RIG reopen event 2026-11-29T10:31:11) - the arms demonstrably did not follow the bones. After: the pose probe on the re-rigged bind (pose-report.json, pose-20261129) measures A-pose hand boxes Left {count 115, median 0.5475, max 0.8557} and Right {count 179, median 0.5126, max 0.8297} m - hand-region vertices now move a median 0.513-0.548 m (max 0.83-0.86 m), i.e. 80-85% of the hand tail travel - and rig-report.json deform_check passes at 0.8557 against the 1.0625 m bound (2.5 x the 0.425 m longest bone). Visually pose-front.png and pose-side.png show the arms swung out with the +/-90 deg shoulder bones and the legs striding with the +/-30 deg hip bones, against the hanging-arm rest pose in rig-preview.png; the rig preview equals the process preview to max channel delta 1 (0 px > 2), so the rebind changed only the skinning, not the rest render. Verdict: arm geometry genuinely follows the bones now. Scope note: this is programmatic prototype-grade binding (skin_method=distance_fallback); the extreme-pose renders show flattened sleeve volumes with dark interior faces at the shoulders and chest, and shoulder/elbow weight smoothness has NOT had artist acceptance - flag for art review before release-quality animation.",
+        "evidence": "pose-report.json",
+        "sha256": "8c757940f10d2a4b98af554c78cea21a36357eb4d261457cfbe50d5f7d712d78",
+        "evidence_extra": [
+          {
+            "file": "pose-front.png",
+            "sha256": "e13a50bb4839341bded9f44738ed00114e9d94b4dfdf2d3f356663e91327d7e0"
+          },
+          {
+            "file": "pose-side.png",
+            "sha256": "b7de8327a62ae060959e0c8477dd6b779e98c34a929e6168da336e88124f87f1"
+          },
+          {
+            "file": "rig-report.json",
+            "sha256": "6df297eb38802d6877fd1d9645841ec66972e649967deb9c91b680c04e0c3b9f"
+          },
+          {
+            "file": "rig-preview.png",
+            "sha256": "5960c6454cacedac4f89d25870b05598b1506141d0459da1118581f36e5fb0c4"
+          }
+        ]
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "All three concept props are present and intact in the rig preview: the woven straw headscarf on the head, the rope belt with hanging bone fetishes at the waist, and the net bag with pale tide stones on the character's right hip (screen-left, the same side as reference-front.jpg). blender_process-report.json lists one mesh object (attachments/moving_parts = tripo_node_5ffe6a96-...) so the props are joined into the body mesh and travel with it; the FBX reimport lists exactly Armature + that mesh, no stray objects. No broken, detached or duplicated accessories appear in the render. The reports' attachment fields only echo the single mesh name, so the render itself is the substantive evidence.",
+        "evidence": "rig-preview.png",
+        "sha256": "5960c6454cacedac4f89d25870b05598b1506141d0459da1118581f36e5fb0c4",
+        "evidence_extra": [
+          {
+            "file": "reference-front.jpg",
+            "sha256": "4f50fef70dbd61d739ad474da760c1de18b61f6ca4de4365fa929165f767d530"
+          }
+        ]
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Anchored to this job's own reference views (front as primary, reference-front.jpg = reference/inbox/front.jpg): the model keeps the same design and palette - straw headscarf, grey wind-tangled hair, loose off-white salt-stained linen shirt, indigo patched rolled trousers, rope belt with bone fetishes, net bag with stones, bare feet - in the reference's muted coastal hand-painted rendering. evidence-texture_00.png (the basecolor atlas) carries the same palette: off-white linen patches, indigo cloth, warm skin, straw weave, rope and bone fragments, painted rather than photoreal. No new white blotches, black missing chunks or broken props on the figure (pixel numbers under material_appearance; the atlas's >=245 white pixels are the style's own fold-highlight strokes, also present in the reference art), and no untextured grey default shading anywhere on the figure.",
+        "evidence": "reference-front.jpg",
+        "sha256": "4f50fef70dbd61d739ad474da760c1de18b61f6ca4de4365fa929165f767d530",
+        "evidence_extra": [
+          {
+            "file": "rig-preview.png",
+            "sha256": "5960c6454cacedac4f89d25870b05598b1506141d0459da1118581f36e5fb0c4"
+          },
+          {
+            "file": "evidence-texture_00.png",
+            "sha256": "fd4221fbb3e9ef0dbb4c44a09d5002f81e0182a20daeb0ccabf9c4d029bd208f"
+          }
+        ]
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "Reports: 1 material, 1 UV layer, 3 maps at 1024x1024 (basecolor/normal/rm) in blender_process-report.json; the FBX reimport carries basecolor + normal at 1024x1024 with 3821/15000 triangles (fbx_check-report.json); the rm map is not embedded in the delivered FBX (non-blocking, within the <=4 map cap). My own pixel scan of evidence-texture_00.png (1024x1024): pixels with min(R,G,B) >= 245 are 2708 px = 0.258% in 18 connected components, largest 729 px = 0.0695% of the map - these are the hand-painted fold-highlight strokes matching the reference art, not null-white defects. Render scan of rig-preview.png inside the figure mask: ZERO pixels at min(R,G,B) >= 245, so no hard-edge white blotches render; near-black (max(R,G,B) <= 30) is 966 px = 0.105% of frame in components up to 263 px = 0.0285% - painted line work and hair, no untextured black holes; dark (lum < 40) share is 5.98% of figure pixels and 5.22% in the head box (mean RGB 154.6/140.7/127.5), so the 2026-11-23 dark-head defect stays fixed. Numbers computed this session with scipy.ndimage.label (4-connectivity) from the copied evidence files.",
+        "evidence": "evidence-texture_00.png",
+        "sha256": "fd4221fbb3e9ef0dbb4c44a09d5002f81e0182a20daeb0ccabf9c4d029bd208f",
+        "evidence_extra": [
+          {
+            "file": "rig-preview.png",
+            "sha256": "5960c6454cacedac4f89d25870b05598b1506141d0459da1118581f36e5fb0c4"
+          },
+          {
+            "file": "blender_process-report.json",
+            "sha256": "dc0369ce789191d9b53ac31a4f78a6902d10530ee53c47222636846afc5121d7"
+          },
+          {
+            "file": "fbx_check-report.json",
+            "sha256": "6626998c493ab7ba1a5da2fbb1c938ab0641b20acf408de72dc75c8e00fdcccc"
+          }
+        ]
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/model_review/9ea9fe97e62a4ceb9a12162581edc965/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/model_review/9ea9fe97e62a4ceb9a12162581edc965/evidence-01.png",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/model_review/9ea9fe97e62a4ceb9a12162581edc965/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/model_review/9ea9fe97e62a4ceb9a12162581edc965/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/model_review/9ea9fe97e62a4ceb9a12162581edc965/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/model_review/9ea9fe97e62a4ceb9a12162581edc965/evidence-05.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/model_review/9ea9fe97e62a4ceb9a12162581edc965/evidence-06.jpg",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/model_review/9ea9fe97e62a4ceb9a12162581edc965/evidence-07.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/inbox/front.jpg",
+    "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/inbox/side-left.jpg",
+    "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/reference/inbox/back.jpg",
+    "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/model/inbox/raw_model.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/blender_process/9831028980fc492ab0340b7726e1c392/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/blender_process/9831028980fc492ab0340b7726e1c392/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/fbx_check/c60998b944cf42ba814b6bd989b15d47/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/fbx_check/c60998b944cf42ba814b6bd989b15d47/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/rig/2c1f4445c0cf4420adae8ca3c1ee1d28/export/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/rig/2c1f4445c0cf4420adae8ca3c1ee1d28/textures/tex_fisherman_character_3d_model_basecolor.jpg.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/rig/2c1f4445c0cf4420adae8ca3c1ee1d28/textures/tex_fisherman_character_3d_model_normal.png.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_a61a8d0c5f9a4747a03b6c13a70485c3/rig/2c1f4445c0cf4420adae8ca3c1ee1d28/textures/tex_fisherman_character_3d_model_rm.jpg.png"
+  ]
+}

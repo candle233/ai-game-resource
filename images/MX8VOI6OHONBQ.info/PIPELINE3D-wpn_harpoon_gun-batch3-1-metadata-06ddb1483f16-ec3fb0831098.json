@@ -1,0 +1,663 @@
+{
+  "asset_id": "wpn_harpoon_gun",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "ae65723852f25cf7f44ffa0fef5ed2cd60c6f780a962999e8c309efd78c078d7",
+    "references/01-side.jpeg": "0f8512f2d41d9776e487a40b546cd8b8f7399bcbbe8a894bd538f211a9dbbe73",
+    "references/02-back.jpeg": "a1fb14eb6693452140d64f266abb9608fa3a1a59a54376e1632faf7361298750",
+    "raw_model/00-fc026bf3fb4642398fdb22ef6f74d9d3-3ad3fb5451cee18674dba0497725969c695f033429e7a6913d7cb97c1c8ada3e.glb": "3ad3fb5451cee18674dba0497725969c695f033429e7a6913d7cb97c1c8ada3e",
+    "blend/00-asset.blend": "8f2179528f36fe21af1c93d0078e4f44892c743cb6f2f9a045948964555823ef",
+    "preview/00-preview.png": "289abd1cf10d4df7ca6093d5fe34381679ec47c64dd4ab4ed859ffc0db9815a1",
+    "reimport_report/00-report.json": "fd88d71788aa39995b843d574fba40ab5d49643283fd68a72f344017e26ec170",
+    "reimport_report/01-blender.log": "0b345825ee655e1c75070504aaacb02ec227b9267e36b84140804d0ebedc0c77",
+    "delivery/model.fbx": "36601682250c5c349006f311a8de60590f8ee37b911dbd82dda5f610cd96fcde",
+    "delivery/textures/texture_00.png": "9860e017afd5cd04356177af6b617703a394b07b9866c8418f1dc120b0cc45fd"
+  },
+  "contract_sha256": "1d58ccb5d9ecc94fee3d80b90472c47229d2be97746f7cacf6623c9934716f36",
+  "specification": {
+    "asset_id": "wpn_harpoon_gun",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Harpoon gun Nilin",
+    "use": "held weapon prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "harpoon",
+      "gun",
+      "nilin"
+    ],
+    "generation": {
+      "description": "A ship-mounted mechanical harpoon launcher reduced to a hand-portable frame: a heavy iron tube with a winch drum and coiled cable under the breech, a cocking lever at the side, and a harpoon with a pale whale-bone point loaded in the muzzle. One launcher with one loaded harpoon, no ship, no hands, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA ship-mounted mechanical harpoon launcher reduced to a hand-portable frame: a heavy iron tube with a winch drum and coiled cable under the breech, a cocking lever at the side, and a harpoon with a pale whale-bone point loaded in the muzzle. One launcher with one loaded harpoon, no ship, no hands, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA ship-mounted mechanical harpoon launcher reduced to a hand-portable frame: a heavy iron tube with a winch drum and coiled cable under the breech, a cocking lever at the side, and a harpoon with a pale whale-bone point loaded in the muzzle. One launcher with one loaded harpoon, no ship, no hands, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA ship-mounted mechanical harpoon launcher reduced to a hand-portable frame: a heavy iron tube with a winch drum and coiled cable under the breech, a cocking lever at the side, and a harpoon with a pale whale-bone point loaded in the muzzle. One launcher with one loaded harpoon, no ship, no hands, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 5000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.1
+    },
+    "unity_use": "held weapon prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "3ad3fb5451cee18674dba0497725969c695f033429e7a6913d7cb97c1c8ada3e",
+    "transport": "download",
+    "remote": "/workspace/generate/23ff31ec-a139-48a8-b112-968fb276d838",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA ship-mounted mechanical harpoon launcher reduced to a hand-portable frame: a heavy iron tube with a winch drum and coiled cable under the breech, a cocking lever at the side, and a harpoon with a pale whale-bone point loaded in the muzzle. One launcher with one loaded harpoon, no ship, no hands, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/a8d4f9529d7c4f738cecaf3fad4c4df0/reference-metrics.json",
+    "base": {
+      "operation_id": "c54dc0b7119343b384c6aef28fa747dc",
+      "remote": "feed:50d3256160602956"
+    },
+    "multiview": {
+      "operation_id": "f8f6bc85bbf94faf8bc8fe17ed29bfe6",
+      "remote": "multiview:feed:50d3256160602956",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/23ff31ec-a139-48a8-b112-968fb276d838",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "c54dc0b7119343b384c6aef28fa747dc",
+      "job_id": "job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/b12333cd007949aca6402dfa887da340/attachments-base.png",
+          "screenshot_sha256": "30ae8d41d31b2a76eeb1346feadc87f723d55af05567517bf382a4fdab6ae964"
+        },
+        "attachment_evidence_sha256": "5bda3e71b34f9ac04b712efb48f1c3686cd4e4cb5b3d49ac9ed40601cbaf1fae",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA ship-mounted mechanical harpoon launcher reduced to a hand-portable frame: a heavy iron tube with a winch drum and coiled cable under the breech, a cocking lever at the side, and a harpoon with a pale whale-bone point loaded in the muzzle. One launcher with one loaded harpoon, no ship, no hands, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "769f61e2f4301671814d581171db9d2ddd117d00b625fc2343080261da67e093",
+      "intent_utc": "2026-12-04T10:52:27.165621+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/b12333cd007949aca6402dfa887da340/before-base.json",
+      "remote": "feed:50d3256160602956",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/f26bb09f02ec44d098daca55ff38586a/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "f8f6bc85bbf94faf8bc8fe17ed29bfe6",
+      "job_id": "job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:50d3256160602956",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/inbox/front.jpeg",
+            "sha256": "ae65723852f25cf7f44ffa0fef5ed2cd60c6f780a962999e8c309efd78c078d7",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/inbox/side.jpeg",
+            "sha256": "0f8512f2d41d9776e487a40b546cd8b8f7399bcbbe8a894bd538f211a9dbbe73",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/inbox/back.jpeg",
+            "sha256": "a1fb14eb6693452140d64f266abb9608fa3a1a59a54376e1632faf7361298750",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "769f61e2f4301671814d581171db9d2ddd117d00b625fc2343080261da67e093",
+      "intent_utc": "2026-12-04T10:54:04.821988+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/f26bb09f02ec44d098daca55ff38586a/before-multiview.json",
+      "remote": "multiview:feed:50d3256160602956",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/f26bb09f02ec44d098daca55ff38586a/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "fc026bf3fb4642398fdb22ef6f74d9d3",
+      "job_id": "job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/inbox/front.jpeg": "ae65723852f25cf7f44ffa0fef5ed2cd60c6f780a962999e8c309efd78c078d7"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0b996fdb-ab12-4b7d-9a15-23364ad31632",
+          "/workspace/generate/124ec722-69c9-4372-b3b6-05386ef9c391",
+          "/workspace/generate/1dde06e8-b24f-45dc-9a02-f3dcb181c155",
+          "/workspace/generate/35e8e3e4-cd54-4079-b037-ed3878b4db23",
+          "/workspace/generate/36291040-ef08-4d3b-9b99-820f446c28b7",
+          "/workspace/generate/5efeb0d2-2941-47b6-bc50-6e6e99ae5b94",
+          "/workspace/generate/60d78664-4029-4540-b869-0a09d10cff9f",
+          "/workspace/generate/688c4623-5921-4a30-b613-f17060a312f2",
+          "/workspace/generate/81ee0a05-1d40-4a1d-a967-0bf52c32ea52",
+          "/workspace/generate/8410d3b7-cdc6-40dd-a940-711419fe6517",
+          "/workspace/generate/8cf2d7de-a56e-49a6-bdf4-54f452646bcc",
+          "/workspace/generate/9f176afa-cf8a-4068-878c-eaeb03d2c740",
+          "/workspace/generate/a3c24729-6c05-4c23-97eb-5ebd2170a53e",
+          "/workspace/generate/db97aa6f-7eba-42d7-8754-55c9acaecbd2",
+          "/workspace/generate/dcbc3e92-beb7-428e-b58d-bff166bbed28",
+          "/workspace/generate/e0385e13-8f57-4110-8b2b-998976a92799",
+          "/workspace/generate/e08efd42-4dfc-4901-a8ec-4f6f1a90a551",
+          "/workspace/generate/e92075a7-1a35-4c6a-bfe8-8395af657442",
+          "/workspace/generate/fb62ca2c-00a8-476e-8060-23b0ccbbdd61",
+          "/workspace/generate/fea4ee64-30d8-44da-8fbf-c285292a9a35",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "443b92ac6ab1a973c239c64e96d8a8a89b562930585bb0a01f2981abc9c80664",
+      "intent_utc": "2026-12-04T10:57:18.796719+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/model/690a092a7ded47d9b9086798eb6abf8d/before-model.json",
+      "remote": "/workspace/generate/23ff31ec-a139-48a8-b112-968fb276d838",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/model/690a092a7ded47d9b9086798eb6abf8d/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/model/inbox/fc026bf3fb4642398fdb22ef6f74d9d3-3ad3fb5451cee18674dba0497725969c695f033429e7a6913d7cb97c1c8ada3e.glb",
+        "sha256": "3ad3fb5451cee18674dba0497725969c695f033429e7a6913d7cb97c1c8ada3e"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 4500,
+        "before": 9396,
+        "ratio": 0.47893
+      },
+      "dims_m": [
+        1.1001373529434204,
+        0.30539219081401825,
+        0.33467863500118256
+      ],
+      "geometry_max_m": [
+        0.550000011920929,
+        0.15234489738941193,
+        0.16724437475204468
+      ],
+      "geometry_min_m": [
+        -0.5501373410224915,
+        -0.15304729342460632,
+        -0.16743426024913788
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "c73c00ad_fbbd_4684_947b_73d0120d6167"
+      ],
+      "texture_downscale": {
+        "harpoon_gun_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 4500,
+      "vertices": 6807
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 1.1,
+        "value": 1.1
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.55,
+          -0.1523,
+          -0.1663
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4500
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:harpoon_gun_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.1,
+        "value": 1.1001373529434204
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -6.866455078125e-05,
+          -0.0003511980175971985,
+          -9.494274854660034e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "c73c00ad_fbbd_4684_947b_73d0120d6167"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "c73c00ad_fbbd_4684_947b_73d0120d6167"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.1001373529434204,
+        0.305392250418663,
+        0.33467869460582733
+      ],
+      "geometry_max_m": [
+        0.550000011920929,
+        0.15234492719173431,
+        0.16724440455436707
+      ],
+      "geometry_min_m": [
+        -0.5501373410224915,
+        -0.1530473232269287,
+        -0.16743429005146027
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "c73c00ad_fbbd_4684_947b_73d0120d6167"
+      ],
+      "textures": 1,
+      "triangles": 4500,
+      "vertices": 6807
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:harpoon_gun_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.1,
+        "value": 1.1001373529434204
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -6.866455078125e-05,
+          -0.0003511980175971985,
+          -9.494274854660034e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "c73c00ad_fbbd_4684_947b_73d0120d6167"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "c73c00ad_fbbd_4684_947b_73d0120d6167"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 4500,
+        "value": 4500
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.1001373529434204,
+          0.30539219081401825,
+          0.33467863500118256
+        ],
+        "value": [
+          1.1001373529434204,
+          0.305392250418663,
+          0.33467869460582733
+        ]
+      }
+    ],
+    "fbx_sha256": "36601682250c5c349006f311a8de60590f8ee37b911dbd82dda5f610cd96fcde",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/blender_process/8b4251a36354440ca61afbbe967520eb/textures/texture_00.png": "9860e017afd5cd04356177af6b617703a394b07b9866c8418f1dc120b0cc45fd"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "d7c77dcc60d53c3ad6605bdec09ba732ac971127b7bd3297b7722f3492826194",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one harpoon launcher: thick iron barrel, side winch drum wound with cable, cocking lever, wooden buttstock and a loaded bone-tipped harpoon with cable running back to the drum. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "289abd1cf10d4df7ca6093d5fe34381679ec47c64dd4ab4ed859ffc0db9815a1"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The harpoon points along the model's forward axis with the stock at the rear and the winch below the barrel, matching the declared -Y forward in the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "fd88d71788aa39995b843d574fba40ab5d49643283fd68a72f344017e26ec170"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot at the model centre as declared, so the launcher can be socketed in the hand attachment.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "d0f075cd16b23c86a1b953a948c8459dc413182f040805509c3024bf22c89144"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, inside the triangle budget, so it works as a held weapon; drum rotation and cable payout would be authored in Unity.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "d0f075cd16b23c86a1b953a948c8459dc413182f040805509c3024bf22c89144"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Patinated iron, wound cable and a pale bone harpoon head match the reference's hand-painted design. The bake is lighter than the reference and should be darkened in the Unity material.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "289abd1cf10d4df7ca6093d5fe34381679ec47c64dd4ab4ed859ffc0db9815a1"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped; iron, cable, wood stock and bone head read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "9860e017afd5cd04356177af6b617703a394b07b9866c8418f1dc120b0cc45fd"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/model_review/57af9c56af6741a99a8b7ff77835f9f5/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/model_review/57af9c56af6741a99a8b7ff77835f9f5/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/model_review/57af9c56af6741a99a8b7ff77835f9f5/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/model_review/57af9c56af6741a99a8b7ff77835f9f5/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/model_review/57af9c56af6741a99a8b7ff77835f9f5/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/model_review/57af9c56af6741a99a8b7ff77835f9f5/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/model/inbox/fc026bf3fb4642398fdb22ef6f74d9d3-3ad3fb5451cee18674dba0497725969c695f033429e7a6913d7cb97c1c8ada3e.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/blender_process/8b4251a36354440ca61afbbe967520eb/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/blender_process/8b4251a36354440ca61afbbe967520eb/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/fbx_check/dc8847c181cc4e918bb733f09b4e1339/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/fbx_check/dc8847c181cc4e918bb733f09b4e1339/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/blender_process/8b4251a36354440ca61afbbe967520eb/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_e6f9ca7faa6c4fa9b5eeba6d29b93b5b/blender_process/8b4251a36354440ca61afbbe967520eb/textures/texture_00.png"
+  ]
+}

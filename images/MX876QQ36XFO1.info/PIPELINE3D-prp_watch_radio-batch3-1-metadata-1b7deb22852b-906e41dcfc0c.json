@@ -1,0 +1,663 @@
+{
+  "asset_id": "prp_watch_radio",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "d46b9b3d51ac79f535e8407f48818e4f2592a376c3f05bbae4fdc2137536b911",
+    "references/01-side.jpeg": "020c8575f0dd874d1b04f5da654976a20ad8e32d818afffa404035703bb828f6",
+    "references/02-back.jpeg": "51973133973a46f586080e81d51fda2393f87a7fa80eda0c2f42c1329095a548",
+    "raw_model/00-45344e9b7d914d9abf466221455de8fb-735ea9a223c51db69a248b26e61b6477b040209e992737ab94dffcbf44a4a72e.glb": "735ea9a223c51db69a248b26e61b6477b040209e992737ab94dffcbf44a4a72e",
+    "blend/00-asset.blend": "1b408788099f18278796f61cf76fe94c9c3d3af9a3a9e397658febb0eefdf8a3",
+    "preview/00-preview.png": "ee6adeeabb8d882a0bd57d9e862b004d4f36ea8b8537c3e53f62f437c522d12d",
+    "reimport_report/00-report.json": "4204e555147d71be054995a0ce717a4cd0101de46efca408d327e77fb48e7358",
+    "reimport_report/01-blender.log": "d558dcfc58fd5038dc58ace0eafcb5a4c09863e453b6ccb147a8be200a16a36b",
+    "delivery/model.fbx": "f1feefa6c1129f74d695b4e15b6fd4e97be33cb811515cdcf9a5ed46ead36c24",
+    "delivery/textures/texture_00.png": "7df5191806e45fc27bfcead99c8cc6f85e0691d04c8ea75897409ec12cd4693a"
+  },
+  "contract_sha256": "3d78f7774f363fa952b8c2f61ec4a631a6b9f21f04a6893612af46c8edb5ca97",
+  "specification": {
+    "asset_id": "prp_watch_radio",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Watchman shortwave radio",
+    "use": "interactive scene prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "watchman",
+      "shortwave",
+      "radio"
+    ],
+    "generation": {
+      "description": "A 1930s valve shortwave marine radio set: a boxy walnut-and-metal cabinet, a large brass tuning dial, several chunky knobs, a metal mesh speaker grille and two glass valves glowing faintly inside a small window. One radio set only, no desk, no wires beyond a short stub, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s valve shortwave marine radio set: a boxy walnut-and-metal cabinet, a large brass tuning dial, several chunky knobs, a metal mesh speaker grille and two glass valves glowing faintly inside a small window. One radio set only, no desk, no wires beyond a short stub, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s valve shortwave marine radio set: a boxy walnut-and-metal cabinet, a large brass tuning dial, several chunky knobs, a metal mesh speaker grille and two glass valves glowing faintly inside a small window. One radio set only, no desk, no wires beyond a short stub, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s valve shortwave marine radio set: a boxy walnut-and-metal cabinet, a large brass tuning dial, several chunky knobs, a metal mesh speaker grille and two glass valves glowing faintly inside a small window. One radio set only, no desk, no wires beyond a short stub, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 4000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.6
+    },
+    "unity_use": "interactive scene prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "735ea9a223c51db69a248b26e61b6477b040209e992737ab94dffcbf44a4a72e",
+    "transport": "download",
+    "remote": "/workspace/generate/9b6cc861-dbb5-46df-a8ac-590eb199eadb",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s valve shortwave marine radio set: a boxy walnut-and-metal cabinet, a large brass tuning dial, several chunky knobs, a metal mesh speaker grille and two glass valves glowing faintly inside a small window. One radio set only, no desk, no wires beyond a short stub, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/71981003f2dd4dfaa72e2250dcb38084/reference-metrics.json",
+    "base": {
+      "operation_id": "84616a2e9912422d817c9173f92d6cb7",
+      "remote": "feed:72204eb44c3159ae"
+    },
+    "multiview": {
+      "operation_id": "abf3b0f10bc14ec3930f4e5ab2b0bf9c",
+      "remote": "multiview:feed:72204eb44c3159ae",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/9b6cc861-dbb5-46df-a8ac-590eb199eadb",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "84616a2e9912422d817c9173f92d6cb7",
+      "job_id": "job_1fc0d2722b914376a5599ccbce15a230",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/8a5c7d2fa5ef4e23a620918dcb7cc69d/attachments-base.png",
+          "screenshot_sha256": "8e6031755bc54aa97be9d9389d40f7a67df0a704d27dc9535964e4e87d4ae2a1"
+        },
+        "attachment_evidence_sha256": "46a145c660a0ec47f6c6dcae8b43cab4d8932d2d2d77669ccc74aedc19efc5f1",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s valve shortwave marine radio set: a boxy walnut-and-metal cabinet, a large brass tuning dial, several chunky knobs, a metal mesh speaker grille and two glass valves glowing faintly inside a small window. One radio set only, no desk, no wires beyond a short stub, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "821f21268c6285ce01a18b16d313d4508f14f6d82058fcf32a5debed530b4a0e",
+      "intent_utc": "2026-12-03T23:25:28.301238+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/8a5c7d2fa5ef4e23a620918dcb7cc69d/before-base.json",
+      "remote": "feed:72204eb44c3159ae",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/57905f14431f45309d39ea162bc8a942/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "abf3b0f10bc14ec3930f4e5ab2b0bf9c",
+      "job_id": "job_1fc0d2722b914376a5599ccbce15a230",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:72204eb44c3159ae",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/inbox/front.jpeg",
+            "sha256": "d46b9b3d51ac79f535e8407f48818e4f2592a376c3f05bbae4fdc2137536b911",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/inbox/side.jpeg",
+            "sha256": "020c8575f0dd874d1b04f5da654976a20ad8e32d818afffa404035703bb828f6",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/inbox/back.jpeg",
+            "sha256": "51973133973a46f586080e81d51fda2393f87a7fa80eda0c2f42c1329095a548",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "821f21268c6285ce01a18b16d313d4508f14f6d82058fcf32a5debed530b4a0e",
+      "intent_utc": "2026-12-03T23:26:59.043585+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/57905f14431f45309d39ea162bc8a942/before-multiview.json",
+      "remote": "multiview:feed:72204eb44c3159ae",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/57905f14431f45309d39ea162bc8a942/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "45344e9b7d914d9abf466221455de8fb",
+      "job_id": "job_1fc0d2722b914376a5599ccbce15a230",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/inbox/front.jpeg": "d46b9b3d51ac79f535e8407f48818e4f2592a376c3f05bbae4fdc2137536b911"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/1b076f9b-001c-4f95-9013-7f1217712e02",
+          "/workspace/generate/279b5f12-67c1-466a-9ec5-0eae2d1b5c16",
+          "/workspace/generate/39b97fc2-b0be-474d-8ad9-a3888787d9e1",
+          "/workspace/generate/4170fc79-deb2-4227-88d4-118ad5be925b",
+          "/workspace/generate/481a2d80-aae8-4843-9f65-ea60352bdc4a",
+          "/workspace/generate/4f5acdfb-8396-4a81-bf86-fdb8c132a388",
+          "/workspace/generate/503ace1c-2b4b-4260-9354-a6693a3a2f80",
+          "/workspace/generate/50f4f4a3-04fc-423e-bcf2-cdc6f51523da",
+          "/workspace/generate/5b654ef9-0579-4db9-87a1-bafd4eae841f",
+          "/workspace/generate/63ed78f7-0fd1-4922-b2d3-b0040c59409c",
+          "/workspace/generate/74d965a2-46a3-4370-ad3d-c446162e4ec6",
+          "/workspace/generate/8417c591-cf32-4b99-879f-ff399648977f",
+          "/workspace/generate/845ced25-5bc4-4668-9ee2-0cdcdb1a7089",
+          "/workspace/generate/a6634398-e3e0-442a-812a-8fcd3a957cca",
+          "/workspace/generate/b0137208-d9a5-4eaf-b760-6f242e54c4a2",
+          "/workspace/generate/b2264b56-150f-40d0-910f-8fb2eacced39",
+          "/workspace/generate/c5cf9183-c2cf-4992-8004-f1c2907b04fb",
+          "/workspace/generate/ca296f26-5bbd-4410-ac05-7cabe95eb264",
+          "/workspace/generate/e3936578-1673-4970-8a77-e279276249b6",
+          "/workspace/generate/fc4be06d-0717-4a1d-9085-66bb8ba41fdb",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "8ea3c8e77691a01df5ccbf51391fef245acfa8ca7e019c62a819f4c56dcf668a",
+      "intent_utc": "2026-12-03T23:30:56.665204+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/model/7f2285b4c13b47e4b260189efabb8027/before-model.json",
+      "remote": "/workspace/generate/9b6cc861-dbb5-46df-a8ac-590eb199eadb",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/model/7f2285b4c13b47e4b260189efabb8027/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/model/inbox/45344e9b7d914d9abf466221455de8fb-735ea9a223c51db69a248b26e61b6477b040209e992737ab94dffcbf44a4a72e.glb",
+        "sha256": "735ea9a223c51db69a248b26e61b6477b040209e992737ab94dffcbf44a4a72e"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 3600,
+        "before": 8992,
+        "ratio": 0.40036
+      },
+      "dims_m": [
+        0.6016300916671753,
+        0.3619138151407242,
+        0.4525358974933624
+      ],
+      "geometry_max_m": [
+        0.29999998211860657,
+        0.1808159202337265,
+        0.2258138507604599
+      ],
+      "geometry_min_m": [
+        -0.3016301095485687,
+        -0.18109789490699768,
+        -0.22672204673290253
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "a1220af5_5d5a_4146_8512_878ed5c80916"
+      ],
+      "texture_downscale": {
+        "9b6cc861-dbb5-46df-a8ac-590eb199eadb_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 3600,
+      "vertices": 5220
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.6,
+        "value": 0.6
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.3,
+          -0.1804,
+          -0.2267
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3600
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3600
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3600
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:9b6cc861-dbb5-46df-a8ac-590eb199eadb_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.6,
+        "value": 0.6016300916671753
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0008150637149810791,
+          -0.0001409873366355896,
+          -0.0004540979862213135
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "a1220af5_5d5a_4146_8512_878ed5c80916"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "a1220af5_5d5a_4146_8512_878ed5c80916"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.6016300916671753,
+        0.36191387474536896,
+        0.4525359570980072
+      ],
+      "geometry_max_m": [
+        0.29999998211860657,
+        0.1808159500360489,
+        0.2258138805627823
+      ],
+      "geometry_min_m": [
+        -0.3016301095485687,
+        -0.18109792470932007,
+        -0.22672207653522491
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "a1220af5_5d5a_4146_8512_878ed5c80916"
+      ],
+      "textures": 1,
+      "triangles": 3600,
+      "vertices": 5220
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3600
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3600
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:9b6cc861-dbb5-46df-a8ac-590eb199eadb_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.6,
+        "value": 0.6016300916671753
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0008150637149810791,
+          -0.0001409873366355896,
+          -0.0004540979862213135
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "a1220af5_5d5a_4146_8512_878ed5c80916"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "a1220af5_5d5a_4146_8512_878ed5c80916"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3600,
+        "value": 3600
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.6016300916671753,
+          0.3619138151407242,
+          0.4525358974933624
+        ],
+        "value": [
+          0.6016300916671753,
+          0.36191387474536896,
+          0.4525359570980072
+        ]
+      }
+    ],
+    "fbx_sha256": "f1feefa6c1129f74d695b4e15b6fd4e97be33cb811515cdcf9a5ed46ead36c24",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/blender_process/c623571d6b2144a3a98c0b9b0a7f7921/textures/texture_00.png": "7df5191806e45fc27bfcead99c8cc6f85e0691d04c8ea75897409ec12cd4693a"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "d40aa55c4ea189a8761d7e13703d738ce5494a5f5e1edcbb19390087aa7f691c",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one tabletop radio cabinet: chamfered wooden box, corner straps with rivets, a round speaker grille, a window over two valves, a large brass dial and two knobs. The outline closes and nothing floats free.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "ee6adeeabb8d882a0bd57d9e862b004d4f36ea8b8537c3e53f62f437c522d12d"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "Front face with the dial and grille looks along -Y, cabinet upright on its feet, matching the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "4204e555147d71be054995a0ce717a4cd0101de46efca408d327e77fb48e7358"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot at the base centre, so the cabinet sits exactly on the ground or a table surface.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "2df8c9988847676ae62df95926a543843ad313bb986abf7aaa9500fc96ec9793"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material, no armature, inside the triangle budget, so it works as an interactive scene prop.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "2df8c9988847676ae62df95926a543843ad313bb986abf7aaa9500fc96ec9793"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Wooden cabinet with verdigris corner straps, brass dial and mesh grille reproduce the 1930s marine radio design. The bake reads pale and flat compared with the reference's warm walnut and glowing valves; the Unity material should darken the wood and drive the valve glow.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "ee6adeeabb8d882a0bd57d9e862b004d4f36ea8b8537c3e53f62f437c522d12d"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped; wood, brass and grille metal are distinguishable with no white patches or black voids. Contrast is low and the valve window has no emission, which the Unity material pass should add.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "7df5191806e45fc27bfcead99c8cc6f85e0691d04c8ea75897409ec12cd4693a"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/model_review/9dc989b8efbd40f6890f2a2d368d3d28/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/model_review/9dc989b8efbd40f6890f2a2d368d3d28/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/model_review/9dc989b8efbd40f6890f2a2d368d3d28/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/model_review/9dc989b8efbd40f6890f2a2d368d3d28/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/model_review/9dc989b8efbd40f6890f2a2d368d3d28/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/model_review/9dc989b8efbd40f6890f2a2d368d3d28/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/model/inbox/45344e9b7d914d9abf466221455de8fb-735ea9a223c51db69a248b26e61b6477b040209e992737ab94dffcbf44a4a72e.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/blender_process/c623571d6b2144a3a98c0b9b0a7f7921/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/blender_process/c623571d6b2144a3a98c0b9b0a7f7921/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/fbx_check/ca008646ca6b4821896ba051b0fab16b/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/fbx_check/ca008646ca6b4821896ba051b0fab16b/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/blender_process/c623571d6b2144a3a98c0b9b0a7f7921/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_1fc0d2722b914376a5599ccbce15a230/blender_process/c623571d6b2144a3a98c0b9b0a7f7921/textures/texture_00.png"
+  ]
+}

@@ -1,0 +1,662 @@
+{
+  "asset_id": "prp_drift_crate",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "fec51265cd0ef730333eb8e646e53557ee873d221a495db40595391e4a57f4ca",
+    "references/01-side.jpeg": "15b1334b21da170ca7669dbfa7e98be7364d1e10bb421d985cf02ea42eab2956",
+    "references/02-back.jpeg": "900354c05ca883bf7c1bf47eb57b5d2321d30d77dbf820b7d224042b3ba7a1e5",
+    "raw_model/00-b3304fadb8d64f67a7b82fb1d51ffe64-81062ac05aa05da5b58c153818306550fb8b2c4e1b5a94269ad7d1a71b1fc9b4.glb": "81062ac05aa05da5b58c153818306550fb8b2c4e1b5a94269ad7d1a71b1fc9b4",
+    "blend/00-asset.blend": "3311b278177ab9009c1971050a1e158c787dc859229e8979db1f3eaf394db904",
+    "preview/00-preview.png": "3e1d818c8dc497e30fd7232eba4a7a7426642c413865904bc523d8f4f4bd3576",
+    "reimport_report/00-report.json": "f49406a45e6087d44b6e974599ecde2e761c249b0c76ecaea4bfe45294db5328",
+    "reimport_report/01-blender.log": "efb19fa16e31360bb9f7af40c599e6b84711a81c94badeb9cdb3fee77d0c7b5b",
+    "delivery/model.fbx": "980baf653efee0d1468eebb4cbadcda9839d5aa8f09ab18ce935aeabbd5570a4",
+    "delivery/textures/texture_00.png": "3f22f4f7e00ac4565962c997b4dc22090b285c799ca4d1676865b0abedf34a26"
+  },
+  "contract_sha256": "f86a0b5726bf0e8d4c1a7293f5cb8cf385491778407181b20d04f8dfa96c58b7",
+  "specification": {
+    "asset_id": "prp_drift_crate",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Drift crate",
+    "use": "loot container prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "drift",
+      "crate"
+    ],
+    "generation": {
+      "description": "A salt-stained broken wooden cargo crate with seaweed wrapped around one corner, a lid slightly ajar and rusted iron corner brackets. One crate only, closed but tilted lid, no contents spilling, no ground, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA salt-stained broken wooden cargo crate with seaweed wrapped around one corner, a lid slightly ajar and rusted iron corner brackets. One crate only, closed but tilted lid, no contents spilling, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA salt-stained broken wooden cargo crate with seaweed wrapped around one corner, a lid slightly ajar and rusted iron corner brackets. One crate only, closed but tilted lid, no contents spilling, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA salt-stained broken wooden cargo crate with seaweed wrapped around one corner, a lid slightly ajar and rusted iron corner brackets. One crate only, closed but tilted lid, no contents spilling, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.7
+    },
+    "unity_use": "loot container prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "81062ac05aa05da5b58c153818306550fb8b2c4e1b5a94269ad7d1a71b1fc9b4",
+    "transport": "download",
+    "remote": "/workspace/generate/8417c591-cf32-4b99-879f-ff399648977f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA salt-stained broken wooden cargo crate with seaweed wrapped around one corner, a lid slightly ajar and rusted iron corner brackets. One crate only, closed but tilted lid, no contents spilling, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/4019d21f78474f619fcbca4dce4f9080/reference-metrics.json",
+    "base": {
+      "operation_id": "b3b55ca142734e32a67c62c31841ecb3",
+      "remote": "feed:3dceda753ca92e0b"
+    },
+    "multiview": {
+      "operation_id": "9ba146398d314bc69210448aad3d430c",
+      "remote": "multiview:feed:3dceda753ca92e0b",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/8417c591-cf32-4b99-879f-ff399648977f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "b3b55ca142734e32a67c62c31841ecb3",
+      "job_id": "job_14f8b6e4e6ac4004b019ab2ef245e1ad",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/2134642d5a844fa9af089f485c0502d6/attachments-base.png",
+          "screenshot_sha256": "a663c64b166fe04805a0991978ed10c40eebac6f0f81662797e34f30cbf0a242"
+        },
+        "attachment_evidence_sha256": "06c576e31e42717a766c953054635c20891819f6444af24d67a91c798153d6b3",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA salt-stained broken wooden cargo crate with seaweed wrapped around one corner, a lid slightly ajar and rusted iron corner brackets. One crate only, closed but tilted lid, no contents spilling, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "f340f0444414f764d694b963129496ae09308c761fcfde3d37e03a5c15d793d7",
+      "intent_utc": "2026-12-03T22:37:18.668028+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/2134642d5a844fa9af089f485c0502d6/before-base.json",
+      "remote": "feed:3dceda753ca92e0b",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/25c06a98883a4b7bb0f5e7cec60271d3/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "9ba146398d314bc69210448aad3d430c",
+      "job_id": "job_14f8b6e4e6ac4004b019ab2ef245e1ad",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:3dceda753ca92e0b",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/inbox/front.jpeg",
+            "sha256": "fec51265cd0ef730333eb8e646e53557ee873d221a495db40595391e4a57f4ca",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/inbox/side.jpeg",
+            "sha256": "15b1334b21da170ca7669dbfa7e98be7364d1e10bb421d985cf02ea42eab2956",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/inbox/back.jpeg",
+            "sha256": "900354c05ca883bf7c1bf47eb57b5d2321d30d77dbf820b7d224042b3ba7a1e5",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "f340f0444414f764d694b963129496ae09308c761fcfde3d37e03a5c15d793d7",
+      "intent_utc": "2026-12-03T22:38:46.399130+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/25c06a98883a4b7bb0f5e7cec60271d3/before-multiview.json",
+      "remote": "multiview:feed:3dceda753ca92e0b",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/25c06a98883a4b7bb0f5e7cec60271d3/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "b3304fadb8d64f67a7b82fb1d51ffe64",
+      "job_id": "job_14f8b6e4e6ac4004b019ab2ef245e1ad",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/inbox/front.jpeg": "fec51265cd0ef730333eb8e646e53557ee873d221a495db40595391e4a57f4ca"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/09b8b57f-717f-4084-9cc5-58b0b7d30093",
+          "/workspace/generate/1679cb71-11c1-4557-be49-551d5f1ff93c",
+          "/workspace/generate/1b076f9b-001c-4f95-9013-7f1217712e02",
+          "/workspace/generate/1c531cf2-f766-41ec-9a42-e235e2ff6e55",
+          "/workspace/generate/4170fc79-deb2-4227-88d4-118ad5be925b",
+          "/workspace/generate/4f5acdfb-8396-4a81-bf86-fdb8c132a388",
+          "/workspace/generate/503ace1c-2b4b-4260-9354-a6693a3a2f80",
+          "/workspace/generate/5b654ef9-0579-4db9-87a1-bafd4eae841f",
+          "/workspace/generate/5c366a84-70c9-4824-b407-4dd52f97871c",
+          "/workspace/generate/63ed78f7-0fd1-4922-b2d3-b0040c59409c",
+          "/workspace/generate/672acb4d-afc9-4e13-9850-9a0757b85664",
+          "/workspace/generate/6cfa0d9d-6272-431f-8984-875e8fc137e7",
+          "/workspace/generate/74d965a2-46a3-4370-ad3d-c446162e4ec6",
+          "/workspace/generate/878e30cf-ebe2-4c9b-ad4d-502b472401b9",
+          "/workspace/generate/916ca4fd-9900-46b5-9dad-fc4d0267cdf4",
+          "/workspace/generate/b0137208-d9a5-4eaf-b760-6f242e54c4a2",
+          "/workspace/generate/b2264b56-150f-40d0-910f-8fb2eacced39",
+          "/workspace/generate/ca296f26-5bbd-4410-ac05-7cabe95eb264",
+          "/workspace/generate/e3936578-1673-4970-8a77-e279276249b6",
+          "/workspace/generate/fc4be06d-0717-4a1d-9085-66bb8ba41fdb",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "10fb06a2bfafd715149d9158dd834efb4761e39ab7b679e96f8a82cdb0a37774",
+      "intent_utc": "2026-12-03T22:43:10.171761+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/model/c18f540ba78a4c88a5f71388a486e9f2/before-model.json",
+      "remote": "/workspace/generate/8417c591-cf32-4b99-879f-ff399648977f",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/model/c18f540ba78a4c88a5f71388a486e9f2/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/model/inbox/b3304fadb8d64f67a7b82fb1d51ffe64-81062ac05aa05da5b58c153818306550fb8b2c4e1b5a94269ad7d1a71b1fc9b4.glb",
+        "sha256": "81062ac05aa05da5b58c153818306550fb8b2c4e1b5a94269ad7d1a71b1fc9b4"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2250,
+        "before": 10189,
+        "ratio": 0.22083
+      },
+      "dims_m": [
+        0.6866566836833954,
+        0.7006402313709259,
+        0.6424016654491425
+      ],
+      "geometry_max_m": [
+        0.3438089191913605,
+        0.3507755398750305,
+        0.3178147077560425
+      ],
+      "geometry_min_m": [
+        -0.3428477644920349,
+        -0.3498646914958954,
+        -0.3245869576931
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_2bf5a665_a784_4292_b733_c8144653463c"
+      ],
+      "texture_downscale": {
+        "8417c591-cf32-4b99-879f-ff399648977f_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 4650
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.7,
+        "value": 0.7
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.3387,
+          -0.35,
+          -0.3185
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:8417c591-cf32-4b99-879f-ff399648977f_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.7,
+        "value": 0.7006402313709259
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00048057734966278076,
+          0.0004554241895675659,
+          -0.0033861249685287476
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_2bf5a665_a784_4292_b733_c8144653463c"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_2bf5a665_a784_4292_b733_c8144653463c"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.6866566836833954,
+        0.7006403505802155,
+        0.642401784658432
+      ],
+      "geometry_max_m": [
+        0.3438089191913605,
+        0.3507755994796753,
+        0.31781476736068726
+      ],
+      "geometry_min_m": [
+        -0.3428477644920349,
+        -0.34986475110054016,
+        -0.32458701729774475
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_2bf5a665_a784_4292_b733_c8144653463c"
+      ],
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 4650
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:8417c591-cf32-4b99-879f-ff399648977f_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.7,
+        "value": 0.7006403505802155
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00048057734966278076,
+          0.0004554241895675659,
+          -0.0033861249685287476
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_2bf5a665_a784_4292_b733_c8144653463c"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_2bf5a665_a784_4292_b733_c8144653463c"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2250,
+        "value": 2250
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.6866566836833954,
+          0.7006402313709259,
+          0.6424016654491425
+        ],
+        "value": [
+          0.6866566836833954,
+          0.7006403505802155,
+          0.642401784658432
+        ]
+      }
+    ],
+    "fbx_sha256": "980baf653efee0d1468eebb4cbadcda9839d5aa8f09ab18ce935aeabbd5570a4",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/blender_process/0f307ea9e1c54d4b971b528db9cbbc49/textures/texture_00.png": "3f22f4f7e00ac4565962c997b4dc22090b285c799ca4d1676865b0abedf34a26"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "020e08de361667fc83bf1396dcda5c985894c22c6308cb6af31f628efd1cb23e",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one broken wooden crate: propped lid with a strap, plank walls with a wide split, rusted corner brackets and seaweed at the base. The outline closes and nothing floats free except the intended seaweed strands.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "3e1d818c8dc497e30fd7232eba4a7a7426642c413865904bc523d8f4f4bd3576"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The crate sits square with the lid on top and the broken face forward along -Y, matching the declaration in the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "f49406a45e6087d44b6e974599ecde2e761c249b0c76ecaea4bfe45294db5328"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot at the base centre, so the crate stands exactly on the ground plane.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "69fcb33cd11e3b9bacd5036d8958c3dae4a18b38f130dadef1f65c5b006283ce"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, inside the triangle budget, so it works as a solid loot container that can be opened by proximity.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "69fcb33cd11e3b9bacd5036d8958c3dae4a18b38f130dadef1f65c5b006283ce"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Weathered salt-stained planks, rusted iron corner plates and green seaweed reproduce the reference design family. The baked palette is lighter than the reference sheet and should be darkened in the Unity material.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "3e1d818c8dc497e30fd7232eba4a7a7426642c413865904bc523d8f4f4bd3576"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped: wood grain, rusty brackets and the seaweed colour read on the mesh with no white patches or black voids. Contrast is low around the split planks, so a tint pass is recommended before final art.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "3f22f4f7e00ac4565962c997b4dc22090b285c799ca4d1676865b0abedf34a26"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/model_review/a9799511cc1e4b159bbeb8fb769a799b/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/model_review/a9799511cc1e4b159bbeb8fb769a799b/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/model_review/a9799511cc1e4b159bbeb8fb769a799b/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/model_review/a9799511cc1e4b159bbeb8fb769a799b/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/model_review/a9799511cc1e4b159bbeb8fb769a799b/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/model_review/a9799511cc1e4b159bbeb8fb769a799b/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/model/inbox/b3304fadb8d64f67a7b82fb1d51ffe64-81062ac05aa05da5b58c153818306550fb8b2c4e1b5a94269ad7d1a71b1fc9b4.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/blender_process/0f307ea9e1c54d4b971b528db9cbbc49/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/blender_process/0f307ea9e1c54d4b971b528db9cbbc49/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/fbx_check/4396b9309f954b7dbf0e02d74dddbe47/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/fbx_check/4396b9309f954b7dbf0e02d74dddbe47/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/blender_process/0f307ea9e1c54d4b971b528db9cbbc49/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_14f8b6e4e6ac4004b019ab2ef245e1ad/blender_process/0f307ea9e1c54d4b971b528db9cbbc49/textures/texture_00.png"
+  ]
+}

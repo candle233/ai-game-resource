@@ -1,0 +1,663 @@
+{
+  "asset_id": "prp_sealed_weapon_case",
+  "revision": "batch3-4",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "3816e2d339f11d5d081364a4440f4b373e40345a1cdfbecc19cd6b6b7e1ab1e1",
+    "references/01-side.jpeg": "00743775d5b004d166bd240b847626301068a922ade12f3acb1b3e3726e23dfb",
+    "references/02-back.jpeg": "985dfac51ecd4e1a52347df0bbcfb47cbe6cc74f8b6c4ac630dd5a3aa5e25825",
+    "raw_model/00-dddb48755599413093f0efe591a0557b-bfa085cbd8dfeac2e462fe7e505f2eaa41625a0a6b83f9e1238ddd320fef59cd.glb": "bfa085cbd8dfeac2e462fe7e505f2eaa41625a0a6b83f9e1238ddd320fef59cd",
+    "blend/00-asset.blend": "3bbe518be28ca2eabc76290b0cee502348e60f73a7fdd6df7ebf21f1fc9ca542",
+    "preview/00-preview.png": "7e4aa26aa6f482a13c64237d02c7d0150c23f956c687ab4b441bfa4c833be1b1",
+    "reimport_report/00-report.json": "5130bf4105a5ff3978f9008111559660354bb19a1bceaf08854e181cd33605d4",
+    "reimport_report/01-blender.log": "09cf0e2dd432276ffb110076822f8862864cc087f5a6a5e053807e453d509331",
+    "delivery/model.fbx": "a241426e9247d8ea43b843d4abb1e5f880bbe189be28f546d7c31c356abcbcee",
+    "delivery/textures/texture_00.png": "f46bf08288e1bce5ede11d4a3dcba4b761cad6ffc979f841a0968b725ad3c2e0"
+  },
+  "contract_sha256": "63c02519ad4803265803a1cebfbd44771ac06b4a4eb5bd1175beaec076bfd72d",
+  "specification": {
+    "asset_id": "prp_sealed_weapon_case",
+    "revision": "batch3-4",
+    "asset_type": "prop",
+    "name": "Sealed weapon case",
+    "use": "loot container prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "sealed",
+      "weapon",
+      "case"
+    ],
+    "generation": {
+      "description": "A heavy waterproof military shipping case: riveted metal shell with two chunky cam latches, a rope handle, stencilled navy serial block on the lid and light rust along the edges. One closed case only, no opened lid, no weapon, no readable serial text. The outer shell must be painted blue-grey STEEL plate with riveted corner plates and a riveted edge band: it is a metal military shipping case, never a wooden chest, so no wooden slats, no plank seams and no barrel-stave body. Keep both cam latches on the same long front face in every view, and keep the short end faces plain apart from the side carry handle.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy waterproof military shipping case: riveted metal shell with two chunky cam latches, a rope handle, stencilled navy serial block on the lid and light rust along the edges. One closed case only, no opened lid, no weapon, no readable serial text. The outer shell must be painted blue-grey STEEL plate with riveted corner plates and a riveted edge band: it is a metal military shipping case, never a wooden chest, so no wooden slats, no plank seams and no barrel-stave body. Keep both cam latches on the same long front face in every view, and keep the short end faces plain apart from the side carry handle.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy waterproof military shipping case: riveted metal shell with two chunky cam latches, a rope handle, stencilled navy serial block on the lid and light rust along the edges. One closed case only, no opened lid, no weapon, no readable serial text. The outer shell must be painted blue-grey STEEL plate with riveted corner plates and a riveted edge band: it is a metal military shipping case, never a wooden chest, so no wooden slats, no plank seams and no barrel-stave body. Keep both cam latches on the same long front face in every view, and keep the short end faces plain apart from the side carry handle.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy waterproof military shipping case: riveted metal shell with two chunky cam latches, a rope handle, stencilled navy serial block on the lid and light rust along the edges. One closed case only, no opened lid, no weapon, no readable serial text. The outer shell must be painted blue-grey STEEL plate with riveted corner plates and a riveted edge band: it is a metal military shipping case, never a wooden chest, so no wooden slats, no plank seams and no barrel-stave body. Keep both cam latches on the same long front face in every view, and keep the short end faces plain apart from the side carry handle.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.9
+    },
+    "unity_use": "loot container prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "bfa085cbd8dfeac2e462fe7e505f2eaa41625a0a6b83f9e1238ddd320fef59cd",
+    "transport": "download",
+    "remote": "/workspace/generate/ca296f26-5bbd-4410-ac05-7cabe95eb264",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy waterproof military shipping case: riveted metal shell with two chunky cam latches, a rope handle, stencilled navy serial block on the lid and light rust along the edges. One closed case only, no opened lid, no weapon, no readable serial text. The outer shell must be painted blue-grey STEEL plate with riveted corner plates and a riveted edge band: it is a metal military shipping case, never a wooden chest, so no wooden slats, no plank seams and no barrel-stave body. Keep both cam latches on the same long front face in every view, and keep the short end faces plain apart from the side carry handle.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/28fcc957ae614c5abe04ffef3c342623/reference-metrics.json",
+    "base": {
+      "operation_id": "9d17324dbf684912be48cca8657de49b",
+      "remote": "feed:73540653496afe84"
+    },
+    "multiview": {
+      "operation_id": "aa5272307c9f4454a7044bbf27c3880c",
+      "remote": "multiview:feed:73540653496afe84",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/ca296f26-5bbd-4410-ac05-7cabe95eb264",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "9d17324dbf684912be48cca8657de49b",
+      "job_id": "job_fb5d8ecab6ae41eca8dcc806933ab60d",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/45674fec56934586829ed3ec2b71120f/attachments-base.png",
+          "screenshot_sha256": "ab8619a13199a2aa1df5a4089f33bcf48f1d990d5fc5b6627ddc32dc9f51362e"
+        },
+        "attachment_evidence_sha256": "66e32c9eba6cd7fd8ec68d66325f2216ef1c2e738db6ae5432394037af7487d2",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy waterproof military shipping case: riveted metal shell with two chunky cam latches, a rope handle, stencilled navy serial block on the lid and light rust along the edges. One closed case only, no opened lid, no weapon, no readable serial text. The outer shell must be painted blue-grey STEEL plate with riveted corner plates and a riveted edge band: it is a metal military shipping case, never a wooden chest, so no wooden slats, no plank seams and no barrel-stave body. Keep both cam latches on the same long front face in every view, and keep the short end faces plain apart from the side carry handle.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "140759f22a137767206695dae6f3c4de7fa2373cf54870b4c0b19c06817ab722",
+      "intent_utc": "2026-12-03T21:17:23.963744+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/45674fec56934586829ed3ec2b71120f/before-base.json",
+      "remote": "feed:73540653496afe84",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/45d9b942c5bf4ecda493ad70c7f5eaa7/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "aa5272307c9f4454a7044bbf27c3880c",
+      "job_id": "job_fb5d8ecab6ae41eca8dcc806933ab60d",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:73540653496afe84",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/inbox/front.jpeg",
+            "sha256": "3816e2d339f11d5d081364a4440f4b373e40345a1cdfbecc19cd6b6b7e1ab1e1",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/inbox/side.jpeg",
+            "sha256": "00743775d5b004d166bd240b847626301068a922ade12f3acb1b3e3726e23dfb",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/inbox/back.jpeg",
+            "sha256": "985dfac51ecd4e1a52347df0bbcfb47cbe6cc74f8b6c4ac630dd5a3aa5e25825",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "140759f22a137767206695dae6f3c4de7fa2373cf54870b4c0b19c06817ab722",
+      "intent_utc": "2026-12-03T21:23:28.924294+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/45d9b942c5bf4ecda493ad70c7f5eaa7/before-multiview.json",
+      "remote": "multiview:feed:73540653496afe84",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/45d9b942c5bf4ecda493ad70c7f5eaa7/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "dddb48755599413093f0efe591a0557b",
+      "job_id": "job_fb5d8ecab6ae41eca8dcc806933ab60d",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/inbox/front.jpeg": "3816e2d339f11d5d081364a4440f4b373e40345a1cdfbecc19cd6b6b7e1ab1e1"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0 Trial ×1",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100 0",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/09b8b57f-717f-4084-9cc5-58b0b7d30093",
+          "/workspace/generate/0f2b4713-f319-4a0e-bf1d-ecaeb8fc679f",
+          "/workspace/generate/1679cb71-11c1-4557-be49-551d5f1ff93c",
+          "/workspace/generate/1c531cf2-f766-41ec-9a42-e235e2ff6e55",
+          "/workspace/generate/449f6166-3292-48e2-b3b4-0bc34317a79d",
+          "/workspace/generate/496897fa-d2d5-4a56-be9a-9104f960fe33",
+          "/workspace/generate/4f5acdfb-8396-4a81-bf86-fdb8c132a388",
+          "/workspace/generate/57048a4d-9b7a-4f5d-a2f8-aa52fc0784af",
+          "/workspace/generate/5c366a84-70c9-4824-b407-4dd52f97871c",
+          "/workspace/generate/63ed78f7-0fd1-4922-b2d3-b0040c59409c",
+          "/workspace/generate/654f34e7-e9a1-4f2d-a4fa-b11ef3d5a74f",
+          "/workspace/generate/672acb4d-afc9-4e13-9850-9a0757b85664",
+          "/workspace/generate/6cfa0d9d-6272-431f-8984-875e8fc137e7",
+          "/workspace/generate/878e30cf-ebe2-4c9b-ad4d-502b472401b9",
+          "/workspace/generate/916ca4fd-9900-46b5-9dad-fc4d0267cdf4",
+          "/workspace/generate/b0137208-d9a5-4eaf-b760-6f242e54c4a2",
+          "/workspace/generate/bd6bc7cb-2ce9-45d5-904f-c161031e614b",
+          "/workspace/generate/e3936578-1673-4970-8a77-e279276249b6",
+          "/workspace/generate/ec1da6a4-0596-45d5-8b42-6a201837f541",
+          "/workspace/generate/f05ab28f-e6e8-4341-a73f-c51fa482bc61",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "caf1819f1307a5cd22bf4575fe8be7f19c4e21b20a713f5afa01efd5c70c054a",
+      "intent_utc": "2026-12-03T21:36:28.434753+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/model/54adf6d8430e438aa57f142e241b7e3d/before-model.json",
+      "remote": "/workspace/generate/ca296f26-5bbd-4410-ac05-7cabe95eb264",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/model/54adf6d8430e438aa57f142e241b7e3d/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/model/inbox/dddb48755599413093f0efe591a0557b-bfa085cbd8dfeac2e462fe7e505f2eaa41625a0a6b83f9e1238ddd320fef59cd.glb",
+        "sha256": "bfa085cbd8dfeac2e462fe7e505f2eaa41625a0a6b83f9e1238ddd320fef59cd"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2700,
+        "before": 9066,
+        "ratio": 0.29782
+      },
+      "dims_m": [
+        0.9006651639938354,
+        0.6175114810466766,
+        0.4823510944843292
+      ],
+      "geometry_max_m": [
+        0.45101794600486755,
+        0.30548208951950073,
+        0.24056346714496613
+      ],
+      "geometry_min_m": [
+        -0.4496472179889679,
+        -0.3120293915271759,
+        -0.2417876273393631
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "d6284fba_4c62_4868_a626_578eaf477833"
+      ],
+      "texture_downscale": {
+        "metal_chest_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 6011
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.9,
+        "value": 0.9
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.45,
+          -0.3062,
+          -0.2403
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:metal_chest_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.9,
+        "value": 0.9006651639938354
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0006853640079498291,
+          -0.0032736510038375854,
+          -0.0006120800971984863
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "d6284fba_4c62_4868_a626_578eaf477833"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "d6284fba_4c62_4868_a626_578eaf477833"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.9006651639938354,
+        0.6175115406513214,
+        0.4823511838912964
+      ],
+      "geometry_max_m": [
+        0.45101794600486755,
+        0.3054821193218231,
+        0.2405635118484497
+      ],
+      "geometry_min_m": [
+        -0.4496472179889679,
+        -0.3120294213294983,
+        -0.24178767204284668
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "d6284fba_4c62_4868_a626_578eaf477833"
+      ],
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 6011
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:metal_chest_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.9,
+        "value": 0.9006651639938354
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0006853640079498291,
+          -0.0032736510038375854,
+          -0.0006120800971984863
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "d6284fba_4c62_4868_a626_578eaf477833"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "d6284fba_4c62_4868_a626_578eaf477833"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2700,
+        "value": 2700
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.9006651639938354,
+          0.6175114810466766,
+          0.4823510944843292
+        ],
+        "value": [
+          0.9006651639938354,
+          0.6175115406513214,
+          0.4823511838912964
+        ]
+      }
+    ],
+    "fbx_sha256": "a241426e9247d8ea43b843d4abb1e5f880bbe189be28f546d7c31c356abcbcee",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/blender_process/4e711a3b7dc248559b617d7ab97a5fa7/textures/texture_00.png": "f46bf08288e1bce5ede11d4a3dcba4b761cad6ffc979f841a0968b725ad3c2e0"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "ef5550cf2127ca98641c9cbdd62ac3168503167ad2dbe2ab96e8a226f55ecc0c",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one rectangular shipping case: flat lid with a lip, riveted corner plates, a mid edge band, two cam latches on the front face and a rope grip. Nothing merges into the background. Note for later polish: a thin dark seam runs along the right lid edge where lid and body meet; it does not break the outline but should be watched in Unity.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "7e4aa26aa6f482a13c64237d02c7d0150c23f956c687ab4b441bfa4c833be1b1"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The reimport report confirms forward -Y with the box length along X (0.90 x 0.61 x 0.48 m) and the lid facing up, matching the declared orientation.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "5130bf4105a5ff3978f9008111559660354bb19a1bceaf08854e181cd33605d4"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The pivot sits at the base centre: reported origin offset (0.0001, 0.0005, 0.0004) m, so the case stands exactly on the ground plane.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "1f2296c29650dfb5ae88ae0e53ae69f68307c321fd5f06baa651cf318fbe4f61"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and 2699 triangles under the 3000 budget, no armature and no moving parts, so it behaves as a solid placeable or openable loot case with a mesh collider.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "1f2296c29650dfb5ae88ae0e53ae69f68307c321fd5f06baa651cf318fbe4f61"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Painted steel case with riveted corner plates, worn latches, a rope grip and a stencilled block on the lid: the same design family as the reviewed reference set and the accepted prop style. The paint is a shade lighter and less rusty than the reference sheet, which the Unity material step can tint.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "7e4aa26aa6f482a13c64237d02c7d0150c23f956c687ab4b441bfa4c833be1b1"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "The textured export carries one baseColor texture at 5.9 MB and Blender extracted texture_00.png; the painted steel, rust bloom and rope colour are visible on the mesh with no white patches or black voids. Basecolor is brighter than the reference and should be darkened in the Unity material.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "f46bf08288e1bce5ede11d4a3dcba4b761cad6ffc979f841a0968b725ad3c2e0"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/model_review/85bf032db42d4a8aafcf7d97fe8a1a7f/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/model_review/85bf032db42d4a8aafcf7d97fe8a1a7f/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/model_review/85bf032db42d4a8aafcf7d97fe8a1a7f/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/model_review/85bf032db42d4a8aafcf7d97fe8a1a7f/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/model_review/85bf032db42d4a8aafcf7d97fe8a1a7f/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/model_review/85bf032db42d4a8aafcf7d97fe8a1a7f/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/model/inbox/dddb48755599413093f0efe591a0557b-bfa085cbd8dfeac2e462fe7e505f2eaa41625a0a6b83f9e1238ddd320fef59cd.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/blender_process/4e711a3b7dc248559b617d7ab97a5fa7/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/blender_process/4e711a3b7dc248559b617d7ab97a5fa7/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/fbx_check/6b2cf0952edf41a7bc3f04a1e8bffb3b/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/fbx_check/6b2cf0952edf41a7bc3f04a1e8bffb3b/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/blender_process/4e711a3b7dc248559b617d7ab97a5fa7/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb5d8ecab6ae41eca8dcc806933ab60d/blender_process/4e711a3b7dc248559b617d7ab97a5fa7/textures/texture_00.png"
+  ]
+}

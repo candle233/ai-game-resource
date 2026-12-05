@@ -1,0 +1,665 @@
+{
+  "asset_id": "wpn_sawnoff_double",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "52f7e49f8437e1c9328f2b8f74c8dbbcd5abb3e5596226a898b33a406b33ee30",
+    "references/01-side.jpeg": "e6198deeed269755df789c53317845a4edd770ff0449647078f6f08b5bcbd301",
+    "references/02-back.jpeg": "8696c9a910739da1091f3fc234272d1a1ec2a3f836dac28789a9add80bd585a6",
+    "raw_model/00-939b58c8e9114aaeb34d0a6176ea83ff-2c660b5596d576df377f85997ddbfcc8d4179b4dd89f8dd8041582a78f6f3c6b.glb": "2c660b5596d576df377f85997ddbfcc8d4179b4dd89f8dd8041582a78f6f3c6b",
+    "blend/00-asset.blend": "b201723bbb92709e3295783450410d1de14594e9fd6aba1638069554453aef79",
+    "preview/00-preview.png": "9ed0b5fa4180914ce9ebb7bc2201d98fd5d4f9dff25c3257e99570d9ac96c78a",
+    "reimport_report/00-report.json": "c6683f286e5e3bbb117798979637735c676122ae21c1d8faeb0c047cf2baffc0",
+    "reimport_report/01-blender.log": "db902d308f828d994e9ec2d439ed8c86ba23988b48aa2c8ecc6fd415ba5f602b",
+    "delivery/model.fbx": "de7b0a8ded10d82bf105c31d697e4b70135e5724834ee3064ef86f361a63b653",
+    "delivery/textures/texture_00.png": "190091841987611f950364200dd8e867f9354fa207df17bb402459369d7db8aa"
+  },
+  "contract_sha256": "996a38714c866f208a3725a8fd471a6574f3cc0696f6dd2ad7a703fbb7cc45b8",
+  "specification": {
+    "asset_id": "wpn_sawnoff_double",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Sawn-off double barrel Menlu",
+    "use": "held weapon prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "sawn",
+      "off",
+      "double",
+      "barrel",
+      "menlu"
+    ],
+    "generation": {
+      "description": "A side-by-side double-barrel shotgun with the barrels sawn short, the muzzle cut raw and bright, an old dark wooden stock with checkering worn flat, exposed twin hammers and a brass bead. Exactly one shotgun, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA side-by-side double-barrel shotgun with the barrels sawn short, the muzzle cut raw and bright, an old dark wooden stock with checkering worn flat, exposed twin hammers and a brass bead. Exactly one shotgun, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA side-by-side double-barrel shotgun with the barrels sawn short, the muzzle cut raw and bright, an old dark wooden stock with checkering worn flat, exposed twin hammers and a brass bead. Exactly one shotgun, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA side-by-side double-barrel shotgun with the barrels sawn short, the muzzle cut raw and bright, an old dark wooden stock with checkering worn flat, exposed twin hammers and a brass bead. Exactly one shotgun, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 4000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.75
+    },
+    "unity_use": "held weapon prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "2c660b5596d576df377f85997ddbfcc8d4179b4dd89f8dd8041582a78f6f3c6b",
+    "transport": "download",
+    "remote": "/workspace/generate/35e8e3e4-cd54-4079-b037-ed3878b4db23",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA side-by-side double-barrel shotgun with the barrels sawn short, the muzzle cut raw and bright, an old dark wooden stock with checkering worn flat, exposed twin hammers and a brass bead. Exactly one shotgun, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/33a4bb26bcc649abbb113a7b7f3ab393/reference-metrics.json",
+    "base": {
+      "operation_id": "5a9a2334b7e14fff9bc78da20442e77f",
+      "remote": "feed:152d4218774c02b7"
+    },
+    "multiview": {
+      "operation_id": "31e5e41535724ad58465f9a79e908419",
+      "remote": "multiview:feed:152d4218774c02b7",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/35e8e3e4-cd54-4079-b037-ed3878b4db23",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "5a9a2334b7e14fff9bc78da20442e77f",
+      "job_id": "job_fb75e417748244c29e0dc450f71ff5a2",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/589d5b9a5d364c3789298e4cc90475a7/attachments-base.png",
+          "screenshot_sha256": "a58fd573002f723e80f9fdcd37c407a8eadf30e0d6e210320ef696226d3db8e5"
+        },
+        "attachment_evidence_sha256": "c603425b3d5da5a75962ba71b96870a1ef6d24ab983eab6de295d06036059b5f",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA side-by-side double-barrel shotgun with the barrels sawn short, the muzzle cut raw and bright, an old dark wooden stock with checkering worn flat, exposed twin hammers and a brass bead. Exactly one shotgun, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "f00a5d424ba1f701b90e1217dd5c77ae29fd89a63631809b7e5c6af4fcb6599a",
+      "intent_utc": "2026-12-04T08:33:26.450950+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/589d5b9a5d364c3789298e4cc90475a7/before-base.json",
+      "remote": "feed:152d4218774c02b7",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/03d82e2a6b984d3c9c9c01feab685c4f/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "31e5e41535724ad58465f9a79e908419",
+      "job_id": "job_fb75e417748244c29e0dc450f71ff5a2",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:152d4218774c02b7",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/inbox/front.jpeg",
+            "sha256": "52f7e49f8437e1c9328f2b8f74c8dbbcd5abb3e5596226a898b33a406b33ee30",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/inbox/side.jpeg",
+            "sha256": "e6198deeed269755df789c53317845a4edd770ff0449647078f6f08b5bcbd301",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/inbox/back.jpeg",
+            "sha256": "8696c9a910739da1091f3fc234272d1a1ec2a3f836dac28789a9add80bd585a6",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "f00a5d424ba1f701b90e1217dd5c77ae29fd89a63631809b7e5c6af4fcb6599a",
+      "intent_utc": "2026-12-04T08:35:02.728969+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/03d82e2a6b984d3c9c9c01feab685c4f/before-multiview.json",
+      "remote": "multiview:feed:152d4218774c02b7",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/03d82e2a6b984d3c9c9c01feab685c4f/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "939b58c8e9114aaeb34d0a6176ea83ff",
+      "job_id": "job_fb75e417748244c29e0dc450f71ff5a2",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/inbox/front.jpeg": "52f7e49f8437e1c9328f2b8f74c8dbbcd5abb3e5596226a898b33a406b33ee30"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0c8d3792-5521-4f81-9239-81a6d892d79e",
+          "/workspace/generate/15fc662a-90b7-4f4b-a183-a4f91270a945",
+          "/workspace/generate/2707b43c-5c35-4ceb-96e8-29466527c73f",
+          "/workspace/generate/3a3ef0b1-05ae-4f10-866a-f1dd367884a0",
+          "/workspace/generate/40dca745-d89a-42fd-9e03-4b91335b1e0a",
+          "/workspace/generate/59369321-6f3f-43f8-917a-1feb4c2970d4",
+          "/workspace/generate/688ad4aa-319f-461d-b1d1-c27bdde00e35",
+          "/workspace/generate/6b507e6c-5447-46eb-9724-323877598c4d",
+          "/workspace/generate/6d0d6cd8-5f7b-4346-b0d0-b3c8e932e074",
+          "/workspace/generate/8bae58f6-ef17-450b-9219-79c6d96a8d5d",
+          "/workspace/generate/8f331535-7418-4775-a97c-478ab47914c8",
+          "/workspace/generate/94083bbd-bafc-4239-b971-0dfba054dc8d",
+          "/workspace/generate/a2cd2163-176c-4600-91c0-49f2dadd6747",
+          "/workspace/generate/b0af4927-6510-447a-8683-69eeea612bd4",
+          "/workspace/generate/b1dedf81-b032-4d4c-b1af-b4837aba6214",
+          "/workspace/generate/b4a45891-7255-4e26-916e-33b4cb2d4e39",
+          "/workspace/generate/c28345a6-d981-454b-ae68-fb62b4c79bd8",
+          "/workspace/generate/d44ab1f6-a017-42e7-8417-e92e26e519ca",
+          "/workspace/generate/e50aaeae-56c5-437d-9ef4-62cd792dd09e",
+          "/workspace/generate/f6d10eeb-4f03-4e47-b28d-66341e5c7163",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "9d4d2dc590275a2e038285ae0c694069965473a19957de14e46a6b1fff475534",
+      "intent_utc": "2026-12-04T08:38:39.690496+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/model/a827cca9b7d94141aa0898b0b430e127/before-model.json",
+      "remote": "/workspace/generate/35e8e3e4-cd54-4079-b037-ed3878b4db23",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/model/a827cca9b7d94141aa0898b0b430e127/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/model/inbox/939b58c8e9114aaeb34d0a6176ea83ff-2c660b5596d576df377f85997ddbfcc8d4179b4dd89f8dd8041582a78f6f3c6b.glb",
+        "sha256": "2c660b5596d576df377f85997ddbfcc8d4179b4dd89f8dd8041582a78f6f3c6b"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 3600,
+        "before": 9795,
+        "ratio": 0.36753
+      },
+      "dims_m": [
+        0.7500301897525787,
+        0.14188308268785477,
+        0.2621777653694153
+      ],
+      "geometry_max_m": [
+        0.375,
+        0.0715804398059845,
+        0.1313410848379135
+      ],
+      "geometry_min_m": [
+        -0.37503018975257874,
+        -0.07030264288187027,
+        -0.13083668053150177
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "ab8f6b95_d77a_4570_84e1_6bf3b1e1e5d8"
+      ],
+      "texture_downscale": {
+        "old_shotgun_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 3600,
+      "vertices": 5093
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.75,
+        "value": 0.75
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.375,
+          -0.0705,
+          -0.131
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3600
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3600
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3600
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:old_shotgun_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.75,
+        "value": 0.7500301897525787
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -1.5094876289367676e-05,
+          0.0006388984620571136,
+          0.0002522021532058716
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ab8f6b95_d77a_4570_84e1_6bf3b1e1e5d8"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ab8f6b95_d77a_4570_84e1_6bf3b1e1e5d8"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.7500301897525787,
+        0.14188312739133835,
+        0.26217779517173767
+      ],
+      "geometry_max_m": [
+        0.375,
+        0.07158046215772629,
+        0.1313410997390747
+      ],
+      "geometry_min_m": [
+        -0.37503018975257874,
+        -0.07030266523361206,
+        -0.13083669543266296
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "ab8f6b95_d77a_4570_84e1_6bf3b1e1e5d8"
+      ],
+      "textures": 1,
+      "triangles": 3600,
+      "vertices": 5093
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3600
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3600
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:old_shotgun_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.75,
+        "value": 0.7500301897525787
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -1.5094876289367676e-05,
+          0.0006388984620571136,
+          0.0002522021532058716
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ab8f6b95_d77a_4570_84e1_6bf3b1e1e5d8"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ab8f6b95_d77a_4570_84e1_6bf3b1e1e5d8"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3600,
+        "value": 3600
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.7500301897525787,
+          0.14188308268785477,
+          0.2621777653694153
+        ],
+        "value": [
+          0.7500301897525787,
+          0.14188312739133835,
+          0.26217779517173767
+        ]
+      }
+    ],
+    "fbx_sha256": "de7b0a8ded10d82bf105c31d697e4b70135e5724834ee3064ef86f361a63b653",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/blender_process/e32bf51c424c4f92b4d3884f625400ae/textures/texture_00.png": "190091841987611f950364200dd8e867f9354fa207df17bb402459369d7db8aa"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "8580eab3c4c83e63949d1527a230611111e74f3f74a06f50b39fa58138a9f748",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one sawn-off shotgun: short twin barrels with a rough muzzle, two exposed hammers, boxlock action, trigger guard and a dark wooden stock. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "9ed0b5fa4180914ce9ebb7bc2201d98fd5d4f9dff25c3257e99570d9ac96c78a"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "Barrels run along the model's forward axis with the stock to the rear and hammers on top, matching the declared -Y forward in the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "c6683f286e5e3bbb117798979637735c676122ae21c1d8faeb0c047cf2baffc0"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot at the model centre as declared, so the weapon can be socketed in the hand attachment.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "06bdcb05503e0079bea89f0333a1c1a4de6fe3e396abd4de58014726f43523ff"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, inside the triangle budget, so it works as a held weapon; hammer cocking and break-open would be authored in Unity.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "06bdcb05503e0079bea89f0333a1c1a4de6fe3e396abd4de58014726f43523ff"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Patinated steel barrels, blued action and a worn dark stock with checkering match the reference and the accepted weapon family. The bake is lighter than the reference and should be darkened in the Unity material.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "9ed0b5fa4180914ce9ebb7bc2201d98fd5d4f9dff25c3257e99570d9ac96c78a"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped; steel, wood and the brass bead read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "190091841987611f950364200dd8e867f9354fa207df17bb402459369d7db8aa"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/model_review/347855354db1426dbc85ea626e7d24cd/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/model_review/347855354db1426dbc85ea626e7d24cd/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/model_review/347855354db1426dbc85ea626e7d24cd/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/model_review/347855354db1426dbc85ea626e7d24cd/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/model_review/347855354db1426dbc85ea626e7d24cd/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/model_review/347855354db1426dbc85ea626e7d24cd/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/model/inbox/939b58c8e9114aaeb34d0a6176ea83ff-2c660b5596d576df377f85997ddbfcc8d4179b4dd89f8dd8041582a78f6f3c6b.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/blender_process/e32bf51c424c4f92b4d3884f625400ae/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/blender_process/e32bf51c424c4f92b4d3884f625400ae/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/fbx_check/68219fbf326c488a988e82d7d5d25994/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/fbx_check/68219fbf326c488a988e82d7d5d25994/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/blender_process/e32bf51c424c4f92b4d3884f625400ae/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb75e417748244c29e0dc450f71ff5a2/blender_process/e32bf51c424c4f92b4d3884f625400ae/textures/texture_00.png"
+  ]
+}

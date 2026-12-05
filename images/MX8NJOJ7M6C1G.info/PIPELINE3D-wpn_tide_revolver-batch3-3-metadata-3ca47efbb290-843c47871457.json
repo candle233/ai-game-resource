@@ -1,0 +1,664 @@
+{
+  "asset_id": "wpn_tide_revolver",
+  "revision": "batch3-3",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "b494f9c594d763dd0d12e99765287834040f583a6d2a3a01f1938d325186aac8",
+    "references/01-side.jpeg": "ca8c33604bbf6ee2a2f80b8585bbcb86766bb4af81f061d34717d33c8f27970e",
+    "references/02-back.jpeg": "04369bf5c0a5f4a9495af8bf522a5d57d79f3825379863c7fe0aeacf9aa0d1ad",
+    "raw_model/00-4337bc322c8b4017b271d00a69d0d683-940188519cf679c5edb7d483ba69f8a64b0537c7727333f8c9d27761bd80e247.glb": "940188519cf679c5edb7d483ba69f8a64b0537c7727333f8c9d27761bd80e247",
+    "blend/00-asset.blend": "3f2638bbcb460de9ce262d00560f33e38ac317fd343ca17ad7a7f0a792541276",
+    "preview/00-preview.png": "aea249478acbb4f22744a2c672853dee03e5c8c8104208f601ca98595940c1b5",
+    "reimport_report/00-report.json": "60b3fc0fff6d3f407ce7e5507969781dae1b05fc5315b5edec08aff6075f73ad",
+    "reimport_report/01-blender.log": "f89f7ac3c684e968431f6784ffa8a9f63ee29b52f8f976af303826d8ebb19c06",
+    "delivery/model.fbx": "d8376876266d77f17f98eeccae86951dfd3a52259524b3debf5005e2a7b3b179",
+    "delivery/textures/texture_00.png": "8e6711861a2413f71a3b9fff416e41eab6e1acd98250dafaf2844866c7c0a604"
+  },
+  "contract_sha256": "2f6c128040a5d4b1e9a955b2704f607c6592624c0c8a402ed58ff9bd8bd79261",
+  "specification": {
+    "asset_id": "wpn_tide_revolver",
+    "revision": "batch3-3",
+    "asset_type": "prop",
+    "name": "Tide-mark revolver Liuxiang",
+    "use": "held weapon prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "tide",
+      "mark",
+      "revolver",
+      "liuxiang"
+    ],
+    "generation": {
+      "description": "A weathered 1930s six-shot service revolver: flat-topped hammer with a short spur, blued steel frame, dark walnut grip panels with a brass front strap and butt band, brass trigger guard and lanyard ring, and a salt-etched glyph band along the top of the barrel. Exactly one revolver, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks: no photorealism, no photographic specular highlights on the steel and no photographic walnut grain. The SIDE image is the one that matters: it must be a level side profile with the barrel horizontal, muzzle pointing right, grip down and the whole weapon filling the width of the frame. The front image is expected to be the muzzle-on end view; the back image is the grip-end view. Never tilt the weapon and never draw it upright or diagonal.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "side"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA weathered 1930s six-shot service revolver: flat-topped hammer with a short spur, blued steel frame, dark walnut grip panels with a brass front strap and butt band, brass trigger guard and lanyard ring, and a salt-etched glyph band along the top of the barrel. Exactly one revolver, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks: no photorealism, no photographic specular highlights on the steel and no photographic walnut grain. The SIDE image is the one that matters: it must be a level side profile with the barrel horizontal, muzzle pointing right, grip down and the whole weapon filling the width of the frame. The front image is expected to be the muzzle-on end view; the back image is the grip-end view. Never tilt the weapon and never draw it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA weathered 1930s six-shot service revolver: flat-topped hammer with a short spur, blued steel frame, dark walnut grip panels with a brass front strap and butt band, brass trigger guard and lanyard ring, and a salt-etched glyph band along the top of the barrel. Exactly one revolver, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks: no photorealism, no photographic specular highlights on the steel and no photographic walnut grain. The SIDE image is the one that matters: it must be a level side profile with the barrel horizontal, muzzle pointing right, grip down and the whole weapon filling the width of the frame. The front image is expected to be the muzzle-on end view; the back image is the grip-end view. Never tilt the weapon and never draw it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA weathered 1930s six-shot service revolver: flat-topped hammer with a short spur, blued steel frame, dark walnut grip panels with a brass front strap and butt band, brass trigger guard and lanyard ring, and a salt-etched glyph band along the top of the barrel. Exactly one revolver, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks: no photorealism, no photographic specular highlights on the steel and no photographic walnut grain. The SIDE image is the one that matters: it must be a level side profile with the barrel horizontal, muzzle pointing right, grip down and the whole weapon filling the width of the frame. The front image is expected to be the muzzle-on end view; the back image is the grip-end view. Never tilt the weapon and never draw it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 4000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.32
+    },
+    "unity_use": "held weapon prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "940188519cf679c5edb7d483ba69f8a64b0537c7727333f8c9d27761bd80e247",
+    "transport": "download",
+    "remote": "/workspace/generate/40dca745-d89a-42fd-9e03-4b91335b1e0a",
+    "model_label": "H3.1",
+    "model_input": {
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/inbox/side.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA weathered 1930s six-shot service revolver: flat-topped hammer with a short spur, blued steel frame, dark walnut grip panels with a brass front strap and butt band, brass trigger guard and lanyard ring, and a salt-etched glyph band along the top of the barrel. Exactly one revolver, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks: no photorealism, no photographic specular highlights on the steel and no photographic walnut grain. The SIDE image is the one that matters: it must be a level side profile with the barrel horizontal, muzzle pointing right, grip down and the whole weapon filling the width of the frame. The front image is expected to be the muzzle-on end view; the back image is the grip-end view. Never tilt the weapon and never draw it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/3c1018ddfcc44b3084fc9a69264760b6/reference-metrics.json",
+    "base": {
+      "operation_id": "8103b87f02d54a518731fa78e7d52c02",
+      "remote": "feed:3eee405c02bf09dd"
+    },
+    "multiview": {
+      "operation_id": "894416477773489b80f65f0178573b3e",
+      "remote": "multiview:feed:3eee405c02bf09dd",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/40dca745-d89a-42fd-9e03-4b91335b1e0a",
+    "model_label": "H3.1",
+    "model_input": {
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/inbox/side.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "8103b87f02d54a518731fa78e7d52c02",
+      "job_id": "job_c0562dd303024798a8841dd04684dad7",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/ccb6cbebdfcd4808b73f0e3a9297c00b/attachments-base.png",
+          "screenshot_sha256": "bf4dee1ea592bba011b1b29e881592269a8c15ff1a21b199293a2022c6fc8b3f"
+        },
+        "attachment_evidence_sha256": "44e813077c97779cd6dc2efd374b13cbaad7d427d0a2bcfdf097038835f5d4e6",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA weathered 1930s six-shot service revolver: flat-topped hammer with a short spur, blued steel frame, dark walnut grip panels with a brass front strap and butt band, brass trigger guard and lanyard ring, and a salt-etched glyph band along the top of the barrel. Exactly one revolver, level with muzzle left, no hands, no stand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks: no photorealism, no photographic specular highlights on the steel and no photographic walnut grain. The SIDE image is the one that matters: it must be a level side profile with the barrel horizontal, muzzle pointing right, grip down and the whole weapon filling the width of the frame. The front image is expected to be the muzzle-on end view; the back image is the grip-end view. Never tilt the weapon and never draw it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "a688608bb0ad7c8b50d066739c20caef7320bf8d1f31b381a30c18a0aac4115b",
+      "intent_utc": "2026-12-04T07:04:04.531362+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/ccb6cbebdfcd4808b73f0e3a9297c00b/before-base.json",
+      "remote": "feed:3eee405c02bf09dd",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/e53bef8b2807479f894f3a5e07cf524b/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "894416477773489b80f65f0178573b3e",
+      "job_id": "job_c0562dd303024798a8841dd04684dad7",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:3eee405c02bf09dd",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/inbox/front.jpeg",
+            "sha256": "b494f9c594d763dd0d12e99765287834040f583a6d2a3a01f1938d325186aac8",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/inbox/side.jpeg",
+            "sha256": "ca8c33604bbf6ee2a2f80b8585bbcb86766bb4af81f061d34717d33c8f27970e",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/inbox/back.jpeg",
+            "sha256": "04369bf5c0a5f4a9495af8bf522a5d57d79f3825379863c7fe0aeacf9aa0d1ad",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "a688608bb0ad7c8b50d066739c20caef7320bf8d1f31b381a30c18a0aac4115b",
+      "intent_utc": "2026-12-04T07:05:31.792908+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/e53bef8b2807479f894f3a5e07cf524b/before-multiview.json",
+      "remote": "multiview:feed:3eee405c02bf09dd",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/e53bef8b2807479f894f3a5e07cf524b/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "4337bc322c8b4017b271d00a69d0d683",
+      "job_id": "job_c0562dd303024798a8841dd04684dad7",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/inbox/side.jpeg": "ca8c33604bbf6ee2a2f80b8585bbcb86766bb4af81f061d34717d33c8f27970e"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0bb12a1a-59b6-4cdd-9310-0ff8db92dd35",
+          "/workspace/generate/2707b43c-5c35-4ceb-96e8-29466527c73f",
+          "/workspace/generate/3a3ef0b1-05ae-4f10-866a-f1dd367884a0",
+          "/workspace/generate/59369321-6f3f-43f8-917a-1feb4c2970d4",
+          "/workspace/generate/5c616e95-7722-4200-82c0-b2b3e43f5aa3",
+          "/workspace/generate/688ad4aa-319f-461d-b1d1-c27bdde00e35",
+          "/workspace/generate/6b507e6c-5447-46eb-9724-323877598c4d",
+          "/workspace/generate/8f331535-7418-4775-a97c-478ab47914c8",
+          "/workspace/generate/a2cd2163-176c-4600-91c0-49f2dadd6747",
+          "/workspace/generate/b0af4927-6510-447a-8683-69eeea612bd4",
+          "/workspace/generate/b1dedf81-b032-4d4c-b1af-b4837aba6214",
+          "/workspace/generate/b54655d6-4bb6-47e9-8390-6d8b4ad90d85",
+          "/workspace/generate/bcca6ae5-c3fc-42ae-9428-f4449cdafb7a",
+          "/workspace/generate/c04f4509-7578-4d58-8702-da88a0f23f5b",
+          "/workspace/generate/c28345a6-d981-454b-ae68-fb62b4c79bd8",
+          "/workspace/generate/c7e563ff-4920-4a9e-be78-3af41a3af6d4",
+          "/workspace/generate/dc17bf7d-cb4c-4d54-b16a-3c238ee1b606",
+          "/workspace/generate/dfd38531-87f9-4843-83c0-026174fce141",
+          "/workspace/generate/e50aaeae-56c5-437d-9ef4-62cd792dd09e",
+          "/workspace/generate/f6d10eeb-4f03-4e47-b28d-66341e5c7163",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "988c4fd57a4279a520f2c3c3b05837b1837f461d7fc2d9c06a0e07b63475fe6c",
+      "intent_utc": "2026-12-04T07:09:25.095910+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/model/465dbc29a13048059babaefe9c8c1c71/before-model.json",
+      "remote": "/workspace/generate/40dca745-d89a-42fd-9e03-4b91335b1e0a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/model/465dbc29a13048059babaefe9c8c1c71/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/model/inbox/4337bc322c8b4017b271d00a69d0d683-940188519cf679c5edb7d483ba69f8a64b0537c7727333f8c9d27761bd80e247.glb",
+        "sha256": "940188519cf679c5edb7d483ba69f8a64b0537c7727333f8c9d27761bd80e247"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 3600,
+        "before": 10361,
+        "ratio": 0.34746
+      },
+      "dims_m": [
+        0.3046088367700577,
+        0.10921783000230789,
+        0.3198825567960739
+      ],
+      "geometry_max_m": [
+        0.15253141522407532,
+        0.05460561811923981,
+        0.16013465821743011
+      ],
+      "geometry_min_m": [
+        -0.15207742154598236,
+        -0.054612211883068085,
+        -0.1597478985786438
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_635b9603_02fc_4ee4_922a_7433afcd5c00"
+      ],
+      "texture_downscale": {
+        "revolver_handgun_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 3600,
+      "vertices": 4777
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.32,
+        "value": 0.32
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.152,
+          -0.0545,
+          -0.16
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3600
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3600
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3600
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:revolver_handgun_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.32,
+        "value": 0.3198825567960739
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00022699683904647827,
+          -3.296881914138794e-06,
+          0.00019337981939315796
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_635b9603_02fc_4ee4_922a_7433afcd5c00"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_635b9603_02fc_4ee4_922a_7433afcd5c00"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.3046088367700577,
+        0.10921788215637207,
+        0.3198825865983963
+      ],
+      "geometry_max_m": [
+        0.15253141522407532,
+        0.054605644196271896,
+        0.1601346731185913
+      ],
+      "geometry_min_m": [
+        -0.15207742154598236,
+        -0.054612237960100174,
+        -0.159747913479805
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_635b9603_02fc_4ee4_922a_7433afcd5c00"
+      ],
+      "textures": 1,
+      "triangles": 3600,
+      "vertices": 4777
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3600
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 3600
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:revolver_handgun_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.32,
+        "value": 0.3198825865983963
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00022699683904647827,
+          -3.296881914138794e-06,
+          0.00019337981939315796
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_635b9603_02fc_4ee4_922a_7433afcd5c00"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_635b9603_02fc_4ee4_922a_7433afcd5c00"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3600,
+        "value": 3600
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.3046088367700577,
+          0.10921783000230789,
+          0.3198825567960739
+        ],
+        "value": [
+          0.3046088367700577,
+          0.10921788215637207,
+          0.3198825865983963
+        ]
+      }
+    ],
+    "fbx_sha256": "d8376876266d77f17f98eeccae86951dfd3a52259524b3debf5005e2a7b3b179",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/blender_process/1a542c3c97d34c0792727310d8638220/textures/texture_00.png": "8e6711861a2413f71a3b9fff416e41eab6e1acd98250dafaf2844866c7c0a604"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "eeafaf28f07fec466a2338eb84779eafda2b8e6038917fceebf6c41332474e5b",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as a short-barrelled revolver: barrel with front sight, fluted cylinder, hammer spur, trigger and guard, and a grip with lanyard ring. The outline closes and the weapon is complete.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "aea249478acbb4f22744a2c672853dee03e5c8c8104208f601ca98595940c1b5"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The barrel runs along the model's forward axis with the grip hanging below and the top strap upward, matching the declared -Y forward in the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "60b3fc0fff6d3f407ce7e5507969781dae1b05fc5315b5edec08aff6075f73ad"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot at the model centre as declared for this prop, so the weapon can be socketed and offset in the hand attachment without a stray transform.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "0aef18ab93ae57d85a50d1f9cc0b60e95eb2bbc106416b9fd3cf992f3442447d"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, inside the triangle budget, so it works as a held weapon prop; cylinder rotation and hammer cocking would be authored in Unity.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "0aef18ab93ae57d85a50d1f9cc0b60e95eb2bbc106416b9fd3cf992f3442447d"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Blued steel with rust patina, brass guard and a worn walnut grip match the reference's hand-painted design. The bake is paler than the reference and should be darkened in the Unity material.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "aea249478acbb4f22744a2c672853dee03e5c8c8104208f601ca98595940c1b5"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped; steel, brass and walnut read on the mesh. The pale band along the grip's backstrap matches the brass backstrap in the reference rather than an unpainted area, though the seam is visible and worth tightening in the Unity material.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "8e6711861a2413f71a3b9fff416e41eab6e1acd98250dafaf2844866c7c0a604"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/model_review/bfe63091274a4453a0f3ff31cadc40a2/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/model_review/bfe63091274a4453a0f3ff31cadc40a2/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/model_review/bfe63091274a4453a0f3ff31cadc40a2/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/model_review/bfe63091274a4453a0f3ff31cadc40a2/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/model_review/bfe63091274a4453a0f3ff31cadc40a2/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/model_review/bfe63091274a4453a0f3ff31cadc40a2/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/model/inbox/4337bc322c8b4017b271d00a69d0d683-940188519cf679c5edb7d483ba69f8a64b0537c7727333f8c9d27761bd80e247.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/blender_process/1a542c3c97d34c0792727310d8638220/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/blender_process/1a542c3c97d34c0792727310d8638220/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/fbx_check/dc9071335087448ba1b80f08a38f2165/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/fbx_check/dc9071335087448ba1b80f08a38f2165/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/blender_process/1a542c3c97d34c0792727310d8638220/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_c0562dd303024798a8841dd04684dad7/blender_process/1a542c3c97d34c0792727310d8638220/textures/texture_00.png"
+  ]
+}

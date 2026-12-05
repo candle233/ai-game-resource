@@ -1,0 +1,663 @@
+{
+  "asset_id": "wpn_overseer_hook",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "3487fa275e4339d3402004c7f477c447a3e16b55e37d881f9afe856d55f307bd",
+    "references/01-side.jpeg": "dcf0fae6a98354643d2500fe05563e823788b55d653bccc82e80bf3702f5278c",
+    "references/02-back.jpeg": "d7d1d23861cd312f3fbff5fa08054f6ad85a54599ac7e11c736a8767b1a8ab2e",
+    "raw_model/00-61130e33f5bf46faa95bae762571c440-f2c4e93d4337e52d0513f127ca16f5a11e83dd44c7a83b37a794e158baefdea6.glb": "f2c4e93d4337e52d0513f127ca16f5a11e83dd44c7a83b37a794e158baefdea6",
+    "blend/00-asset.blend": "072b167605907d71f3647b95e7f367c34368ef006eebeb9fccc98dbddd8a1f54",
+    "preview/00-preview.png": "07a085926a594104cdeed8a029a0b090de6e0c52a89b57fea82de2e432cd9e02",
+    "reimport_report/00-report.json": "2e3861b6958b395b7d88d7696c05f51ad48dcf0947dcc75f5525a1b4078dc9b0",
+    "reimport_report/01-blender.log": "dbc47ca4542d8fbfacbeb550db2e64a48cc3d2b8a28c30a0fbeca3754897cb9c",
+    "delivery/model.fbx": "0d17f67bcd0ace58b6da229b1f201bf50f72f4af96cf69356aa1ab948aaecad6",
+    "delivery/textures/texture_00.png": "e82f9408a647eec934a2e68368b58a723a5beff4a763b03e63874561c64ece3d"
+  },
+  "contract_sha256": "3b90446f91429a7f08f6675febf3257835d5b68235a59996b14743ae73bd40a1",
+  "specification": {
+    "asset_id": "wpn_overseer_hook",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Overseer iron hook",
+    "use": "melee upgrade drop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "overseer",
+      "iron",
+      "hook"
+    ],
+    "generation": {
+      "description": "A heavy curved rusted iron grapple hook with a thick shank, a cloth-wrapped grip and a short length of broken chain still attached to the ring. One hook only, no hand, no chain coil, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy curved rusted iron grapple hook with a thick shank, a cloth-wrapped grip and a short length of broken chain still attached to the ring. One hook only, no hand, no chain coil, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy curved rusted iron grapple hook with a thick shank, a cloth-wrapped grip and a short length of broken chain still attached to the ring. One hook only, no hand, no chain coil, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy curved rusted iron grapple hook with a thick shank, a cloth-wrapped grip and a short length of broken chain still attached to the ring. One hook only, no hand, no chain coil, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.6
+    },
+    "unity_use": "melee upgrade drop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "f2c4e93d4337e52d0513f127ca16f5a11e83dd44c7a83b37a794e158baefdea6",
+    "transport": "download",
+    "remote": "/workspace/generate/fb62ca2c-00a8-476e-8060-23b0ccbbdd61",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy curved rusted iron grapple hook with a thick shank, a cloth-wrapped grip and a short length of broken chain still attached to the ring. One hook only, no hand, no chain coil, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/1467e06b377242fa81f9a527ccc77ff7/reference-metrics.json",
+    "base": {
+      "operation_id": "32c814fa3f054b65acdffaec0c523599",
+      "remote": "feed:a534a2c04db60e2e"
+    },
+    "multiview": {
+      "operation_id": "c2f415e6b2be4e04bfff894e5529acc2",
+      "remote": "multiview:feed:a534a2c04db60e2e",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/fb62ca2c-00a8-476e-8060-23b0ccbbdd61",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "32c814fa3f054b65acdffaec0c523599",
+      "job_id": "job_39b9a597e9e843d687f87393928c7588",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/5997fd7006da468cb5ab489cd409458d/attachments-base.png",
+          "screenshot_sha256": "83c632ae9ef1b555c973bed8639233367e31e51471b353fe8609a868e68c7618"
+        },
+        "attachment_evidence_sha256": "87f62ffb38072902d46fba70779965fa3918f833d6a02882c9a1fd6181fee727",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA heavy curved rusted iron grapple hook with a thick shank, a cloth-wrapped grip and a short length of broken chain still attached to the ring. One hook only, no hand, no chain coil, no text. Draw it as hand-painted game concept art with ink outlines and flat colour blocks, no photorealism. CRITICAL FRAMING: the weapon must lie LEVEL and HORIZONTAL across the frame, seen from the side, muzzle pointing right and grip or stock at the left, filling the width of the picture. Never point the weapon at the viewer, never show the muzzle as a circle, and never stand it upright or diagonal.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "dc231a806c4da38416facb686b9801fa149b45a0666b22a854d79680d2ecf02c",
+      "intent_utc": "2026-12-04T10:29:06.958089+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/5997fd7006da468cb5ab489cd409458d/before-base.json",
+      "remote": "feed:a534a2c04db60e2e",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/8ed2c50a830548a5bdbcd7dfc4ad0db8/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "c2f415e6b2be4e04bfff894e5529acc2",
+      "job_id": "job_39b9a597e9e843d687f87393928c7588",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:a534a2c04db60e2e",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/inbox/front.jpeg",
+            "sha256": "3487fa275e4339d3402004c7f477c447a3e16b55e37d881f9afe856d55f307bd",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/inbox/side.jpeg",
+            "sha256": "dcf0fae6a98354643d2500fe05563e823788b55d653bccc82e80bf3702f5278c",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/inbox/back.jpeg",
+            "sha256": "d7d1d23861cd312f3fbff5fa08054f6ad85a54599ac7e11c736a8767b1a8ab2e",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "dc231a806c4da38416facb686b9801fa149b45a0666b22a854d79680d2ecf02c",
+      "intent_utc": "2026-12-04T10:30:38.393598+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/8ed2c50a830548a5bdbcd7dfc4ad0db8/before-multiview.json",
+      "remote": "multiview:feed:a534a2c04db60e2e",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/8ed2c50a830548a5bdbcd7dfc4ad0db8/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "61130e33f5bf46faa95bae762571c440",
+      "job_id": "job_39b9a597e9e843d687f87393928c7588",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/inbox/front.jpeg": "3487fa275e4339d3402004c7f477c447a3e16b55e37d881f9afe856d55f307bd"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/124ec722-69c9-4372-b3b6-05386ef9c391",
+          "/workspace/generate/15fc662a-90b7-4f4b-a183-a4f91270a945",
+          "/workspace/generate/1dde06e8-b24f-45dc-9a02-f3dcb181c155",
+          "/workspace/generate/35e8e3e4-cd54-4079-b037-ed3878b4db23",
+          "/workspace/generate/5efeb0d2-2941-47b6-bc50-6e6e99ae5b94",
+          "/workspace/generate/60d78664-4029-4540-b869-0a09d10cff9f",
+          "/workspace/generate/688c4623-5921-4a30-b613-f17060a312f2",
+          "/workspace/generate/6d0d6cd8-5f7b-4346-b0d0-b3c8e932e074",
+          "/workspace/generate/81ee0a05-1d40-4a1d-a967-0bf52c32ea52",
+          "/workspace/generate/8410d3b7-cdc6-40dd-a940-711419fe6517",
+          "/workspace/generate/8bae58f6-ef17-450b-9219-79c6d96a8d5d",
+          "/workspace/generate/8cf2d7de-a56e-49a6-bdf4-54f452646bcc",
+          "/workspace/generate/94083bbd-bafc-4239-b971-0dfba054dc8d",
+          "/workspace/generate/9f176afa-cf8a-4068-878c-eaeb03d2c740",
+          "/workspace/generate/db97aa6f-7eba-42d7-8754-55c9acaecbd2",
+          "/workspace/generate/dcbc3e92-beb7-428e-b58d-bff166bbed28",
+          "/workspace/generate/e0385e13-8f57-4110-8b2b-998976a92799",
+          "/workspace/generate/e08efd42-4dfc-4901-a8ec-4f6f1a90a551",
+          "/workspace/generate/e92075a7-1a35-4c6a-bfe8-8395af657442",
+          "/workspace/generate/fea4ee64-30d8-44da-8fbf-c285292a9a35",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d0d4f6d05d3df84b6af0354c66696aba82e63156205d910c2f98d4080e029ba7",
+      "intent_utc": "2026-12-04T10:33:54.201807+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/model/1a5940453aeb4b43b3efc72a97e5fd31/before-model.json",
+      "remote": "/workspace/generate/fb62ca2c-00a8-476e-8060-23b0ccbbdd61",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/model/70a0bfd48e664d3798fc63c6bee1c4f2/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/model/inbox/61130e33f5bf46faa95bae762571c440-f2c4e93d4337e52d0513f127ca16f5a11e83dd44c7a83b37a794e158baefdea6.glb",
+        "sha256": "f2c4e93d4337e52d0513f127ca16f5a11e83dd44c7a83b37a794e158baefdea6"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 3149,
+        "before": 10373,
+        "ratio": 0.30367
+      },
+      "dims_m": [
+        0.5995275974273682,
+        0.12955301254987717,
+        0.34103450179100037
+      ],
+      "geometry_max_m": [
+        0.30007103085517883,
+        0.06491308659315109,
+        0.17015144228935242
+      ],
+      "geometry_min_m": [
+        -0.29945656657218933,
+        -0.06463992595672607,
+        -0.17088305950164795
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "ad8e16d1_dddd_484c_a9c3_1b1b1e60d23e"
+      ],
+      "texture_downscale": {
+        "grappling_hook_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 3149,
+      "vertices": 2516
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.6,
+        "value": 0.6
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.3,
+          -0.0646,
+          -0.1702
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3149
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3149
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3149
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:grappling_hook_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.6,
+        "value": 0.5995275974273682
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.000307232141494751,
+          0.00013658031821250916,
+          -0.0003658086061477661
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ad8e16d1_dddd_484c_a9c3_1b1b1e60d23e"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ad8e16d1_dddd_484c_a9c3_1b1b1e60d23e"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.5995275974273682,
+        0.12955307215452194,
+        0.34103453159332275
+      ],
+      "geometry_max_m": [
+        0.30007103085517883,
+        0.06491311639547348,
+        0.1701514571905136
+      ],
+      "geometry_min_m": [
+        -0.29945656657218933,
+        -0.06463995575904846,
+        -0.17088307440280914
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "ad8e16d1_dddd_484c_a9c3_1b1b1e60d23e"
+      ],
+      "textures": 1,
+      "triangles": 3149,
+      "vertices": 2516
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3149
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3149
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:grappling_hook_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.6,
+        "value": 0.5995275974273682
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.000307232141494751,
+          0.00013658031821250916,
+          -0.0003658086061477661
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ad8e16d1_dddd_484c_a9c3_1b1b1e60d23e"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ad8e16d1_dddd_484c_a9c3_1b1b1e60d23e"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3149,
+        "value": 3149
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.5995275974273682,
+          0.12955301254987717,
+          0.34103450179100037
+        ],
+        "value": [
+          0.5995275974273682,
+          0.12955307215452194,
+          0.34103453159332275
+        ]
+      }
+    ],
+    "fbx_sha256": "0d17f67bcd0ace58b6da229b1f201bf50f72f4af96cf69356aa1ab948aaecad6",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/blender_process/ed10800407b1473485ae77922c30dbc1/textures/texture_00.png": "e82f9408a647eec934a2e68368b58a723a5beff4a763b03e63874561c64ece3d"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "ddf90cad231ae4a541f73229db1e6c4eb2d15edf6f13dc5e71ff14f4b8ad8b9d",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one heavy grappling hook: curved double flukes on a thick shank, a cloth-wrapped grip band and a short chain hanging from the ring. The outline closes and the chain hangs free.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "07a085926a594104cdeed8a029a0b090de6e0c52a89b57fea82de2e432cd9e02"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The flukes point along the model's forward axis with the ring and chain at the rear, matching the declared -Y forward in the reimport report.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "2e3861b6958b395b7d88d7696c05f51ad48dcf0947dcc75f5525a1b4078dc9b0"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Pivot at the model centre as declared, so the hook can be socketed for a throwing or tether animation.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "89c83328641a800eb6691864b2266f5292303f2330eadde77191c6841fb1f731"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, inside the triangle budget, so it works as a held or thrown prop; the chain can be a physics chain or a baked pose in Unity.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "89c83328641a800eb6691864b2266f5292303f2330eadde77191c6841fb1f731"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Rusted iron with a cloth-wrapped grip matches the reference. The bake is brighter and more orange than the reference's dark rust and should be darkened in the Unity material.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "07a085926a594104cdeed8a029a0b090de6e0c52a89b57fea82de2e432cd9e02"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present and mapped; iron, wrap and chain read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "e82f9408a647eec934a2e68368b58a723a5beff4a763b03e63874561c64ece3d"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/model_review/c19cbfcc1d024632a90f1fa0df3eed94/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/model_review/c19cbfcc1d024632a90f1fa0df3eed94/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/model_review/c19cbfcc1d024632a90f1fa0df3eed94/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/model_review/c19cbfcc1d024632a90f1fa0df3eed94/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/model_review/c19cbfcc1d024632a90f1fa0df3eed94/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/model_review/c19cbfcc1d024632a90f1fa0df3eed94/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/model/inbox/61130e33f5bf46faa95bae762571c440-f2c4e93d4337e52d0513f127ca16f5a11e83dd44c7a83b37a794e158baefdea6.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/blender_process/ed10800407b1473485ae77922c30dbc1/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/blender_process/ed10800407b1473485ae77922c30dbc1/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/fbx_check/df8fa9faafde4db68de896ea5578fd59/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/fbx_check/df8fa9faafde4db68de896ea5578fd59/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/blender_process/ed10800407b1473485ae77922c30dbc1/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_39b9a597e9e843d687f87393928c7588/blender_process/ed10800407b1473485ae77922c30dbc1/textures/texture_00.png"
+  ]
+}
