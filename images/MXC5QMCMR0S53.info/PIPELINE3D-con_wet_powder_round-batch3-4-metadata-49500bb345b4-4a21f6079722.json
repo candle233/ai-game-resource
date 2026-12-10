@@ -1,0 +1,756 @@
+{
+  "asset_id": "con_wet_powder_round",
+  "revision": "batch3-4",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.png": "fb2f206900e77c956bac4647e951771d0fc1733fef3940fd86fffb298e3d3de2",
+    "references/01-side.png": "34f72d72b2f6355cd3562b68abeba8c37bebed821d9450526234ddb060772946",
+    "references/02-back.png": "ffff26029f7382820bb77c3ae0e997d18df7b702d60ef2f4cfd775a28a01e4d3",
+    "raw_model/00-289077f3de27442f9a7dd74172666c62-75147c1ee5097ac5d17a39d21e5f0394a4a2167f5b70c18925146cde4b77e62b.glb": "75147c1ee5097ac5d17a39d21e5f0394a4a2167f5b70c18925146cde4b77e62b",
+    "blend/00-asset.blend": "0c6e5debd57d3089279cad65a0d0e08f113a4d1ebf126f5277ed4faa716726dc",
+    "preview/00-preview.png": "d82c730b874c4884ef1215ac3ff5722a5f0630ad131293082af9207c6e42011c",
+    "reimport_report/00-report.json": "497c6c91ebfb19ddb09b30fe59714ae8fe1db7fa0d278e1c2ccd3c13d70e9938",
+    "reimport_report/01-blender.log": "3653c3ffa12deee6352226b29f93b92e2f59972bd2f200f9a4db8233e2da47f7",
+    "delivery/model.fbx": "b24938abfc634e8c48a6ae5d076a6beaad314c65e6375675821d0e5d7b132ccc",
+    "delivery/textures/texture_00.png": "325451200b29ca5924708f283a60db04bae230801f35d2e4e112eafe65e0444b"
+  },
+  "contract_sha256": "040a596b10f6336d94c5635628f513d2bf132b92aac39d72ae30231949b0844c",
+  "specification": {
+    "asset_id": "con_wet_powder_round",
+    "revision": "batch3-4",
+    "asset_type": "prop",
+    "name": "Wet powder round",
+    "use": "special ammo item",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "wet",
+      "powder",
+      "round"
+    ],
+    "generation": {
+      "description": "Three cartridges coated in dark slick seaweed gel and coarse black powder grains, sitting in a shallow tin tray, one cartridge broken open to show the gritty fill. One small group only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: draw exactly ONE single view in each image, never a sheet, and add no shadow at all: the tray sits on a plain paper-white background with no drop shadow and no ground smudge. Each image is a different camera around the same tin tray. Front: the tray seen from its front long edge, with the two upright cartridges on the left and the broken cartridge lying on the right with its open mouth toward the viewer. Side: rotate the whole tray ninety degrees around the vertical axis so the camera looks along the tray short end; the near rim runs across the bottom and the upright cartridges overlap the broken one behind them. Back: the opposite long edge of the tray, showing the backs of the two upright cartridges and the underside of the broken one, with its open mouth hidden behind them. Keep the green gel drips, black bead clusters, copper cartridge bands and grey tin tray. No gun, no hand, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "separate",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThree cartridges coated in dark slick seaweed gel and coarse black powder grains, sitting in a shallow tin tray, one cartridge broken open to show the gritty fill. One small group only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: draw exactly ONE single view in each image, never a sheet, and add no shadow at all: the tray sits on a plain paper-white background with no drop shadow and no ground smudge. Each image is a different camera around the same tin tray. Front: the tray seen from its front long edge, with the two upright cartridges on the left and the broken cartridge lying on the right with its open mouth toward the viewer. Side: rotate the whole tray ninety degrees around the vertical axis so the camera looks along the tray short end; the near rim runs across the bottom and the upright cartridges overlap the broken one behind them. Back: the opposite long edge of the tray, showing the backs of the two upright cartridges and the underside of the broken one, with its open mouth hidden behind them. Keep the green gel drips, black bead clusters, copper cartridge bands and grey tin tray. No gun, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThree cartridges coated in dark slick seaweed gel and coarse black powder grains, sitting in a shallow tin tray, one cartridge broken open to show the gritty fill. One small group only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: draw exactly ONE single view in each image, never a sheet, and add no shadow at all: the tray sits on a plain paper-white background with no drop shadow and no ground smudge. Each image is a different camera around the same tin tray. Front: the tray seen from its front long edge, with the two upright cartridges on the left and the broken cartridge lying on the right with its open mouth toward the viewer. Side: rotate the whole tray ninety degrees around the vertical axis so the camera looks along the tray short end; the near rim runs across the bottom and the upright cartridges overlap the broken one behind them. Back: the opposite long edge of the tray, showing the backs of the two upright cartridges and the underside of the broken one, with its open mouth hidden behind them. Keep the green gel drips, black bead clusters, copper cartridge bands and grey tin tray. No gun, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThree cartridges coated in dark slick seaweed gel and coarse black powder grains, sitting in a shallow tin tray, one cartridge broken open to show the gritty fill. One small group only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: draw exactly ONE single view in each image, never a sheet, and add no shadow at all: the tray sits on a plain paper-white background with no drop shadow and no ground smudge. Each image is a different camera around the same tin tray. Front: the tray seen from its front long edge, with the two upright cartridges on the left and the broken cartridge lying on the right with its open mouth toward the viewer. Side: rotate the whole tray ninety degrees around the vertical axis so the camera looks along the tray short end; the near rim runs across the bottom and the upright cartridges overlap the broken one behind them. Back: the opposite long edge of the tray, showing the backs of the two upright cartridges and the underside of the broken one, with its open mouth hidden behind them. Keep the green gel drips, black bead clusters, copper cartridge bands and grey tin tray. No gun, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.07
+    },
+    "unity_use": "special ammo item",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "75147c1ee5097ac5d17a39d21e5f0394a4a2167f5b70c18925146cde4b77e62b",
+    "transport": "download",
+    "remote": "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/front.png",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/side.png",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/back.png"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThree cartridges coated in dark slick seaweed gel and coarse black powder grains, sitting in a shallow tin tray, one cartridge broken open to show the gritty fill. One small group only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: draw exactly ONE single view in each image, never a sheet, and add no shadow at all: the tray sits on a plain paper-white background with no drop shadow and no ground smudge. Each image is a different camera around the same tin tray. Front: the tray seen from its front long edge, with the two upright cartridges on the left and the broken cartridge lying on the right with its open mouth toward the viewer. Side: rotate the whole tray ninety degrees around the vertical axis so the camera looks along the tray short end; the near rim runs across the bottom and the upright cartridges overlap the broken one behind them. Back: the opposite long edge of the tray, showing the backs of the two upright cartridges and the underside of the broken one, with its open mouth hidden behind them. Keep the green gel drips, black bead clusters, copper cartridge bands and grey tin tray. No gun, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThree cartridges coated in dark slick seaweed gel and coarse black powder grains, sitting in a shallow tin tray, one cartridge broken open to show the gritty fill. One small group only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: draw exactly ONE single view in each image, never a sheet, and add no shadow at all: the tray sits on a plain paper-white background with no drop shadow and no ground smudge. Each image is a different camera around the same tin tray. Front: the tray seen from its front long edge, with the two upright cartridges on the left and the broken cartridge lying on the right with its open mouth toward the viewer. Side: rotate the whole tray ninety degrees around the vertical axis so the camera looks along the tray short end; the near rim runs across the bottom and the upright cartridges overlap the broken one behind them. Back: the opposite long edge of the tray, showing the backs of the two upright cartridges and the underside of the broken one, with its open mouth hidden behind them. Keep the green gel drips, black bead clusters, copper cartridge bands and grey tin tray. No gun, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThree cartridges coated in dark slick seaweed gel and coarse black powder grains, sitting in a shallow tin tray, one cartridge broken open to show the gritty fill. One small group only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: draw exactly ONE single view in each image, never a sheet, and add no shadow at all: the tray sits on a plain paper-white background with no drop shadow and no ground smudge. Each image is a different camera around the same tin tray. Front: the tray seen from its front long edge, with the two upright cartridges on the left and the broken cartridge lying on the right with its open mouth toward the viewer. Side: rotate the whole tray ninety degrees around the vertical axis so the camera looks along the tray short end; the near rim runs across the bottom and the upright cartridges overlap the broken one behind them. Back: the opposite long edge of the tray, showing the backs of the two upright cartridges and the underside of the broken one, with its open mouth hidden behind them. Keep the green gel drips, black bead clusters, copper cartridge bands and grey tin tray. No gun, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/a4723292fa0642f3901dca2f246fc2a0/reference-metrics.json",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/2050a2a1dee648a194226eb3b4393714/attachments-front.png",
+          "screenshot_sha256": "95671314e712d8afcc5b5c6de8e0c08b134775dd02fd619a24a0dd47916fb93f"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/front.png": "fb2f206900e77c956bac4647e951771d0fc1733fef3940fd86fffb298e3d3de2"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "fb2f206900e77c956bac4647e951771d0fc1733fef3940fd86fffb298e3d3de2"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/8ef1da8e62ae49f7bfcd02cde757dcaa/attachments-side.png",
+          "screenshot_sha256": "642a360d56e25fbc599a32ea2179524234026012663ba9a8999cd73273434c38"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/front.png": "fb2f206900e77c956bac4647e951771d0fc1733fef3940fd86fffb298e3d3de2"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "fb2f206900e77c956bac4647e951771d0fc1733fef3940fd86fffb298e3d3de2"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/8ef1da8e62ae49f7bfcd02cde757dcaa/attachments-back.png",
+          "screenshot_sha256": "4d13b86a28399b7757b8b75834cdd3543e96f995ad104f6e40738a3e3d2f7334"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "4c5d48daa6c548b793bad5385874ba32",
+      "job_id": "job_a2f40cf696b544f4b1d64bf93e0fcf87",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/2050a2a1dee648a194226eb3b4393714/attachments-front.png",
+          "screenshot_sha256": "95671314e712d8afcc5b5c6de8e0c08b134775dd02fd619a24a0dd47916fb93f"
+        },
+        "attachment_evidence_sha256": "26fb9987d314a5ad11b7c95f5a8afe9a7fa26732bfe8220b82b62685caa463d0",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThree cartridges coated in dark slick seaweed gel and coarse black powder grains, sitting in a shallow tin tray, one cartridge broken open to show the gritty fill. One small group only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: draw exactly ONE single view in each image, never a sheet, and add no shadow at all: the tray sits on a plain paper-white background with no drop shadow and no ground smudge. Each image is a different camera around the same tin tray. Front: the tray seen from its front long edge, with the two upright cartridges on the left and the broken cartridge lying on the right with its open mouth toward the viewer. Side: rotate the whole tray ninety degrees around the vertical axis so the camera looks along the tray short end; the near rim runs across the bottom and the upright cartridges overlap the broken one behind them. Back: the opposite long edge of the tray, showing the backs of the two upright cartridges and the underside of the broken one, with its open mouth hidden behind them. Keep the green gel drips, black bead clusters, copper cartridge bands and grey tin tray. No gun, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "22b9099ca32137c25e3b3fbb9bbe145ebe9ea1651a5e87909fb356a577a85e0a",
+      "intent_utc": "2026-12-06T17:45:10.219761+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/2050a2a1dee648a194226eb3b4393714/before-front.json",
+      "remote": "feed:8bf8b33f309ea2f0",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/55eedaf100f542948eca490c9c874f1d/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/front.png",
+        "sha256": "fb2f206900e77c956bac4647e951771d0fc1733fef3940fd86fffb298e3d3de2"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "735d5845b41d40d9a54f4aa4a850b4fe",
+      "job_id": "job_a2f40cf696b544f4b1d64bf93e0fcf87",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/front.png": "fb2f206900e77c956bac4647e951771d0fc1733fef3940fd86fffb298e3d3de2"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "fb2f206900e77c956bac4647e951771d0fc1733fef3940fd86fffb298e3d3de2"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/8ef1da8e62ae49f7bfcd02cde757dcaa/attachments-side.png",
+          "screenshot_sha256": "642a360d56e25fbc599a32ea2179524234026012663ba9a8999cd73273434c38"
+        },
+        "attachment_evidence_sha256": "79bbfad8fe3fdbb4ef82a457c5a2be4c772c088f86e2c89048c504cfb3fad033",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThree cartridges coated in dark slick seaweed gel and coarse black powder grains, sitting in a shallow tin tray, one cartridge broken open to show the gritty fill. One small group only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: draw exactly ONE single view in each image, never a sheet, and add no shadow at all: the tray sits on a plain paper-white background with no drop shadow and no ground smudge. Each image is a different camera around the same tin tray. Front: the tray seen from its front long edge, with the two upright cartridges on the left and the broken cartridge lying on the right with its open mouth toward the viewer. Side: rotate the whole tray ninety degrees around the vertical axis so the camera looks along the tray short end; the near rim runs across the bottom and the upright cartridges overlap the broken one behind them. Back: the opposite long edge of the tray, showing the backs of the two upright cartridges and the underside of the broken one, with its open mouth hidden behind them. Keep the green gel drips, black bead clusters, copper cartridge bands and grey tin tray. No gun, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "22b9099ca32137c25e3b3fbb9bbe145ebe9ea1651a5e87909fb356a577a85e0a",
+      "intent_utc": "2026-12-06T17:49:40.947152+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/8ef1da8e62ae49f7bfcd02cde757dcaa/before-side.json",
+      "remote": "feed:08709a6f0cd77670",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/8ef1da8e62ae49f7bfcd02cde757dcaa/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/side.png",
+        "sha256": "34f72d72b2f6355cd3562b68abeba8c37bebed821d9450526234ddb060772946"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "1edc790b2f9b4cd49d814ce0f9363737",
+      "job_id": "job_a2f40cf696b544f4b1d64bf93e0fcf87",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/front.png": "fb2f206900e77c956bac4647e951771d0fc1733fef3940fd86fffb298e3d3de2"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "fb2f206900e77c956bac4647e951771d0fc1733fef3940fd86fffb298e3d3de2"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/8ef1da8e62ae49f7bfcd02cde757dcaa/attachments-back.png",
+          "screenshot_sha256": "4d13b86a28399b7757b8b75834cdd3543e96f995ad104f6e40738a3e3d2f7334"
+        },
+        "attachment_evidence_sha256": "d2c72e0958dfe6d92afcc463721274ab25848d6f95f3efbeb0d079391fd445d5",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThree cartridges coated in dark slick seaweed gel and coarse black powder grains, sitting in a shallow tin tray, one cartridge broken open to show the gritty fill. One small group only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Fourth revision: draw exactly ONE single view in each image, never a sheet, and add no shadow at all: the tray sits on a plain paper-white background with no drop shadow and no ground smudge. Each image is a different camera around the same tin tray. Front: the tray seen from its front long edge, with the two upright cartridges on the left and the broken cartridge lying on the right with its open mouth toward the viewer. Side: rotate the whole tray ninety degrees around the vertical axis so the camera looks along the tray short end; the near rim runs across the bottom and the upright cartridges overlap the broken one behind them. Back: the opposite long edge of the tray, showing the backs of the two upright cartridges and the underside of the broken one, with its open mouth hidden behind them. Keep the green gel drips, black bead clusters, copper cartridge bands and grey tin tray. No gun, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "22b9099ca32137c25e3b3fbb9bbe145ebe9ea1651a5e87909fb356a577a85e0a",
+      "intent_utc": "2026-12-06T17:50:11.216095+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/8ef1da8e62ae49f7bfcd02cde757dcaa/before-back.json",
+      "remote": "feed:3ac21452bd3c6c2e",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/a4723292fa0642f3901dca2f246fc2a0/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/back.png",
+        "sha256": "ffff26029f7382820bb77c3ae0e997d18df7b702d60ef2f4cfd775a28a01e4d3"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "289077f3de27442f9a7dd74172666c62",
+      "job_id": "job_a2f40cf696b544f4b1d64bf93e0fcf87",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/front.png": "fb2f206900e77c956bac4647e951771d0fc1733fef3940fd86fffb298e3d3de2"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/00482aa8-679d-40e9-b4a3-f3c669ed3960",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/1c93aeb5-5404-4204-a18d-247706af5373",
+          "/workspace/generate/676d4fa5-513b-427e-9dc0-6e8d4cee38ad",
+          "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+          "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+          "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/af59a816-6133-4002-9df9-1ff43e5a28b7",
+          "/workspace/generate/c31378fe-0fa4-49ef-b169-65252426a248",
+          "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+          "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d25a02c9b027d01d0c4dd16adc093a08600f5887d937c2f4aac1fdf240db0ae4",
+      "intent_utc": "2026-12-06T17:57:04.523632+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/model/f2622662451e484a8bb594d0859693e1/before-model.json",
+      "remote": "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/model/f2622662451e484a8bb594d0859693e1/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/model/inbox/289077f3de27442f9a7dd74172666c62-75147c1ee5097ac5d17a39d21e5f0394a4a2167f5b70c18925146cde4b77e62b.glb",
+        "sha256": "75147c1ee5097ac5d17a39d21e5f0394a4a2167f5b70c18925146cde4b77e62b"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 1800,
+        "before": 10197,
+        "ratio": 0.17652
+      },
+      "dims_m": [
+        0.06979041546583176,
+        0.049335088580846786,
+        0.03674186207354069
+      ],
+      "geometry_max_m": [
+        0.03489520400762558,
+        0.024667544290423393,
+        0.018395503982901573
+      ],
+      "geometry_min_m": [
+        -0.03489521145820618,
+        -0.024667544290423393,
+        -0.018346358090639114
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "d8d11bc2_06c3_4b25_9db7_9c616a7c40ce"
+      ],
+      "texture_downscale": {
+        "19b20496-790b-405a-b6ed-d17f0530e563_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 1800,
+      "vertices": 4934
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.07,
+        "value": 0.07
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.035,
+          -0.0248,
+          -0.0183
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1800
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1800
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1800
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:19b20496-790b-405a-b6ed-d17f0530e563_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.07,
+        "value": 0.06979041546583176
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -3.725290298461914e-09,
+          0.0,
+          2.45729461312294e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "d8d11bc2_06c3_4b25_9db7_9c616a7c40ce"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "d8d11bc2_06c3_4b25_9db7_9c616a7c40ce"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.06979041546583176,
+        0.04933509603142738,
+        0.036741869524121284
+      ],
+      "geometry_max_m": [
+        0.03489520400762558,
+        0.02466754801571369,
+        0.01839550770819187
+      ],
+      "geometry_min_m": [
+        -0.03489521145820618,
+        -0.02466754801571369,
+        -0.018346361815929413
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "d8d11bc2_06c3_4b25_9db7_9c616a7c40ce"
+      ],
+      "textures": 1,
+      "triangles": 1800,
+      "vertices": 4934
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1800
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1800
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:19b20496-790b-405a-b6ed-d17f0530e563_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.07,
+        "value": 0.06979041546583176
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -3.725290298461914e-09,
+          0.0,
+          2.45729461312294e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "d8d11bc2_06c3_4b25_9db7_9c616a7c40ce"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "d8d11bc2_06c3_4b25_9db7_9c616a7c40ce"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 1800,
+        "value": 1800
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.06979041546583176,
+          0.049335088580846786,
+          0.03674186207354069
+        ],
+        "value": [
+          0.06979041546583176,
+          0.04933509603142738,
+          0.036741869524121284
+        ]
+      }
+    ],
+    "fbx_sha256": "b24938abfc634e8c48a6ae5d076a6beaad314c65e6375675821d0e5d7b132ccc",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/blender_process/f7aa16bb21eb416db5f425936e176241/textures/texture_00.png": "325451200b29ca5924708f283a60db04bae230801f35d2e4e112eafe65e0444b"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "904c92b8e08fe2f812fe7b5acfc5b22f03a5baa2ffc8457b53c7b1cc2db796b9",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one consumable group: a shallow tin tray holding two upright gel-coated cartridges and one broken cartridge lying on its side with a jagged open mouth. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "d82c730b874c4884ef1215ac3ff5722a5f0630ad131293082af9207c6e42011c"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The tray sits level with the upright cartridges on the left and the broken one lying to the right, matching the accepted front reference. Import convention matches the other props.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "497c6c91ebfb19ddb09b30fe59714ae8fe1db7fa0d278e1c2ccd3c13d70e9938"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin so the group can be placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "497c6c91ebfb19ddb09b30fe59714ae8fe1db7fa0d278e1c2ccd3c13d70e9938"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 1800 triangles inside the 3000 budget and a tray footprint under 0.07 m, so it works as a dropped or carried ammo pack.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "69dc2b833af0a2d5151b92611dd4c4c3b43f694d823dcf4d08f58ecd8b6f14c5"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Green gel, copper cartridge bands, grey tin and black bead clusters reproduce the hand-painted reference palette; the low-poly facets read as coated metal at this size.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "d82c730b874c4884ef1215ac3ff5722a5f0630ad131293082af9207c6e42011c"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; gel green, copper bands, tray grey and bead black read on the mesh with no white voids on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "325451200b29ca5924708f283a60db04bae230801f35d2e4e112eafe65e0444b"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/model_review/0e0d981a6eb74c80b9bc833ace6d94b9/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/model_review/0e0d981a6eb74c80b9bc833ace6d94b9/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/model_review/0e0d981a6eb74c80b9bc833ace6d94b9/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/model_review/0e0d981a6eb74c80b9bc833ace6d94b9/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/model_review/0e0d981a6eb74c80b9bc833ace6d94b9/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/model_review/0e0d981a6eb74c80b9bc833ace6d94b9/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/front.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/side.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/reference/inbox/back.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/model/inbox/289077f3de27442f9a7dd74172666c62-75147c1ee5097ac5d17a39d21e5f0394a4a2167f5b70c18925146cde4b77e62b.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/blender_process/f7aa16bb21eb416db5f425936e176241/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/blender_process/f7aa16bb21eb416db5f425936e176241/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/fbx_check/ad8316acebc349238a7a5a35a4969583/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/fbx_check/ad8316acebc349238a7a5a35a4969583/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/blender_process/f7aa16bb21eb416db5f425936e176241/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_a2f40cf696b544f4b1d64bf93e0fcf87/blender_process/f7aa16bb21eb416db5f425936e176241/textures/texture_00.png"
+  ]
+}

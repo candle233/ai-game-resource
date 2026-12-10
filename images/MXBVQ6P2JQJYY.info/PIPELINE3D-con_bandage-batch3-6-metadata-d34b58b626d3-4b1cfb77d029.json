@@ -1,0 +1,755 @@
+{
+  "asset_id": "con_bandage",
+  "revision": "batch3-6",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.png": "b338547488823a5ea4a89a1e6d8d3ff33a969d352429c8b9cd27f7ebc00548fb",
+    "references/01-side.png": "33bf64d6baf03264c09f1ac87d9380955116d7b11070907648f29bef1fd897c1",
+    "references/02-back.png": "8639a143c6fb8ff0c89e23e0d5ca97f505318e6aa48102f7d2d430053c3e48c0",
+    "raw_model/00-3924694c69fe441e8a2e0f73b1dc07e6-e9c15bf786251551e0e63abc0ceb6781680148424d0f96e165323d69690d2e53.glb": "e9c15bf786251551e0e63abc0ceb6781680148424d0f96e165323d69690d2e53",
+    "blend/00-asset.blend": "d5dc63febf395bcc470e17a9220d75207ff83e872595b319d6a9a3b681ba81a7",
+    "preview/00-preview.png": "c93f1d6567e0a29ebdfd126647d3fc808294012badfe2bca9f3b2104dc0ea76a",
+    "reimport_report/00-report.json": "410650a3819bfad72db274691c9efd1b8f2ff7631f5e0de1a65bca0fa90b6578",
+    "reimport_report/01-blender.log": "06a425669748db4dd59949ba5908584836606262d6a353113aea4be03c060b1e",
+    "delivery/model.fbx": "c23f5b59a5ac620714083cd9808e21803cb27cec7766b33be1a0cfd5675cc520",
+    "delivery/textures/texture_00.png": "22fc7516a6c5a12b7f47d0b8878da6cb0298d13a5dc5aa2f6bd4b6edf8e53b65"
+  },
+  "contract_sha256": "fc08fb6438b20b8c7f279e17d0fa157ceb11471ca8d25052d159d3d3e6733eaf",
+  "specification": {
+    "asset_id": "con_bandage",
+    "revision": "batch3-6",
+    "asset_type": "prop",
+    "name": "Bandage roll",
+    "use": "consumable item",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "bandage",
+      "roll"
+    ],
+    "generation": {
+      "description": "A rolled off-white old linen bandage with soft wrinkles, a loose end tucked under and a small steel safety pin holding the roll. One bandage only, no arm, no first aid box, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Sixth revision: draw exactly ONE single view in each image, never a sheet, panel row or turnaround of several drawings. The front image shows the roll from the front three-quarter angle with the safety pin and the tucked leaf; the side image shows the same roll rotated ninety degrees with the circular spiral end facing the viewer; the back image shows the far side of the roll with the pin hidden behind it. Keep the same hand-painted flat style, black ink outlines, flat colour and plain paper-white background in each single view. No arm, no first aid box, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "separate",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA rolled off-white old linen bandage with soft wrinkles, a loose end tucked under and a small steel safety pin holding the roll. One bandage only, no arm, no first aid box, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Sixth revision: draw exactly ONE single view in each image, never a sheet, panel row or turnaround of several drawings. The front image shows the roll from the front three-quarter angle with the safety pin and the tucked leaf; the side image shows the same roll rotated ninety degrees with the circular spiral end facing the viewer; the back image shows the far side of the roll with the pin hidden behind it. Keep the same hand-painted flat style, black ink outlines, flat colour and plain paper-white background in each single view. No arm, no first aid box, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA rolled off-white old linen bandage with soft wrinkles, a loose end tucked under and a small steel safety pin holding the roll. One bandage only, no arm, no first aid box, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Sixth revision: draw exactly ONE single view in each image, never a sheet, panel row or turnaround of several drawings. The front image shows the roll from the front three-quarter angle with the safety pin and the tucked leaf; the side image shows the same roll rotated ninety degrees with the circular spiral end facing the viewer; the back image shows the far side of the roll with the pin hidden behind it. Keep the same hand-painted flat style, black ink outlines, flat colour and plain paper-white background in each single view. No arm, no first aid box, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA rolled off-white old linen bandage with soft wrinkles, a loose end tucked under and a small steel safety pin holding the roll. One bandage only, no arm, no first aid box, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Sixth revision: draw exactly ONE single view in each image, never a sheet, panel row or turnaround of several drawings. The front image shows the roll from the front three-quarter angle with the safety pin and the tucked leaf; the side image shows the same roll rotated ninety degrees with the circular spiral end facing the viewer; the back image shows the far side of the roll with the pin hidden behind it. Keep the same hand-painted flat style, black ink outlines, flat colour and plain paper-white background in each single view. No arm, no first aid box, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.09
+    },
+    "unity_use": "consumable item",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "e9c15bf786251551e0e63abc0ceb6781680148424d0f96e165323d69690d2e53",
+    "transport": "download",
+    "remote": "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/front.png",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/side.png",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/back.png"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA rolled off-white old linen bandage with soft wrinkles, a loose end tucked under and a small steel safety pin holding the roll. One bandage only, no arm, no first aid box, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Sixth revision: draw exactly ONE single view in each image, never a sheet, panel row or turnaround of several drawings. The front image shows the roll from the front three-quarter angle with the safety pin and the tucked leaf; the side image shows the same roll rotated ninety degrees with the circular spiral end facing the viewer; the back image shows the far side of the roll with the pin hidden behind it. Keep the same hand-painted flat style, black ink outlines, flat colour and plain paper-white background in each single view. No arm, no first aid box, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA rolled off-white old linen bandage with soft wrinkles, a loose end tucked under and a small steel safety pin holding the roll. One bandage only, no arm, no first aid box, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Sixth revision: draw exactly ONE single view in each image, never a sheet, panel row or turnaround of several drawings. The front image shows the roll from the front three-quarter angle with the safety pin and the tucked leaf; the side image shows the same roll rotated ninety degrees with the circular spiral end facing the viewer; the back image shows the far side of the roll with the pin hidden behind it. Keep the same hand-painted flat style, black ink outlines, flat colour and plain paper-white background in each single view. No arm, no first aid box, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA rolled off-white old linen bandage with soft wrinkles, a loose end tucked under and a small steel safety pin holding the roll. One bandage only, no arm, no first aid box, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Sixth revision: draw exactly ONE single view in each image, never a sheet, panel row or turnaround of several drawings. The front image shows the roll from the front three-quarter angle with the safety pin and the tucked leaf; the side image shows the same roll rotated ninety degrees with the circular spiral end facing the viewer; the back image shows the far side of the roll with the pin hidden behind it. Keep the same hand-painted flat style, black ink outlines, flat colour and plain paper-white background in each single view. No arm, no first aid box, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/19b997689a3c4e29b1c5cfd45f4e5f2b/reference-metrics.json",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/fa3808dece1c408fab2590b6158842c7/attachments-front.png",
+          "screenshot_sha256": "1baf58870446e9391f94372c1f2226efb4ee337d52f882e240dbb2e654e77704"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/front.png": "b338547488823a5ea4a89a1e6d8d3ff33a969d352429c8b9cd27f7ebc00548fb"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "b338547488823a5ea4a89a1e6d8d3ff33a969d352429c8b9cd27f7ebc00548fb"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/1997532578b840ad90c84ef9b24356d4/attachments-side.png",
+          "screenshot_sha256": "755ee0dcb01a228efbd8fdda7af095221f993ccb10f1bf9a854b25200d9a11b6"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/front.png": "b338547488823a5ea4a89a1e6d8d3ff33a969d352429c8b9cd27f7ebc00548fb"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "b338547488823a5ea4a89a1e6d8d3ff33a969d352429c8b9cd27f7ebc00548fb"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/1997532578b840ad90c84ef9b24356d4/attachments-back.png",
+          "screenshot_sha256": "4fe9f04fb798fc717d30565fff4a3cc88273dc0b146661fb79fb47d27d2604ee"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "99776c4685404605a2c5492584a502e5",
+      "job_id": "job_22f0ef508ec743cabc35d4cbd60552f4",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/fa3808dece1c408fab2590b6158842c7/attachments-front.png",
+          "screenshot_sha256": "1baf58870446e9391f94372c1f2226efb4ee337d52f882e240dbb2e654e77704"
+        },
+        "attachment_evidence_sha256": "6a608e7aedca08e76759e6031bb93f145b273bbceea022a9e1298584c350154d",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA rolled off-white old linen bandage with soft wrinkles, a loose end tucked under and a small steel safety pin holding the roll. One bandage only, no arm, no first aid box, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Sixth revision: draw exactly ONE single view in each image, never a sheet, panel row or turnaround of several drawings. The front image shows the roll from the front three-quarter angle with the safety pin and the tucked leaf; the side image shows the same roll rotated ninety degrees with the circular spiral end facing the viewer; the back image shows the far side of the roll with the pin hidden behind it. Keep the same hand-painted flat style, black ink outlines, flat colour and plain paper-white background in each single view. No arm, no first aid box, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "faeff54df1b80f77c4a17291942abade7f467208241c560b2217491fc7245e8b",
+      "intent_utc": "2026-12-06T11:36:50.222489+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/fa3808dece1c408fab2590b6158842c7/before-front.json",
+      "remote": "feed:086129c7d8c03029",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/b4fec0843e654735bf57e531a504153b/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/front.png",
+        "sha256": "b338547488823a5ea4a89a1e6d8d3ff33a969d352429c8b9cd27f7ebc00548fb"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "5480fa0cd6b2498896a81b943c8838fb",
+      "job_id": "job_22f0ef508ec743cabc35d4cbd60552f4",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/front.png": "b338547488823a5ea4a89a1e6d8d3ff33a969d352429c8b9cd27f7ebc00548fb"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "b338547488823a5ea4a89a1e6d8d3ff33a969d352429c8b9cd27f7ebc00548fb"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/1997532578b840ad90c84ef9b24356d4/attachments-side.png",
+          "screenshot_sha256": "755ee0dcb01a228efbd8fdda7af095221f993ccb10f1bf9a854b25200d9a11b6"
+        },
+        "attachment_evidence_sha256": "611bb21c1b2a7207fd044eafa7fb32a4ba6c4830a207749c2d64a50bcdb4f19f",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA rolled off-white old linen bandage with soft wrinkles, a loose end tucked under and a small steel safety pin holding the roll. One bandage only, no arm, no first aid box, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Sixth revision: draw exactly ONE single view in each image, never a sheet, panel row or turnaround of several drawings. The front image shows the roll from the front three-quarter angle with the safety pin and the tucked leaf; the side image shows the same roll rotated ninety degrees with the circular spiral end facing the viewer; the back image shows the far side of the roll with the pin hidden behind it. Keep the same hand-painted flat style, black ink outlines, flat colour and plain paper-white background in each single view. No arm, no first aid box, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "faeff54df1b80f77c4a17291942abade7f467208241c560b2217491fc7245e8b",
+      "intent_utc": "2026-12-06T11:48:06.384467+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/1997532578b840ad90c84ef9b24356d4/before-side.json",
+      "remote": "feed:3752c1fb857cb563",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/1997532578b840ad90c84ef9b24356d4/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/side.png",
+        "sha256": "33bf64d6baf03264c09f1ac87d9380955116d7b11070907648f29bef1fd897c1"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "4840036b81f146cd85dbaba6cd3549d2",
+      "job_id": "job_22f0ef508ec743cabc35d4cbd60552f4",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/front.png": "b338547488823a5ea4a89a1e6d8d3ff33a969d352429c8b9cd27f7ebc00548fb"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "b338547488823a5ea4a89a1e6d8d3ff33a969d352429c8b9cd27f7ebc00548fb"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/1997532578b840ad90c84ef9b24356d4/attachments-back.png",
+          "screenshot_sha256": "4fe9f04fb798fc717d30565fff4a3cc88273dc0b146661fb79fb47d27d2604ee"
+        },
+        "attachment_evidence_sha256": "5927ba5eb67a21b8d161043c596d2337b86d0d864d95501e47b8e704fa3f1178",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA rolled off-white old linen bandage with soft wrinkles, a loose end tucked under and a small steel safety pin holding the roll. One bandage only, no arm, no first aid box, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Sixth revision: draw exactly ONE single view in each image, never a sheet, panel row or turnaround of several drawings. The front image shows the roll from the front three-quarter angle with the safety pin and the tucked leaf; the side image shows the same roll rotated ninety degrees with the circular spiral end facing the viewer; the back image shows the far side of the roll with the pin hidden behind it. Keep the same hand-painted flat style, black ink outlines, flat colour and plain paper-white background in each single view. No arm, no first aid box, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "faeff54df1b80f77c4a17291942abade7f467208241c560b2217491fc7245e8b",
+      "intent_utc": "2026-12-06T11:49:22.122663+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/1997532578b840ad90c84ef9b24356d4/before-back.json",
+      "remote": "feed:cb0d0492f135fa9d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/8b2215448be14055bb4bb3026cfeba25/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/back.png",
+        "sha256": "8639a143c6fb8ff0c89e23e0d5ca97f505318e6aa48102f7d2d430053c3e48c0"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "3924694c69fe441e8a2e0f73b1dc07e6",
+      "job_id": "job_22f0ef508ec743cabc35d4cbd60552f4",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/front.png": "b338547488823a5ea4a89a1e6d8d3ff33a969d352429c8b9cd27f7ebc00548fb"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/1c93aeb5-5404-4204-a18d-247706af5373",
+          "/workspace/generate/676d4fa5-513b-427e-9dc0-6e8d4cee38ad",
+          "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+          "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+          "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/98dce04b-70be-4527-80a3-61bd2b47e699",
+          "/workspace/generate/af59a816-6133-4002-9df9-1ff43e5a28b7",
+          "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+          "/workspace/generate/c31378fe-0fa4-49ef-b169-65252426a248",
+          "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+          "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "c2171b0d06c74cc17b79b9e9b3ccca843e28ae1cfe16685776c41642298b97d0",
+      "intent_utc": "2026-12-06T12:28:18.087404+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/model/c0773006f5164d309c50b581a9f71f08/before-model.json",
+      "remote": "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/model/c0773006f5164d309c50b581a9f71f08/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/model/inbox/3924694c69fe441e8a2e0f73b1dc07e6-e9c15bf786251551e0e63abc0ceb6781680148424d0f96e165323d69690d2e53.glb",
+        "sha256": "e9c15bf786251551e0e63abc0ceb6781680148424d0f96e165323d69690d2e53"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2250,
+        "before": 10478,
+        "ratio": 0.21474
+      },
+      "dims_m": [
+        0.09161225333809853,
+        0.088074941188097,
+        0.0741959661245346
+      ],
+      "geometry_max_m": [
+        0.045993585139513016,
+        0.04401201009750366,
+        0.03722376376390457
+      ],
+      "geometry_min_m": [
+        -0.04561866819858551,
+        -0.04406293109059334,
+        -0.036972202360630035
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "b2c8ff39_0095_48f0_a052_3f1d8595b9b7"
+      ],
+      "texture_downscale": {
+        "808bbae4-fa67-48bc-a41e-2ec4e1ea48c7_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 2975
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.09,
+        "value": 0.09
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.045,
+          -0.044,
+          -0.0366
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:808bbae4-fa67-48bc-a41e-2ec4e1ea48c7_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.09,
+        "value": 0.09161225333809853
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00018745847046375275,
+          -2.546049654483795e-05,
+          0.00012578070163726807
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "b2c8ff39_0095_48f0_a052_3f1d8595b9b7"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "b2c8ff39_0095_48f0_a052_3f1d8595b9b7"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.09161225333809853,
+        0.0880749560892582,
+        0.0741959810256958
+      ],
+      "geometry_max_m": [
+        0.045993585139513016,
+        0.04401201754808426,
+        0.03722377121448517
+      ],
+      "geometry_min_m": [
+        -0.04561866819858551,
+        -0.044062938541173935,
+        -0.03697220981121063
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "b2c8ff39_0095_48f0_a052_3f1d8595b9b7"
+      ],
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 2975
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:808bbae4-fa67-48bc-a41e-2ec4e1ea48c7_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.09,
+        "value": 0.09161225333809853
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00018745847046375275,
+          -2.546049654483795e-05,
+          0.00012578070163726807
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "b2c8ff39_0095_48f0_a052_3f1d8595b9b7"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "b2c8ff39_0095_48f0_a052_3f1d8595b9b7"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2250,
+        "value": 2250
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.09161225333809853,
+          0.088074941188097,
+          0.0741959661245346
+        ],
+        "value": [
+          0.09161225333809853,
+          0.0880749560892582,
+          0.0741959810256958
+        ]
+      }
+    ],
+    "fbx_sha256": "c23f5b59a5ac620714083cd9808e21803cb27cec7766b33be1a0cfd5675cc520",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/blender_process/2162904c4d76420382082251dea034f9/textures/texture_00.png": "22fc7516a6c5a12b7f47d0b8878da6cb0298d13a5dc5aa2f6bd4b6edf8e53b65"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "c4c201e1d1b66dcb7df13654f5af5eca08f83fc02f4b699e28909a61f8b13813",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one rolled bandage: the cylindrical cloth roll with the spiral end, the tucked loose leaf and the safety pin lying across it. The outline closes and the pin separates from the roll.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "c93f1d6567e0a29ebdfd126647d3fc808294012badfe2bca9f3b2104dc0ea76a"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The roll lies with its spiral end to the right and the pin toward the viewer, matching the accepted front reference's three-quarter presentation. Import convention matches the other props.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "410650a3819bfad72db274691c9efd1b8f2ff7631f5e0de1a65bca0fa90b6578"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin with residual offsets below 2e-4 m, so the bandage can be dropped or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "410650a3819bfad72db274691c9efd1b8f2ff7631f5e0de1a65bca0fa90b6578"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 2250 triangles inside the 2500 budget, 0.0916 m tall as specified, so it works as a dropped or carried consumable.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "db024fd13c3a392232dc84fd1ecd1628f3b2955f9125ae5e820ee9b471c0a1bd"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Off-white linen with warm grey creases and a steel-grey pin follow the hand-painted reference palette; the low-poly facets read as folded cloth at this size.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "c93f1d6567e0a29ebdfd126647d3fc808294012badfe2bca9f3b2104dc0ea76a"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; the linen tone, crease shading and pin grey read on the mesh with no white voids or black patches.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "22fc7516a6c5a12b7f47d0b8878da6cb0298d13a5dc5aa2f6bd4b6edf8e53b65"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/model_review/23992198166c41119e779450cdc816ae/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/model_review/23992198166c41119e779450cdc816ae/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/model_review/23992198166c41119e779450cdc816ae/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/model_review/23992198166c41119e779450cdc816ae/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/model_review/23992198166c41119e779450cdc816ae/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/model_review/23992198166c41119e779450cdc816ae/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/front.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/side.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/reference/inbox/back.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/model/inbox/3924694c69fe441e8a2e0f73b1dc07e6-e9c15bf786251551e0e63abc0ceb6781680148424d0f96e165323d69690d2e53.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/blender_process/2162904c4d76420382082251dea034f9/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/blender_process/2162904c4d76420382082251dea034f9/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/fbx_check/df209a7cacd941cba60ce2deee3951c0/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/fbx_check/df209a7cacd941cba60ce2deee3951c0/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/blender_process/2162904c4d76420382082251dea034f9/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_22f0ef508ec743cabc35d4cbd60552f4/blender_process/2162904c4d76420382082251dea034f9/textures/texture_00.png"
+  ]
+}

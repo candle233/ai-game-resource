@@ -1,0 +1,663 @@
+{
+  "asset_id": "rlc_dead_compass",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "03e5b5f4687da4101ec8c69e1e3c561379f79e593c65f4b566e5cb4a839c21c4",
+    "references/01-side.jpeg": "7e011c2e0d3b8db45c9d921a3bc5d98b2e72e3112f883b152cf6e8b11035e056",
+    "references/02-back.jpeg": "1d5353ce497bc90d129af9c382e1d8d71561facc0e3ba7ed1905d1f6d789bec0",
+    "raw_model/00-8c0c37d6cc274d87aff56575cf0b7d7e-c29a9f61682d7c99f41ab9f2f052ad0399743dc866f20fee22ac96db7f4a2258.glb": "c29a9f61682d7c99f41ab9f2f052ad0399743dc866f20fee22ac96db7f4a2258",
+    "blend/00-asset.blend": "2f2b9d4d38fc28be13f990336b4e7aea2b346731cf03adcf2e3d27fc76394a0e",
+    "preview/00-preview.png": "83ab237cecdd0cdfaf07db829ab242adbb43e9879d6b9b82d675b98e7ea3294c",
+    "reimport_report/00-report.json": "22b24d76233852d6a437f4a508fd19e0b481fae7ba3a4e8ec8891d60a81053f7",
+    "reimport_report/01-blender.log": "b8f9c94e41797345b782ab0df6891f03c6f69543d6f22acdf12f4a5e91321f99",
+    "delivery/model.fbx": "191d15a656d99c1889e6774694c8a52f3ec0a36f8ed15ddfbe529a993990694b",
+    "delivery/textures/texture_00.png": "c220ce464fc83000e96c6e730a392d570024170e8fb14410c034fb5feccdfaf6"
+  },
+  "contract_sha256": "b8eeebb7b2b78c2d3a982b49afd93b65be49f214f67bc618c0215a660cd39a3f",
+  "specification": {
+    "asset_id": "rlc_dead_compass",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Dead man's compass",
+    "use": "exploration relic",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "dead",
+      "man",
+      "compass"
+    ],
+    "generation": {
+      "description": "An oxidised brass marine compass with a scratched glass face, a bone-white needle and a dark rusted card ringed with old degree marks, the hinge of a missing lid at the edge. One compass only, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn oxidised brass marine compass with a scratched glass face, a bone-white needle and a dark rusted card ringed with old degree marks, the hinge of a missing lid at the edge. One compass only, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn oxidised brass marine compass with a scratched glass face, a bone-white needle and a dark rusted card ringed with old degree marks, the hinge of a missing lid at the edge. One compass only, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn oxidised brass marine compass with a scratched glass face, a bone-white needle and a dark rusted card ringed with old degree marks, the hinge of a missing lid at the edge. One compass only, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.11
+    },
+    "unity_use": "exploration relic",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "c29a9f61682d7c99f41ab9f2f052ad0399743dc866f20fee22ac96db7f4a2258",
+    "transport": "download",
+    "remote": "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn oxidised brass marine compass with a scratched glass face, a bone-white needle and a dark rusted card ringed with old degree marks, the hinge of a missing lid at the edge. One compass only, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/7391955a965442329c5ed80cc4042d7a/reference-metrics.json",
+    "base": {
+      "operation_id": "26913f90b6794b15afda088f83bc1119",
+      "remote": "feed:04f99ea40cfb9364"
+    },
+    "multiview": {
+      "operation_id": "0deebeab1f4d4cb99a4de6c58ca11a4b",
+      "remote": "multiview:feed:04f99ea40cfb9364",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "26913f90b6794b15afda088f83bc1119",
+      "job_id": "job_df6673f3391440abaff388c348a28099",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/57ad5905074f42eea8b79d4c67694bf2/attachments-base.png",
+          "screenshot_sha256": "1fb459eb631859315bda05bc8ff799fee99b31e9709cee8f8815e0ba32e30471"
+        },
+        "attachment_evidence_sha256": "75d428d896e3974ed86d0bc9c6ed9b5887fbaef860766141367ec100cd55749c",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn oxidised brass marine compass with a scratched glass face, a bone-white needle and a dark rusted card ringed with old degree marks, the hinge of a missing lid at the edge. One compass only, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "c2265965eb0cf14632a1cd0b9b20b53580cf6a453aeba6e5b1fa1c860433a6dc",
+      "intent_utc": "2026-12-06T04:32:49.513631+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/57ad5905074f42eea8b79d4c67694bf2/before-base.json",
+      "remote": "feed:04f99ea40cfb9364",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/bc569ea1ba8d4b00a973b9586c8b5af9/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "0deebeab1f4d4cb99a4de6c58ca11a4b",
+      "job_id": "job_df6673f3391440abaff388c348a28099",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:04f99ea40cfb9364",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/inbox/front.jpeg",
+            "sha256": "03e5b5f4687da4101ec8c69e1e3c561379f79e593c65f4b566e5cb4a839c21c4",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/inbox/side.jpeg",
+            "sha256": "7e011c2e0d3b8db45c9d921a3bc5d98b2e72e3112f883b152cf6e8b11035e056",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/inbox/back.jpeg",
+            "sha256": "1d5353ce497bc90d129af9c382e1d8d71561facc0e3ba7ed1905d1f6d789bec0",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "c2265965eb0cf14632a1cd0b9b20b53580cf6a453aeba6e5b1fa1c860433a6dc",
+      "intent_utc": "2026-12-06T04:34:42.407571+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/bc569ea1ba8d4b00a973b9586c8b5af9/before-multiview.json",
+      "remote": "multiview:feed:04f99ea40cfb9364",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/bc569ea1ba8d4b00a973b9586c8b5af9/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "8c0c37d6cc274d87aff56575cf0b7d7e",
+      "job_id": "job_df6673f3391440abaff388c348a28099",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/inbox/front.jpeg": "03e5b5f4687da4101ec8c69e1e3c561379f79e593c65f4b566e5cb4a839c21c4"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/1c93aeb5-5404-4204-a18d-247706af5373",
+          "/workspace/generate/36d6fe8b-7714-4ae2-8fca-f193da1d0926",
+          "/workspace/generate/676d4fa5-513b-427e-9dc0-6e8d4cee38ad",
+          "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+          "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+          "/workspace/generate/78d23b54-aac5-4fb5-b0ff-d856870151bb",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/98dce04b-70be-4527-80a3-61bd2b47e699",
+          "/workspace/generate/af59a816-6133-4002-9df9-1ff43e5a28b7",
+          "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+          "/workspace/generate/cb68500f-c0b7-4b32-9289-9d8adddd36ab",
+          "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+          "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "10a7bfbe83d3ebd1e25f576c66907af1c8024667b1b788c03b0a58159c828397",
+      "intent_utc": "2026-12-06T04:38:33.954504+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/model/d4285e6dae1240ef93b6bbd18d88eeb1/before-model.json",
+      "remote": "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/model/d4285e6dae1240ef93b6bbd18d88eeb1/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/model/inbox/8c0c37d6cc274d87aff56575cf0b7d7e-c29a9f61682d7c99f41ab9f2f052ad0399743dc866f20fee22ac96db7f4a2258.glb",
+        "sha256": "c29a9f61682d7c99f41ab9f2f052ad0399743dc866f20fee22ac96db7f4a2258"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2700,
+        "before": 9925,
+        "ratio": 0.27204
+      },
+      "dims_m": [
+        0.11006754636764526,
+        0.03894488327205181,
+        0.1083904542028904
+      ],
+      "geometry_max_m": [
+        0.055006299167871475,
+        0.019442696124315262,
+        0.05417172238230705
+      ],
+      "geometry_min_m": [
+        -0.05506124719977379,
+        -0.01950218714773655,
+        -0.054218731820583344
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_970bd627_f929_4329_9d2a_6a474b58c639"
+      ],
+      "texture_downscale": {
+        "vintage_compass_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 3691
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.11,
+        "value": 0.11
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.055,
+          -0.0194,
+          -0.0543
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:vintage_compass_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.11,
+        "value": 0.11006754636764526
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -2.7474015951156616e-05,
+          -2.974551171064377e-05,
+          -2.3504719138145447e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_970bd627_f929_4329_9d2a_6a474b58c639"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_970bd627_f929_4329_9d2a_6a474b58c639"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.11006754636764526,
+        0.038944901898503304,
+        0.10839046165347099
+      ],
+      "geometry_max_m": [
+        0.055006299167871475,
+        0.019442705437541008,
+        0.05417172610759735
+      ],
+      "geometry_min_m": [
+        -0.05506124719977379,
+        -0.019502196460962296,
+        -0.05421873554587364
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_970bd627_f929_4329_9d2a_6a474b58c639"
+      ],
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 3691
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:vintage_compass_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.11,
+        "value": 0.11006754636764526
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -2.7474015951156616e-05,
+          -2.974551171064377e-05,
+          -2.3504719138145447e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_970bd627_f929_4329_9d2a_6a474b58c639"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_970bd627_f929_4329_9d2a_6a474b58c639"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2700,
+        "value": 2700
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.11006754636764526,
+          0.03894488327205181,
+          0.1083904542028904
+        ],
+        "value": [
+          0.11006754636764526,
+          0.038944901898503304,
+          0.10839046165347099
+        ]
+      }
+    ],
+    "fbx_sha256": "191d15a656d99c1889e6774694c8a52f3ec0a36f8ed15ddfbe529a993990694b",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/blender_process/e1d163cc8de647a1a81673177c98ae5b/textures/texture_00.png": "c220ce464fc83000e96c6e730a392d570024170e8fb14410c034fb5feccdfaf6"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "1f10ff149a8d959737bc1c17f58b0bc1ef9a53b358df9e5401b582411badb1ce",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one marine compass: thick brass case, dark degree-ringed card, bone-white needle and the three-barrel hinge at the edge for the missing lid. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "83ab237cecdd0cdfaf07db829ab242adbb43e9879d6b9b82d675b98e7ea3294c"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The compass lies face up with the hinge on its edge, matching the reference's front view. Same import convention as the other accepted relics.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "22b24d76233852d6a437f4a508fd19e0b481fae7ba3a4e8ec8891d60a81053f7"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The reimport report passes pivot_at_origin with residual offsets below 3e-5 m, so the compass can be held or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "22b24d76233852d6a437f4a508fd19e0b481fae7ba3a4e8ec8891d60a81053f7"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, 2700 triangles inside the 3000 budget and 0.11 m across as specified, so it works as a held relic; the needle can be re-authored as a separate rotating piece in Unity.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "3b95e8ad75c195862c1e5eb35101208bc0e29bf7811b74872c39dc3adbf3d017"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Oxidised brass with green patina, a dark degree card and a bone needle follow the reference's hand-painted palette; the bake is a little softer than the front illustration, so the Unity material can sharpen the card contrast.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "83ab237cecdd0cdfaf07db829ab242adbb43e9879d6b9b82d675b98e7ea3294c"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; brass, patina, card markings and the needle read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "c220ce464fc83000e96c6e730a392d570024170e8fb14410c034fb5feccdfaf6"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/model_review/1c26544bffaf4cee92ffe65e223909f8/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/model_review/1c26544bffaf4cee92ffe65e223909f8/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/model_review/1c26544bffaf4cee92ffe65e223909f8/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/model_review/1c26544bffaf4cee92ffe65e223909f8/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/model_review/1c26544bffaf4cee92ffe65e223909f8/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/model_review/1c26544bffaf4cee92ffe65e223909f8/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/model/inbox/8c0c37d6cc274d87aff56575cf0b7d7e-c29a9f61682d7c99f41ab9f2f052ad0399743dc866f20fee22ac96db7f4a2258.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/blender_process/e1d163cc8de647a1a81673177c98ae5b/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/blender_process/e1d163cc8de647a1a81673177c98ae5b/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/fbx_check/798a1d7a714f49f7a8167daef2c78fcf/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/fbx_check/798a1d7a714f49f7a8167daef2c78fcf/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/blender_process/e1d163cc8de647a1a81673177c98ae5b/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_df6673f3391440abaff388c348a28099/blender_process/e1d163cc8de647a1a81673177c98ae5b/textures/texture_00.png"
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "asset_id": "res_coin_pile",
+  "revision": "batch3-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.png": "f34d43e97311b0f767f68a8038c9b999806753a1ea6d943be39b709d10c91b1b",
+    "references/01-side.png": "bea4d1f892ff4de14fff66a359b89d60f984fb6aebbb72e04ac67b14c6f4a10d",
+    "references/02-back.png": "a3ff83732bb011e70686a2e7e36d08aca38bebb9eb54d765c61a01fbaf79ba75",
+    "raw_model/00-75533f3b425941b9ac913fb6e6d1d592-9ddfa6e3cfd062380abb8f9c39bc459ce000a1ebbefb51ed3cf96b372ddef206.glb": "9ddfa6e3cfd062380abb8f9c39bc459ce000a1ebbefb51ed3cf96b372ddef206",
+    "blend/00-asset.blend": "cb5c4b8528529c1a2c431762591b59519fab84d33cadc069caea265466bd68cd",
+    "preview/00-preview.png": "0c2d0d56fa2124f025b22e33dbfa64f2650ff0babad696761ff0845e4cba387f",
+    "reimport_report/00-report.json": "d12076a754517514b7e38d9ff3df2c0c7729fd83f72e636d718ff7c45a4b03c2",
+    "reimport_report/01-blender.log": "c85793f2d997f3d6a5a7d92b0935f0ee204951c9360f03e91179acfaf147580d",
+    "delivery/model.fbx": "3ad8bbaf4a0509a10ac11533be3f284ad9198b9edbd67e27ddca7a80a35bcdf6",
+    "delivery/textures/texture_00.png": "952aaab25232137c6e3a89f4613e60bd8e1eeca10505da725a7223feeb60a12b"
+  },
+  "contract_sha256": "f042cd19fc8c593865539e699efece2c5d610b6f2443f269b0ffe97d5a639085",
+  "specification": {
+    "asset_id": "res_coin_pile",
+    "revision": "batch3-2",
+    "asset_type": "prop",
+    "name": "Old coin pile",
+    "use": "currency resource",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "old",
+      "coin",
+      "pile"
+    ],
+    "generation": {
+      "description": "A small pile of worn heavy maritime coins of mixed eras beside an open drawstring pouch, the coins dull silver and tarnished brass with illegible stamped patterns. One pile with one pouch, no hand, no chest, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images added glossy specular highlights across the leather and a soft grey drop shadow under the group. Remove both completely: the pouch is matte painted leather with flat shading, and the whole group sits on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the drawstring pouch with its open mouth and the mixed silver and brass coins spilled to its right. Side: the same pouch rotated ninety degrees around the vertical axis, the coil of coins mostly hidden behind the leather body. Back: the far side of the pouch with the coin pile hidden behind it. Keep the black ink outlines, flat colour fills, dull silver and tarnished brass coin tones. No hand, no chest, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "separate",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small pile of worn heavy maritime coins of mixed eras beside an open drawstring pouch, the coins dull silver and tarnished brass with illegible stamped patterns. One pile with one pouch, no hand, no chest, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images added glossy specular highlights across the leather and a soft grey drop shadow under the group. Remove both completely: the pouch is matte painted leather with flat shading, and the whole group sits on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the drawstring pouch with its open mouth and the mixed silver and brass coins spilled to its right. Side: the same pouch rotated ninety degrees around the vertical axis, the coil of coins mostly hidden behind the leather body. Back: the far side of the pouch with the coin pile hidden behind it. Keep the black ink outlines, flat colour fills, dull silver and tarnished brass coin tones. No hand, no chest, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small pile of worn heavy maritime coins of mixed eras beside an open drawstring pouch, the coins dull silver and tarnished brass with illegible stamped patterns. One pile with one pouch, no hand, no chest, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images added glossy specular highlights across the leather and a soft grey drop shadow under the group. Remove both completely: the pouch is matte painted leather with flat shading, and the whole group sits on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the drawstring pouch with its open mouth and the mixed silver and brass coins spilled to its right. Side: the same pouch rotated ninety degrees around the vertical axis, the coil of coins mostly hidden behind the leather body. Back: the far side of the pouch with the coin pile hidden behind it. Keep the black ink outlines, flat colour fills, dull silver and tarnished brass coin tones. No hand, no chest, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small pile of worn heavy maritime coins of mixed eras beside an open drawstring pouch, the coins dull silver and tarnished brass with illegible stamped patterns. One pile with one pouch, no hand, no chest, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images added glossy specular highlights across the leather and a soft grey drop shadow under the group. Remove both completely: the pouch is matte painted leather with flat shading, and the whole group sits on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the drawstring pouch with its open mouth and the mixed silver and brass coins spilled to its right. Side: the same pouch rotated ninety degrees around the vertical axis, the coil of coins mostly hidden behind the leather body. Back: the far side of the pouch with the coin pile hidden behind it. Keep the black ink outlines, flat colour fills, dull silver and tarnished brass coin tones. No hand, no chest, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.16
+    },
+    "unity_use": "currency resource",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "9ddfa6e3cfd062380abb8f9c39bc459ce000a1ebbefb51ed3cf96b372ddef206",
+    "transport": "download",
+    "remote": "/workspace/generate/e5536bbc-fa58-45ec-8c59-04a5835773b1",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/front.png",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/side.png",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/back.png"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small pile of worn heavy maritime coins of mixed eras beside an open drawstring pouch, the coins dull silver and tarnished brass with illegible stamped patterns. One pile with one pouch, no hand, no chest, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images added glossy specular highlights across the leather and a soft grey drop shadow under the group. Remove both completely: the pouch is matte painted leather with flat shading, and the whole group sits on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the drawstring pouch with its open mouth and the mixed silver and brass coins spilled to its right. Side: the same pouch rotated ninety degrees around the vertical axis, the coil of coins mostly hidden behind the leather body. Back: the far side of the pouch with the coin pile hidden behind it. Keep the black ink outlines, flat colour fills, dull silver and tarnished brass coin tones. No hand, no chest, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small pile of worn heavy maritime coins of mixed eras beside an open drawstring pouch, the coins dull silver and tarnished brass with illegible stamped patterns. One pile with one pouch, no hand, no chest, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images added glossy specular highlights across the leather and a soft grey drop shadow under the group. Remove both completely: the pouch is matte painted leather with flat shading, and the whole group sits on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the drawstring pouch with its open mouth and the mixed silver and brass coins spilled to its right. Side: the same pouch rotated ninety degrees around the vertical axis, the coil of coins mostly hidden behind the leather body. Back: the far side of the pouch with the coin pile hidden behind it. Keep the black ink outlines, flat colour fills, dull silver and tarnished brass coin tones. No hand, no chest, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small pile of worn heavy maritime coins of mixed eras beside an open drawstring pouch, the coins dull silver and tarnished brass with illegible stamped patterns. One pile with one pouch, no hand, no chest, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images added glossy specular highlights across the leather and a soft grey drop shadow under the group. Remove both completely: the pouch is matte painted leather with flat shading, and the whole group sits on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the drawstring pouch with its open mouth and the mixed silver and brass coins spilled to its right. Side: the same pouch rotated ninety degrees around the vertical axis, the coil of coins mostly hidden behind the leather body. Back: the far side of the pouch with the coin pile hidden behind it. Keep the black ink outlines, flat colour fills, dull silver and tarnished brass coin tones. No hand, no chest, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/afe0b3d7636b4359898a2634721ab483/reference-metrics.json",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/e47023d2517c4a6984653f326bde735a/attachments-front.png",
+          "screenshot_sha256": "13a57a16e12982ed20b4bee9e4bf661a26a168429089ccf55d34117351cea59e"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/front.png": "f34d43e97311b0f767f68a8038c9b999806753a1ea6d943be39b709d10c91b1b"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "f34d43e97311b0f767f68a8038c9b999806753a1ea6d943be39b709d10c91b1b"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/cb8b0418188b4fb7a566f64f945d2ca2/attachments-side.png",
+          "screenshot_sha256": "0016f30a0da00e6f5002ff8dbb5c584169d1dbb9cb058dce717291d8042e4f1b"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/front.png": "f34d43e97311b0f767f68a8038c9b999806753a1ea6d943be39b709d10c91b1b"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "f34d43e97311b0f767f68a8038c9b999806753a1ea6d943be39b709d10c91b1b"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/cb8b0418188b4fb7a566f64f945d2ca2/attachments-back.png",
+          "screenshot_sha256": "acf056e8513bfb47184a46e66be40a6181554c5b48a7af70fd5cc744f8e347de"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/e5536bbc-fa58-45ec-8c59-04a5835773b1",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "f41d679c55db41c48c0c2d714573bb26",
+      "job_id": "job_690563fe5ed440d988a158ea13246c1a",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/e47023d2517c4a6984653f326bde735a/attachments-front.png",
+          "screenshot_sha256": "13a57a16e12982ed20b4bee9e4bf661a26a168429089ccf55d34117351cea59e"
+        },
+        "attachment_evidence_sha256": "365d3d3b7d6bd316e8be66c154ea5b46406604b95d97b059c2e86422f3b35f49",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small pile of worn heavy maritime coins of mixed eras beside an open drawstring pouch, the coins dull silver and tarnished brass with illegible stamped patterns. One pile with one pouch, no hand, no chest, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images added glossy specular highlights across the leather and a soft grey drop shadow under the group. Remove both completely: the pouch is matte painted leather with flat shading, and the whole group sits on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the drawstring pouch with its open mouth and the mixed silver and brass coins spilled to its right. Side: the same pouch rotated ninety degrees around the vertical axis, the coil of coins mostly hidden behind the leather body. Back: the far side of the pouch with the coin pile hidden behind it. Keep the black ink outlines, flat colour fills, dull silver and tarnished brass coin tones. No hand, no chest, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "63484294059f312cf1e6190ce04cab64b8e08ccd6f1a85466a08316e86f3b20c",
+      "intent_utc": "2026-12-06T19:13:15.148665+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/e47023d2517c4a6984653f326bde735a/before-front.json",
+      "remote": "feed:c7a997baa6b94c25",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/fd357e62632f4e00813fddf1d0f24a39/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/front.png",
+        "sha256": "f34d43e97311b0f767f68a8038c9b999806753a1ea6d943be39b709d10c91b1b"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "c4dedbd2b236471cb84ffbb93371c930",
+      "job_id": "job_690563fe5ed440d988a158ea13246c1a",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/front.png": "f34d43e97311b0f767f68a8038c9b999806753a1ea6d943be39b709d10c91b1b"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "f34d43e97311b0f767f68a8038c9b999806753a1ea6d943be39b709d10c91b1b"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/cb8b0418188b4fb7a566f64f945d2ca2/attachments-side.png",
+          "screenshot_sha256": "0016f30a0da00e6f5002ff8dbb5c584169d1dbb9cb058dce717291d8042e4f1b"
+        },
+        "attachment_evidence_sha256": "9b11a4dc0693e45dd32ed0749fe6ad144f71ca6ec9a655f8cd110fff15f87bd9",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small pile of worn heavy maritime coins of mixed eras beside an open drawstring pouch, the coins dull silver and tarnished brass with illegible stamped patterns. One pile with one pouch, no hand, no chest, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images added glossy specular highlights across the leather and a soft grey drop shadow under the group. Remove both completely: the pouch is matte painted leather with flat shading, and the whole group sits on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the drawstring pouch with its open mouth and the mixed silver and brass coins spilled to its right. Side: the same pouch rotated ninety degrees around the vertical axis, the coil of coins mostly hidden behind the leather body. Back: the far side of the pouch with the coin pile hidden behind it. Keep the black ink outlines, flat colour fills, dull silver and tarnished brass coin tones. No hand, no chest, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "63484294059f312cf1e6190ce04cab64b8e08ccd6f1a85466a08316e86f3b20c",
+      "intent_utc": "2026-12-06T19:16:33.660733+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/cb8b0418188b4fb7a566f64f945d2ca2/before-side.json",
+      "remote": "feed:e52aba38e788e101",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/cb8b0418188b4fb7a566f64f945d2ca2/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/side.png",
+        "sha256": "bea4d1f892ff4de14fff66a359b89d60f984fb6aebbb72e04ac67b14c6f4a10d"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "84b0acfe5186482f8bc8c39dbfd4bfe1",
+      "job_id": "job_690563fe5ed440d988a158ea13246c1a",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/front.png": "f34d43e97311b0f767f68a8038c9b999806753a1ea6d943be39b709d10c91b1b"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "f34d43e97311b0f767f68a8038c9b999806753a1ea6d943be39b709d10c91b1b"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/cb8b0418188b4fb7a566f64f945d2ca2/attachments-back.png",
+          "screenshot_sha256": "acf056e8513bfb47184a46e66be40a6181554c5b48a7af70fd5cc744f8e347de"
+        },
+        "attachment_evidence_sha256": "62e7fa111748a883004716013b8531cf288ac55069d643098ea18c83ae07b5bc",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small pile of worn heavy maritime coins of mixed eras beside an open drawstring pouch, the coins dull silver and tarnished brass with illegible stamped patterns. One pile with one pouch, no hand, no chest, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images added glossy specular highlights across the leather and a soft grey drop shadow under the group. Remove both completely: the pouch is matte painted leather with flat shading, and the whole group sits on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the drawstring pouch with its open mouth and the mixed silver and brass coins spilled to its right. Side: the same pouch rotated ninety degrees around the vertical axis, the coil of coins mostly hidden behind the leather body. Back: the far side of the pouch with the coin pile hidden behind it. Keep the black ink outlines, flat colour fills, dull silver and tarnished brass coin tones. No hand, no chest, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "63484294059f312cf1e6190ce04cab64b8e08ccd6f1a85466a08316e86f3b20c",
+      "intent_utc": "2026-12-06T19:17:00.534047+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/cb8b0418188b4fb7a566f64f945d2ca2/before-back.json",
+      "remote": "feed:4cb22e34d5fe26f7",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/afe0b3d7636b4359898a2634721ab483/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/back.png",
+        "sha256": "a3ff83732bb011e70686a2e7e36d08aca38bebb9eb54d765c61a01fbaf79ba75"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "75533f3b425941b9ac913fb6e6d1d592",
+      "job_id": "job_690563fe5ed440d988a158ea13246c1a",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/front.png": "f34d43e97311b0f767f68a8038c9b999806753a1ea6d943be39b709d10c91b1b"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/00482aa8-679d-40e9-b4a3-f3c669ed3960",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+          "/workspace/generate/1c93aeb5-5404-4204-a18d-247706af5373",
+          "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+          "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+          "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/c31378fe-0fa4-49ef-b169-65252426a248",
+          "/workspace/generate/c4175916-63d4-408a-8b3e-161f4a860986",
+          "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+          "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "5a80f0a17f0ee69e3fe537784f5d5b04d86978c15d350269b30b32d1ea85d99b",
+      "intent_utc": "2026-12-06T19:18:55.961038+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/model/e8e74b90c98e4e7bb6a227e3715ef2a6/before-model.json",
+      "remote": "/workspace/generate/e5536bbc-fa58-45ec-8c59-04a5835773b1",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/model/e8e74b90c98e4e7bb6a227e3715ef2a6/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/model/inbox/75533f3b425941b9ac913fb6e6d1d592-9ddfa6e3cfd062380abb8f9c39bc459ce000a1ebbefb51ed3cf96b372ddef206.glb",
+        "sha256": "9ddfa6e3cfd062380abb8f9c39bc459ce000a1ebbefb51ed3cf96b372ddef206"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2249,
+        "before": 11189,
+        "ratio": 0.20109
+      },
+      "dims_m": [
+        0.14994771778583527,
+        0.16230092197656631,
+        0.10973647981882095
+      ],
+      "geometry_max_m": [
+        0.0742044672369957,
+        0.08069786429405212,
+        0.0546836294233799
+      ],
+      "geometry_min_m": [
+        -0.07574325054883957,
+        -0.08160305768251419,
+        -0.055052850395441055
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_837385cb_97e0_4119_a2e2_8e42bcdac833"
+      ],
+      "texture_downscale": {
+        "e5536bbc-fa58-45ec-8c59-04a5835773b1_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2249,
+      "vertices": 3182
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.16,
+        "value": 0.16
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.0741,
+          -0.08,
+          -0.0544
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2249
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2249
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2249
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:e5536bbc-fa58-45ec-8c59-04a5835773b1_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.16,
+        "value": 0.16230092197656631
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.000769391655921936,
+          -0.0004525966942310333,
+          -0.0001846104860305786
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_837385cb_97e0_4119_a2e2_8e42bcdac833"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_837385cb_97e0_4119_a2e2_8e42bcdac833"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.14994771778583527,
+        0.1623009368777275,
+        0.10973650962114334
+      ],
+      "geometry_max_m": [
+        0.0742044672369957,
+        0.08069787174463272,
+        0.05468364432454109
+      ],
+      "geometry_min_m": [
+        -0.07574325054883957,
+        -0.08160306513309479,
+        -0.05505286529660225
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_837385cb_97e0_4119_a2e2_8e42bcdac833"
+      ],
+      "textures": 1,
+      "triangles": 2249,
+      "vertices": 3182
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2249
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2249
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:e5536bbc-fa58-45ec-8c59-04a5835773b1_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.16,
+        "value": 0.1623009368777275
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.000769391655921936,
+          -0.0004525966942310333,
+          -0.0001846104860305786
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_837385cb_97e0_4119_a2e2_8e42bcdac833"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_837385cb_97e0_4119_a2e2_8e42bcdac833"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2249,
+        "value": 2249
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.14994771778583527,
+          0.16230092197656631,
+          0.10973647981882095
+        ],
+        "value": [
+          0.14994771778583527,
+          0.1623009368777275,
+          0.10973650962114334
+        ]
+      }
+    ],
+    "fbx_sha256": "3ad8bbaf4a0509a10ac11533be3f284ad9198b9edbd67e27ddca7a80a35bcdf6",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/blender_process/3a0710bce2a94efda85c43c600b70f26/textures/texture_00.png": "952aaab25232137c6e3a89f4613e60bd8e1eeca10505da725a7223feeb60a12b"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "7d5744f36fa89b998dff2e0db4a3c54a77fdb4bacb77f051f0d1821d6d5c6e21",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one resource group: a plump drawstring pouch with knots and a small fan of coins in front of it. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "0c2d0d56fa2124f025b22e33dbfa64f2650ff0babad696761ff0845e4cba387f"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pouch stands upright with its drawstring on the front face and the coins spilled toward the viewer, matching the accepted front reference. Import convention matches the other props.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "d12076a754517514b7e38d9ff3df2c0c7729fd83f72e636d718ff7c45a4b03c2"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin so the group can be dropped or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "d12076a754517514b7e38d9ff3df2c0c7729fd83f72e636d718ff7c45a4b03c2"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 2249 triangles inside the 2500 budget and a 0.16 m group size, so it works as a loot or currency pickup.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "bce219432154e9d3b98df58e5124595762c8c50b3e37c4da1c5d924bc32af8a1"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Warm brown leather, dull silver and tarnished brass coins follow the hand-painted reference palette; the flat tan shading reads as painted hide at this size.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "0c2d0d56fa2124f025b22e33dbfa64f2650ff0babad696761ff0845e4cba387f"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; leather tone, cord, silver coin faces and brass coin faces all read with no white voids or black patches.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "952aaab25232137c6e3a89f4613e60bd8e1eeca10505da725a7223feeb60a12b"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/model_review/cef64770bacc4d8385ba72092d3b671c/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/model_review/cef64770bacc4d8385ba72092d3b671c/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/model_review/cef64770bacc4d8385ba72092d3b671c/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/model_review/cef64770bacc4d8385ba72092d3b671c/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/model_review/cef64770bacc4d8385ba72092d3b671c/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/model_review/cef64770bacc4d8385ba72092d3b671c/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/front.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/side.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/reference/inbox/back.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/model/inbox/75533f3b425941b9ac913fb6e6d1d592-9ddfa6e3cfd062380abb8f9c39bc459ce000a1ebbefb51ed3cf96b372ddef206.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/blender_process/3a0710bce2a94efda85c43c600b70f26/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/blender_process/3a0710bce2a94efda85c43c600b70f26/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/fbx_check/91b1766381fb40ab9b69d789ef5cf989/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/fbx_check/91b1766381fb40ab9b69d789ef5cf989/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/blender_process/3a0710bce2a94efda85c43c600b70f26/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_690563fe5ed440d988a158ea13246c1a/blender_process/3a0710bce2a94efda85c43c600b70f26/textures/texture_00.png"
+  ]
+}

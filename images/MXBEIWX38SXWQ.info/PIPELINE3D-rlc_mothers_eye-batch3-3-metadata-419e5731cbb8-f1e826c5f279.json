@@ -1,0 +1,663 @@
+{
+  "asset_id": "rlc_mothers_eye",
+  "revision": "batch3-3",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "3f26c8381120b258dfb2f6e58304ef9a3b82e8f058a2beca966a87094705b9b8",
+    "references/01-side.jpeg": "982ef66b10fb771bf32c3c707a4ee9c0fbaaa428219b6001870c3d9f59f0fa29",
+    "references/02-back.jpeg": "eb37f0cd27f3eb31fa1ddb68cb7223b1619f65487087192ed691368a4448a483",
+    "raw_model/00-7d47bd840c14478190859c8dff634f8b-cedda93107e1e883277814a79f8334a4dba502ec71c13d9edeaa859d3e662392.glb": "cedda93107e1e883277814a79f8334a4dba502ec71c13d9edeaa859d3e662392",
+    "blend/00-asset.blend": "1531b8ac18f9b909191b210d9e023bcdca065c9689932a662253ddb75b9c8485",
+    "preview/00-preview.png": "539b0f41022f873670705af9d0ed46086d698be5ad55c2cfb84d9a2218b71626",
+    "reimport_report/00-report.json": "50ae96edaebe741f757727df83519f5e5a7f2d7a266ea7933f1f5c5079d04809",
+    "reimport_report/01-blender.log": "4d91480af23bcd943dd786862a6f901883d43279090cfd402fe2a867adb05346",
+    "delivery/model.fbx": "27e3a3c0800c90fb75406813c82aa91521bcc8fd32d488daf44d4eba1c7ca09d",
+    "delivery/textures/texture_00.png": "dc964a34dda1ce7f8f1d29c6443d941bb0d183b01776f9ad91a1533ba0f3e1de"
+  },
+  "contract_sha256": "be0db3d27f75ce20b1fe0d7a5730810e7f181f5c124572210c1d7935f847964f",
+  "specification": {
+    "asset_id": "rlc_mothers_eye",
+    "revision": "batch3-3",
+    "asset_type": "prop",
+    "name": "Mother's eye pendant",
+    "use": "endgame relic",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "mother",
+      "eye",
+      "pendant"
+    ],
+    "generation": {
+      "description": "A dark carved stone and metal box pendant set with a single wet glossy deep-sea eye in the centre that looks straight ahead, a thin chain loop at the top and fine engraved border lines. One pendant only, frontal, unsettling but not gory, no wearer, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the chain still leaves the top of the frame. Remove the chain entirely: the pendant has only a small iron suspension loop, one ring, at the top edge, drawn completely inside the picture with clear margin above it. No chain links and no cord. Keep the octagonal dark carved stone box, the four rusted iron straps, the glossy teal eye with vertical pupil and the faint carved marks. One pendant only, frontal, no wearer, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA dark carved stone and metal box pendant set with a single wet glossy deep-sea eye in the centre that looks straight ahead, a thin chain loop at the top and fine engraved border lines. One pendant only, frontal, unsettling but not gory, no wearer, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the chain still leaves the top of the frame. Remove the chain entirely: the pendant has only a small iron suspension loop, one ring, at the top edge, drawn completely inside the picture with clear margin above it. No chain links and no cord. Keep the octagonal dark carved stone box, the four rusted iron straps, the glossy teal eye with vertical pupil and the faint carved marks. One pendant only, frontal, no wearer, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA dark carved stone and metal box pendant set with a single wet glossy deep-sea eye in the centre that looks straight ahead, a thin chain loop at the top and fine engraved border lines. One pendant only, frontal, unsettling but not gory, no wearer, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the chain still leaves the top of the frame. Remove the chain entirely: the pendant has only a small iron suspension loop, one ring, at the top edge, drawn completely inside the picture with clear margin above it. No chain links and no cord. Keep the octagonal dark carved stone box, the four rusted iron straps, the glossy teal eye with vertical pupil and the faint carved marks. One pendant only, frontal, no wearer, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA dark carved stone and metal box pendant set with a single wet glossy deep-sea eye in the centre that looks straight ahead, a thin chain loop at the top and fine engraved border lines. One pendant only, frontal, unsettling but not gory, no wearer, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the chain still leaves the top of the frame. Remove the chain entirely: the pendant has only a small iron suspension loop, one ring, at the top edge, drawn completely inside the picture with clear margin above it. No chain links and no cord. Keep the octagonal dark carved stone box, the four rusted iron straps, the glossy teal eye with vertical pupil and the faint carved marks. One pendant only, frontal, no wearer, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.14
+    },
+    "unity_use": "endgame relic",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "cedda93107e1e883277814a79f8334a4dba502ec71c13d9edeaa859d3e662392",
+    "transport": "download",
+    "remote": "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA dark carved stone and metal box pendant set with a single wet glossy deep-sea eye in the centre that looks straight ahead, a thin chain loop at the top and fine engraved border lines. One pendant only, frontal, unsettling but not gory, no wearer, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the chain still leaves the top of the frame. Remove the chain entirely: the pendant has only a small iron suspension loop, one ring, at the top edge, drawn completely inside the picture with clear margin above it. No chain links and no cord. Keep the octagonal dark carved stone box, the four rusted iron straps, the glossy teal eye with vertical pupil and the faint carved marks. One pendant only, frontal, no wearer, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/f3ad6dcf88d749f8a88696fcefa500a2/reference-metrics.json",
+    "base": {
+      "operation_id": "6edb7d7cdec344ec8bf376d7cf5ac165",
+      "remote": "feed:69eef2cb9c45f748"
+    },
+    "multiview": {
+      "operation_id": "755eba17e6c34b448ec931abf8da6657",
+      "remote": "multiview:feed:69eef2cb9c45f748",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "6edb7d7cdec344ec8bf376d7cf5ac165",
+      "job_id": "job_0c4bbfeb94ac4e60aa20880e3e4b2503",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/95eb3d47d9df453ab2b2fbfa7a08f681/attachments-base.png",
+          "screenshot_sha256": "14c4f10e977d18409d6ec816c2eccc42c2e841b39ec9f643e7a3f7b515d01a25"
+        },
+        "attachment_evidence_sha256": "317ee2b26279aa521ced700e9c5a91cc7c4317a1fdf42240972c2069a13a55cb",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA dark carved stone and metal box pendant set with a single wet glossy deep-sea eye in the centre that looks straight ahead, a thin chain loop at the top and fine engraved border lines. One pendant only, frontal, unsettling but not gory, no wearer, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the chain still leaves the top of the frame. Remove the chain entirely: the pendant has only a small iron suspension loop, one ring, at the top edge, drawn completely inside the picture with clear margin above it. No chain links and no cord. Keep the octagonal dark carved stone box, the four rusted iron straps, the glossy teal eye with vertical pupil and the faint carved marks. One pendant only, frontal, no wearer, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "ef928eb36407a9913f46649e25cff40429fe6b01cda5fd5f03a7943d399511b2",
+      "intent_utc": "2026-12-06T05:13:30.698256+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/95eb3d47d9df453ab2b2fbfa7a08f681/before-base.json",
+      "remote": "feed:69eef2cb9c45f748",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/31c2b7c1712442a99623d24f80ddcdf7/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "755eba17e6c34b448ec931abf8da6657",
+      "job_id": "job_0c4bbfeb94ac4e60aa20880e3e4b2503",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:69eef2cb9c45f748",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/inbox/front.jpeg",
+            "sha256": "3f26c8381120b258dfb2f6e58304ef9a3b82e8f058a2beca966a87094705b9b8",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/inbox/side.jpeg",
+            "sha256": "982ef66b10fb771bf32c3c707a4ee9c0fbaaa428219b6001870c3d9f59f0fa29",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/inbox/back.jpeg",
+            "sha256": "eb37f0cd27f3eb31fa1ddb68cb7223b1619f65487087192ed691368a4448a483",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "ef928eb36407a9913f46649e25cff40429fe6b01cda5fd5f03a7943d399511b2",
+      "intent_utc": "2026-12-06T05:15:46.120017+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/31c2b7c1712442a99623d24f80ddcdf7/before-multiview.json",
+      "remote": "multiview:feed:69eef2cb9c45f748",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/31c2b7c1712442a99623d24f80ddcdf7/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "7d47bd840c14478190859c8dff634f8b",
+      "job_id": "job_0c4bbfeb94ac4e60aa20880e3e4b2503",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/inbox/front.jpeg": "3f26c8381120b258dfb2f6e58304ef9a3b82e8f058a2beca966a87094705b9b8"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/1c93aeb5-5404-4204-a18d-247706af5373",
+          "/workspace/generate/36d6fe8b-7714-4ae2-8fca-f193da1d0926",
+          "/workspace/generate/676d4fa5-513b-427e-9dc0-6e8d4cee38ad",
+          "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+          "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+          "/workspace/generate/78d23b54-aac5-4fb5-b0ff-d856870151bb",
+          "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/98dce04b-70be-4527-80a3-61bd2b47e699",
+          "/workspace/generate/af59a816-6133-4002-9df9-1ff43e5a28b7",
+          "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+          "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+          "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d30eef978cacc6880b7cbe6f47b748cbd517afe08b2d82802f6189278ed5e322",
+      "intent_utc": "2026-12-06T05:19:55.873829+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/model/4240f6e47f9d4ac5a3f34ec733775bc0/before-model.json",
+      "remote": "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/model/4240f6e47f9d4ac5a3f34ec733775bc0/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/model/inbox/7d47bd840c14478190859c8dff634f8b-cedda93107e1e883277814a79f8334a4dba502ec71c13d9edeaa859d3e662392.glb",
+        "sha256": "cedda93107e1e883277814a79f8334a4dba502ec71c13d9edeaa859d3e662392"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 3150,
+        "before": 9772,
+        "ratio": 0.32235
+      },
+      "dims_m": [
+        0.11567976325750351,
+        0.029004422947764397,
+        0.14031948894262314
+      ],
+      "geometry_max_m": [
+        0.05785367637872696,
+        0.014503964222967625,
+        0.07031948864459991
+      ],
+      "geometry_min_m": [
+        -0.05782608687877655,
+        -0.014500458724796772,
+        -0.07000000029802322
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "ceabbf7d_3c32_40b7_b3f7_728dd9540c00"
+      ],
+      "texture_downscale": {
+        "fed6784d-2157-46dd-99b3-9290a4980aa5_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 4027
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.14,
+        "value": 0.14
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.0578,
+          -0.0144,
+          -0.07
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:fed6784d-2157-46dd-99b3-9290a4980aa5_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.14,
+        "value": 0.14031948894262314
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          1.3794749975204468e-05,
+          1.7527490854263306e-06,
+          0.00015974417328834534
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ceabbf7d_3c32_40b7_b3f7_728dd9540c00"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ceabbf7d_3c32_40b7_b3f7_728dd9540c00"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.11567976325750351,
+        0.029004445299506187,
+        0.14031948894262314
+      ],
+      "geometry_max_m": [
+        0.05785367637872696,
+        0.01450397539883852,
+        0.07031948864459991
+      ],
+      "geometry_min_m": [
+        -0.05782608687877655,
+        -0.014500469900667667,
+        -0.07000000029802322
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "ceabbf7d_3c32_40b7_b3f7_728dd9540c00"
+      ],
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 4027
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:fed6784d-2157-46dd-99b3-9290a4980aa5_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.14,
+        "value": 0.14031948894262314
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          1.3794749975204468e-05,
+          1.7527490854263306e-06,
+          0.00015974417328834534
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ceabbf7d_3c32_40b7_b3f7_728dd9540c00"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ceabbf7d_3c32_40b7_b3f7_728dd9540c00"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3150,
+        "value": 3150
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.11567976325750351,
+          0.029004422947764397,
+          0.14031948894262314
+        ],
+        "value": [
+          0.11567976325750351,
+          0.029004445299506187,
+          0.14031948894262314
+        ]
+      }
+    ],
+    "fbx_sha256": "27e3a3c0800c90fb75406813c82aa91521bcc8fd32d488daf44d4eba1c7ca09d",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/blender_process/7a9d851f09e34473a48abe8a70e18917/textures/texture_00.png": "dc964a34dda1ce7f8f1d29c6443d941bb0d183b01776f9ad91a1533ba0f3e1de"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "b18d0a2c51258448a2ffbdee1fb12b84f4e844d1b6bb1a86d88fd7f187552aa9",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one box pendant: octagonal stone case, four rusted straps, ring loop at the top and a large glossy teal eye with a vertical pupil set in a raised rim. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "539b0f41022f873670705af9d0ed46086d698be5ad55c2cfb84d9a2218b71626"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pendant stands face forward with the ring loop on top, matching the reference's frontal view. Same import convention as the other accepted relics.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "50ae96edaebe741f757727df83519f5e5a7f2d7a266ea7933f1f5c5079d04809"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The reimport report passes pivot_at_origin with residual offsets below 2e-4 m, so the pendant can be hung or carried without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "50ae96edaebe741f757727df83519f5e5a7f2d7a266ea7933f1f5c5079d04809"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, 3150 triangles inside the 3500 budget and 0.14 m tall as specified, so it works as a worn charm or a ritual relic on an altar.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "17a6457e6cc87ade349a483f9c8ed69adc50538345ac24312a0b8871db6a6bab"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Dark stone, rusted iron straps and the wet teal eye follow the hand-painted reference palette; the eye keeps its painted highlight and vertical pupil after the bake.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "539b0f41022f873670705af9d0ed46086d698be5ad55c2cfb84d9a2218b71626"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; stone, rust, straps and the teal eye read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "dc964a34dda1ce7f8f1d29c6443d941bb0d183b01776f9ad91a1533ba0f3e1de"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/model_review/c0670db877ef49d689397b931dbbf3b2/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/model_review/c0670db877ef49d689397b931dbbf3b2/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/model_review/c0670db877ef49d689397b931dbbf3b2/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/model_review/c0670db877ef49d689397b931dbbf3b2/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/model_review/c0670db877ef49d689397b931dbbf3b2/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/model_review/c0670db877ef49d689397b931dbbf3b2/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/model/inbox/7d47bd840c14478190859c8dff634f8b-cedda93107e1e883277814a79f8334a4dba502ec71c13d9edeaa859d3e662392.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/blender_process/7a9d851f09e34473a48abe8a70e18917/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/blender_process/7a9d851f09e34473a48abe8a70e18917/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/fbx_check/187cf1828ed7413dab0019f43f4719f7/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/fbx_check/187cf1828ed7413dab0019f43f4719f7/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/blender_process/7a9d851f09e34473a48abe8a70e18917/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_0c4bbfeb94ac4e60aa20880e3e4b2503/blender_process/7a9d851f09e34473a48abe8a70e18917/textures/texture_00.png"
+  ]
+}

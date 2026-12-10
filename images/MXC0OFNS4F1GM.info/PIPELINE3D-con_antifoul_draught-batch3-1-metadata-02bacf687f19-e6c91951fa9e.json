@@ -1,0 +1,663 @@
+{
+  "asset_id": "con_antifoul_draught",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "fca9b733a5c71b9e10243c28c56d1fcffecbc1e028a6d4b38574f2938607b462",
+    "references/01-side.jpeg": "7e68eeb7a3f7d77a35eb406d5852c1fe55a0956beb8d8aaa8353a3db35685f12",
+    "references/02-back.jpeg": "a8deb0eddd04fe11ff04fffd006b4e0321ebccdbaafbfa8778df3e901b094df2",
+    "raw_model/00-51db6ca7f2fc4d23bfa7408114d041a5-b7758d5eb88bad7eb575950f3570ba5763a77bffdbc7f7d5eb6dc220ef886863.glb": "b7758d5eb88bad7eb575950f3570ba5763a77bffdbc7f7d5eb6dc220ef886863",
+    "blend/00-asset.blend": "0f32cddfdd5144b8c1f0a902855d59f2e2f38fc071431b967d69942b8880e4e2",
+    "preview/00-preview.png": "af256cf713cd20b9cfdb39969f65fa31ff54259f5465aff4fbd85d8c2c603fe8",
+    "reimport_report/00-report.json": "602040e7316563a08aff348ca2e9a6cb766c0a5542be095f8cc6e7481356ef86",
+    "reimport_report/01-blender.log": "be185d1957107934570d1ec626440475c889c37c9340930c1e26469f32fa52d9",
+    "delivery/model.fbx": "619584aa24d557f1856e8841c6af40071d9d71865e509e95d93b1ad985227a6c",
+    "delivery/textures/texture_00.png": "9ec74b9eb67c3bfb1d415071f9a56dc72e322b00d3ce68ae8b4346c1b2558f4b"
+  },
+  "contract_sha256": "4353c669ebc800f9924e8c0d22fda3b524cb1dcb76592ad6ab0996667591f4f5",
+  "specification": {
+    "asset_id": "con_antifoul_draught",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Antifoul black draught",
+    "use": "consumable item",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "antifoul",
+      "black",
+      "draught"
+    ],
+    "generation": {
+      "description": "A narrow-necked clear old glass medicine bottle filled with a thick warm black liquid that seems to curl inside, a plain cork and no label. One bottle only, no label, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA narrow-necked clear old glass medicine bottle filled with a thick warm black liquid that seems to curl inside, a plain cork and no label. One bottle only, no label, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA narrow-necked clear old glass medicine bottle filled with a thick warm black liquid that seems to curl inside, a plain cork and no label. One bottle only, no label, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA narrow-necked clear old glass medicine bottle filled with a thick warm black liquid that seems to curl inside, a plain cork and no label. One bottle only, no label, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.16
+    },
+    "unity_use": "consumable item",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "b7758d5eb88bad7eb575950f3570ba5763a77bffdbc7f7d5eb6dc220ef886863",
+    "transport": "download",
+    "remote": "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA narrow-necked clear old glass medicine bottle filled with a thick warm black liquid that seems to curl inside, a plain cork and no label. One bottle only, no label, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/ddb952263ece4d1caa3061bc185b09b2/reference-metrics.json",
+    "base": {
+      "operation_id": "4f2176c794944b9cb9be891a465b1e3c",
+      "remote": "feed:3ba70a1529eaf683"
+    },
+    "multiview": {
+      "operation_id": "d1d057a45be4475684d064f60a3c83bb",
+      "remote": "multiview:feed:3ba70a1529eaf683",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "4f2176c794944b9cb9be891a465b1e3c",
+      "job_id": "job_9d9a544db0414523abe00e707800673a",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/e1c29892f9bc4f2cbb8bd848694ea03e/attachments-base.png",
+          "screenshot_sha256": "f59d876b2dcf28730fdfbc64e5c492232567d6d92a99419b98a1a913876f7e78"
+        },
+        "attachment_evidence_sha256": "aa80df3485751c11b15c1234638ee8aad90d01435dba5c90e14272d7a41123e5",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA narrow-necked clear old glass medicine bottle filled with a thick warm black liquid that seems to curl inside, a plain cork and no label. One bottle only, no label, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "fcd09d4aca87996178dbc56ae3de26737ff17a3b44f3b7dd1add32a34abb37b3",
+      "intent_utc": "2026-12-06T15:23:12.310570+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/e1c29892f9bc4f2cbb8bd848694ea03e/before-base.json",
+      "remote": "feed:3ba70a1529eaf683",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/1bfcaa149c0f414aaaaeb292560e1f19/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "d1d057a45be4475684d064f60a3c83bb",
+      "job_id": "job_9d9a544db0414523abe00e707800673a",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:3ba70a1529eaf683",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/inbox/front.jpeg",
+            "sha256": "fca9b733a5c71b9e10243c28c56d1fcffecbc1e028a6d4b38574f2938607b462",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/inbox/side.jpeg",
+            "sha256": "7e68eeb7a3f7d77a35eb406d5852c1fe55a0956beb8d8aaa8353a3db35685f12",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/inbox/back.jpeg",
+            "sha256": "a8deb0eddd04fe11ff04fffd006b4e0321ebccdbaafbfa8778df3e901b094df2",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "fcd09d4aca87996178dbc56ae3de26737ff17a3b44f3b7dd1add32a34abb37b3",
+      "intent_utc": "2026-12-06T15:26:20.730071+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/1bfcaa149c0f414aaaaeb292560e1f19/before-multiview.json",
+      "remote": "multiview:feed:3ba70a1529eaf683",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/55cc2596678a4a9ea51e99a5452344f0/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "51db6ca7f2fc4d23bfa7408114d041a5",
+      "job_id": "job_9d9a544db0414523abe00e707800673a",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/inbox/front.jpeg": "fca9b733a5c71b9e10243c28c56d1fcffecbc1e028a6d4b38574f2938607b462"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/1c93aeb5-5404-4204-a18d-247706af5373",
+          "/workspace/generate/676d4fa5-513b-427e-9dc0-6e8d4cee38ad",
+          "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+          "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+          "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+          "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/98dce04b-70be-4527-80a3-61bd2b47e699",
+          "/workspace/generate/af59a816-6133-4002-9df9-1ff43e5a28b7",
+          "/workspace/generate/c31378fe-0fa4-49ef-b169-65252426a248",
+          "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+          "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "0b50536a3d3e78e9377a60a09aaa276bb93efd3020aa2597d53a884ea37ccef1",
+      "intent_utc": "2026-12-06T15:34:30.947027+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/model/2a416b25aaca424a84d89eee7840ffac/before-model.json",
+      "remote": "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/model/2a416b25aaca424a84d89eee7840ffac/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/model/inbox/51db6ca7f2fc4d23bfa7408114d041a5-b7758d5eb88bad7eb575950f3570ba5763a77bffdbc7f7d5eb6dc220ef886863.glb",
+        "sha256": "b7758d5eb88bad7eb575950f3570ba5763a77bffdbc7f7d5eb6dc220ef886863"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2700,
+        "before": 10543,
+        "ratio": 0.25609
+      },
+      "dims_m": [
+        0.08177400752902031,
+        0.08205251768231392,
+        0.16074823588132858
+      ],
+      "geometry_max_m": [
+        0.040895648300647736,
+        0.0409180223941803,
+        0.08036795258522034
+      ],
+      "geometry_min_m": [
+        -0.040878359228372574,
+        -0.04113449528813362,
+        -0.08038028329610825
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_83fd2a40_22b2_427a_9970_5012f3122685"
+      ],
+      "texture_downscale": {
+        "chocolate_sauce_bottle_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 3018
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.16,
+        "value": 0.16
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.0408,
+          -0.0408,
+          -0.08
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:chocolate_sauce_bottle_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.16,
+        "value": 0.16074823588132858
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          8.644536137580872e-06,
+          -0.00010823644697666168,
+          -6.165355443954468e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_83fd2a40_22b2_427a_9970_5012f3122685"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_83fd2a40_22b2_427a_9970_5012f3122685"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.08177400752902031,
+        0.0820525474846363,
+        0.16074825078248978
+      ],
+      "geometry_max_m": [
+        0.040895648300647736,
+        0.04091803729534149,
+        0.08036796003580093
+      ],
+      "geometry_min_m": [
+        -0.040878359228372574,
+        -0.041134510189294815,
+        -0.08038029074668884
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_83fd2a40_22b2_427a_9970_5012f3122685"
+      ],
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 3018
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:chocolate_sauce_bottle_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.16,
+        "value": 0.16074825078248978
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          8.644536137580872e-06,
+          -0.00010823644697666168,
+          -6.165355443954468e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_83fd2a40_22b2_427a_9970_5012f3122685"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_83fd2a40_22b2_427a_9970_5012f3122685"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2700,
+        "value": 2700
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.08177400752902031,
+          0.08205251768231392,
+          0.16074823588132858
+        ],
+        "value": [
+          0.08177400752902031,
+          0.0820525474846363,
+          0.16074825078248978
+        ]
+      }
+    ],
+    "fbx_sha256": "619584aa24d557f1856e8841c6af40071d9d71865e509e95d93b1ad985227a6c",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/blender_process/16f5fc36230a400296ece34e9d034891/textures/texture_00.png": "9ec74b9eb67c3bfb1d415071f9a56dc72e322b00d3ce68ae8b4346c1b2558f4b"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "a795a2cf4bff06337b855ce64bca2f854ea21778ed37e2a604f3fab44baa42e4",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one corked medicine bottle: narrow neck with a flared lip, rounded shoulders, squat body and a cork on top. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "af256cf713cd20b9cfdb39969f65fa31ff54259f5465aff4fbd85d8c2c603fe8"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The bottle stands upright with the cork up and body down, matching the accepted front reference. Import convention matches the other props.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "602040e7316563a08aff348ca2e9a6cb766c0a5542be095f8cc6e7481356ef86"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin so the bottle can be placed on any surface without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "602040e7316563a08aff348ca2e9a6cb766c0a5542be095f8cc6e7481356ef86"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 2700 triangles inside the 3000 budget and 0.16 m tall, so it works as a dropped or carried consumable.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "bd83a74f515502de53019ed80cc3703cadb21b205f984b66fc9fb2b5ae0ee210"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Pale mint glass, a dark umber liquid and a tan cork reproduce the hand-painted reference palette; the faceted body reads as flat painted glass at this size.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "af256cf713cd20b9cfdb39969f65fa31ff54259f5465aff4fbd85d8c2c603fe8"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; glass tint, dark liquid and cork tones read on the mesh with no white voids or black patches.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "9ec74b9eb67c3bfb1d415071f9a56dc72e322b00d3ce68ae8b4346c1b2558f4b"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/model_review/4d2b3771994744ffa3d233ac489ec1a5/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/model_review/4d2b3771994744ffa3d233ac489ec1a5/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/model_review/4d2b3771994744ffa3d233ac489ec1a5/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/model_review/4d2b3771994744ffa3d233ac489ec1a5/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/model_review/4d2b3771994744ffa3d233ac489ec1a5/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/model_review/4d2b3771994744ffa3d233ac489ec1a5/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/model/inbox/51db6ca7f2fc4d23bfa7408114d041a5-b7758d5eb88bad7eb575950f3570ba5763a77bffdbc7f7d5eb6dc220ef886863.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/blender_process/16f5fc36230a400296ece34e9d034891/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/blender_process/16f5fc36230a400296ece34e9d034891/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/fbx_check/a156261366de4f8e94f667aaa2ecd07e/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/fbx_check/a156261366de4f8e94f667aaa2ecd07e/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/blender_process/16f5fc36230a400296ece34e9d034891/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d9a544db0414523abe00e707800673a/blender_process/16f5fc36230a400296ece34e9d034891/textures/texture_00.png"
+  ]
+}

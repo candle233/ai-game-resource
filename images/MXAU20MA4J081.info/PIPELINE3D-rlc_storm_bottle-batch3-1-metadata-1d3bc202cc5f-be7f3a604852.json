@@ -1,0 +1,662 @@
+{
+  "asset_id": "rlc_storm_bottle",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "3594ff64d852645c624326886dfb2c98b070f863d807f99ffa9a52e331caddf1",
+    "references/01-side.jpeg": "7a4e5b5081505f17c799bd7636d5b82fb79a68fe9ec139efa2dfee9e765c0cf4",
+    "references/02-back.jpeg": "fc5fcc6b2dac0646e19c89a8bb4f0de93e40c9771480c532cdce61a9124b3b90",
+    "raw_model/00-33c6da9317d44c419fb1f83ddd8489de-5d3ab2caee0ce506db87b281f04ac4b3844d8a43f95da853610acb1e9288089e.glb": "5d3ab2caee0ce506db87b281f04ac4b3844d8a43f95da853610acb1e9288089e",
+    "blend/00-asset.blend": "a98da211f48f4724a5bd327d30811a4d93e202a3d0acb41693d47445655ed2bd",
+    "preview/00-preview.png": "9b035b9118b3b269372190a256e4a25891678881d80028b3ef85aad69b8ff6c2",
+    "reimport_report/00-report.json": "8e74cc7bb76420b0ec90d71fc1e73199b04cccaa2bc7b40d9569f630aa6fd47f",
+    "reimport_report/01-blender.log": "399536772e9b81aced23cc8358a287885dfabdc15384e5f67a27d7857ca48a28",
+    "delivery/model.fbx": "249aa1fc11dc7b05d8e0e629d029644ec78db1b6e2362bd13cd6be087760984a",
+    "delivery/textures/texture_00.png": "ae5b6c08269e2e0e72b097942bab2955038281b71d2824be3d1d2952cde6d22d"
+  },
+  "contract_sha256": "498831ff44ba0c068a5582a6d05884412ffc09e501cc535aca482b6fd17f36f1",
+  "specification": {
+    "asset_id": "rlc_storm_bottle",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Storm bottle",
+    "use": "teleport relic",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "storm",
+      "bottle"
+    ],
+    "generation": {
+      "description": "A cork-stoppered glass storm bottle containing a tiny dark swirling storm cloud with a faint glow, tilted as if the storm leans toward one side. One bottle only, no stand, no liquid spill, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA cork-stoppered glass storm bottle containing a tiny dark swirling storm cloud with a faint glow, tilted as if the storm leans toward one side. One bottle only, no stand, no liquid spill, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA cork-stoppered glass storm bottle containing a tiny dark swirling storm cloud with a faint glow, tilted as if the storm leans toward one side. One bottle only, no stand, no liquid spill, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA cork-stoppered glass storm bottle containing a tiny dark swirling storm cloud with a faint glow, tilted as if the storm leans toward one side. One bottle only, no stand, no liquid spill, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.22
+    },
+    "unity_use": "teleport relic",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "5d3ab2caee0ce506db87b281f04ac4b3844d8a43f95da853610acb1e9288089e",
+    "transport": "download",
+    "remote": "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA cork-stoppered glass storm bottle containing a tiny dark swirling storm cloud with a faint glow, tilted as if the storm leans toward one side. One bottle only, no stand, no liquid spill, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/125a0486ffd64414842274e7dd13fb70/reference-metrics.json",
+    "base": {
+      "operation_id": "89195b7382c24e4ea16396d0065996c4",
+      "remote": "feed:1d6bef554e31a3a9"
+    },
+    "multiview": {
+      "operation_id": "3571653b78414ee8b0d7bd2f76ddfa07",
+      "remote": "multiview:feed:1d6bef554e31a3a9",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "89195b7382c24e4ea16396d0065996c4",
+      "job_id": "job_823292aef5de45688a9e88db1037f607",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/64af69b43d3e47afba4894e976dbb01b/attachments-base.png",
+          "screenshot_sha256": "27049ab87daf6be419fa3bdc51251d47070e6a82f980774b4de8ce2f8d0c9886"
+        },
+        "attachment_evidence_sha256": "589c5ba68a7947dc05ef2a3d4a180aa0ab5d02a664ae8178bb500384d4cc3f23",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA cork-stoppered glass storm bottle containing a tiny dark swirling storm cloud with a faint glow, tilted as if the storm leans toward one side. One bottle only, no stand, no liquid spill, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "0095646fe47cf929fefe9bf0bea09fc60410f05ec7e0b6a061fbc521241776bd",
+      "intent_utc": "2026-12-05T19:16:36.084960+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/64af69b43d3e47afba4894e976dbb01b/before-base.json",
+      "remote": "feed:1d6bef554e31a3a9",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/83e33478acbb4498a76931669aeae968/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "3571653b78414ee8b0d7bd2f76ddfa07",
+      "job_id": "job_823292aef5de45688a9e88db1037f607",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:1d6bef554e31a3a9",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/inbox/front.jpeg",
+            "sha256": "3594ff64d852645c624326886dfb2c98b070f863d807f99ffa9a52e331caddf1",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/inbox/side.jpeg",
+            "sha256": "7a4e5b5081505f17c799bd7636d5b82fb79a68fe9ec139efa2dfee9e765c0cf4",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/inbox/back.jpeg",
+            "sha256": "fc5fcc6b2dac0646e19c89a8bb4f0de93e40c9771480c532cdce61a9124b3b90",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "0095646fe47cf929fefe9bf0bea09fc60410f05ec7e0b6a061fbc521241776bd",
+      "intent_utc": "2026-12-05T19:19:33.027441+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/83e33478acbb4498a76931669aeae968/before-multiview.json",
+      "remote": "multiview:feed:1d6bef554e31a3a9",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/83e33478acbb4498a76931669aeae968/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "33c6da9317d44c419fb1f83ddd8489de",
+      "job_id": "job_823292aef5de45688a9e88db1037f607",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/inbox/front.jpeg": "3594ff64d852645c624326886dfb2c98b070f863d807f99ffa9a52e331caddf1"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/086c5ba6-7e50-4097-9c5e-71c43573d173",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/1c93aeb5-5404-4204-a18d-247706af5373",
+          "/workspace/generate/23a66a60-3885-4347-b29e-2caf232404cf",
+          "/workspace/generate/36d6fe8b-7714-4ae2-8fca-f193da1d0926",
+          "/workspace/generate/496b4108-4cc3-479e-8fc6-ddfcac541f1a",
+          "/workspace/generate/676d4fa5-513b-427e-9dc0-6e8d4cee38ad",
+          "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+          "/workspace/generate/78d23b54-aac5-4fb5-b0ff-d856870151bb",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/98dce04b-70be-4527-80a3-61bd2b47e699",
+          "/workspace/generate/af59a816-6133-4002-9df9-1ff43e5a28b7",
+          "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+          "/workspace/generate/cb68500f-c0b7-4b32-9289-9d8adddd36ab",
+          "/workspace/generate/cc7fa59f-0b5b-4031-9a57-0da15147338b",
+          "/workspace/generate/e9ed7d45-4cbf-461f-841e-e605233bfc35",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "e204b1f14bbae720ec789c9f8517ac0d713287008f4722ec7adf7d5bdfaf882c",
+      "intent_utc": "2026-12-05T19:29:25.843878+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/model/7381a19e3323469fa3e67443df2cae03/before-model.json",
+      "remote": "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/model/7381a19e3323469fa3e67443df2cae03/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/model/inbox/33c6da9317d44c419fb1f83ddd8489de-5d3ab2caee0ce506db87b281f04ac4b3844d8a43f95da853610acb1e9288089e.glb",
+        "sha256": "5d3ab2caee0ce506db87b281f04ac4b3844d8a43f95da853610acb1e9288089e"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 3150,
+        "before": 10922,
+        "ratio": 0.28841
+      },
+      "dims_m": [
+        0.15497232973575592,
+        0.15408746898174286,
+        0.22028719633817673
+      ],
+      "geometry_max_m": [
+        0.07752927392721176,
+        0.07700537145137787,
+        0.11052188277244568
+      ],
+      "geometry_min_m": [
+        -0.07744305580854416,
+        -0.07708209753036499,
+        -0.10976531356573105
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "db7bfe2b_c865_4682_8444_9c151bc2122f"
+      ],
+      "texture_downscale": {
+        "fe321018-ee58-4f9d-b7d3-d286ede15c80_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 4236
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.22,
+        "value": 0.22
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.0771,
+          -0.077,
+          -0.11
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:fe321018-ee58-4f9d-b7d3-d286ede15c80_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.22,
+        "value": 0.22028719633817673
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          4.310905933380127e-05,
+          -3.836303949356079e-05,
+          0.00037828460335731506
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "db7bfe2b_c865_4682_8444_9c151bc2122f"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "db7bfe2b_c865_4682_8444_9c151bc2122f"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.15497232973575592,
+        0.15408749878406525,
+        0.22028722614049911
+      ],
+      "geometry_max_m": [
+        0.07752927392721176,
+        0.07700538635253906,
+        0.11052189767360687
+      ],
+      "geometry_min_m": [
+        -0.07744305580854416,
+        -0.07708211243152618,
+        -0.10976532846689224
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "db7bfe2b_c865_4682_8444_9c151bc2122f"
+      ],
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 4236
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:fe321018-ee58-4f9d-b7d3-d286ede15c80_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.22,
+        "value": 0.22028722614049911
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          4.310905933380127e-05,
+          -3.836303949356079e-05,
+          0.00037828460335731506
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "db7bfe2b_c865_4682_8444_9c151bc2122f"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "db7bfe2b_c865_4682_8444_9c151bc2122f"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3150,
+        "value": 3150
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.15497232973575592,
+          0.15408746898174286,
+          0.22028719633817673
+        ],
+        "value": [
+          0.15497232973575592,
+          0.15408749878406525,
+          0.22028722614049911
+        ]
+      }
+    ],
+    "fbx_sha256": "249aa1fc11dc7b05d8e0e629d029644ec78db1b6e2362bd13cd6be087760984a",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/blender_process/0f4e3494958f4d899642d547fdbebe81/textures/texture_00.png": "ae5b6c08269e2e0e72b097942bab2955038281b71d2824be3d1d2952cde6d22d"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "d28efed76c1188aa72ccbe72d30d771da8ca7c8b134bb39749834e2d5dc34748",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one cork-stoppered round glass bottle: bulbous body, short neck with a thick glass lip and a chunky torn cork. The dark storm mass is baked onto the bottle surface as a painted motif, consistent with the reference's inside-the-glass design.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "9b035b9118b3b269372190a256e4a25891678881d80028b3ef85aad69b8ff6c2"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The bottle stands upright with the cork on top and the flat base below, matching the reference's front view. Same import convention as the other accepted relics.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "8e74cc7bb76420b0ec90d71fc1e73199b04cccaa2bc7b40d9569f630aa6fd47f"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The reimport report passes pivot_at_origin with residual offsets below 4e-4 m, so the bottle can be placed or carried without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "8e74cc7bb76420b0ec90d71fc1e73199b04cccaa2bc7b40d9569f630aa6fd47f"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, 3150 triangles inside the 3500 budget and 0.22 m tall as specified, so it works as a placed or carried relic; the glow and swirl would be an in-game shader or particle effect.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "da94f1c7f4dbfa905815e51957d4c5f111c47d745cd1adc526d013bb8f2a2e77"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Pale mint glass, torn cork and the dark painted storm mass follow the reference's hand-painted design. The cloud is baked flat onto the surface, so the faint glow should be added in the Unity material or a small effect.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "9b035b9118b3b269372190a256e4a25891678881d80028b3ef85aad69b8ff6c2"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One 1024 baseColor texture is present, UV-mapped and shared by the single material; glass tone, cork and storm motif read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "ae5b6c08269e2e0e72b097942bab2955038281b71d2824be3d1d2952cde6d22d"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/model_review/3a6ae1360601483d974f89f57fe610c2/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/model_review/3a6ae1360601483d974f89f57fe610c2/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/model_review/3a6ae1360601483d974f89f57fe610c2/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/model_review/3a6ae1360601483d974f89f57fe610c2/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/model_review/3a6ae1360601483d974f89f57fe610c2/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/model_review/3a6ae1360601483d974f89f57fe610c2/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/model/inbox/33c6da9317d44c419fb1f83ddd8489de-5d3ab2caee0ce506db87b281f04ac4b3844d8a43f95da853610acb1e9288089e.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/blender_process/0f4e3494958f4d899642d547fdbebe81/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/blender_process/0f4e3494958f4d899642d547fdbebe81/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/fbx_check/665b89837b7345d69caaf67f64eab324/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/fbx_check/665b89837b7345d69caaf67f64eab324/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/blender_process/0f4e3494958f4d899642d547fdbebe81/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_823292aef5de45688a9e88db1037f607/blender_process/0f4e3494958f4d899642d547fdbebe81/textures/texture_00.png"
+  ]
+}

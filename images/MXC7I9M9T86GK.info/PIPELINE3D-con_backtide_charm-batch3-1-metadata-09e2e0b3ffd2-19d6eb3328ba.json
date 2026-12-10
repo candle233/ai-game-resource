@@ -1,0 +1,662 @@
+{
+  "asset_id": "con_backtide_charm",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "59820edb290e8c52025fdcffd12dbeabdb65379cd0da3768493ff619871703bb",
+    "references/01-side.jpeg": "c711881c8f238c3d53f8ce38a5049d2b354d26672c1c85179d7dcfe8345c7b4e",
+    "references/02-back.jpeg": "0cff4a49bc8745c0a0021fdf1f483d56c4dc5c5bc4fc02eebe6e4898708d0259",
+    "raw_model/00-72d1075c0d1846c9815d3a0bf9a9866f-c63467bfdc106f4dbd53c82ba19ada9c4d94ed9ec7490553f9580fd0f31f04b8.glb": "c63467bfdc106f4dbd53c82ba19ada9c4d94ed9ec7490553f9580fd0f31f04b8",
+    "blend/00-asset.blend": "b59507954d2f50071de134bf23ebafcb1ff54d18ed775a49e29a9c9229f5b593",
+    "preview/00-preview.png": "e0f73df36ccb064a01a62cf4944dd470e64ea7514c32684de45749b4ee2b1908",
+    "reimport_report/00-report.json": "08114af0f9d144cdc00a9f36b994f70c4bad50a975b6b66f3a5776f33f295932",
+    "reimport_report/01-blender.log": "c9ff2d3601a638da28b2a7bec9fa40da45c38db64461d03bcee8f87d6fed14e3",
+    "delivery/model.fbx": "cb7ba6d2b45b0aee3c495c27d82552bff36ccf13a9298a2085b813c9529c7622",
+    "delivery/textures/texture_00.png": "21fb206a8d0e0172f6407828e4c1938ae693a52c13f4d954be0a6eb028df7eb0"
+  },
+  "contract_sha256": "cfa464e64f886780adbdf6832525183a9714262d4e683ee58d2e55d4c101bbf5",
+  "specification": {
+    "asset_id": "con_backtide_charm",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Backtide charm",
+    "use": "consumable charm",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "backtide",
+      "charm"
+    ],
+    "generation": {
+      "description": "A diamond-shaped charm carved from dark sea stone with a single vertical wave line cut into the centre and a small hole for a cord, edges polished by handling. One charm only, face on, no cord, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA diamond-shaped charm carved from dark sea stone with a single vertical wave line cut into the centre and a small hole for a cord, edges polished by handling. One charm only, face on, no cord, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA diamond-shaped charm carved from dark sea stone with a single vertical wave line cut into the centre and a small hole for a cord, edges polished by handling. One charm only, face on, no cord, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA diamond-shaped charm carved from dark sea stone with a single vertical wave line cut into the centre and a small hole for a cord, edges polished by handling. One charm only, face on, no cord, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.1
+    },
+    "unity_use": "consumable charm",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "c63467bfdc106f4dbd53c82ba19ada9c4d94ed9ec7490553f9580fd0f31f04b8",
+    "transport": "download",
+    "remote": "/workspace/generate/c4175916-63d4-408a-8b3e-161f4a860986",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA diamond-shaped charm carved from dark sea stone with a single vertical wave line cut into the centre and a small hole for a cord, edges polished by handling. One charm only, face on, no cord, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/3774226770c1438a84b16e71efc34c03/reference-metrics.json",
+    "base": {
+      "operation_id": "73a9ca54130d4506b75b834ff7ffdfc8",
+      "remote": "feed:ce94883eabf233ac"
+    },
+    "multiview": {
+      "operation_id": "23b98daac3794631ae0b9e6c942cd28f",
+      "remote": "multiview:feed:ce94883eabf233ac",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/c4175916-63d4-408a-8b3e-161f4a860986",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "73a9ca54130d4506b75b834ff7ffdfc8",
+      "job_id": "job_11b2caa63c2f492fa8e121071c25a818",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/6a1b5a5da6354ab9870bccc789465b7a/attachments-base.png",
+          "screenshot_sha256": "a0beceb561a0c083e7721c049a88736a8f0dd9d47e50068679e56a4f0f387e13"
+        },
+        "attachment_evidence_sha256": "a40e882e4f64520e8a58cb25576b0d73f1d750f1b66154c0da665d8e02806fb9",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA diamond-shaped charm carved from dark sea stone with a single vertical wave line cut into the centre and a small hole for a cord, edges polished by handling. One charm only, face on, no cord, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "cb14ec01fa1a362e613c31cd695125e24301f6e23857435e94c9f8e7070bd9ec",
+      "intent_utc": "2026-12-06T18:16:29.141456+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/6a1b5a5da6354ab9870bccc789465b7a/before-base.json",
+      "remote": "feed:ce94883eabf233ac",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/a45289575a264c5597ac53f28cb61805/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "23b98daac3794631ae0b9e6c942cd28f",
+      "job_id": "job_11b2caa63c2f492fa8e121071c25a818",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:ce94883eabf233ac",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/inbox/front.jpeg",
+            "sha256": "59820edb290e8c52025fdcffd12dbeabdb65379cd0da3768493ff619871703bb",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/inbox/side.jpeg",
+            "sha256": "c711881c8f238c3d53f8ce38a5049d2b354d26672c1c85179d7dcfe8345c7b4e",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/inbox/back.jpeg",
+            "sha256": "0cff4a49bc8745c0a0021fdf1f483d56c4dc5c5bc4fc02eebe6e4898708d0259",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "cb14ec01fa1a362e613c31cd695125e24301f6e23857435e94c9f8e7070bd9ec",
+      "intent_utc": "2026-12-06T18:18:59.790470+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/a45289575a264c5597ac53f28cb61805/before-multiview.json",
+      "remote": "multiview:feed:ce94883eabf233ac",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/9233a1ff1d204ac99518c0d8bd431a1d/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "72d1075c0d1846c9815d3a0bf9a9866f",
+      "job_id": "job_11b2caa63c2f492fa8e121071c25a818",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/inbox/front.jpeg": "59820edb290e8c52025fdcffd12dbeabdb65379cd0da3768493ff619871703bb"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/00482aa8-679d-40e9-b4a3-f3c669ed3960",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+          "/workspace/generate/1c93aeb5-5404-4204-a18d-247706af5373",
+          "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+          "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+          "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/af59a816-6133-4002-9df9-1ff43e5a28b7",
+          "/workspace/generate/c31378fe-0fa4-49ef-b169-65252426a248",
+          "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+          "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d46d7fb0d3a380743d86d0158cb9d318be8890e99d9826a9d38e6f1a4c6c44f6",
+      "intent_utc": "2026-12-06T18:53:23.612878+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/model/5309b03625464adf829008531e44f0cc/before-model.json",
+      "remote": "/workspace/generate/c4175916-63d4-408a-8b3e-161f4a860986",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/model/5309b03625464adf829008531e44f0cc/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/model/inbox/72d1075c0d1846c9815d3a0bf9a9866f-c63467bfdc106f4dbd53c82ba19ada9c4d94ed9ec7490553f9580fd0f31f04b8.glb",
+        "sha256": "c63467bfdc106f4dbd53c82ba19ada9c4d94ed9ec7490553f9580fd0f31f04b8"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2250,
+        "before": 10164,
+        "ratio": 0.22137
+      },
+      "dims_m": [
+        0.07704200223088264,
+        0.02801895420998335,
+        0.09995745494961739
+      ],
+      "geometry_max_m": [
+        0.038529906421899796,
+        0.013996091671288013,
+        0.04999564588069916
+      ],
+      "geometry_min_m": [
+        -0.03851209580898285,
+        -0.014022862538695335,
+        -0.04996180906891823
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_8dd15e75_9ca9_40b2_8ec3_6fc68930b61b"
+      ],
+      "texture_downscale": {
+        "c4175916-63d4-408a-8b3e-161f4a860986_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 2453
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.1,
+        "value": 0.1
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.0385,
+          -0.014,
+          -0.05
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:c4175916-63d4-408a-8b3e-161f4a860986_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.1,
+        "value": 0.09995745494961739
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          8.905306458473206e-06,
+          -1.3385433703660965e-05,
+          1.6918405890464783e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_8dd15e75_9ca9_40b2_8ec3_6fc68930b61b"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_8dd15e75_9ca9_40b2_8ec3_6fc68930b61b"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.07704200223088264,
+        0.028018970973789692,
+        0.09995746240019798
+      ],
+      "geometry_max_m": [
+        0.038529906421899796,
+        0.013996100053191185,
+        0.049995649605989456
+      ],
+      "geometry_min_m": [
+        -0.03851209580898285,
+        -0.014022870920598507,
+        -0.04996181279420853
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_8dd15e75_9ca9_40b2_8ec3_6fc68930b61b"
+      ],
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 2453
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:c4175916-63d4-408a-8b3e-161f4a860986_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.1,
+        "value": 0.09995746240019798
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          8.905306458473206e-06,
+          -1.3385433703660965e-05,
+          1.6918405890464783e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_8dd15e75_9ca9_40b2_8ec3_6fc68930b61b"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_8dd15e75_9ca9_40b2_8ec3_6fc68930b61b"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2250,
+        "value": 2250
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.07704200223088264,
+          0.02801895420998335,
+          0.09995745494961739
+        ],
+        "value": [
+          0.07704200223088264,
+          0.028018970973789692,
+          0.09995746240019798
+        ]
+      }
+    ],
+    "fbx_sha256": "cb7ba6d2b45b0aee3c495c27d82552bff36ccf13a9298a2085b813c9529c7622",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/blender_process/a181ed136aa6484188b350976aea8c57/textures/texture_00.png": "21fb206a8d0e0172f6407828e4c1938ae693a52c13f4d954be0a6eb028df7eb0"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "821fc05e9e8c817f44ce50428eed39ba359da3ca251d619f4fe7a4f50fffdce0",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one flat diamond pendant: rounded diamond plate with a drilled suspension hole at the top and a carved sine line down the face. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "e0f73df36ccb064a01a62cf4944dd470e64ea7514c32684de45749b4ee2b1908"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pendant hangs with the drilled hole up and the carving facing the viewer, matching the accepted front reference. Import convention matches the other props.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "08114af0f9d144cdc00a9f36b994f70c4bad50a975b6b66f3a5776f33f295932"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin so the charm can be hung or carried without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "08114af0f9d144cdc00a9f36b994f70c4bad50a975b6b66f3a5776f33f295932"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 2250 triangles inside the 2500 budget and 0.10 m tall, so it works as a carried charm.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "8559a5e82c7ff023073adf1b05ceea28f9085560964950e4dc2f38cceeaf85fa"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Dark sea-blue stone with a lighter carved groove follows the hand-painted reference palette; the low-poly facets read as carved stone at this size.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "e0f73df36ccb064a01a62cf4944dd470e64ea7514c32684de45749b4ee2b1908"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; the teal stone tone and the sine groove read on the mesh with no white voids or black patches.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "21fb206a8d0e0172f6407828e4c1938ae693a52c13f4d954be0a6eb028df7eb0"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/model_review/aa6d7f11b02a4a4db9db43937b90cc83/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/model_review/aa6d7f11b02a4a4db9db43937b90cc83/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/model_review/aa6d7f11b02a4a4db9db43937b90cc83/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/model_review/aa6d7f11b02a4a4db9db43937b90cc83/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/model_review/aa6d7f11b02a4a4db9db43937b90cc83/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/model_review/aa6d7f11b02a4a4db9db43937b90cc83/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/model/inbox/72d1075c0d1846c9815d3a0bf9a9866f-c63467bfdc106f4dbd53c82ba19ada9c4d94ed9ec7490553f9580fd0f31f04b8.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/blender_process/a181ed136aa6484188b350976aea8c57/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/blender_process/a181ed136aa6484188b350976aea8c57/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/fbx_check/9dad4d83c1c145fd9677f8dd22a44ad0/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/fbx_check/9dad4d83c1c145fd9677f8dd22a44ad0/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/blender_process/a181ed136aa6484188b350976aea8c57/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_11b2caa63c2f492fa8e121071c25a818/blender_process/a181ed136aa6484188b350976aea8c57/textures/texture_00.png"
+  ]
+}

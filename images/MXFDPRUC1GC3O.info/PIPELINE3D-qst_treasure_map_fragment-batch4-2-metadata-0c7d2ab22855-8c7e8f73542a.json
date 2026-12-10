@@ -1,0 +1,663 @@
+{
+  "asset_id": "qst_treasure_map_fragment",
+  "revision": "batch4-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "7855ee8efbc415d62dd2ea50e7a4240f93bd5c7bb9c1cee745bae19059ed4cb6",
+    "references/01-side.jpeg": "1d22b879399d1c30a0843c31f15a5280cae5f7842eb6d74ded0b2025968d3531",
+    "references/02-back.jpeg": "f268a452cfe30f2c42817e9f85f8ca054747192d016fc8ba3816c700bf474721",
+    "raw_model/00-0ea146232c874fa986099ce27c6a8b52-813d11e16c6f5f77acb4add8604da8f90dc7507019d39ab1494e5c44d4ebf6a2.glb": "813d11e16c6f5f77acb4add8604da8f90dc7507019d39ab1494e5c44d4ebf6a2",
+    "blend/00-asset.blend": "bd05cc2735434ca918f0807f694cf4e5d3b48ef9cb40442cc7e53d79c577cd26",
+    "preview/00-preview.png": "9490b5781f2f6e539d731d8962a1e2ddb7aca56f78580e470e348b697d91b3db",
+    "reimport_report/00-report.json": "1bb3b733590d9cf1c9ea037833d843c001a3d9b379d1f8379d4346d832247591",
+    "reimport_report/01-blender.log": "2e515f9d11045535a900a2d341ed0a88c12fa24cf55d89c93286825059af1caa",
+    "delivery/model.fbx": "b09f778089e7280197f9d9a88c069761240dd089bbe2b889211c6cc8ce091c5a",
+    "delivery/textures/texture_00.png": "af569efbc13ce179cc034a8e6fe1ad1e574dd6e237510a0abb2a6873e91d1cb5"
+  },
+  "contract_sha256": "d8c9d576a0141f6e3c061f6231ec930c4d3c682d993ba8d45aa2e414a58ab749",
+  "specification": {
+    "asset_id": "qst_treasure_map_fragment",
+    "revision": "batch4-2",
+    "asset_type": "prop",
+    "name": "Treasure map fragment",
+    "use": "quest clue prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "treasure",
+      "map",
+      "fragment"
+    ],
+    "generation": {
+      "description": "A torn fragment of an old nautical chart on yellowed paper, a rough coastline drawn in faded ink and a route marked in dry red ink with a small cross. One map fragment only, no compass, no hand, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the last images put large soft white specular highlights on the brown landmasses, which reads as a glossy render. Remove them completely: the land, the sea and the paper are flat painted fills with no white sheen, no gloss, no reflection and no gradient; the only shading is a slightly darker flat tone along coastlines. Keep the torn chart fragment with the rough coastline, scattered islets, faded ink annotations and the dry red route ending in a small cross. One fragment only, exactly ONE view per image, clear margins, no shadow, no hand, no legible text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA torn fragment of an old nautical chart on yellowed paper, a rough coastline drawn in faded ink and a route marked in dry red ink with a small cross. One map fragment only, no compass, no hand, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the last images put large soft white specular highlights on the brown landmasses, which reads as a glossy render. Remove them completely: the land, the sea and the paper are flat painted fills with no white sheen, no gloss, no reflection and no gradient; the only shading is a slightly darker flat tone along coastlines. Keep the torn chart fragment with the rough coastline, scattered islets, faded ink annotations and the dry red route ending in a small cross. One fragment only, exactly ONE view per image, clear margins, no shadow, no hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA torn fragment of an old nautical chart on yellowed paper, a rough coastline drawn in faded ink and a route marked in dry red ink with a small cross. One map fragment only, no compass, no hand, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the last images put large soft white specular highlights on the brown landmasses, which reads as a glossy render. Remove them completely: the land, the sea and the paper are flat painted fills with no white sheen, no gloss, no reflection and no gradient; the only shading is a slightly darker flat tone along coastlines. Keep the torn chart fragment with the rough coastline, scattered islets, faded ink annotations and the dry red route ending in a small cross. One fragment only, exactly ONE view per image, clear margins, no shadow, no hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA torn fragment of an old nautical chart on yellowed paper, a rough coastline drawn in faded ink and a route marked in dry red ink with a small cross. One map fragment only, no compass, no hand, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the last images put large soft white specular highlights on the brown landmasses, which reads as a glossy render. Remove them completely: the land, the sea and the paper are flat painted fills with no white sheen, no gloss, no reflection and no gradient; the only shading is a slightly darker flat tone along coastlines. Keep the torn chart fragment with the rough coastline, scattered islets, faded ink annotations and the dry red route ending in a small cross. One fragment only, exactly ONE view per image, clear margins, no shadow, no hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.26
+    },
+    "unity_use": "quest clue prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "813d11e16c6f5f77acb4add8604da8f90dc7507019d39ab1494e5c44d4ebf6a2",
+    "transport": "download",
+    "remote": "/workspace/generate/5470fe84-854c-4a5d-bdc5-4e82cc67782e",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA torn fragment of an old nautical chart on yellowed paper, a rough coastline drawn in faded ink and a route marked in dry red ink with a small cross. One map fragment only, no compass, no hand, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the last images put large soft white specular highlights on the brown landmasses, which reads as a glossy render. Remove them completely: the land, the sea and the paper are flat painted fills with no white sheen, no gloss, no reflection and no gradient; the only shading is a slightly darker flat tone along coastlines. Keep the torn chart fragment with the rough coastline, scattered islets, faded ink annotations and the dry red route ending in a small cross. One fragment only, exactly ONE view per image, clear margins, no shadow, no hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/f9f39f67c5a5404d9f07cdd0e8a563ee/reference-metrics.json",
+    "base": {
+      "operation_id": "571a24eccd504497a27e8195baccfdb2",
+      "remote": "feed:93559ffd9281aedd"
+    },
+    "multiview": {
+      "operation_id": "589dbb5feb7e4379b587b629cb1f9c0d",
+      "remote": "multiview:feed:93559ffd9281aedd",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/5470fe84-854c-4a5d-bdc5-4e82cc67782e",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "571a24eccd504497a27e8195baccfdb2",
+      "job_id": "job_1b00356348dd4025b30756299dc6971f",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/c876cdd0cdee4dbab9f9d856d5e73944/attachments-base.png",
+          "screenshot_sha256": "9b4ba5777842e79edeb698aa83d65965ead574b259c16bf3dfbb64a235bb723e"
+        },
+        "attachment_evidence_sha256": "ab777826b4141f9f25dd03aecc13d6c57c179b51744fd5cc84dd2d6fa5ef2787",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA torn fragment of an old nautical chart on yellowed paper, a rough coastline drawn in faded ink and a route marked in dry red ink with a small cross. One map fragment only, no compass, no hand, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the last images put large soft white specular highlights on the brown landmasses, which reads as a glossy render. Remove them completely: the land, the sea and the paper are flat painted fills with no white sheen, no gloss, no reflection and no gradient; the only shading is a slightly darker flat tone along coastlines. Keep the torn chart fragment with the rough coastline, scattered islets, faded ink annotations and the dry red route ending in a small cross. One fragment only, exactly ONE view per image, clear margins, no shadow, no hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "e7410245135094000a766ac5261bb84239e7fb4a112c4baf560e9f765b1e764f",
+      "intent_utc": "2026-12-08T22:53:44.184339+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/c876cdd0cdee4dbab9f9d856d5e73944/before-base.json",
+      "remote": "feed:93559ffd9281aedd",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/a701b48abf4a4692a7c45e869edc5444/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "589dbb5feb7e4379b587b629cb1f9c0d",
+      "job_id": "job_1b00356348dd4025b30756299dc6971f",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:93559ffd9281aedd",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/inbox/front.jpeg",
+            "sha256": "7855ee8efbc415d62dd2ea50e7a4240f93bd5c7bb9c1cee745bae19059ed4cb6",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/inbox/side.jpeg",
+            "sha256": "1d22b879399d1c30a0843c31f15a5280cae5f7842eb6d74ded0b2025968d3531",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/inbox/back.jpeg",
+            "sha256": "f268a452cfe30f2c42817e9f85f8ca054747192d016fc8ba3816c700bf474721",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "e7410245135094000a766ac5261bb84239e7fb4a112c4baf560e9f765b1e764f",
+      "intent_utc": "2026-12-08T23:10:39.658104+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/a701b48abf4a4692a7c45e869edc5444/before-multiview.json",
+      "remote": "multiview:feed:93559ffd9281aedd",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/a701b48abf4a4692a7c45e869edc5444/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "0ea146232c874fa986099ce27c6a8b52",
+      "job_id": "job_1b00356348dd4025b30756299dc6971f",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/inbox/front.jpeg": "7855ee8efbc415d62dd2ea50e7a4240f93bd5c7bb9c1cee745bae19059ed4cb6"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/1781c683-c6ed-4631-aa8c-6da640404ab6",
+          "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+          "/workspace/generate/26e0fe7c-5e3b-466a-bff9-bf93756ca622",
+          "/workspace/generate/2bc75f4e-00e8-4d41-aebe-a94f6f5a8890",
+          "/workspace/generate/4102ee4a-8d8b-4fa0-84ea-1bae7240dcb6",
+          "/workspace/generate/45b8795b-62dd-49fd-98bc-4def21d7be6c",
+          "/workspace/generate/4a24ab5c-8d43-4e10-8180-7c4192b49b4c",
+          "/workspace/generate/56dc90d2-7bdf-4b11-b34c-032d7ac5e8f7",
+          "/workspace/generate/62a98bbd-dc82-4f44-ab20-3cf294a5da90",
+          "/workspace/generate/75a6c5c5-2308-489f-b865-4617cdf7f245",
+          "/workspace/generate/7e8e7363-f5b0-4b1c-9d65-ea433df4b864",
+          "/workspace/generate/9493fc3f-6c3a-4870-ba2d-eb9b9d5d6179",
+          "/workspace/generate/b849bf45-3509-4f8c-ab30-8347f79269c0",
+          "/workspace/generate/baa68f78-a55c-4722-a5b3-2809571994b6",
+          "/workspace/generate/c4175916-63d4-408a-8b3e-161f4a860986",
+          "/workspace/generate/c5284610-7f5d-4104-a159-548d99bc5d33",
+          "/workspace/generate/d451fdd9-5d54-42e6-8ea5-0a114e556fce",
+          "/workspace/generate/d525d956-3fac-4e64-8c00-384e1ca6069c",
+          "/workspace/generate/e5536bbc-fa58-45ec-8c59-04a5835773b1",
+          "/workspace/generate/f5a388d3-eb12-4d0d-8428-0c8d03e2dcac",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "cd20c8d525dd08d37e00dc6eb720450efa5adeaa467aa709a54d8c813ee986ec",
+      "intent_utc": "2026-12-08T23:23:00.070841+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/model/15dde4f35f194312bb7a64615c56a869/before-model.json",
+      "remote": "/workspace/generate/5470fe84-854c-4a5d-bdc5-4e82cc67782e",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/model/15dde4f35f194312bb7a64615c56a869/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/model/inbox/0ea146232c874fa986099ce27c6a8b52-813d11e16c6f5f77acb4add8604da8f90dc7507019d39ab1494e5c44d4ebf6a2.glb",
+        "sha256": "813d11e16c6f5f77acb4add8604da8f90dc7507019d39ab1494e5c44d4ebf6a2"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 1799,
+        "before": 8787,
+        "ratio": 0.20485
+      },
+      "dims_m": [
+        0.25988221168518066,
+        0.1978137567639351,
+        0.1066269651055336
+      ],
+      "geometry_max_m": [
+        0.12997305393218994,
+        0.0988621860742569,
+        0.05369214341044426
+      ],
+      "geometry_min_m": [
+        -0.12990915775299072,
+        -0.09895157068967819,
+        -0.05293482169508934
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "ffac6813_bd92_4f67_96c7_afb73c2a922d"
+      ],
+      "texture_downscale": {
+        "treasure_map_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 1799,
+      "vertices": 4440
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.26,
+        "value": 0.26
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.13,
+          -0.0989,
+          -0.0533
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1799
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1799
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1799
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:treasure_map_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.26,
+        "value": 0.25988221168518066
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          3.1948089599609375e-05,
+          -4.469230771064758e-05,
+          0.0003786608576774597
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ffac6813_bd92_4f67_96c7_afb73c2a922d"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ffac6813_bd92_4f67_96c7_afb73c2a922d"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.25988221168518066,
+        0.19781377166509628,
+        0.10662699490785599
+      ],
+      "geometry_max_m": [
+        0.12997305393218994,
+        0.0988621935248375,
+        0.053692158311605453
+      ],
+      "geometry_min_m": [
+        -0.12990915775299072,
+        -0.09895157814025879,
+        -0.052934836596250534
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "ffac6813_bd92_4f67_96c7_afb73c2a922d"
+      ],
+      "textures": 1,
+      "triangles": 1799,
+      "vertices": 4440
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1799
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1799
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:treasure_map_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.26,
+        "value": 0.25988221168518066
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          3.1948089599609375e-05,
+          -4.469230771064758e-05,
+          0.0003786608576774597
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ffac6813_bd92_4f67_96c7_afb73c2a922d"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ffac6813_bd92_4f67_96c7_afb73c2a922d"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 1799,
+        "value": 1799
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.25988221168518066,
+          0.1978137567639351,
+          0.1066269651055336
+        ],
+        "value": [
+          0.25988221168518066,
+          0.19781377166509628,
+          0.10662699490785599
+        ]
+      }
+    ],
+    "fbx_sha256": "b09f778089e7280197f9d9a88c069761240dd089bbe2b889211c6cc8ce091c5a",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/blender_process/45926e18bf5b4d72bb80288b8f606ff7/textures/texture_00.png": "af569efbc13ce179cc034a8e6fe1ad1e574dd6e237510a0abb2a6873e91d1cb5"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "c37a8820392201c605990809a99ab06cdcfa9eb34da02db98df1b29798ac5912",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one torn chart fragment lying flat, its irregular torn edges curling up slightly; the map face carries the coastline, islets and the red route. The outline closes around the paper.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "9490b5781f2f6e539d731d8962a1e2ddb7aca56f78580e470e348b697d91b3db"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The chart face is up with the coastline at the left and the red route running to its cross, matching the accepted front reference; the fragment lies flat as in the reference. Reimport names RootNode plus one mesh.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "1bb3b733590d9cf1c9ea037833d843c001a3d9b379d1f8379d4346d832247591"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin so the fragment can be dropped or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "1bb3b733590d9cf1c9ea037833d843c001a3d9b379d1f8379d4346d832247591"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 1799 triangles inside the 2000 budget and a 0.26 m size, so it works as a quest clue prop picked up or inspected.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "9f3c51e132447812c1b4c6e4504e08eee960567d974420c2bff257fe1320c1f2"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Ochre paper, brown land, blue-grey sea and a red route follow the hand-painted reference; the low-poly torn edges read as painted paper at this size.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "9490b5781f2f6e539d731d8962a1e2ddb7aca56f78580e470e348b697d91b3db"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture (1024x1024) is present, UV-mapped and shared by the single material; paper, land, sea, route and annotations all read on the mesh with no white voids on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "af569efbc13ce179cc034a8e6fe1ad1e574dd6e237510a0abb2a6873e91d1cb5"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/model_review/f42d468105824456af53214b21ac954e/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/model_review/f42d468105824456af53214b21ac954e/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/model_review/f42d468105824456af53214b21ac954e/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/model_review/f42d468105824456af53214b21ac954e/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/model_review/f42d468105824456af53214b21ac954e/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/model_review/f42d468105824456af53214b21ac954e/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/model/inbox/0ea146232c874fa986099ce27c6a8b52-813d11e16c6f5f77acb4add8604da8f90dc7507019d39ab1494e5c44d4ebf6a2.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/blender_process/45926e18bf5b4d72bb80288b8f606ff7/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/blender_process/45926e18bf5b4d72bb80288b8f606ff7/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/fbx_check/4cdbb40f55d8418da8b25faf44bb95e0/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/fbx_check/4cdbb40f55d8418da8b25faf44bb95e0/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/blender_process/45926e18bf5b4d72bb80288b8f606ff7/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_1b00356348dd4025b30756299dc6971f/blender_process/45926e18bf5b4d72bb80288b8f606ff7/textures/texture_00.png"
+  ]
+}

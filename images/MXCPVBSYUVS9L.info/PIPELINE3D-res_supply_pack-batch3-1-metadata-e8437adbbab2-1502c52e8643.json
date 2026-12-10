@@ -1,0 +1,662 @@
+{
+  "asset_id": "res_supply_pack",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "3c8e51b33542f33554cfec67de0fd645fbca7b90f57bdb7594148687a7d32aa2",
+    "references/01-side.jpeg": "f3ba6150a98498009a907d8555cdd3eec939e917f3ed1e0a9625a4fd739c941e",
+    "references/02-back.jpeg": "2724fcb3d0c8f12fe60839d7bbe1e9c24063796810d8e7cc6729cfb38fa60cc3",
+    "raw_model/00-f1168eed010b4e07bca42dd361b51a68-08f93fcfc9d07628a41bc20c6e5e7ab7fa6d20bcdba5c20da91d72246f44796b.glb": "08f93fcfc9d07628a41bc20c6e5e7ab7fa6d20bcdba5c20da91d72246f44796b",
+    "blend/00-asset.blend": "e4ab524452f96ad5299f490cc142de6dcebe604ff12f1578330105451b35b946",
+    "preview/00-preview.png": "e07cee12acc5c06a4f0d6733f9488ff2d8777f984d58914c689c631487f59646",
+    "reimport_report/00-report.json": "76a304426a96db13afd68c84053071027c0abd81422c4d52867f9fca34e8ac83",
+    "reimport_report/01-blender.log": "f94326cf134b6134d243fcab307e1e9a15c22ad6a44bc8b8024634ba6d7fec6c",
+    "delivery/model.fbx": "b9a514613b118a9c5010f533547229290b7e2917809c5899a9c3d3e46198c310",
+    "delivery/textures/texture_00.png": "4eee8a8a166a42e2b9509e704b5429b8a8493e7f4c9b612855dc8847c3d6032e"
+  },
+  "contract_sha256": "598930b5ce455fdfa75c980bfae78696f6902f689680f01aa27bfd6abf5667a5",
+  "specification": {
+    "asset_id": "res_supply_pack",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Supply pack",
+    "use": "supply resource",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "supply",
+      "pack"
+    ],
+    "generation": {
+      "description": "A canvas ration pack tied with cord, containing a soldered tin can and a cloth-wrapped canteen, the canvas dark with damp stains and one seam frayed. One pack group only, no crate, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA canvas ration pack tied with cord, containing a soldered tin can and a cloth-wrapped canteen, the canvas dark with damp stains and one seam frayed. One pack group only, no crate, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA canvas ration pack tied with cord, containing a soldered tin can and a cloth-wrapped canteen, the canvas dark with damp stains and one seam frayed. One pack group only, no crate, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA canvas ration pack tied with cord, containing a soldered tin can and a cloth-wrapped canteen, the canvas dark with damp stains and one seam frayed. One pack group only, no crate, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.4
+    },
+    "unity_use": "supply resource",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "08f93fcfc9d07628a41bc20c6e5e7ab7fa6d20bcdba5c20da91d72246f44796b",
+    "transport": "download",
+    "remote": "/workspace/generate/1781c683-c6ed-4631-aa8c-6da640404ab6",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA canvas ration pack tied with cord, containing a soldered tin can and a cloth-wrapped canteen, the canvas dark with damp stains and one seam frayed. One pack group only, no crate, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/c44e2c096396483facc3bea7fef64e50/reference-metrics.json",
+    "base": {
+      "operation_id": "381015a8a0fb459e9e365adbc9099530",
+      "remote": "feed:e8a932560fcf7a75"
+    },
+    "multiview": {
+      "operation_id": "504bd58841e54ca5af4c56a00348c113",
+      "remote": "multiview:feed:e8a932560fcf7a75",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/1781c683-c6ed-4631-aa8c-6da640404ab6",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "381015a8a0fb459e9e365adbc9099530",
+      "job_id": "job_f0e749e67ada4cf18eda95207a41ddef",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/ba2cb71979344563871052a5f0ff0c8f/attachments-base.png",
+          "screenshot_sha256": "e2e13db8f636509a862ac82543cc40efb7d47513597ef82c8935d125e87114b6"
+        },
+        "attachment_evidence_sha256": "c407677be7581791521b59d1cd704dbecdb39ad8af52ff04e6764c91a943bd2b",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA canvas ration pack tied with cord, containing a soldered tin can and a cloth-wrapped canteen, the canvas dark with damp stains and one seam frayed. One pack group only, no crate, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "aa89410a0649f48ef3ad04041863de744e9bacdfb831b1515361edd86bb217cf",
+      "intent_utc": "2026-12-06T19:32:39.966826+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/ba2cb71979344563871052a5f0ff0c8f/before-base.json",
+      "remote": "feed:e8a932560fcf7a75",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/415ceeea18c2493aa79594eb58e170c7/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "504bd58841e54ca5af4c56a00348c113",
+      "job_id": "job_f0e749e67ada4cf18eda95207a41ddef",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:e8a932560fcf7a75",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/inbox/front.jpeg",
+            "sha256": "3c8e51b33542f33554cfec67de0fd645fbca7b90f57bdb7594148687a7d32aa2",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/inbox/side.jpeg",
+            "sha256": "f3ba6150a98498009a907d8555cdd3eec939e917f3ed1e0a9625a4fd739c941e",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/inbox/back.jpeg",
+            "sha256": "2724fcb3d0c8f12fe60839d7bbe1e9c24063796810d8e7cc6729cfb38fa60cc3",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "aa89410a0649f48ef3ad04041863de744e9bacdfb831b1515361edd86bb217cf",
+      "intent_utc": "2026-12-06T19:35:08.445205+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/415ceeea18c2493aa79594eb58e170c7/before-multiview.json",
+      "remote": "multiview:feed:e8a932560fcf7a75",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/41fa3b8990164165b75c67e6dbcd9762/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "f1168eed010b4e07bca42dd361b51a68",
+      "job_id": "job_f0e749e67ada4cf18eda95207a41ddef",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/inbox/front.jpeg": "3c8e51b33542f33554cfec67de0fd645fbca7b90f57bdb7594148687a7d32aa2"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/00482aa8-679d-40e9-b4a3-f3c669ed3960",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+          "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+          "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+          "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/c31378fe-0fa4-49ef-b169-65252426a248",
+          "/workspace/generate/c4175916-63d4-408a-8b3e-161f4a860986",
+          "/workspace/generate/e5536bbc-fa58-45ec-8c59-04a5835773b1",
+          "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+          "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "cd4eb50751d08f2299634db3d47169311fd1558d7c94cfd186ffc4d1fbe822d3",
+      "intent_utc": "2026-12-06T19:40:16.044122+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/model/c83cff1893e7413ba90416e0cdb2f0e7/before-model.json",
+      "remote": "/workspace/generate/1781c683-c6ed-4631-aa8c-6da640404ab6",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/model/c83cff1893e7413ba90416e0cdb2f0e7/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/model/inbox/f1168eed010b4e07bca42dd361b51a68-08f93fcfc9d07628a41bc20c6e5e7ab7fa6d20bcdba5c20da91d72246f44796b.glb",
+        "sha256": "08f93fcfc9d07628a41bc20c6e5e7ab7fa6d20bcdba5c20da91d72246f44796b"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2699,
+        "before": 10171,
+        "ratio": 0.26546
+      },
+      "dims_m": [
+        0.3814183473587036,
+        0.3650832921266556,
+        0.4016881138086319
+      ],
+      "geometry_max_m": [
+        0.19042964279651642,
+        0.18152204155921936,
+        0.20000994205474854
+      ],
+      "geometry_min_m": [
+        -0.1909887045621872,
+        -0.18356125056743622,
+        -0.20167817175388336
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_339f985c_ca7c_448d_b9af_58c1e49fe1da"
+      ],
+      "texture_downscale": {
+        "supply_bag_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2699,
+      "vertices": 4874
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.4,
+        "value": 0.4
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.1904,
+          -0.1791,
+          -0.2
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2699
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2699
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2699
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:supply_bag_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.4,
+        "value": 0.4016881138086319
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0002795308828353882,
+          -0.001019604504108429,
+          -0.0008341148495674133
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_339f985c_ca7c_448d_b9af_58c1e49fe1da"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_339f985c_ca7c_448d_b9af_58c1e49fe1da"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.3814183473587036,
+        0.36508335173130035,
+        0.4016881734132767
+      ],
+      "geometry_max_m": [
+        0.19042964279651642,
+        0.18152207136154175,
+        0.20000997185707092
+      ],
+      "geometry_min_m": [
+        -0.1909887045621872,
+        -0.1835612803697586,
+        -0.20167820155620575
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_339f985c_ca7c_448d_b9af_58c1e49fe1da"
+      ],
+      "textures": 1,
+      "triangles": 2699,
+      "vertices": 4874
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2699
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2699
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:supply_bag_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.4,
+        "value": 0.4016881734132767
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0002795308828353882,
+          -0.001019604504108429,
+          -0.0008341148495674133
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_339f985c_ca7c_448d_b9af_58c1e49fe1da"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_339f985c_ca7c_448d_b9af_58c1e49fe1da"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2699,
+        "value": 2699
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.3814183473587036,
+          0.3650832921266556,
+          0.4016881138086319
+        ],
+        "value": [
+          0.3814183473587036,
+          0.36508335173130035,
+          0.4016881734132767
+        ]
+      }
+    ],
+    "fbx_sha256": "b9a514613b118a9c5010f533547229290b7e2917809c5899a9c3d3e46198c310",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/blender_process/ff824e36290e4dad89d13ff50d8130d6/textures/texture_00.png": "4eee8a8a166a42e2b9509e704b5429b8a8493e7f4c9b612855dc8847c3d6032e"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "335f3344079db8aa81b8a0d96bfcb90423ba32781846a9535c54bad996a82bbc",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one supply bundle: a rectangular canvas pack cross-tied with rope, a tin can wedged at its opening and a small rope-tied sack against its side. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "e07cee12acc5c06a4f0d6733f9488ff2d8777f984d58914c689c631487f59646"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pack sits flat with the tin at the upper opening and the sack to the right, matching the accepted front reference. Import convention matches the other props.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "76a304426a96db13afd68c84053071027c0abd81422c4d52867f9fca34e8ac83"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin so the bundle can be dropped or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "76a304426a96db13afd68c84053071027c0abd81422c4d52867f9fca34e8ac83"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 2699 triangles inside the 3000 budget and a 0.40 m bundle size, so it works as a loot or supply pickup.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "0b032da36012af07692ba44c511689fbcb7b718b3dcf977cf80425db1fc43dd9"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Olive canvas, natural rope, grey tin and tan sack reproduce the hand-painted reference palette; the low-poly folds read as packed cloth at this size.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "e07cee12acc5c06a4f0d6733f9488ff2d8777f984d58914c689c631487f59646"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; canvas green, rope tan, tin grey and sack tones read on the mesh with no white voids or black patches.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "4eee8a8a166a42e2b9509e704b5429b8a8493e7f4c9b612855dc8847c3d6032e"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/model_review/c02a8e13564246c0989f6f19006d24a4/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/model_review/c02a8e13564246c0989f6f19006d24a4/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/model_review/c02a8e13564246c0989f6f19006d24a4/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/model_review/c02a8e13564246c0989f6f19006d24a4/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/model_review/c02a8e13564246c0989f6f19006d24a4/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/model_review/c02a8e13564246c0989f6f19006d24a4/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/model/inbox/f1168eed010b4e07bca42dd361b51a68-08f93fcfc9d07628a41bc20c6e5e7ab7fa6d20bcdba5c20da91d72246f44796b.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/blender_process/ff824e36290e4dad89d13ff50d8130d6/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/blender_process/ff824e36290e4dad89d13ff50d8130d6/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/fbx_check/f43a8fef939448e7acd5cc7783ed976f/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/fbx_check/f43a8fef939448e7acd5cc7783ed976f/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/blender_process/ff824e36290e4dad89d13ff50d8130d6/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_f0e749e67ada4cf18eda95207a41ddef/blender_process/ff824e36290e4dad89d13ff50d8130d6/textures/texture_00.png"
+  ]
+}

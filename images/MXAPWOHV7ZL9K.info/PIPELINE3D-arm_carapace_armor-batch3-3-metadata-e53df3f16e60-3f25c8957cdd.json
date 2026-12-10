@@ -1,0 +1,662 @@
+{
+  "asset_id": "arm_carapace_armor",
+  "revision": "batch3-3",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "af29488349d4280204fb3f88a8b28538e86e9790f897ae0d6015eacac1c9ef1d",
+    "references/01-side.jpeg": "d90d6c994ddd19b5b8a7af9483252188442046ca5531ee741bc89d03f27db871",
+    "references/02-back.jpeg": "5e9b479106527e8646438237b39087ccdba3cda6402b468fdd8cb84ce31867bb",
+    "raw_model/00-fbb7398429e140bdad11b0f8bf5da22c-f50b7a60b439e746a7f0480a947ae0d4f9e4d405708829242de0774a4059e89a.glb": "f50b7a60b439e746a7f0480a947ae0d4f9e4d405708829242de0774a4059e89a",
+    "blend/00-asset.blend": "1a9815f59453efe12cff10f704017fabb84f0b120a6537a44063c796ebeca5d2",
+    "preview/00-preview.png": "abd4f2c3eb2bb9352a1a767619a187f519c60b143372601cde5d483f78f84e31",
+    "reimport_report/00-report.json": "b9dd0d124929b21f4c20b49fd5aa70f6a59386438b3496e8298721c7211f2969",
+    "reimport_report/01-blender.log": "80e46ba852e78d70b5b249feb7ea666ea53601658f65f3d9fd18c212931f8284",
+    "delivery/model.fbx": "d06ebf7aa9cc9eae0fad8bf4316596d001d50e7f5f64072a409775663e52ebe7",
+    "delivery/textures/texture_00.png": "c405cba85087b378bffda059c8928ed813fea85edc2b68d76dc9861bb393ad77"
+  },
+  "contract_sha256": "492872a1fec6f68994a2ec201bfaeb713899556e26cff6faab5c507019f9079f",
+  "specification": {
+    "asset_id": "arm_carapace_armor",
+    "revision": "batch3-3",
+    "asset_type": "prop",
+    "name": "Carapace armor",
+    "use": "heavy armor boss drop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "carapace",
+      "armor"
+    ],
+    "generation": {
+      "description": "Organically shaped heavy armor plates cut from a huge sea beast shell: deep blue-black plates with rock seams and raised ridges, bound with bronze wire at the joints into a chest-and-shoulder piece. One armor piece only, no wearer, no shell creature, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the previous attempt drew a display sheet with six copies of the armor. Draw exactly ONE single front view of one piece, filling the frame. Do not draw a turnaround sheet, display sheet, row of variants or multiple copies, and do not draw side or back views inside the same picture. Keep the deep blue-black shell plates, pale rock seams, raised ridges and bronze wire bindings, flat colour with ink outlines and no glossy white highlights. One piece only, no wearer, no shell creature, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nOrganically shaped heavy armor plates cut from a huge sea beast shell: deep blue-black plates with rock seams and raised ridges, bound with bronze wire at the joints into a chest-and-shoulder piece. One armor piece only, no wearer, no shell creature, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the previous attempt drew a display sheet with six copies of the armor. Draw exactly ONE single front view of one piece, filling the frame. Do not draw a turnaround sheet, display sheet, row of variants or multiple copies, and do not draw side or back views inside the same picture. Keep the deep blue-black shell plates, pale rock seams, raised ridges and bronze wire bindings, flat colour with ink outlines and no glossy white highlights. One piece only, no wearer, no shell creature, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nOrganically shaped heavy armor plates cut from a huge sea beast shell: deep blue-black plates with rock seams and raised ridges, bound with bronze wire at the joints into a chest-and-shoulder piece. One armor piece only, no wearer, no shell creature, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the previous attempt drew a display sheet with six copies of the armor. Draw exactly ONE single front view of one piece, filling the frame. Do not draw a turnaround sheet, display sheet, row of variants or multiple copies, and do not draw side or back views inside the same picture. Keep the deep blue-black shell plates, pale rock seams, raised ridges and bronze wire bindings, flat colour with ink outlines and no glossy white highlights. One piece only, no wearer, no shell creature, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nOrganically shaped heavy armor plates cut from a huge sea beast shell: deep blue-black plates with rock seams and raised ridges, bound with bronze wire at the joints into a chest-and-shoulder piece. One armor piece only, no wearer, no shell creature, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the previous attempt drew a display sheet with six copies of the armor. Draw exactly ONE single front view of one piece, filling the frame. Do not draw a turnaround sheet, display sheet, row of variants or multiple copies, and do not draw side or back views inside the same picture. Keep the deep blue-black shell plates, pale rock seams, raised ridges and bronze wire bindings, flat colour with ink outlines and no glossy white highlights. One piece only, no wearer, no shell creature, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 6000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.9
+    },
+    "unity_use": "heavy armor boss drop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "f50b7a60b439e746a7f0480a947ae0d4f9e4d405708829242de0774a4059e89a",
+    "transport": "download",
+    "remote": "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nOrganically shaped heavy armor plates cut from a huge sea beast shell: deep blue-black plates with rock seams and raised ridges, bound with bronze wire at the joints into a chest-and-shoulder piece. One armor piece only, no wearer, no shell creature, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the previous attempt drew a display sheet with six copies of the armor. Draw exactly ONE single front view of one piece, filling the frame. Do not draw a turnaround sheet, display sheet, row of variants or multiple copies, and do not draw side or back views inside the same picture. Keep the deep blue-black shell plates, pale rock seams, raised ridges and bronze wire bindings, flat colour with ink outlines and no glossy white highlights. One piece only, no wearer, no shell creature, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/a0e79872f41a41b4883eaf628b504b5c/reference-metrics.json",
+    "base": {
+      "operation_id": "4803cd21c3ac4afc8d23be27d653cf14",
+      "remote": "feed:64f58c5fce856e0b"
+    },
+    "multiview": {
+      "operation_id": "f2e79fc8d31e4adeb298476a4509e252",
+      "remote": "multiview:feed:64f58c5fce856e0b",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "4803cd21c3ac4afc8d23be27d653cf14",
+      "job_id": "job_5872c9e30c1b41b7a5af3c456ede8c54",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/9768a2a79a5c4150aad8bd0f242365a4/attachments-base.png",
+          "screenshot_sha256": "25ce38d7dae5be9c9f79c9935d10cf52b846710c3c576c4d87e5ad2330181bff"
+        },
+        "attachment_evidence_sha256": "944bc1792317ef2f43d0e7510c206453680f60a98f9132f8f05be62d5c7a2bb9",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nOrganically shaped heavy armor plates cut from a huge sea beast shell: deep blue-black plates with rock seams and raised ridges, bound with bronze wire at the joints into a chest-and-shoulder piece. One armor piece only, no wearer, no shell creature, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the previous attempt drew a display sheet with six copies of the armor. Draw exactly ONE single front view of one piece, filling the frame. Do not draw a turnaround sheet, display sheet, row of variants or multiple copies, and do not draw side or back views inside the same picture. Keep the deep blue-black shell plates, pale rock seams, raised ridges and bronze wire bindings, flat colour with ink outlines and no glossy white highlights. One piece only, no wearer, no shell creature, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "4a05c53ebbe0671937dc42be621bba8a2f25d138b22d7dad787b23d2b7493c47",
+      "intent_utc": "2026-12-05T16:23:38.094512+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/9768a2a79a5c4150aad8bd0f242365a4/before-base.json",
+      "remote": "feed:64f58c5fce856e0b",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/1f1a09e7c54f4790bff7d3b2e3d7244e/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "f2e79fc8d31e4adeb298476a4509e252",
+      "job_id": "job_5872c9e30c1b41b7a5af3c456ede8c54",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:64f58c5fce856e0b",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/inbox/front.jpeg",
+            "sha256": "af29488349d4280204fb3f88a8b28538e86e9790f897ae0d6015eacac1c9ef1d",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/inbox/side.jpeg",
+            "sha256": "d90d6c994ddd19b5b8a7af9483252188442046ca5531ee741bc89d03f27db871",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/inbox/back.jpeg",
+            "sha256": "5e9b479106527e8646438237b39087ccdba3cda6402b468fdd8cb84ce31867bb",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "4a05c53ebbe0671937dc42be621bba8a2f25d138b22d7dad787b23d2b7493c47",
+      "intent_utc": "2026-12-05T16:31:52.642019+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/1f1a09e7c54f4790bff7d3b2e3d7244e/before-multiview.json",
+      "remote": "multiview:feed:64f58c5fce856e0b",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/1f1a09e7c54f4790bff7d3b2e3d7244e/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "fbb7398429e140bdad11b0f8bf5da22c",
+      "job_id": "job_5872c9e30c1b41b7a5af3c456ede8c54",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/inbox/front.jpeg": "af29488349d4280204fb3f88a8b28538e86e9790f897ae0d6015eacac1c9ef1d"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/086c5ba6-7e50-4097-9c5e-71c43573d173",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/09a77439-4bcc-439a-8979-4923bf6ccf13",
+          "/workspace/generate/09c28105-fe7d-4ce0-8d72-ce5f66ebda4e",
+          "/workspace/generate/1c93aeb5-5404-4204-a18d-247706af5373",
+          "/workspace/generate/23a66a60-3885-4347-b29e-2caf232404cf",
+          "/workspace/generate/36d6fe8b-7714-4ae2-8fca-f193da1d0926",
+          "/workspace/generate/496b4108-4cc3-479e-8fc6-ddfcac541f1a",
+          "/workspace/generate/676d4fa5-513b-427e-9dc0-6e8d4cee38ad",
+          "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+          "/workspace/generate/78d23b54-aac5-4fb5-b0ff-d856870151bb",
+          "/workspace/generate/97b85bfe-6f72-4d6b-b036-34a2d9dc5f5a",
+          "/workspace/generate/98dce04b-70be-4527-80a3-61bd2b47e699",
+          "/workspace/generate/af59a816-6133-4002-9df9-1ff43e5a28b7",
+          "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+          "/workspace/generate/cb68500f-c0b7-4b32-9289-9d8adddd36ab",
+          "/workspace/generate/cc7fa59f-0b5b-4031-9a57-0da15147338b",
+          "/workspace/generate/e9ed7d45-4cbf-461f-841e-e605233bfc35",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "6ed3a89c57fd88fc9df5421ee2c399e8cd6789d917e0a6b212c53964d3b14c99",
+      "intent_utc": "2026-12-05T17:48:24.278981+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/model/19e2e834824d49b18da6bdfab8f54cc7/before-model.json",
+      "remote": "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/model/19e2e834824d49b18da6bdfab8f54cc7/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/model/inbox/fbb7398429e140bdad11b0f8bf5da22c-f50b7a60b439e746a7f0480a947ae0d4f9e4d405708829242de0774a4059e89a.glb",
+        "sha256": "f50b7a60b439e746a7f0480a947ae0d4f9e4d405708829242de0774a4059e89a"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 5400,
+        "before": 10236,
+        "ratio": 0.52755
+      },
+      "dims_m": [
+        0.9022110998630524,
+        0.6232548654079437,
+        0.8719985485076904
+      ],
+      "geometry_max_m": [
+        0.451105535030365,
+        0.31018564105033875,
+        0.437353253364563
+      ],
+      "geometry_min_m": [
+        -0.4511055648326874,
+        -0.313069224357605,
+        -0.43464529514312744
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "c7fb7d66_6fbc_4a09_9d39_cf079b66dc32"
+      ],
+      "texture_downscale": {
+        "f12169b2-ba97-481f-a965-784fb3eb7f0f_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 5400,
+      "vertices": 7570
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.9,
+        "value": 0.9
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.45,
+          -0.3102,
+          -0.4355
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 6000,
+        "value": 5400
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 5400
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 6000,
+        "value": 5400
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:f12169b2-ba97-481f-a965-784fb3eb7f0f_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.9,
+        "value": 0.9022110998630524
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -1.4901161193847656e-08,
+          -0.0014417916536331177,
+          0.0013539791107177734
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "c7fb7d66_6fbc_4a09_9d39_cf079b66dc32"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "c7fb7d66_6fbc_4a09_9d39_cf079b66dc32"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.9022110998630524,
+        0.6232549846172333,
+        0.87199866771698
+      ],
+      "geometry_max_m": [
+        0.451105535030365,
+        0.3101857006549835,
+        0.43735331296920776
+      ],
+      "geometry_min_m": [
+        -0.4511055648326874,
+        -0.31306928396224976,
+        -0.4346453547477722
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "c7fb7d66_6fbc_4a09_9d39_cf079b66dc32"
+      ],
+      "textures": 1,
+      "triangles": 5400,
+      "vertices": 7570
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 5400
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 6000,
+        "value": 5400
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:f12169b2-ba97-481f-a965-784fb3eb7f0f_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.9,
+        "value": 0.9022110998630524
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -1.4901161193847656e-08,
+          -0.0014417916536331177,
+          0.0013539791107177734
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "c7fb7d66_6fbc_4a09_9d39_cf079b66dc32"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "c7fb7d66_6fbc_4a09_9d39_cf079b66dc32"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 5400,
+        "value": 5400
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.9022110998630524,
+          0.6232548654079437,
+          0.8719985485076904
+        ],
+        "value": [
+          0.9022110998630524,
+          0.6232549846172333,
+          0.87199866771698
+        ]
+      }
+    ],
+    "fbx_sha256": "d06ebf7aa9cc9eae0fad8bf4316596d001d50e7f5f64072a409775663e52ebe7",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/blender_process/e53b0430cc734bb88018be8abc2aefac/textures/texture_00.png": "c405cba85087b378bffda059c8928ed813fea85edc2b68d76dc9861bb393ad77"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "ace2f7a238401009e5aa74e61fbaba2df9ceeed92ee0db21254b8fd9cfb3ad8e",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one shell armor piece: a plated chest-and-shoulder cuirass with two domed pauldrons, large rock-seam plates and bronze wire bindings at the joints, with a clear neck opening and lower point. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "abd4f2c3eb2bb9352a1a767619a187f519c60b143372601cde5d483f78f84e31"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The piece stands upright with the chest plates forward, the pauldrons left and right and the neck opening on top, matching the reference's front view. Same import convention as the other accepted wearables.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "b9dd0d124929b21f4c20b49fd5aa70f6a59386438b3496e8298721c7211f2969"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The reimport report passes pivot_at_origin with residual offsets below 2e-3 m, so the piece parents to the torso armor socket without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "b9dd0d124929b21f4c20b49fd5aa70f6a59386438b3496e8298721c7211f2969"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, 5400 triangles inside the 6000 budget and 0.90 m wide as specified, so it works as a heavy chest armor drop on the humanoid rig.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "e0d08fb3da9be0771b680ff3c5cbc1333a57cb41c8620fe73a560e8721cc3ab3"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Deep blue-black shell plates, pale rock seams and bronze wire bindings match the reference's hand-painted design. The bake reads lighter under the preview light, so the Unity material should deepen the plates toward the reference.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "abd4f2c3eb2bb9352a1a767619a187f519c60b143372601cde5d483f78f84e31"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One 1024 baseColor texture is present, UV-mapped and shared by the single material; navy plates, pale seams and brown bindings read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "c405cba85087b378bffda059c8928ed813fea85edc2b68d76dc9861bb393ad77"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/model_review/150d040677bf43ab8f417006555a9274/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/model_review/150d040677bf43ab8f417006555a9274/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/model_review/150d040677bf43ab8f417006555a9274/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/model_review/150d040677bf43ab8f417006555a9274/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/model_review/150d040677bf43ab8f417006555a9274/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/model_review/150d040677bf43ab8f417006555a9274/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/model/inbox/fbb7398429e140bdad11b0f8bf5da22c-f50b7a60b439e746a7f0480a947ae0d4f9e4d405708829242de0774a4059e89a.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/blender_process/e53b0430cc734bb88018be8abc2aefac/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/blender_process/e53b0430cc734bb88018be8abc2aefac/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/fbx_check/4d712be9a7604ebf9d8db64f900d8862/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/fbx_check/4d712be9a7604ebf9d8db64f900d8862/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/blender_process/e53b0430cc734bb88018be8abc2aefac/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_5872c9e30c1b41b7a5af3c456ede8c54/blender_process/e53b0430cc734bb88018be8abc2aefac/textures/texture_00.png"
+  ]
+}

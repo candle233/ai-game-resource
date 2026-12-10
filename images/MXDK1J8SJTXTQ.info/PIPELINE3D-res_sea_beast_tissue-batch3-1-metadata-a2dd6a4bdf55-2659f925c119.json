@@ -1,0 +1,664 @@
+{
+  "asset_id": "res_sea_beast_tissue",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "cdc17b55cb551780532d58c30834f57a87173bc0aa394169337dcdc5d0c4c157",
+    "references/01-side.jpeg": "95b35520061b88073c2f2c1b01fcf198c352aea8e1a0b410602c9137ef764936",
+    "references/02-back.jpeg": "2180160b5c5dd1817af602ba47a1eca52f5eff1be0fc16bf05434df891ef23d2",
+    "raw_model/00-533c116772e94efc8b4022c988348e40-bec4258650aa8bf7d6f2f216a05d3dd5a56789c006b232b1d6736621481d0a39.glb": "bec4258650aa8bf7d6f2f216a05d3dd5a56789c006b232b1d6736621481d0a39",
+    "blend/00-asset.blend": "7c5f71d5de1c5d282afeb637680a8d6c49364b5c333ed22b768e7b9cb2f941d2",
+    "preview/00-preview.png": "db62189b629ce378c96eb4388bc45ee5b242839acb4945f8a3fb7ecf04dbfb09",
+    "reimport_report/00-report.json": "58ca14154e79303d8a9bb73d57b791067189efa670c3390cadf4960debfa32fd",
+    "reimport_report/01-blender.log": "6bc7d092280df4b7cd8f5b597bc44b0a00e1992e6ccf9b396221601405d533b7",
+    "delivery/model.fbx": "2c95c1508e7ca9cd1b09478df965b50cd9071f86d219e234fdc6297aa2daf21d",
+    "delivery/textures/texture_00.png": "8c2c6ae6f72a49dd598290cc55711dc8944381d0248d0e184aa9e4e59ebecfe5"
+  },
+  "contract_sha256": "6c67be64512a2d90433600dd92ff61086874133fa2564e9f9d4aa8504e8aaf0f",
+  "specification": {
+    "asset_id": "res_sea_beast_tissue",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Sea beast tissue specimen",
+    "use": "side quest specimen",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "sea",
+      "beast",
+      "tissue",
+      "specimen"
+    ],
+    "generation": {
+      "description": "A glass specimen jar with a brass lid and a small label tag, filled with cloudy fluid holding a pale faintly luminous piece of deep-sea tissue with fine tendrils. One sealed jar only, no hand, no creature, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA glass specimen jar with a brass lid and a small label tag, filled with cloudy fluid holding a pale faintly luminous piece of deep-sea tissue with fine tendrils. One sealed jar only, no hand, no creature, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA glass specimen jar with a brass lid and a small label tag, filled with cloudy fluid holding a pale faintly luminous piece of deep-sea tissue with fine tendrils. One sealed jar only, no hand, no creature, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA glass specimen jar with a brass lid and a small label tag, filled with cloudy fluid holding a pale faintly luminous piece of deep-sea tissue with fine tendrils. One sealed jar only, no hand, no creature, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.3
+    },
+    "unity_use": "side quest specimen",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "bec4258650aa8bf7d6f2f216a05d3dd5a56789c006b232b1d6736621481d0a39",
+    "transport": "download",
+    "remote": "/workspace/generate/45b8795b-62dd-49fd-98bc-4def21d7be6c",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA glass specimen jar with a brass lid and a small label tag, filled with cloudy fluid holding a pale faintly luminous piece of deep-sea tissue with fine tendrils. One sealed jar only, no hand, no creature, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/2eb538cc1ac34fd7afe6406e9d9d21e2/reference-metrics.json",
+    "base": {
+      "operation_id": "06e0a9ccb6c34f71a63f1ad3b78949e8",
+      "remote": "feed:0749c10d1c5d5679"
+    },
+    "multiview": {
+      "operation_id": "777424892cee48d19b39aa07d38d834b",
+      "remote": "multiview:feed:0749c10d1c5d5679",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/45b8795b-62dd-49fd-98bc-4def21d7be6c",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "06e0a9ccb6c34f71a63f1ad3b78949e8",
+      "job_id": "job_fba96a84348a43ad9ac3b6e49eabf50e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/78c528c4cad94823b6cf0ca22207e82a/attachments-base.png",
+          "screenshot_sha256": "4ccba3eb8ea22f5ffe25a682df74d690cbf5b945a0ad6332209b3d980eb13790"
+        },
+        "attachment_evidence_sha256": "a2adf05a1680e0a700a893bc131f9b94bb82f306624264ecfd66798fd0ef47ce",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA glass specimen jar with a brass lid and a small label tag, filled with cloudy fluid holding a pale faintly luminous piece of deep-sea tissue with fine tendrils. One sealed jar only, no hand, no creature, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "475ac2d7e2c180a494cc28287375bcf01fb7a879450285da32b4010443a1154d",
+      "intent_utc": "2026-12-07T16:35:16.995527+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/78c528c4cad94823b6cf0ca22207e82a/before-base.json",
+      "remote": "feed:0749c10d1c5d5679",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/5d977c8f43914da9b4dee0fc62d2556a/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "777424892cee48d19b39aa07d38d834b",
+      "job_id": "job_fba96a84348a43ad9ac3b6e49eabf50e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:0749c10d1c5d5679",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/inbox/front.jpeg",
+            "sha256": "cdc17b55cb551780532d58c30834f57a87173bc0aa394169337dcdc5d0c4c157",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/inbox/side.jpeg",
+            "sha256": "95b35520061b88073c2f2c1b01fcf198c352aea8e1a0b410602c9137ef764936",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/inbox/back.jpeg",
+            "sha256": "2180160b5c5dd1817af602ba47a1eca52f5eff1be0fc16bf05434df891ef23d2",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "475ac2d7e2c180a494cc28287375bcf01fb7a879450285da32b4010443a1154d",
+      "intent_utc": "2026-12-07T16:39:16.664423+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/5d977c8f43914da9b4dee0fc62d2556a/before-multiview.json",
+      "remote": "multiview:feed:0749c10d1c5d5679",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/5d977c8f43914da9b4dee0fc62d2556a/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "533c116772e94efc8b4022c988348e40",
+      "job_id": "job_fba96a84348a43ad9ac3b6e49eabf50e",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/inbox/front.jpeg": "cdc17b55cb551780532d58c30834f57a87173bc0aa394169337dcdc5d0c4c157"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/00482aa8-679d-40e9-b4a3-f3c669ed3960",
+          "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+          "/workspace/generate/1781c683-c6ed-4631-aa8c-6da640404ab6",
+          "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+          "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+          "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+          "/workspace/generate/7e8e7363-f5b0-4b1c-9d65-ea433df4b864",
+          "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+          "/workspace/generate/b849bf45-3509-4f8c-ab30-8347f79269c0",
+          "/workspace/generate/c31378fe-0fa4-49ef-b169-65252426a248",
+          "/workspace/generate/c4175916-63d4-408a-8b3e-161f4a860986",
+          "/workspace/generate/c5284610-7f5d-4104-a159-548d99bc5d33",
+          "/workspace/generate/d451fdd9-5d54-42e6-8ea5-0a114e556fce",
+          "/workspace/generate/d525d956-3fac-4e64-8c00-384e1ca6069c",
+          "/workspace/generate/e5536bbc-fa58-45ec-8c59-04a5835773b1",
+          "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+          "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+          "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "116931b0faba3555debb5e46a6a96e3f3772879bca2263116a37daef17badce3",
+      "intent_utc": "2026-12-07T16:52:44.272924+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/model/9f378067e86a4d7fbdf0e774d531fa46/before-model.json",
+      "remote": "/workspace/generate/45b8795b-62dd-49fd-98bc-4def21d7be6c",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/model/9f378067e86a4d7fbdf0e774d531fa46/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/model/inbox/533c116772e94efc8b4022c988348e40-bec4258650aa8bf7d6f2f216a05d3dd5a56789c006b232b1d6736621481d0a39.glb",
+        "sha256": "bec4258650aa8bf7d6f2f216a05d3dd5a56789c006b232b1d6736621481d0a39"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 3150,
+        "before": 10622,
+        "ratio": 0.29655
+      },
+      "dims_m": [
+        0.21944063156843185,
+        0.2258133515715599,
+        0.3002374619245529
+      ],
+      "geometry_max_m": [
+        0.10870996117591858,
+        0.11330173909664154,
+        0.15000000596046448
+      ],
+      "geometry_min_m": [
+        -0.11073067039251328,
+        -0.11251161247491837,
+        -0.15023745596408844
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_9e484368_d3b7_403b_8a88_5451dfb50b97"
+      ],
+      "texture_downscale": {
+        "45b8795b-62dd-49fd-98bc-4def21d7be6c_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 4371
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.3
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.109,
+          -0.1129,
+          -0.15
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:45b8795b-62dd-49fd-98bc-4def21d7be6c_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.3002374619245529
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.001010354608297348,
+          0.0003950633108615875,
+          -0.0001187250018119812
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9e484368_d3b7_403b_8a88_5451dfb50b97"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9e484368_d3b7_403b_8a88_5451dfb50b97"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.21944063156843185,
+        0.2258133962750435,
+        0.3002374917268753
+      ],
+      "geometry_max_m": [
+        0.10870996117591858,
+        0.11330176144838333,
+        0.15000002086162567
+      ],
+      "geometry_min_m": [
+        -0.11073067039251328,
+        -0.11251163482666016,
+        -0.15023747086524963
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_9e484368_d3b7_403b_8a88_5451dfb50b97"
+      ],
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 4371
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:45b8795b-62dd-49fd-98bc-4def21d7be6c_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.3002374917268753
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.001010354608297348,
+          0.0003950633108615875,
+          -0.0001187250018119812
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9e484368_d3b7_403b_8a88_5451dfb50b97"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9e484368_d3b7_403b_8a88_5451dfb50b97"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3150,
+        "value": 3150
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.21944063156843185,
+          0.2258133515715599,
+          0.3002374619245529
+        ],
+        "value": [
+          0.21944063156843185,
+          0.2258133962750435,
+          0.3002374917268753
+        ]
+      }
+    ],
+    "fbx_sha256": "2c95c1508e7ca9cd1b09478df965b50cd9071f86d219e234fdc6297aa2daf21d",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/blender_process/630be3b72d2e4f9891a6589d638840dd/textures/texture_00.png": "8c2c6ae6f72a49dd598290cc55711dc8944381d0248d0e184aa9e4e59ebecfe5"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "870a7ec58ae6c6915404d803ff3b18932032ff654d04dcc756434a5ac3e48dcf",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one squat glass jar with a ribbed brass lid, the cord-tied tag hanging at the neck and a leafy tissue specimen inside. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "db62189b629ce378c96eb4388bc45ee5b242839acb4945f8a3fb7ecf04dbfb09"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The jar stands upright with the lid on top and the tag on the front-left, matching the accepted front reference. Import convention matches the other props.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "58ca14154e79303d8a9bb73d57b791067189efa670c3390cadf4960debfa32fd"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin so the jar can be dropped or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "58ca14154e79303d8a9bb73d57b791067189efa670c3390cadf4960debfa32fd"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 3150 triangles inside the 3500 budget and a 0.30 m jar size, so it works as a dropped specimen container.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "891866a3ebc3f8c67ade9c956cadb1955dff6c4913c2f88ef328400643f23b7d"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Brass lid with verdigris, cream glass, the tan tag and the pale green leaf follow the hand-painted reference palette; the low-poly cylinder facets read as cast glass at this size.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "db62189b629ce378c96eb4388bc45ee5b242839acb4945f8a3fb7ecf04dbfb09"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; brass lid, tag and leaf read on the mesh. The transparent glass and its liquid collapse into a pale opaque body in the bake, since translucency cannot be carried by a single baseColor atlas; this is the known limit of the route, not missing texture data.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "8c2c6ae6f72a49dd598290cc55711dc8944381d0248d0e184aa9e4e59ebecfe5"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/model_review/2ee66ead6eaf4557bef3858888215f77/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/model_review/2ee66ead6eaf4557bef3858888215f77/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/model_review/2ee66ead6eaf4557bef3858888215f77/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/model_review/2ee66ead6eaf4557bef3858888215f77/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/model_review/2ee66ead6eaf4557bef3858888215f77/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/model_review/2ee66ead6eaf4557bef3858888215f77/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/model/inbox/533c116772e94efc8b4022c988348e40-bec4258650aa8bf7d6f2f216a05d3dd5a56789c006b232b1d6736621481d0a39.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/blender_process/630be3b72d2e4f9891a6589d638840dd/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/blender_process/630be3b72d2e4f9891a6589d638840dd/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/fbx_check/6dc1fab780a34cec912a1b3f3d065c35/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/fbx_check/6dc1fab780a34cec912a1b3f3d065c35/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/blender_process/630be3b72d2e4f9891a6589d638840dd/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_fba96a84348a43ad9ac3b6e49eabf50e/blender_process/630be3b72d2e4f9891a6589d638840dd/textures/texture_00.png"
+  ]
+}

@@ -7,13 +7,12 @@ import math
 import time
 import traceback
 from math import radians, sin, cos
+from pathlib import Path
 
 DIR = r"D:\Game materials.library\blender\revolver"
 BLEND = DIR + r"\revolver.blend"
 PREVIEW = DIR + r"\preview_round1.png"
 PREVIEW_SIDE = DIR + r"\preview_round1_side.png"
-DONE = DIR + r"\done_round1.flag"
-ERROR = DIR + r"\error_round1.txt"
 
 AZ = 0.10  # cylinder/barrel axis height
 
@@ -327,15 +326,14 @@ def main():
     scene.render.filepath = PREVIEW_SIDE
     bpy.ops.render.render(write_still=True)
 
-    with open(DONE, 'w') as f:
-        f.write("done %s\n" % time.ctime())
-        f.write(BLEND + "\n" + PREVIEW + "\n" + PREVIEW_SIDE + "\n")
+    done_text = ("done %s\n" % time.ctime()) + BLEND + "\n" + PREVIEW + "\n" + PREVIEW_SIDE + "\n"
+    Path(__file__).resolve().with_name("done_round1.flag").write_text(done_text, encoding="utf-8")
     print("ROUND1 OK")
 
 
 try:
     main()
 except Exception:
-    with open(ERROR, 'w') as f:
-        f.write(traceback.format_exc())
+    Path(__file__).resolve().with_name("error_round1.txt").write_text(
+        traceback.format_exc(), encoding="utf-8")
     traceback.print_exc()

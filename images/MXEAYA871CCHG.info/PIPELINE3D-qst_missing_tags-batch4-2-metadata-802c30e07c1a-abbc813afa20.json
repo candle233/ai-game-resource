@@ -1,0 +1,663 @@
+{
+  "asset_id": "qst_missing_tags",
+  "revision": "batch4-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "650a4d6708cf70051068e7b37763f9d432ac00a8c6b008141b41b0cf305cd21b",
+    "references/01-side.jpeg": "2001c6f618e99d60d7a892a9972c3816f90d83d43d944471a0c3d62e84d536b1",
+    "references/02-back.jpeg": "746e1a9c492d13b6d6a4cbf4cd05dcca424bb588babb5eaad384781f466166d8",
+    "raw_model/00-59173cab24634de7acde1dee74d0f196-94370e54c93914914ceea79305e8d1e337d35a0c47b8ba365a2b5abac9a8bbac.glb": "94370e54c93914914ceea79305e8d1e337d35a0c47b8ba365a2b5abac9a8bbac",
+    "blend/00-asset.blend": "2706b1a55cc4e98793aa72178894cb178e72515ecfc117c33983097b104ad36f",
+    "preview/00-preview.png": "4e4dce9dd3daefaa13947103446a0250d44b1780def0cadfa49eadbaccd4c505",
+    "reimport_report/00-report.json": "8645b33e6454265a7b844ad104b42b34f645309371bc0d5a1f839a74e2fd55e9",
+    "reimport_report/01-blender.log": "6b99fa6ea3f91b8f06cc679daa759ba590f844ce1c9372483d2d4fc6ca16e147",
+    "delivery/model.fbx": "0c04ea3161f1f181b998e97083d034e02c6a937bdcf2490c1a5a8ba22bfa40b8",
+    "delivery/textures/texture_00.png": "24c317f304043917b308d13649cfcefe4273f38654e259dbd6781c8655245953"
+  },
+  "contract_sha256": "3e80a9c121dbc8577c4a523e0b16f508122ff5b86085379607dfc1b49e6c7cda",
+  "specification": {
+    "asset_id": "qst_missing_tags",
+    "revision": "batch4-2",
+    "asset_type": "prop",
+    "name": "Missing persons tags",
+    "use": "quest document prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "missing",
+      "persons",
+      "tags"
+    ],
+    "generation": {
+      "description": "Seven stamped metal investigator identity tags threaded on one chain, the seventh tag violently scratched over where a name would be. One chain of seven tags only, no hand, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the chain left the picture through the top edge, so the object was cut off. Keep the whole chain inside the frame: drape it in a loose closed loop behind the tags, with the surplus coiled into two hanging loops beside them, so every link is visible and no part touches or crosses the canvas edge; leave a clear margin on all sides. Front: seven rounded metal tags in a row along the bottom of the loop, the seventh at the right end heavily scratched over. Keep the flat hand-painted style, brown iron with green-brown tarnish and unreadable squiggle stamping. Draw exactly ONE single view in each image, never a sheet. No hand, no readable text, no shadow.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nSeven stamped metal investigator identity tags threaded on one chain, the seventh tag violently scratched over where a name would be. One chain of seven tags only, no hand, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the chain left the picture through the top edge, so the object was cut off. Keep the whole chain inside the frame: drape it in a loose closed loop behind the tags, with the surplus coiled into two hanging loops beside them, so every link is visible and no part touches or crosses the canvas edge; leave a clear margin on all sides. Front: seven rounded metal tags in a row along the bottom of the loop, the seventh at the right end heavily scratched over. Keep the flat hand-painted style, brown iron with green-brown tarnish and unreadable squiggle stamping. Draw exactly ONE single view in each image, never a sheet. No hand, no readable text, no shadow.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nSeven stamped metal investigator identity tags threaded on one chain, the seventh tag violently scratched over where a name would be. One chain of seven tags only, no hand, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the chain left the picture through the top edge, so the object was cut off. Keep the whole chain inside the frame: drape it in a loose closed loop behind the tags, with the surplus coiled into two hanging loops beside them, so every link is visible and no part touches or crosses the canvas edge; leave a clear margin on all sides. Front: seven rounded metal tags in a row along the bottom of the loop, the seventh at the right end heavily scratched over. Keep the flat hand-painted style, brown iron with green-brown tarnish and unreadable squiggle stamping. Draw exactly ONE single view in each image, never a sheet. No hand, no readable text, no shadow.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nSeven stamped metal investigator identity tags threaded on one chain, the seventh tag violently scratched over where a name would be. One chain of seven tags only, no hand, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the chain left the picture through the top edge, so the object was cut off. Keep the whole chain inside the frame: drape it in a loose closed loop behind the tags, with the surplus coiled into two hanging loops beside them, so every link is visible and no part touches or crosses the canvas edge; leave a clear margin on all sides. Front: seven rounded metal tags in a row along the bottom of the loop, the seventh at the right end heavily scratched over. Keep the flat hand-painted style, brown iron with green-brown tarnish and unreadable squiggle stamping. Draw exactly ONE single view in each image, never a sheet. No hand, no readable text, no shadow.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.3
+    },
+    "unity_use": "quest document prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "94370e54c93914914ceea79305e8d1e337d35a0c47b8ba365a2b5abac9a8bbac",
+    "transport": "download",
+    "remote": "/workspace/generate/4a24ab5c-8d43-4e10-8180-7c4192b49b4c",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nSeven stamped metal investigator identity tags threaded on one chain, the seventh tag violently scratched over where a name would be. One chain of seven tags only, no hand, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the chain left the picture through the top edge, so the object was cut off. Keep the whole chain inside the frame: drape it in a loose closed loop behind the tags, with the surplus coiled into two hanging loops beside them, so every link is visible and no part touches or crosses the canvas edge; leave a clear margin on all sides. Front: seven rounded metal tags in a row along the bottom of the loop, the seventh at the right end heavily scratched over. Keep the flat hand-painted style, brown iron with green-brown tarnish and unreadable squiggle stamping. Draw exactly ONE single view in each image, never a sheet. No hand, no readable text, no shadow.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/77df48a4d12543fd87257acaf97a0953/reference-metrics.json",
+    "base": {
+      "operation_id": "376b6d502b77472abec8323885f20a85",
+      "remote": "feed:8340b02e927e4e35"
+    },
+    "multiview": {
+      "operation_id": "3d2338db0971431e80ab4bcd3d832f6a",
+      "remote": "multiview:feed:8340b02e927e4e35",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/4a24ab5c-8d43-4e10-8180-7c4192b49b4c",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "376b6d502b77472abec8323885f20a85",
+      "job_id": "job_0dcba8abf3294d0eae46aec0b7a73094",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/22a8a331935241ec90fa25b02140570f/attachments-base.png",
+          "screenshot_sha256": "6b1beb1bc117f3cc0f2c4a099d1d23f4c5fd4b2e7edaadcb36c11c2f0b58b1e7"
+        },
+        "attachment_evidence_sha256": "bfacdd6aff06313d05e79f7deb9f358cc1fd72333077ceb52558810c64d172e1",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nSeven stamped metal investigator identity tags threaded on one chain, the seventh tag violently scratched over where a name would be. One chain of seven tags only, no hand, no readable text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the chain left the picture through the top edge, so the object was cut off. Keep the whole chain inside the frame: drape it in a loose closed loop behind the tags, with the surplus coiled into two hanging loops beside them, so every link is visible and no part touches or crosses the canvas edge; leave a clear margin on all sides. Front: seven rounded metal tags in a row along the bottom of the loop, the seventh at the right end heavily scratched over. Keep the flat hand-painted style, brown iron with green-brown tarnish and unreadable squiggle stamping. Draw exactly ONE single view in each image, never a sheet. No hand, no readable text, no shadow.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "c2e3ded86af2b2844f75d087c2f5a4c42a644416cafd6cd7de18edd04e435ca2",
+      "intent_utc": "2026-12-08T05:29:44.281331+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/22a8a331935241ec90fa25b02140570f/before-base.json",
+      "remote": "feed:8340b02e927e4e35",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/95371747c6d7446b95c15ece2cb32419/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "3d2338db0971431e80ab4bcd3d832f6a",
+      "job_id": "job_0dcba8abf3294d0eae46aec0b7a73094",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:8340b02e927e4e35",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/inbox/front.jpeg",
+            "sha256": "650a4d6708cf70051068e7b37763f9d432ac00a8c6b008141b41b0cf305cd21b",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/inbox/side.jpeg",
+            "sha256": "2001c6f618e99d60d7a892a9972c3816f90d83d43d944471a0c3d62e84d536b1",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/inbox/back.jpeg",
+            "sha256": "746e1a9c492d13b6d6a4cbf4cd05dcca424bb588babb5eaad384781f466166d8",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "c2e3ded86af2b2844f75d087c2f5a4c42a644416cafd6cd7de18edd04e435ca2",
+      "intent_utc": "2026-12-08T05:34:45.831954+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/95371747c6d7446b95c15ece2cb32419/before-multiview.json",
+      "remote": "multiview:feed:8340b02e927e4e35",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/95371747c6d7446b95c15ece2cb32419/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "59173cab24634de7acde1dee74d0f196",
+      "job_id": "job_0dcba8abf3294d0eae46aec0b7a73094",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/inbox/front.jpeg": "650a4d6708cf70051068e7b37763f9d432ac00a8c6b008141b41b0cf305cd21b"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/00482aa8-679d-40e9-b4a3-f3c669ed3960",
+          "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+          "/workspace/generate/1781c683-c6ed-4631-aa8c-6da640404ab6",
+          "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+          "/workspace/generate/26e0fe7c-5e3b-466a-bff9-bf93756ca622",
+          "/workspace/generate/2bc75f4e-00e8-4d41-aebe-a94f6f5a8890",
+          "/workspace/generate/45b8795b-62dd-49fd-98bc-4def21d7be6c",
+          "/workspace/generate/62a98bbd-dc82-4f44-ab20-3cf294a5da90",
+          "/workspace/generate/75a6c5c5-2308-489f-b865-4617cdf7f245",
+          "/workspace/generate/7e8e7363-f5b0-4b1c-9d65-ea433df4b864",
+          "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+          "/workspace/generate/9493fc3f-6c3a-4870-ba2d-eb9b9d5d6179",
+          "/workspace/generate/b849bf45-3509-4f8c-ab30-8347f79269c0",
+          "/workspace/generate/c31378fe-0fa4-49ef-b169-65252426a248",
+          "/workspace/generate/c4175916-63d4-408a-8b3e-161f4a860986",
+          "/workspace/generate/c5284610-7f5d-4104-a159-548d99bc5d33",
+          "/workspace/generate/d451fdd9-5d54-42e6-8ea5-0a114e556fce",
+          "/workspace/generate/d525d956-3fac-4e64-8c00-384e1ca6069c",
+          "/workspace/generate/e5536bbc-fa58-45ec-8c59-04a5835773b1",
+          "/workspace/generate/f5a388d3-eb12-4d0d-8428-0c8d03e2dcac",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "3806e1784111f0bfa88001bcc19e6e5177654a037f8c1c2422828fb80f105f8a",
+      "intent_utc": "2026-12-08T05:40:40.863062+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/model/52aa4e88bf964ad6a45592f6f34eaa59/before-model.json",
+      "remote": "/workspace/generate/4a24ab5c-8d43-4e10-8180-7c4192b49b4c",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/model/52aa4e88bf964ad6a45592f6f34eaa59/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/model/inbox/59173cab24634de7acde1dee74d0f196-94370e54c93914914ceea79305e8d1e337d35a0c47b8ba365a2b5abac9a8bbac.glb",
+        "sha256": "94370e54c93914914ceea79305e8d1e337d35a0c47b8ba365a2b5abac9a8bbac"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2250,
+        "before": 12071,
+        "ratio": 0.1864
+      },
+      "dims_m": [
+        0.3035889118909836,
+        0.3027647137641907,
+        0.09613984450697899
+      ],
+      "geometry_max_m": [
+        0.15309421718120575,
+        0.15099559724330902,
+        0.04836826026439667
+      ],
+      "geometry_min_m": [
+        -0.15049469470977783,
+        -0.15176911652088165,
+        -0.04777158424258232
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "f0404fc2_1873_4859_996e_dd221b797c7a"
+      ],
+      "texture_downscale": {
+        "dog_tag_necklace_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 7102
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.3
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.15,
+          -0.15,
+          -0.0473
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:dog_tag_necklace_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.3035889118909836
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0012997612357139587,
+          -0.0003867596387863159,
+          0.00029833801090717316
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "f0404fc2_1873_4859_996e_dd221b797c7a"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "f0404fc2_1873_4859_996e_dd221b797c7a"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.3035889118909836,
+        0.30276474356651306,
+        0.09613989666104317
+      ],
+      "geometry_max_m": [
+        0.15309421718120575,
+        0.15099561214447021,
+        0.04836828634142876
+      ],
+      "geometry_min_m": [
+        -0.15049469470977783,
+        -0.15176913142204285,
+        -0.04777161031961441
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "f0404fc2_1873_4859_996e_dd221b797c7a"
+      ],
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 7102
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:dog_tag_necklace_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.3035889118909836
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0012997612357139587,
+          -0.0003867596387863159,
+          0.00029833801090717316
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "f0404fc2_1873_4859_996e_dd221b797c7a"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "f0404fc2_1873_4859_996e_dd221b797c7a"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2250,
+        "value": 2250
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.3035889118909836,
+          0.3027647137641907,
+          0.09613984450697899
+        ],
+        "value": [
+          0.3035889118909836,
+          0.30276474356651306,
+          0.09613989666104317
+        ]
+      }
+    ],
+    "fbx_sha256": "0c04ea3161f1f181b998e97083d034e02c6a937bdcf2490c1a5a8ba22bfa40b8",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/blender_process/c0433a8959ad4c4890b9f04a499bdfbb/textures/texture_00.png": "24c317f304043917b308d13649cfcefe4273f38654e259dbd6781c8655245953"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "fb8597c282397ce6f081d63ac1ef1dcc44dd7baad5948f2cf9511a98380e4a06",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one closed chain loop lying flat with the surplus coiled at its right side and seven rounded tags hanging from its lower run; the seventh tag at the right end carries the scratched-over face. Every link and tag closes into the group.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "4e4dce9dd3daefaa13947103446a0250d44b1780def0cadfa49eadbaccd4c505"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The loop lies with the tags along the lower front edge and the coil to the right, matching the accepted front reference; the scratched tag sits at the right end. Reimport names RootNode plus one mesh and keeps the standard Tripo convention.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "8645b33e6454265a7b844ad104b42b34f645309371bc0d5a1f839a74e2fd55e9"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin so the group can be dropped or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "8645b33e6454265a7b844ad104b42b34f645309371bc0d5a1f839a74e2fd55e9"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 2250 triangles inside the 2500 budget and a 0.30 m size, so it works as a quest item picked up or inspected.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "1f51ef0e06d0670b9631c1563ed40d914e3e9c0920d3f314bbc2effea6a805e3"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Brown iron with green-brown tarnish and pale stamping follows the hand-painted reference palette; the low-poly links and tags read as painted metal at this size.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "4e4dce9dd3daefaa13947103446a0250d44b1780def0cadfa49eadbaccd4c505"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture (1024x1024) is present, UV-mapped and shared by the single material; tarnish patches, tag stamping and the scratched face all read on the mesh with no white voids on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "24c317f304043917b308d13649cfcefe4273f38654e259dbd6781c8655245953"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/model_review/8f01ab97b7a541f6b062f0a37e18865c/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/model_review/8f01ab97b7a541f6b062f0a37e18865c/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/model_review/8f01ab97b7a541f6b062f0a37e18865c/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/model_review/8f01ab97b7a541f6b062f0a37e18865c/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/model_review/8f01ab97b7a541f6b062f0a37e18865c/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/model_review/8f01ab97b7a541f6b062f0a37e18865c/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/model/inbox/59173cab24634de7acde1dee74d0f196-94370e54c93914914ceea79305e8d1e337d35a0c47b8ba365a2b5abac9a8bbac.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/blender_process/c0433a8959ad4c4890b9f04a499bdfbb/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/blender_process/c0433a8959ad4c4890b9f04a499bdfbb/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/fbx_check/5f29e81ab2c546b985685c96608f3987/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/fbx_check/5f29e81ab2c546b985685c96608f3987/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/blender_process/c0433a8959ad4c4890b9f04a499bdfbb/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_0dcba8abf3294d0eae46aec0b7a73094/blender_process/c0433a8959ad4c4890b9f04a499bdfbb/textures/texture_00.png"
+  ]
+}

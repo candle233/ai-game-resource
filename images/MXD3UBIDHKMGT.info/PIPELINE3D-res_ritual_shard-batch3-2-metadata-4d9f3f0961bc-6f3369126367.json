@@ -1,0 +1,756 @@
+{
+  "asset_id": "res_ritual_shard",
+  "revision": "batch3-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.png": "9549918ba51af08ad35d3947c4e938bee13f58c85d3fd90d5bb1078994cb8652",
+    "references/01-side.png": "94bd9b18be4566390f8a514010793346c82fcc2a4d78be028e71a4a66dddb8de",
+    "references/02-back.png": "8a89219ad4e806c069c49aef68953454c0ee61f581ed066980da87873c75b0f9",
+    "raw_model/00-137aaa8bcb3a4fcd9b7341c132186890-0bee223bf9862f97f056aa96f1dbbe253d009ed64d73a27e363ae8ff9a955c1e.glb": "0bee223bf9862f97f056aa96f1dbbe253d009ed64d73a27e363ae8ff9a955c1e",
+    "blend/00-asset.blend": "6f9235583ac05a31cd6da5edf3a7dd31cb44c90161e98324993fed782df8a71c",
+    "preview/00-preview.png": "5b92e3641e10cdfa6606d227d5fb37c6f573166c3b4d18eb02b5afabf9198a04",
+    "reimport_report/00-report.json": "8e54d1ea982087ee9ae24d98d5f0fd795ae5b6afe06eda4697f963daccaec386",
+    "reimport_report/01-blender.log": "3b9a10ae70eb286db09ae1bf478af3d0537bc749c889a073a284f686e0f91f2b",
+    "delivery/model.fbx": "4327dd0a2fabd2cfa4b24ab4f2853e515cba0668cad20f999bdc5c309f4494fb",
+    "delivery/textures/texture_00.png": "3774d49261bcd811f99d02d67a6fd51881e4e2eabd8e8a29c29efb7403c00d7e"
+  },
+  "contract_sha256": "a3cf104104b3da4c888e2654e44c3e7fea3dc60b5b69abad9486b6ef3a50c7f2",
+  "specification": {
+    "asset_id": "res_ritual_shard",
+    "revision": "batch3-2",
+    "asset_type": "prop",
+    "name": "Ritual crystal shard",
+    "use": "occult resource",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "ritual",
+      "crystal",
+      "shard"
+    ],
+    "generation": {
+      "description": "An irregular faceted translucent dark purple crystal shard with a faint star-like glint deep inside, one broken edge rough, the other polished. One shard only, floating slightly, no glow sprite, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: keep the shard fully inside the frame with clear white margin on every side and add no shadow at all: no cast shadow under the crystal, no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the irregular purple crystal with its large main facet and the faint star glint, the rough fractured base at the bottom. Side: the same shard rotated ninety degrees around the vertical axis so the jagged base points at the viewer. Back: the far side of the shard with the fracture hidden behind the smooth facets. Use flat painted facets with black ink outlines and flat colour blocks; the translucency is shown by lighter flat facet colours only, with no glossy photographic highlights. No hand, no rune circle, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "separate",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn irregular faceted translucent dark purple crystal shard with a faint star-like glint deep inside, one broken edge rough, the other polished. One shard only, floating slightly, no glow sprite, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: keep the shard fully inside the frame with clear white margin on every side and add no shadow at all: no cast shadow under the crystal, no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the irregular purple crystal with its large main facet and the faint star glint, the rough fractured base at the bottom. Side: the same shard rotated ninety degrees around the vertical axis so the jagged base points at the viewer. Back: the far side of the shard with the fracture hidden behind the smooth facets. Use flat painted facets with black ink outlines and flat colour blocks; the translucency is shown by lighter flat facet colours only, with no glossy photographic highlights. No hand, no rune circle, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn irregular faceted translucent dark purple crystal shard with a faint star-like glint deep inside, one broken edge rough, the other polished. One shard only, floating slightly, no glow sprite, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: keep the shard fully inside the frame with clear white margin on every side and add no shadow at all: no cast shadow under the crystal, no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the irregular purple crystal with its large main facet and the faint star glint, the rough fractured base at the bottom. Side: the same shard rotated ninety degrees around the vertical axis so the jagged base points at the viewer. Back: the far side of the shard with the fracture hidden behind the smooth facets. Use flat painted facets with black ink outlines and flat colour blocks; the translucency is shown by lighter flat facet colours only, with no glossy photographic highlights. No hand, no rune circle, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn irregular faceted translucent dark purple crystal shard with a faint star-like glint deep inside, one broken edge rough, the other polished. One shard only, floating slightly, no glow sprite, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: keep the shard fully inside the frame with clear white margin on every side and add no shadow at all: no cast shadow under the crystal, no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the irregular purple crystal with its large main facet and the faint star glint, the rough fractured base at the bottom. Side: the same shard rotated ninety degrees around the vertical axis so the jagged base points at the viewer. Back: the far side of the shard with the fracture hidden behind the smooth facets. Use flat painted facets with black ink outlines and flat colour blocks; the translucency is shown by lighter flat facet colours only, with no glossy photographic highlights. No hand, no rune circle, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.14
+    },
+    "unity_use": "occult resource",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "0bee223bf9862f97f056aa96f1dbbe253d009ed64d73a27e363ae8ff9a955c1e",
+    "transport": "download",
+    "remote": "/workspace/generate/c5284610-7f5d-4104-a159-548d99bc5d33",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/front.png",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/side.png",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/back.png"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn irregular faceted translucent dark purple crystal shard with a faint star-like glint deep inside, one broken edge rough, the other polished. One shard only, floating slightly, no glow sprite, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: keep the shard fully inside the frame with clear white margin on every side and add no shadow at all: no cast shadow under the crystal, no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the irregular purple crystal with its large main facet and the faint star glint, the rough fractured base at the bottom. Side: the same shard rotated ninety degrees around the vertical axis so the jagged base points at the viewer. Back: the far side of the shard with the fracture hidden behind the smooth facets. Use flat painted facets with black ink outlines and flat colour blocks; the translucency is shown by lighter flat facet colours only, with no glossy photographic highlights. No hand, no rune circle, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn irregular faceted translucent dark purple crystal shard with a faint star-like glint deep inside, one broken edge rough, the other polished. One shard only, floating slightly, no glow sprite, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: keep the shard fully inside the frame with clear white margin on every side and add no shadow at all: no cast shadow under the crystal, no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the irregular purple crystal with its large main facet and the faint star glint, the rough fractured base at the bottom. Side: the same shard rotated ninety degrees around the vertical axis so the jagged base points at the viewer. Back: the far side of the shard with the fracture hidden behind the smooth facets. Use flat painted facets with black ink outlines and flat colour blocks; the translucency is shown by lighter flat facet colours only, with no glossy photographic highlights. No hand, no rune circle, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn irregular faceted translucent dark purple crystal shard with a faint star-like glint deep inside, one broken edge rough, the other polished. One shard only, floating slightly, no glow sprite, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: keep the shard fully inside the frame with clear white margin on every side and add no shadow at all: no cast shadow under the crystal, no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the irregular purple crystal with its large main facet and the faint star glint, the rough fractured base at the bottom. Side: the same shard rotated ninety degrees around the vertical axis so the jagged base points at the viewer. Back: the far side of the shard with the fracture hidden behind the smooth facets. Use flat painted facets with black ink outlines and flat colour blocks; the translucency is shown by lighter flat facet colours only, with no glossy photographic highlights. No hand, no rune circle, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/b710e42617d0497d98828426b80c1848/reference-metrics.json",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/992f093786f94952a7721d34b3a75abb/attachments-front.png",
+          "screenshot_sha256": "b0f6db2acca0ea294c20b93f29f242e8e10db6f509f5f84448751a1a89b5ebe7"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/front.png": "9549918ba51af08ad35d3947c4e938bee13f58c85d3fd90d5bb1078994cb8652"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "9549918ba51af08ad35d3947c4e938bee13f58c85d3fd90d5bb1078994cb8652"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/65ddd728e4f941de86b12bcc420921ed/attachments-side.png",
+          "screenshot_sha256": "cb1b58b52cfce1d117ba8c1516f9a6bbcf570f18d8475dc4080543044a2d5c05"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/front.png": "9549918ba51af08ad35d3947c4e938bee13f58c85d3fd90d5bb1078994cb8652"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "9549918ba51af08ad35d3947c4e938bee13f58c85d3fd90d5bb1078994cb8652"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/65ddd728e4f941de86b12bcc420921ed/attachments-back.png",
+          "screenshot_sha256": "0d4105be34b6f186b2f7cd8b2952153fd251685dde4460b4c8112d5afe8e0e95"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/c5284610-7f5d-4104-a159-548d99bc5d33",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "27a06f24b9f34356ba48da4e20d2f459",
+      "job_id": "job_3c84f4d2ee9a4e099911e66c80f2eee0",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/992f093786f94952a7721d34b3a75abb/attachments-front.png",
+          "screenshot_sha256": "b0f6db2acca0ea294c20b93f29f242e8e10db6f509f5f84448751a1a89b5ebe7"
+        },
+        "attachment_evidence_sha256": "ef2786fcda5ed011f3d9a8f4a58e3af651fcb22ba175ad9fa0f61128737ff472",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn irregular faceted translucent dark purple crystal shard with a faint star-like glint deep inside, one broken edge rough, the other polished. One shard only, floating slightly, no glow sprite, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: keep the shard fully inside the frame with clear white margin on every side and add no shadow at all: no cast shadow under the crystal, no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the irregular purple crystal with its large main facet and the faint star glint, the rough fractured base at the bottom. Side: the same shard rotated ninety degrees around the vertical axis so the jagged base points at the viewer. Back: the far side of the shard with the fracture hidden behind the smooth facets. Use flat painted facets with black ink outlines and flat colour blocks; the translucency is shown by lighter flat facet colours only, with no glossy photographic highlights. No hand, no rune circle, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "c741e0be386348f8c609671c3a83d18b9d04d7488d21a513eeaacbdbd4fd3822",
+      "intent_utc": "2026-12-07T06:33:37.456303+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/992f093786f94952a7721d34b3a75abb/before-front.json",
+      "remote": "feed:e3e8dfbee7da0f7f",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/1ba21526c6224e61afc6020ffa6fc1f3/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/front.png",
+        "sha256": "9549918ba51af08ad35d3947c4e938bee13f58c85d3fd90d5bb1078994cb8652"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "f72f0a79ab924ff590c965695a50a043",
+      "job_id": "job_3c84f4d2ee9a4e099911e66c80f2eee0",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/front.png": "9549918ba51af08ad35d3947c4e938bee13f58c85d3fd90d5bb1078994cb8652"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "9549918ba51af08ad35d3947c4e938bee13f58c85d3fd90d5bb1078994cb8652"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/65ddd728e4f941de86b12bcc420921ed/attachments-side.png",
+          "screenshot_sha256": "cb1b58b52cfce1d117ba8c1516f9a6bbcf570f18d8475dc4080543044a2d5c05"
+        },
+        "attachment_evidence_sha256": "581b35ecc3fc6c6a8070e02743c538cd3e4912c4886a16b4464a70044a9741e6",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn irregular faceted translucent dark purple crystal shard with a faint star-like glint deep inside, one broken edge rough, the other polished. One shard only, floating slightly, no glow sprite, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: keep the shard fully inside the frame with clear white margin on every side and add no shadow at all: no cast shadow under the crystal, no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the irregular purple crystal with its large main facet and the faint star glint, the rough fractured base at the bottom. Side: the same shard rotated ninety degrees around the vertical axis so the jagged base points at the viewer. Back: the far side of the shard with the fracture hidden behind the smooth facets. Use flat painted facets with black ink outlines and flat colour blocks; the translucency is shown by lighter flat facet colours only, with no glossy photographic highlights. No hand, no rune circle, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "c741e0be386348f8c609671c3a83d18b9d04d7488d21a513eeaacbdbd4fd3822",
+      "intent_utc": "2026-12-07T06:43:21.480308+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/65ddd728e4f941de86b12bcc420921ed/before-side.json",
+      "remote": "feed:1db15bf18420f433",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/65ddd728e4f941de86b12bcc420921ed/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/side.png",
+        "sha256": "94bd9b18be4566390f8a514010793346c82fcc2a4d78be028e71a4a66dddb8de"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "7bd2436e23e64b0897cb2c14c424c710",
+      "job_id": "job_3c84f4d2ee9a4e099911e66c80f2eee0",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/front.png": "9549918ba51af08ad35d3947c4e938bee13f58c85d3fd90d5bb1078994cb8652"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "9549918ba51af08ad35d3947c4e938bee13f58c85d3fd90d5bb1078994cb8652"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/65ddd728e4f941de86b12bcc420921ed/attachments-back.png",
+          "screenshot_sha256": "0d4105be34b6f186b2f7cd8b2952153fd251685dde4460b4c8112d5afe8e0e95"
+        },
+        "attachment_evidence_sha256": "496b6d5b01b509e4ff423a4d77f23e9d73347f3352e8b2401a8553e3344b4213",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn irregular faceted translucent dark purple crystal shard with a faint star-like glint deep inside, one broken edge rough, the other polished. One shard only, floating slightly, no glow sprite, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: keep the shard fully inside the frame with clear white margin on every side and add no shadow at all: no cast shadow under the crystal, no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the irregular purple crystal with its large main facet and the faint star glint, the rough fractured base at the bottom. Side: the same shard rotated ninety degrees around the vertical axis so the jagged base points at the viewer. Back: the far side of the shard with the fracture hidden behind the smooth facets. Use flat painted facets with black ink outlines and flat colour blocks; the translucency is shown by lighter flat facet colours only, with no glossy photographic highlights. No hand, no rune circle, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "c741e0be386348f8c609671c3a83d18b9d04d7488d21a513eeaacbdbd4fd3822",
+      "intent_utc": "2026-12-07T06:44:01.549367+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/65ddd728e4f941de86b12bcc420921ed/before-back.json",
+      "remote": "feed:10fea63e7d1bdc4e",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/b710e42617d0497d98828426b80c1848/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/back.png",
+        "sha256": "8a89219ad4e806c069c49aef68953454c0ee61f581ed066980da87873c75b0f9"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "137aaa8bcb3a4fcd9b7341c132186890",
+      "job_id": "job_3c84f4d2ee9a4e099911e66c80f2eee0",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/front.png": "9549918ba51af08ad35d3947c4e938bee13f58c85d3fd90d5bb1078994cb8652"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/00482aa8-679d-40e9-b4a3-f3c669ed3960",
+          "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/1781c683-c6ed-4631-aa8c-6da640404ab6",
+          "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+          "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+          "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+          "/workspace/generate/7e8e7363-f5b0-4b1c-9d65-ea433df4b864",
+          "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/c31378fe-0fa4-49ef-b169-65252426a248",
+          "/workspace/generate/c4175916-63d4-408a-8b3e-161f4a860986",
+          "/workspace/generate/d451fdd9-5d54-42e6-8ea5-0a114e556fce",
+          "/workspace/generate/e5536bbc-fa58-45ec-8c59-04a5835773b1",
+          "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+          "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "34720746e62f740d7fce84f8142aab4b3941d9a50a6b3716d98cfc6d41b7e62a",
+      "intent_utc": "2026-12-07T06:56:21.763780+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/model/b0788645956546ad9add63f09d3e3524/before-model.json",
+      "remote": "/workspace/generate/c5284610-7f5d-4104-a159-548d99bc5d33",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/model/b0788645956546ad9add63f09d3e3524/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/model/inbox/137aaa8bcb3a4fcd9b7341c132186890-0bee223bf9862f97f056aa96f1dbbe253d009ed64d73a27e363ae8ff9a955c1e.glb",
+        "sha256": "0bee223bf9862f97f056aa96f1dbbe253d009ed64d73a27e363ae8ff9a955c1e"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2250,
+        "before": 10947,
+        "ratio": 0.20554
+      },
+      "dims_m": [
+        0.08986567333340645,
+        0.1075974889099598,
+        0.1402205377817154
+      ],
+      "geometry_max_m": [
+        0.04483145847916603,
+        0.05370069667696953,
+        0.07008694857358932
+      ],
+      "geometry_min_m": [
+        -0.04503421485424042,
+        -0.053896792232990265,
+        -0.07013358920812607
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "ca4c722c_8f4f_4e53_9e74_302230145770"
+      ],
+      "texture_downscale": {
+        "purple_crystal_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 3979
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.14,
+        "value": 0.14
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.0448,
+          -0.0537,
+          -0.07
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:purple_crystal_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.14,
+        "value": 0.1402205377817154
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0001013781875371933,
+          -9.804777801036835e-05,
+          -2.3320317268371582e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ca4c722c_8f4f_4e53_9e74_302230145770"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ca4c722c_8f4f_4e53_9e74_302230145770"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.08986567333340645,
+        0.10759751126170158,
+        0.1402205526828766
+      ],
+      "geometry_max_m": [
+        0.04483145847916603,
+        0.053700707852840424,
+        0.07008695602416992
+      ],
+      "geometry_min_m": [
+        -0.04503421485424042,
+        -0.05389680340886116,
+        -0.07013359665870667
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "ca4c722c_8f4f_4e53_9e74_302230145770"
+      ],
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 3979
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:purple_crystal_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.14,
+        "value": 0.1402205526828766
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0001013781875371933,
+          -9.804777801036835e-05,
+          -2.3320317268371582e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ca4c722c_8f4f_4e53_9e74_302230145770"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "ca4c722c_8f4f_4e53_9e74_302230145770"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2250,
+        "value": 2250
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.08986567333340645,
+          0.1075974889099598,
+          0.1402205377817154
+        ],
+        "value": [
+          0.08986567333340645,
+          0.10759751126170158,
+          0.1402205526828766
+        ]
+      }
+    ],
+    "fbx_sha256": "4327dd0a2fabd2cfa4b24ab4f2853e515cba0668cad20f999bdc5c309f4494fb",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/blender_process/1af36d19732a47d085021d4c63eeb13b/textures/texture_00.png": "3774d49261bcd811f99d02d67a6fd51881e4e2eabd8e8a29c29efb7403c00d7e"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "bfcb79d2035a9c276f044cf11b04301ab3f6046e187985bc585de001ad92650e",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one crystal shard: an irregular faceted purple stone with a jagged fractured underside. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "5b92e3641e10cdfa6606d227d5fb37c6f573166c3b4d18eb02b5afabf9198a04"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The shard stands with the broad face and star glint forward and the fracture at the bottom, matching the accepted front reference. Import convention matches the other props.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "8e54d1ea982087ee9ae24d98d5f0fd795ae5b6afe06eda4697f963daccaec386"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin so the shard can be dropped or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "8e54d1ea982087ee9ae24d98d5f0fd795ae5b6afe06eda4697f963daccaec386"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 2250 triangles inside the 2500 budget and a 0.14 m shard size, so it works as a dropped ritual material.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "b8414bdf4229ee2bc8ac8a3b9e4dd8737a07099ab6df24d17e7fd1d565a825c1"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Lavender and deep purple facet tones follow the hand-painted reference palette; the flat faceted shading reads as painted crystal at this size.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "5b92e3641e10cdfa6606d227d5fb37c6f573166c3b4d18eb02b5afabf9198a04"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; the facet gradient, star glint and fracture shadows read on the mesh with no white voids or black patches.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "3774d49261bcd811f99d02d67a6fd51881e4e2eabd8e8a29c29efb7403c00d7e"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/model_review/4faa4712aad641299ddb7380b277c6e0/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/model_review/4faa4712aad641299ddb7380b277c6e0/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/model_review/4faa4712aad641299ddb7380b277c6e0/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/model_review/4faa4712aad641299ddb7380b277c6e0/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/model_review/4faa4712aad641299ddb7380b277c6e0/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/model_review/4faa4712aad641299ddb7380b277c6e0/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/front.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/side.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/reference/inbox/back.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/model/inbox/137aaa8bcb3a4fcd9b7341c132186890-0bee223bf9862f97f056aa96f1dbbe253d009ed64d73a27e363ae8ff9a955c1e.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/blender_process/1af36d19732a47d085021d4c63eeb13b/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/blender_process/1af36d19732a47d085021d4c63eeb13b/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/fbx_check/11b7fe79de094082b013fc560f435093/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/fbx_check/11b7fe79de094082b013fc560f435093/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/blender_process/1af36d19732a47d085021d4c63eeb13b/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_3c84f4d2ee9a4e099911e66c80f2eee0/blender_process/1af36d19732a47d085021d4c63eeb13b/textures/texture_00.png"
+  ]
+}

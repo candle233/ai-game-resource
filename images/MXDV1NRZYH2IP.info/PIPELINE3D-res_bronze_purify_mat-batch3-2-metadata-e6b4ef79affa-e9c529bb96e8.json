@@ -1,0 +1,758 @@
+{
+  "asset_id": "res_bronze_purify_mat",
+  "revision": "batch3-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.png": "095fa505951c8d7ff595dc53e9c2d7a673ecd28471893ec3f14e5727d286f1a4",
+    "references/01-side.png": "18bc07317a486e90951c6261c49ff726d32698eaa73515732238c622859ad60e",
+    "references/02-back.png": "942afb9c53cebff83ab930eff0b6a961f5d269f45117892ac1e5a3fa5c958cf4",
+    "raw_model/00-f1d6dc2e3f474df2a0206b751f1ad95d-5d120f30954ea6548b5276482307bc4beb2f879ed854f80b845b9331bb5fad6d.glb": "5d120f30954ea6548b5276482307bc4beb2f879ed854f80b845b9331bb5fad6d",
+    "blend/00-asset.blend": "86c6fae384d1400c2fc4b678b2ac39bf9a013238e8025b8827cdfed76a2d0ac2",
+    "preview/00-preview.png": "1333531495391a97e855c732f0e5db4ef74f4a4c3efc2ec34c4849a00a626330",
+    "reimport_report/00-report.json": "6ba102f6e4443be5abc044541a17df44fc152f371dd6d09507bb8b3909f3515f",
+    "reimport_report/01-blender.log": "a0f677a30abd0b5f244e961b2112d10242719c8b04604ff1329d55d1e861a789",
+    "delivery/model.fbx": "aebbb4857503f37e01be43baa0b34f8665ac5546912d517326c26330caee602a",
+    "delivery/textures/texture_00.png": "a789f88b6a3a187162c1c7a39b403ab385942bdc66aa385fbb189ed70d58edb7"
+  },
+  "contract_sha256": "f2de5c9aec7299f8f3efea6544b30f2a235a7948af87e9d060f786b13efd44f5",
+  "specification": {
+    "asset_id": "res_bronze_purify_mat",
+    "revision": "batch3-2",
+    "asset_type": "prop",
+    "name": "Bronze shard and purifying materials",
+    "use": "crafting material",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "bronze",
+      "shard",
+      "and",
+      "purifying",
+      "materials"
+    ],
+    "generation": {
+      "description": "A shattered bronze bell fragment with a curved rim, a small coarse cloth bag of rock salt and a tied bundle of dried herbs, grouped as one material set. One material set only, no bell, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images cast a soft grey drop shadow under the group. Remove it completely: all three objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the toppled broken bronze bell at the left, the herb bundle lashed to the sack cord and the small open sack of white crystals at the right. Side: the same group rotated ninety degrees around the vertical axis, the sack forward and the bell behind it. Back: the far side, the sack at the left and the bell on its right with the carry handle visible. Keep the black ink outlines, flat colour fills, verdigris bronze, olive herbs and pale brown sack. No hand, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "separate",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shattered bronze bell fragment with a curved rim, a small coarse cloth bag of rock salt and a tied bundle of dried herbs, grouped as one material set. One material set only, no bell, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images cast a soft grey drop shadow under the group. Remove it completely: all three objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the toppled broken bronze bell at the left, the herb bundle lashed to the sack cord and the small open sack of white crystals at the right. Side: the same group rotated ninety degrees around the vertical axis, the sack forward and the bell behind it. Back: the far side, the sack at the left and the bell on its right with the carry handle visible. Keep the black ink outlines, flat colour fills, verdigris bronze, olive herbs and pale brown sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shattered bronze bell fragment with a curved rim, a small coarse cloth bag of rock salt and a tied bundle of dried herbs, grouped as one material set. One material set only, no bell, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images cast a soft grey drop shadow under the group. Remove it completely: all three objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the toppled broken bronze bell at the left, the herb bundle lashed to the sack cord and the small open sack of white crystals at the right. Side: the same group rotated ninety degrees around the vertical axis, the sack forward and the bell behind it. Back: the far side, the sack at the left and the bell on its right with the carry handle visible. Keep the black ink outlines, flat colour fills, verdigris bronze, olive herbs and pale brown sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shattered bronze bell fragment with a curved rim, a small coarse cloth bag of rock salt and a tied bundle of dried herbs, grouped as one material set. One material set only, no bell, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images cast a soft grey drop shadow under the group. Remove it completely: all three objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the toppled broken bronze bell at the left, the herb bundle lashed to the sack cord and the small open sack of white crystals at the right. Side: the same group rotated ninety degrees around the vertical axis, the sack forward and the bell behind it. Back: the far side, the sack at the left and the bell on its right with the carry handle visible. Keep the black ink outlines, flat colour fills, verdigris bronze, olive herbs and pale brown sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.3
+    },
+    "unity_use": "crafting material",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "5d120f30954ea6548b5276482307bc4beb2f879ed854f80b845b9331bb5fad6d",
+    "transport": "download",
+    "remote": "/workspace/generate/2bc75f4e-00e8-4d41-aebe-a94f6f5a8890",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/front.png",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/side.png",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/back.png"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shattered bronze bell fragment with a curved rim, a small coarse cloth bag of rock salt and a tied bundle of dried herbs, grouped as one material set. One material set only, no bell, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images cast a soft grey drop shadow under the group. Remove it completely: all three objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the toppled broken bronze bell at the left, the herb bundle lashed to the sack cord and the small open sack of white crystals at the right. Side: the same group rotated ninety degrees around the vertical axis, the sack forward and the bell behind it. Back: the far side, the sack at the left and the bell on its right with the carry handle visible. Keep the black ink outlines, flat colour fills, verdigris bronze, olive herbs and pale brown sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shattered bronze bell fragment with a curved rim, a small coarse cloth bag of rock salt and a tied bundle of dried herbs, grouped as one material set. One material set only, no bell, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images cast a soft grey drop shadow under the group. Remove it completely: all three objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the toppled broken bronze bell at the left, the herb bundle lashed to the sack cord and the small open sack of white crystals at the right. Side: the same group rotated ninety degrees around the vertical axis, the sack forward and the bell behind it. Back: the far side, the sack at the left and the bell on its right with the carry handle visible. Keep the black ink outlines, flat colour fills, verdigris bronze, olive herbs and pale brown sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shattered bronze bell fragment with a curved rim, a small coarse cloth bag of rock salt and a tied bundle of dried herbs, grouped as one material set. One material set only, no bell, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images cast a soft grey drop shadow under the group. Remove it completely: all three objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the toppled broken bronze bell at the left, the herb bundle lashed to the sack cord and the small open sack of white crystals at the right. Side: the same group rotated ninety degrees around the vertical axis, the sack forward and the bell behind it. Back: the far side, the sack at the left and the bell on its right with the carry handle visible. Keep the black ink outlines, flat colour fills, verdigris bronze, olive herbs and pale brown sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/664b86db5dcd432f9f88f61e0bdb9bab/reference-metrics.json",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/7c7e7b3bf1074d8aadc9830da386dc15/attachments-front.png",
+          "screenshot_sha256": "e78e57b0f827e4d3560ae056fa114d5a99ae217c4c90c7658a16b3b0e8759eeb"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/front.png": "095fa505951c8d7ff595dc53e9c2d7a673ecd28471893ec3f14e5727d286f1a4"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "095fa505951c8d7ff595dc53e9c2d7a673ecd28471893ec3f14e5727d286f1a4"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/225ba51132ec46b6a09dc99d6837ac79/attachments-side.png",
+          "screenshot_sha256": "42de5a3a735b95f6c8bd71d2908e36185b2e197ddb096ba765c6b8eea9707490"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/front.png": "095fa505951c8d7ff595dc53e9c2d7a673ecd28471893ec3f14e5727d286f1a4"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "095fa505951c8d7ff595dc53e9c2d7a673ecd28471893ec3f14e5727d286f1a4"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/225ba51132ec46b6a09dc99d6837ac79/attachments-back.png",
+          "screenshot_sha256": "8892c9f42bd01a989873ceeca18626aee263deaddac745536999638faf0bbb02"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/2bc75f4e-00e8-4d41-aebe-a94f6f5a8890",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "8131b943edeb4aa49bb5b2ca07daf9d5",
+      "job_id": "job_38ca93805e194c2d83f1cf978c9b06c0",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/7c7e7b3bf1074d8aadc9830da386dc15/attachments-front.png",
+          "screenshot_sha256": "e78e57b0f827e4d3560ae056fa114d5a99ae217c4c90c7658a16b3b0e8759eeb"
+        },
+        "attachment_evidence_sha256": "f04dacee0a90431064bdfce14b8eb595a7d360f2dd735d4b9d7dcdd135e0787e",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shattered bronze bell fragment with a curved rim, a small coarse cloth bag of rock salt and a tied bundle of dried herbs, grouped as one material set. One material set only, no bell, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images cast a soft grey drop shadow under the group. Remove it completely: all three objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the toppled broken bronze bell at the left, the herb bundle lashed to the sack cord and the small open sack of white crystals at the right. Side: the same group rotated ninety degrees around the vertical axis, the sack forward and the bell behind it. Back: the far side, the sack at the left and the bell on its right with the carry handle visible. Keep the black ink outlines, flat colour fills, verdigris bronze, olive herbs and pale brown sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "1c760054d3514837e7489564802c3ed38ae5828698e19e66f79041424022ce15",
+      "intent_utc": "2026-12-07T21:40:09.969728+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/7c7e7b3bf1074d8aadc9830da386dc15/before-front.json",
+      "remote": "feed:28ca3eb18fd02f9d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/ce1149c55ff3401a8c531fa5062a61c6/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/front.png",
+        "sha256": "095fa505951c8d7ff595dc53e9c2d7a673ecd28471893ec3f14e5727d286f1a4"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "fb391fe821684968ae26ee1a71cfdc7e",
+      "job_id": "job_38ca93805e194c2d83f1cf978c9b06c0",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/front.png": "095fa505951c8d7ff595dc53e9c2d7a673ecd28471893ec3f14e5727d286f1a4"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "095fa505951c8d7ff595dc53e9c2d7a673ecd28471893ec3f14e5727d286f1a4"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/225ba51132ec46b6a09dc99d6837ac79/attachments-side.png",
+          "screenshot_sha256": "42de5a3a735b95f6c8bd71d2908e36185b2e197ddb096ba765c6b8eea9707490"
+        },
+        "attachment_evidence_sha256": "a23275e7304618169095169387306f4aba1250b0332da6b09d1e847f410ea86b",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shattered bronze bell fragment with a curved rim, a small coarse cloth bag of rock salt and a tied bundle of dried herbs, grouped as one material set. One material set only, no bell, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images cast a soft grey drop shadow under the group. Remove it completely: all three objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the toppled broken bronze bell at the left, the herb bundle lashed to the sack cord and the small open sack of white crystals at the right. Side: the same group rotated ninety degrees around the vertical axis, the sack forward and the bell behind it. Back: the far side, the sack at the left and the bell on its right with the carry handle visible. Keep the black ink outlines, flat colour fills, verdigris bronze, olive herbs and pale brown sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "1c760054d3514837e7489564802c3ed38ae5828698e19e66f79041424022ce15",
+      "intent_utc": "2026-12-07T21:58:00.691619+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/225ba51132ec46b6a09dc99d6837ac79/before-side.json",
+      "remote": "feed:3149b4f6a8af542d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/225ba51132ec46b6a09dc99d6837ac79/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/side.png",
+        "sha256": "18bc07317a486e90951c6261c49ff726d32698eaa73515732238c622859ad60e"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "99507c0a3ce0430e835b3e4454159464",
+      "job_id": "job_38ca93805e194c2d83f1cf978c9b06c0",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/front.png": "095fa505951c8d7ff595dc53e9c2d7a673ecd28471893ec3f14e5727d286f1a4"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "095fa505951c8d7ff595dc53e9c2d7a673ecd28471893ec3f14e5727d286f1a4"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/225ba51132ec46b6a09dc99d6837ac79/attachments-back.png",
+          "screenshot_sha256": "8892c9f42bd01a989873ceeca18626aee263deaddac745536999638faf0bbb02"
+        },
+        "attachment_evidence_sha256": "814414ffbddb7ba6f59e81c14ba2669fa7406e18f59a8c011ec3c413b7ebac35",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shattered bronze bell fragment with a curved rim, a small coarse cloth bag of rock salt and a tied bundle of dried herbs, grouped as one material set. One material set only, no bell, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images cast a soft grey drop shadow under the group. Remove it completely: all three objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the toppled broken bronze bell at the left, the herb bundle lashed to the sack cord and the small open sack of white crystals at the right. Side: the same group rotated ninety degrees around the vertical axis, the sack forward and the bell behind it. Back: the far side, the sack at the left and the bell on its right with the carry handle visible. Keep the black ink outlines, flat colour fills, verdigris bronze, olive herbs and pale brown sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "1c760054d3514837e7489564802c3ed38ae5828698e19e66f79041424022ce15",
+      "intent_utc": "2026-12-07T21:58:30.796839+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/225ba51132ec46b6a09dc99d6837ac79/before-back.json",
+      "remote": "feed:d445b5bc58e8d290",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/664b86db5dcd432f9f88f61e0bdb9bab/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/back.png",
+        "sha256": "942afb9c53cebff83ab930eff0b6a961f5d269f45117892ac1e5a3fa5c958cf4"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "f1d6dc2e3f474df2a0206b751f1ad95d",
+      "job_id": "job_38ca93805e194c2d83f1cf978c9b06c0",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/front.png": "095fa505951c8d7ff595dc53e9c2d7a673ecd28471893ec3f14e5727d286f1a4"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/00482aa8-679d-40e9-b4a3-f3c669ed3960",
+          "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+          "/workspace/generate/1781c683-c6ed-4631-aa8c-6da640404ab6",
+          "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+          "/workspace/generate/45b8795b-62dd-49fd-98bc-4def21d7be6c",
+          "/workspace/generate/62a98bbd-dc82-4f44-ab20-3cf294a5da90",
+          "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+          "/workspace/generate/7e8e7363-f5b0-4b1c-9d65-ea433df4b864",
+          "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+          "/workspace/generate/9493fc3f-6c3a-4870-ba2d-eb9b9d5d6179",
+          "/workspace/generate/b849bf45-3509-4f8c-ab30-8347f79269c0",
+          "/workspace/generate/c31378fe-0fa4-49ef-b169-65252426a248",
+          "/workspace/generate/c4175916-63d4-408a-8b3e-161f4a860986",
+          "/workspace/generate/c5284610-7f5d-4104-a159-548d99bc5d33",
+          "/workspace/generate/d451fdd9-5d54-42e6-8ea5-0a114e556fce",
+          "/workspace/generate/d525d956-3fac-4e64-8c00-384e1ca6069c",
+          "/workspace/generate/e5536bbc-fa58-45ec-8c59-04a5835773b1",
+          "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+          "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+          "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "8d7636c864b92caf3049f768343096b62ecdcda33c28c8766438cdcaa4039604",
+      "intent_utc": "2026-12-07T22:10:27.900654+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/model/fe729c030f434ceaac66da069f052050/before-model.json",
+      "remote": "/workspace/generate/2bc75f4e-00e8-4d41-aebe-a94f6f5a8890",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/model/fe729c030f434ceaac66da069f052050/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/model/inbox/f1d6dc2e3f474df2a0206b751f1ad95d-5d120f30954ea6548b5276482307bc4beb2f879ed854f80b845b9331bb5fad6d.glb",
+        "sha256": "5d120f30954ea6548b5276482307bc4beb2f879ed854f80b845b9331bb5fad6d"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2700,
+        "before": 10215,
+        "ratio": 0.26432
+      },
+      "dims_m": [
+        0.3007250726222992,
+        0.24216967821121216,
+        0.17390654981136322
+      ],
+      "geometry_max_m": [
+        0.14979517459869385,
+        0.12128257006406784,
+        0.08586490154266357
+      ],
+      "geometry_min_m": [
+        -0.15092989802360535,
+        -0.12088710814714432,
+        -0.08804164826869965
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "f1b2c9fe_b796_49be_ac4d_d90be968bda5"
+      ],
+      "texture_downscale": {
+        "2bc75f4e-00e8-4d41-aebe-a94f6f5a8890_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 5550
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.3
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.15,
+          -0.121,
+          -0.0866
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:2bc75f4e-00e8-4d41-aebe-a94f6f5a8890_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.3007250726222992
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0005673617124557495,
+          0.00019773095846176147,
+          -0.0010883733630180359
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "f1b2c9fe_b796_49be_ac4d_d90be968bda5"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "f1b2c9fe_b796_49be_ac4d_d90be968bda5"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.3007250726222992,
+        0.24216970801353455,
+        0.1739065945148468
+      ],
+      "geometry_max_m": [
+        0.14979517459869385,
+        0.12128258496522903,
+        0.08586492389440536
+      ],
+      "geometry_min_m": [
+        -0.15092989802360535,
+        -0.12088712304830551,
+        -0.08804167062044144
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "f1b2c9fe_b796_49be_ac4d_d90be968bda5"
+      ],
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 5550
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:2bc75f4e-00e8-4d41-aebe-a94f6f5a8890_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.3007250726222992
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0005673617124557495,
+          0.00019773095846176147,
+          -0.0010883733630180359
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "f1b2c9fe_b796_49be_ac4d_d90be968bda5"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "f1b2c9fe_b796_49be_ac4d_d90be968bda5"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2700,
+        "value": 2700
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.3007250726222992,
+          0.24216967821121216,
+          0.17390654981136322
+        ],
+        "value": [
+          0.3007250726222992,
+          0.24216970801353455,
+          0.1739065945148468
+        ]
+      }
+    ],
+    "fbx_sha256": "aebbb4857503f37e01be43baa0b34f8665ac5546912d517326c26330caee602a",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/blender_process/aaac628ba5784e8280190fbf60cabf08/textures/texture_00.png": "a789f88b6a3a187162c1c7a39b403ab385942bdc66aa385fbb189ed70d58edb7"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "712d680ffcb6eebe598ebcd1b5c94203129687b6b42f4fe9ea2ce19ed8a1ae0c",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one material group: the toppled broken bronze bell with its carry handle, the open sack of white crystals and the herb bundle lying on a spread cloth. The outline closes around the group.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "1333531495391a97e855c732f0e5db4ef74f4a4c3efc2ec34c4849a00a626330"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The bell lies with its mouth to the left and the sack at its right, matching the accepted front reference. Import convention matches the other props.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "6ba102f6e4443be5abc044541a17df44fc152f371dd6d09507bb8b3909f3515f"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin so the group can be dropped or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "6ba102f6e4443be5abc044541a17df44fc152f371dd6d09507bb8b3909f3515f"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 2700 triangles inside the 3000 budget and a 0.30 m group size, so it works as a dropped crafting material.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "3b8653d8cdf66ad259ca38ee2357b9450e29a6666a0bc1cce0b0894b5afb0c86"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Verdigris bronze, olive herbs and pale brown sack follow the hand-painted reference palette; the low-poly facets read as painted metal and cloth at this size.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "1333531495391a97e855c732f0e5db4ef74f4a4c3efc2ec34c4849a00a626330"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; bronze patina, crystal white, herb olive and cloth tan read on the mesh with no white voids on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "a789f88b6a3a187162c1c7a39b403ab385942bdc66aa385fbb189ed70d58edb7"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/model_review/c374c7e7929d434ca9bb614003ba8a09/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/model_review/c374c7e7929d434ca9bb614003ba8a09/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/model_review/c374c7e7929d434ca9bb614003ba8a09/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/model_review/c374c7e7929d434ca9bb614003ba8a09/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/model_review/c374c7e7929d434ca9bb614003ba8a09/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/model_review/c374c7e7929d434ca9bb614003ba8a09/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/front.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/side.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/reference/inbox/back.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/model/inbox/f1d6dc2e3f474df2a0206b751f1ad95d-5d120f30954ea6548b5276482307bc4beb2f879ed854f80b845b9331bb5fad6d.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/blender_process/aaac628ba5784e8280190fbf60cabf08/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/blender_process/aaac628ba5784e8280190fbf60cabf08/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/fbx_check/9c5925179aa247fdb9954da00464799e/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/fbx_check/9c5925179aa247fdb9954da00464799e/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/blender_process/aaac628ba5784e8280190fbf60cabf08/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_38ca93805e194c2d83f1cf978c9b06c0/blender_process/aaac628ba5784e8280190fbf60cabf08/textures/texture_00.png"
+  ]
+}

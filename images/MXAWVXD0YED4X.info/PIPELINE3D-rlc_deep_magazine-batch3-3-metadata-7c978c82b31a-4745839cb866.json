@@ -1,0 +1,663 @@
+{
+  "asset_id": "rlc_deep_magazine",
+  "revision": "batch3-3",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "6a658604482e6dc7d74014a1051133421f917473fd6fa5d24a7fd49f68bc39bd",
+    "references/01-side.jpeg": "026e316a7c5cdd92e4dd89d04cb47120c677cfea58f062d88bd4082487b64ca5",
+    "references/02-back.jpeg": "344d90d76a70aafc0287371c81b39b2b676aa44fe8338fb31e2949655c457fa2",
+    "raw_model/00-b18d45d5c9f84727bf0ed6d5bde4a8a8-2387e415c165a3b5109717d5fddb6c2feeefcda9a78cbd39eb660c8a6ad00b79.glb": "2387e415c165a3b5109717d5fddb6c2feeefcda9a78cbd39eb660c8a6ad00b79",
+    "blend/00-asset.blend": "c32b9ce900e96f97d16cb7b1342a5f1b4ac9106cfc55132a54e9c5478554c04f",
+    "preview/00-preview.png": "c95cdd7b143efe4df6185d460b0bfc4bd46d86115037486184267dc5153e35d0",
+    "reimport_report/00-report.json": "372c04cafe10f91b1010b075623e70b6a6f93975e9fae8b8a1d007a544fb3c5b",
+    "reimport_report/01-blender.log": "ac992dfcf5ef697eeb7d26329e79a66609952f28106e214ea0b1eafe1ab1d621",
+    "delivery/model.fbx": "87faef38d7a8f43305d1b83f80e412f896ffc38e5f14f1e122c4a117c236eb9b",
+    "delivery/textures/texture_00.png": "7f21defb403f918ad9cf1689a53502f38ee1146de0411829df80fd2e5687f67f"
+  },
+  "contract_sha256": "d0ceefa4984f50368d5ea4194408f5f0447a0e1df0238c5137f319a913dde37f",
+  "specification": {
+    "asset_id": "rlc_deep_magazine",
+    "revision": "batch3-3",
+    "asset_type": "prop",
+    "name": "Deep sea magazine",
+    "use": "ammo relic",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "deep",
+      "sea",
+      "magazine"
+    ],
+    "generation": {
+      "description": "A metal pistol magazine crusted with tiny barnacles and salt rust, with one round visible at the feed lips whose bullet glows dull gold, a small sea-green glint at the base plate. One magazine only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the previous back face added a glowing red digital display, a yellow label with lettering and indicator lamps, which must not appear. The object is a passive rusted steel magazine, not an electronic device: no screens, no labels, no lettering, no lamps and no text anywhere. The front, side and back are the same barnacled riveted steel body; only the top feed lips with the brass round differ from the plain base plate. Keep the green corrosion, barnacles, riveted bands and the sea-green glint at the base.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA metal pistol magazine crusted with tiny barnacles and salt rust, with one round visible at the feed lips whose bullet glows dull gold, a small sea-green glint at the base plate. One magazine only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the previous back face added a glowing red digital display, a yellow label with lettering and indicator lamps, which must not appear. The object is a passive rusted steel magazine, not an electronic device: no screens, no labels, no lettering, no lamps and no text anywhere. The front, side and back are the same barnacled riveted steel body; only the top feed lips with the brass round differ from the plain base plate. Keep the green corrosion, barnacles, riveted bands and the sea-green glint at the base.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA metal pistol magazine crusted with tiny barnacles and salt rust, with one round visible at the feed lips whose bullet glows dull gold, a small sea-green glint at the base plate. One magazine only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the previous back face added a glowing red digital display, a yellow label with lettering and indicator lamps, which must not appear. The object is a passive rusted steel magazine, not an electronic device: no screens, no labels, no lettering, no lamps and no text anywhere. The front, side and back are the same barnacled riveted steel body; only the top feed lips with the brass round differ from the plain base plate. Keep the green corrosion, barnacles, riveted bands and the sea-green glint at the base.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA metal pistol magazine crusted with tiny barnacles and salt rust, with one round visible at the feed lips whose bullet glows dull gold, a small sea-green glint at the base plate. One magazine only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the previous back face added a glowing red digital display, a yellow label with lettering and indicator lamps, which must not appear. The object is a passive rusted steel magazine, not an electronic device: no screens, no labels, no lettering, no lamps and no text anywhere. The front, side and back are the same barnacled riveted steel body; only the top feed lips with the brass round differ from the plain base plate. Keep the green corrosion, barnacles, riveted bands and the sea-green glint at the base.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.16
+    },
+    "unity_use": "ammo relic",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "2387e415c165a3b5109717d5fddb6c2feeefcda9a78cbd39eb660c8a6ad00b79",
+    "transport": "download",
+    "remote": "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA metal pistol magazine crusted with tiny barnacles and salt rust, with one round visible at the feed lips whose bullet glows dull gold, a small sea-green glint at the base plate. One magazine only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the previous back face added a glowing red digital display, a yellow label with lettering and indicator lamps, which must not appear. The object is a passive rusted steel magazine, not an electronic device: no screens, no labels, no lettering, no lamps and no text anywhere. The front, side and back are the same barnacled riveted steel body; only the top feed lips with the brass round differ from the plain base plate. Keep the green corrosion, barnacles, riveted bands and the sea-green glint at the base.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/e3b91742c81e4f8a9f9ed1a8e382790d/reference-metrics.json",
+    "base": {
+      "operation_id": "b6b8651761b2402ba4c2b03b9e1fe884",
+      "remote": "feed:51ef6ef915b11c22"
+    },
+    "multiview": {
+      "operation_id": "6adaba57e38f4a4a8be49314a97de245",
+      "remote": "multiview:feed:51ef6ef915b11c22",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "b6b8651761b2402ba4c2b03b9e1fe884",
+      "job_id": "job_65e64afe7fea4f26acb2bf48253628ad",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/fe8c76421e204984950f1a6e95da086b/attachments-base.png",
+          "screenshot_sha256": "77d458cb1dae8abf1dc7020b5f673c030644de34aeb83a86c1e39978020e77c5"
+        },
+        "attachment_evidence_sha256": "a5500dd18d1c4ed5f546f7665836685b90263d2eea6cf8e5c4ce9023876a656b",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA metal pistol magazine crusted with tiny barnacles and salt rust, with one round visible at the feed lips whose bullet glows dull gold, a small sea-green glint at the base plate. One magazine only, no gun, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: the previous back face added a glowing red digital display, a yellow label with lettering and indicator lamps, which must not appear. The object is a passive rusted steel magazine, not an electronic device: no screens, no labels, no lettering, no lamps and no text anywhere. The front, side and back are the same barnacled riveted steel body; only the top feed lips with the brass round differ from the plain base plate. Keep the green corrosion, barnacles, riveted bands and the sea-green glint at the base.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "984cf97d9045ee1b860b9db4b3712e498961d063f35a46dd1a1838c862817460",
+      "intent_utc": "2026-12-05T20:31:15.839267+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/fe8c76421e204984950f1a6e95da086b/before-base.json",
+      "remote": "feed:51ef6ef915b11c22",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/b2d1c8f50e3a405ab4b90cd3bc1372a2/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "6adaba57e38f4a4a8be49314a97de245",
+      "job_id": "job_65e64afe7fea4f26acb2bf48253628ad",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:51ef6ef915b11c22",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/inbox/front.jpeg",
+            "sha256": "6a658604482e6dc7d74014a1051133421f917473fd6fa5d24a7fd49f68bc39bd",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/inbox/side.jpeg",
+            "sha256": "026e316a7c5cdd92e4dd89d04cb47120c677cfea58f062d88bd4082487b64ca5",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/inbox/back.jpeg",
+            "sha256": "344d90d76a70aafc0287371c81b39b2b676aa44fe8338fb31e2949655c457fa2",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "984cf97d9045ee1b860b9db4b3712e498961d063f35a46dd1a1838c862817460",
+      "intent_utc": "2026-12-05T20:32:59.079498+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/b2d1c8f50e3a405ab4b90cd3bc1372a2/before-multiview.json",
+      "remote": "multiview:feed:51ef6ef915b11c22",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/b2d1c8f50e3a405ab4b90cd3bc1372a2/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "b18d45d5c9f84727bf0ed6d5bde4a8a8",
+      "job_id": "job_65e64afe7fea4f26acb2bf48253628ad",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/inbox/front.jpeg": "6a658604482e6dc7d74014a1051133421f917473fd6fa5d24a7fd49f68bc39bd"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/086c5ba6-7e50-4097-9c5e-71c43573d173",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/1c93aeb5-5404-4204-a18d-247706af5373",
+          "/workspace/generate/23a66a60-3885-4347-b29e-2caf232404cf",
+          "/workspace/generate/36d6fe8b-7714-4ae2-8fca-f193da1d0926",
+          "/workspace/generate/496b4108-4cc3-479e-8fc6-ddfcac541f1a",
+          "/workspace/generate/676d4fa5-513b-427e-9dc0-6e8d4cee38ad",
+          "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+          "/workspace/generate/78d23b54-aac5-4fb5-b0ff-d856870151bb",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/98dce04b-70be-4527-80a3-61bd2b47e699",
+          "/workspace/generate/af59a816-6133-4002-9df9-1ff43e5a28b7",
+          "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+          "/workspace/generate/cb68500f-c0b7-4b32-9289-9d8adddd36ab",
+          "/workspace/generate/cc7fa59f-0b5b-4031-9a57-0da15147338b",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "c759d7272e0fa14b62cac69c8fea1469c161f51794375d8b94bd79a92b0a298a",
+      "intent_utc": "2026-12-05T20:50:13.167479+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/model/12b0023f0ced4704a8a78ea966db842c/before-model.json",
+      "remote": "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/model/12b0023f0ced4704a8a78ea966db842c/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/model/inbox/b18d45d5c9f84727bf0ed6d5bde4a8a8-2387e415c165a3b5109717d5fddb6c2feeefcda9a78cbd39eb660c8a6ad00b79.glb",
+        "sha256": "2387e415c165a3b5109717d5fddb6c2feeefcda9a78cbd39eb660c8a6ad00b79"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2700,
+        "before": 9707,
+        "ratio": 0.27815
+      },
+      "dims_m": [
+        0.07879437878727913,
+        0.043116554617881775,
+        0.16073163598775864
+      ],
+      "geometry_max_m": [
+        0.039499010890722275,
+        0.021570546552538872,
+        0.0804346352815628
+      ],
+      "geometry_min_m": [
+        -0.039295367896556854,
+        -0.021546008065342903,
+        -0.08029700070619583
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "b85a087e_c93f_4e4a_a2b2_798d5a0f38d5"
+      ],
+      "texture_downscale": {
+        "fa0ce9d3-b5f1-4cde-82de-5ef403528aea_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 4598
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.16,
+        "value": 0.16
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.0395,
+          -0.0215,
+          -0.08
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:fa0ce9d3-b5f1-4cde-82de-5ef403528aea_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.16,
+        "value": 0.16073163598775864
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00010182149708271027,
+          1.2269243597984314e-05,
+          6.881728768348694e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "b85a087e_c93f_4e4a_a2b2_798d5a0f38d5"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "b85a087e_c93f_4e4a_a2b2_798d5a0f38d5"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.07879437878727913,
+        0.043116580694913864,
+        0.16073163598775864
+      ],
+      "geometry_max_m": [
+        0.039499010890722275,
+        0.021570559591054916,
+        0.0804346352815628
+      ],
+      "geometry_min_m": [
+        -0.039295367896556854,
+        -0.021546021103858948,
+        -0.08029700070619583
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "b85a087e_c93f_4e4a_a2b2_798d5a0f38d5"
+      ],
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 4598
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:fa0ce9d3-b5f1-4cde-82de-5ef403528aea_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.16,
+        "value": 0.16073163598775864
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00010182149708271027,
+          1.2269243597984314e-05,
+          6.881728768348694e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "b85a087e_c93f_4e4a_a2b2_798d5a0f38d5"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "b85a087e_c93f_4e4a_a2b2_798d5a0f38d5"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2700,
+        "value": 2700
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.07879437878727913,
+          0.043116554617881775,
+          0.16073163598775864
+        ],
+        "value": [
+          0.07879437878727913,
+          0.043116580694913864,
+          0.16073163598775864
+        ]
+      }
+    ],
+    "fbx_sha256": "87faef38d7a8f43305d1b83f80e412f896ffc38e5f14f1e122c4a117c236eb9b",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/blender_process/98f66e2d7fec4994aaa17211a850a99b/textures/texture_00.png": "7f21defb403f918ad9cf1689a53502f38ee1146de0411829df80fd2e5687f67f"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "dd8af6f78da6f534900775b2c523dc9bffde2eb523e43727b7aafbb16d3c9c94",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one upright rusted magazine: a tall slab body with a recessed side panel, two riveted bands, barnacle crust on the edges, a base plate and a brass round seated at the top feed lips. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "c95cdd7b143efe4df6185d460b0bfc4bd46d86115037486184267dc5153e35d0"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The magazine stands upright with the feed lips and brass round on top and the base plate below, matching the reference's front view. Same import convention as the other accepted relics.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "372c04cafe10f91b1010b075623e70b6a6f93975e9fae8b8a1d007a544fb3c5b"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The reimport report passes pivot_at_origin with residual offsets below 2e-4 m, so the magazine can be placed or socketed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "372c04cafe10f91b1010b075623e70b6a6f93975e9fae8b8a1d007a544fb3c5b"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, 2700 triangles inside the 3000 budget and 0.16 m tall as specified, so it works as a held or placed relic.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "f174d928274c9b32fdeda86534eb103377f1a67dd756a18e00f95fe8978f0983"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Rust-orange pitted steel, grey riveted bands, ivory barnacles and the brass round follow the reference's hand-painted design, with the sea-green base glint carried on the base plate.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "c95cdd7b143efe4df6185d460b0bfc4bd46d86115037486184267dc5153e35d0"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One 1024 baseColor texture is present, UV-mapped and shared by the single material; rust, steel bands, barnacles and brass read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "7f21defb403f918ad9cf1689a53502f38ee1146de0411829df80fd2e5687f67f"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/model_review/b7bb5f86b06544e6b885d3c00c1a92b1/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/model_review/b7bb5f86b06544e6b885d3c00c1a92b1/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/model_review/b7bb5f86b06544e6b885d3c00c1a92b1/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/model_review/b7bb5f86b06544e6b885d3c00c1a92b1/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/model_review/b7bb5f86b06544e6b885d3c00c1a92b1/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/model_review/b7bb5f86b06544e6b885d3c00c1a92b1/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/model/inbox/b18d45d5c9f84727bf0ed6d5bde4a8a8-2387e415c165a3b5109717d5fddb6c2feeefcda9a78cbd39eb660c8a6ad00b79.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/blender_process/98f66e2d7fec4994aaa17211a850a99b/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/blender_process/98f66e2d7fec4994aaa17211a850a99b/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/fbx_check/745805335eab4165872da25b27d68c23/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/fbx_check/745805335eab4165872da25b27d68c23/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/blender_process/98f66e2d7fec4994aaa17211a850a99b/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_65e64afe7fea4f26acb2bf48253628ad/blender_process/98f66e2d7fec4994aaa17211a850a99b/textures/texture_00.png"
+  ]
+}

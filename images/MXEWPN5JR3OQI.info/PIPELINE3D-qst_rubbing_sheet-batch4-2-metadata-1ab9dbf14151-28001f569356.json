@@ -1,0 +1,664 @@
+{
+  "asset_id": "qst_rubbing_sheet",
+  "revision": "batch4-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "28fe50bcee7742189dfb10c8148383031a596e0c1069b5db72e78095588e527f",
+    "references/01-side.jpeg": "fd34d090702d911ae8ad1e81f94309f06baffbf5187e39e988a702626a154eff",
+    "references/02-back.jpeg": "84c57b2586a1af22fa40ed2242f9621f8ea9804a64e56f9d9c80b5115534bd93",
+    "raw_model/00-325643a9f85a4c95ab81705f35c4686c-e35db0ccf393154b34633dd37f097df312cf7a0d4470c8a500ae0e20802a48a4.glb": "e35db0ccf393154b34633dd37f097df312cf7a0d4470c8a500ae0e20802a48a4",
+    "blend/00-asset.blend": "66b94e5bbc33df0fb637c28d1f4704a17abe4641d0ff03b2c469381d0eb9df78",
+    "preview/00-preview.png": "a9eb3a0326182097bf47bf4082e0a06d5f804c9464f41c648fa19240a74d0201",
+    "reimport_report/00-report.json": "8dbcfa2ae5f5e214d77ce9331706e67cd1d94a55b21aab2d114a2c06f96e6cec",
+    "reimport_report/01-blender.log": "3d35753af049eefe131679d6d523d1fb85f6116ecc272fa82b1ba401946cac75",
+    "delivery/model.fbx": "6ff3452d5834d848de8dfe766e471978ab92b2156636605dbba31fc187baad96",
+    "delivery/textures/texture_00.png": "b0b657db54354eb918cf872c7e5d3584d52c7f0cecbee68a8e6f51f2abcfedb5"
+  },
+  "contract_sha256": "b5ba139ce180c28043446f2fbd8b2b44aa485413ed874abc59d7e23b4aa81ea2",
+  "specification": {
+    "asset_id": "qst_rubbing_sheet",
+    "revision": "batch4-2",
+    "asset_type": "prop",
+    "name": "Tide-mark rubbing sheet",
+    "use": "quest document prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "tide",
+      "mark",
+      "rubbing",
+      "sheet"
+    ],
+    "generation": {
+      "description": "A black-and-white ink rubbing on thin paper showing a circular star chart and old carved script, the sheet partly rolled at one edge. One sheet only, no hand, no table, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the back view replaced the star chart centre with a mechanical device and amber lights, so the views show different pictures. Keep the SAME black-and-white ink rubbing in every view: the circular star chart with its concentric rings and radiating nodes inside a ring border, and the blocks of carved-script glyphs around it, exactly as in the front. The back view is the reverse side of the same sheet: plain paper with only a faint grey show-through of that chart, no second design, no device and no colour. Keep the sheet partly rolled at one edge, stay black and white throughout, draw exactly ONE sheet per image, keep clear margins and cast no shadow. No hand, no legible text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA black-and-white ink rubbing on thin paper showing a circular star chart and old carved script, the sheet partly rolled at one edge. One sheet only, no hand, no table, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the back view replaced the star chart centre with a mechanical device and amber lights, so the views show different pictures. Keep the SAME black-and-white ink rubbing in every view: the circular star chart with its concentric rings and radiating nodes inside a ring border, and the blocks of carved-script glyphs around it, exactly as in the front. The back view is the reverse side of the same sheet: plain paper with only a faint grey show-through of that chart, no second design, no device and no colour. Keep the sheet partly rolled at one edge, stay black and white throughout, draw exactly ONE sheet per image, keep clear margins and cast no shadow. No hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA black-and-white ink rubbing on thin paper showing a circular star chart and old carved script, the sheet partly rolled at one edge. One sheet only, no hand, no table, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the back view replaced the star chart centre with a mechanical device and amber lights, so the views show different pictures. Keep the SAME black-and-white ink rubbing in every view: the circular star chart with its concentric rings and radiating nodes inside a ring border, and the blocks of carved-script glyphs around it, exactly as in the front. The back view is the reverse side of the same sheet: plain paper with only a faint grey show-through of that chart, no second design, no device and no colour. Keep the sheet partly rolled at one edge, stay black and white throughout, draw exactly ONE sheet per image, keep clear margins and cast no shadow. No hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA black-and-white ink rubbing on thin paper showing a circular star chart and old carved script, the sheet partly rolled at one edge. One sheet only, no hand, no table, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the back view replaced the star chart centre with a mechanical device and amber lights, so the views show different pictures. Keep the SAME black-and-white ink rubbing in every view: the circular star chart with its concentric rings and radiating nodes inside a ring border, and the blocks of carved-script glyphs around it, exactly as in the front. The back view is the reverse side of the same sheet: plain paper with only a faint grey show-through of that chart, no second design, no device and no colour. Keep the sheet partly rolled at one edge, stay black and white throughout, draw exactly ONE sheet per image, keep clear margins and cast no shadow. No hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.3
+    },
+    "unity_use": "quest document prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "e35db0ccf393154b34633dd37f097df312cf7a0d4470c8a500ae0e20802a48a4",
+    "transport": "download",
+    "remote": "/workspace/generate/baa68f78-a55c-4722-a5b3-2809571994b6",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA black-and-white ink rubbing on thin paper showing a circular star chart and old carved script, the sheet partly rolled at one edge. One sheet only, no hand, no table, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the back view replaced the star chart centre with a mechanical device and amber lights, so the views show different pictures. Keep the SAME black-and-white ink rubbing in every view: the circular star chart with its concentric rings and radiating nodes inside a ring border, and the blocks of carved-script glyphs around it, exactly as in the front. The back view is the reverse side of the same sheet: plain paper with only a faint grey show-through of that chart, no second design, no device and no colour. Keep the sheet partly rolled at one edge, stay black and white throughout, draw exactly ONE sheet per image, keep clear margins and cast no shadow. No hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/a1f7a95d96db4fd0bcdd7c686aa792ac/reference-metrics.json",
+    "base": {
+      "operation_id": "8b7c1d45544749cbb930524f08065263",
+      "remote": "feed:ed3e1172caf09b3d"
+    },
+    "multiview": {
+      "operation_id": "2a7523e46dbf4e2c8d7be7bb86780197",
+      "remote": "multiview:feed:ed3e1172caf09b3d",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/baa68f78-a55c-4722-a5b3-2809571994b6",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "8b7c1d45544749cbb930524f08065263",
+      "job_id": "job_4f76994a992447efbcbf94b299ef7d06",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/502a350fe1d64ef8b2ba352ecccc06d7/attachments-base.png",
+          "screenshot_sha256": "ce9e8f263d80397a777f014b3224c2d4cc4f0adfab38cdf7e8597475eb8f0841"
+        },
+        "attachment_evidence_sha256": "cd5f1ac8c799c602c2c1d319f3011d4f0ca034438c67cded9d0a0655aa482afb",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA black-and-white ink rubbing on thin paper showing a circular star chart and old carved script, the sheet partly rolled at one edge. One sheet only, no hand, no table, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the back view replaced the star chart centre with a mechanical device and amber lights, so the views show different pictures. Keep the SAME black-and-white ink rubbing in every view: the circular star chart with its concentric rings and radiating nodes inside a ring border, and the blocks of carved-script glyphs around it, exactly as in the front. The back view is the reverse side of the same sheet: plain paper with only a faint grey show-through of that chart, no second design, no device and no colour. Keep the sheet partly rolled at one edge, stay black and white throughout, draw exactly ONE sheet per image, keep clear margins and cast no shadow. No hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "c99356e67633cda6f2df47b124c90f1385979fe44557dffe3e11b98659a56225",
+      "intent_utc": "2026-12-08T13:55:16.931975+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/502a350fe1d64ef8b2ba352ecccc06d7/before-base.json",
+      "remote": "feed:ed3e1172caf09b3d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/116f951af9c94e29b13b8187e09426e1/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "2a7523e46dbf4e2c8d7be7bb86780197",
+      "job_id": "job_4f76994a992447efbcbf94b299ef7d06",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:ed3e1172caf09b3d",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/inbox/front.jpeg",
+            "sha256": "28fe50bcee7742189dfb10c8148383031a596e0c1069b5db72e78095588e527f",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/inbox/side.jpeg",
+            "sha256": "fd34d090702d911ae8ad1e81f94309f06baffbf5187e39e988a702626a154eff",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/inbox/back.jpeg",
+            "sha256": "84c57b2586a1af22fa40ed2242f9621f8ea9804a64e56f9d9c80b5115534bd93",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "c99356e67633cda6f2df47b124c90f1385979fe44557dffe3e11b98659a56225",
+      "intent_utc": "2026-12-08T13:58:30.077240+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/116f951af9c94e29b13b8187e09426e1/before-multiview.json",
+      "remote": "multiview:feed:ed3e1172caf09b3d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/116f951af9c94e29b13b8187e09426e1/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "325643a9f85a4c95ab81705f35c4686c",
+      "job_id": "job_4f76994a992447efbcbf94b299ef7d06",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/inbox/front.jpeg": "28fe50bcee7742189dfb10c8148383031a596e0c1069b5db72e78095588e527f"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/00482aa8-679d-40e9-b4a3-f3c669ed3960",
+          "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+          "/workspace/generate/1781c683-c6ed-4631-aa8c-6da640404ab6",
+          "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+          "/workspace/generate/26e0fe7c-5e3b-466a-bff9-bf93756ca622",
+          "/workspace/generate/2bc75f4e-00e8-4d41-aebe-a94f6f5a8890",
+          "/workspace/generate/4102ee4a-8d8b-4fa0-84ea-1bae7240dcb6",
+          "/workspace/generate/45b8795b-62dd-49fd-98bc-4def21d7be6c",
+          "/workspace/generate/4a24ab5c-8d43-4e10-8180-7c4192b49b4c",
+          "/workspace/generate/62a98bbd-dc82-4f44-ab20-3cf294a5da90",
+          "/workspace/generate/75a6c5c5-2308-489f-b865-4617cdf7f245",
+          "/workspace/generate/7e8e7363-f5b0-4b1c-9d65-ea433df4b864",
+          "/workspace/generate/9493fc3f-6c3a-4870-ba2d-eb9b9d5d6179",
+          "/workspace/generate/b849bf45-3509-4f8c-ab30-8347f79269c0",
+          "/workspace/generate/c4175916-63d4-408a-8b3e-161f4a860986",
+          "/workspace/generate/c5284610-7f5d-4104-a159-548d99bc5d33",
+          "/workspace/generate/d451fdd9-5d54-42e6-8ea5-0a114e556fce",
+          "/workspace/generate/d525d956-3fac-4e64-8c00-384e1ca6069c",
+          "/workspace/generate/e5536bbc-fa58-45ec-8c59-04a5835773b1",
+          "/workspace/generate/f5a388d3-eb12-4d0d-8428-0c8d03e2dcac",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "0295114610cf89f623560e1ac7df89ff96f19211449af73d5c3de8fb827b9abd",
+      "intent_utc": "2026-12-08T14:45:35.895380+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/model/0a4729a4d4724043abf726f88f46352c/before-model.json",
+      "remote": "/workspace/generate/baa68f78-a55c-4722-a5b3-2809571994b6",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/model/0a4729a4d4724043abf726f88f46352c/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/model/inbox/325643a9f85a4c95ab81705f35c4686c-e35db0ccf393154b34633dd37f097df312cf7a0d4470c8a500ae0e20802a48a4.glb",
+        "sha256": "e35db0ccf393154b34633dd37f097df312cf7a0d4470c8a500ae0e20802a48a4"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 1800,
+        "before": 10675,
+        "ratio": 0.16862
+      },
+      "dims_m": [
+        0.3006966710090637,
+        0.05487956292927265,
+        0.29323746263980865
+      ],
+      "geometry_max_m": [
+        0.1505296528339386,
+        0.027341313660144806,
+        0.14722467958927155
+      ],
+      "geometry_min_m": [
+        -0.15016701817512512,
+        -0.027538249269127846,
+        -0.1460127830505371
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_725512b1_8ba5_46ae_b989_fe5172769e86"
+      ],
+      "texture_downscale": {
+        "ancient_scroll_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 1800,
+      "vertices": 4433
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.3
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.15,
+          -0.0267,
+          -0.1459
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1800
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1800
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1800
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:ancient_scroll_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.3006966710090637
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00018131732940673828,
+          -9.846780449151993e-05,
+          0.000605948269367218
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_725512b1_8ba5_46ae_b989_fe5172769e86"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_725512b1_8ba5_46ae_b989_fe5172769e86"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.3006966710090637,
+        0.05487961135804653,
+        0.29323746263980865
+      ],
+      "geometry_max_m": [
+        0.1505296528339386,
+        0.027341337874531746,
+        0.14722467958927155
+      ],
+      "geometry_min_m": [
+        -0.15016701817512512,
+        -0.027538273483514786,
+        -0.1460127830505371
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_725512b1_8ba5_46ae_b989_fe5172769e86"
+      ],
+      "textures": 1,
+      "triangles": 1800,
+      "vertices": 4433
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1800
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1800
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:ancient_scroll_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.3006966710090637
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00018131732940673828,
+          -9.846780449151993e-05,
+          0.000605948269367218
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_725512b1_8ba5_46ae_b989_fe5172769e86"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_725512b1_8ba5_46ae_b989_fe5172769e86"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 1800,
+        "value": 1800
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.3006966710090637,
+          0.05487956292927265,
+          0.29323746263980865
+        ],
+        "value": [
+          0.3006966710090637,
+          0.05487961135804653,
+          0.29323746263980865
+        ]
+      }
+    ],
+    "fbx_sha256": "6ff3452d5834d848de8dfe766e471978ab92b2156636605dbba31fc187baad96",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/blender_process/b7a27c7d720642579276d2e44ecace84/textures/texture_00.png": "b0b657db54354eb918cf872c7e5d3584d52c7f0cecbee68a8e6f51f2abcfedb5"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "b270ef6bb7458a81c0f550a3b0ddea0ecc812834fa622f1fb3105478880cde95",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one thin paper rubbing sheet with its right edge rolled into a scroll; the circular star chart, ring border, node dots and the glyph columns sit on the sheet face. The outline closes around the paper and the roll.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "a9eb3a0326182097bf47bf4082e0a06d5f804c9464f41c648fa19240a74d0201"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The chart faces the camera with the rolled edge along the right side, matching the accepted front reference. Reimport names RootNode plus one mesh and keeps the standard Tripo convention.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "8dbcfa2ae5f5e214d77ce9331706e67cd1d94a55b21aab2d114a2c06f96e6cec"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin so the sheet can be dropped or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "8dbcfa2ae5f5e214d77ce9331706e67cd1d94a55b21aab2d114a2c06f96e6cec"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 1800 triangles inside the 2000 budget and a 0.30 m size, so it works as a quest clue sheet picked up or inspected.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "93c5cfee5291ddedcd335cc0f591a65fa4e1bf028719547b8e93c53e5d57ac4b"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Black ink on pale paper with flat fill and hard edges reads as a pressed rubbing; the chart rings, node dots and glyph blocks are crisp and no colour or gloss is present.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "a9eb3a0326182097bf47bf4082e0a06d5f804c9464f41c648fa19240a74d0201"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture (1024x1024) is present, UV-mapped and shared by the single material; the chart, glyphs and paper tone all read on the mesh with no white voids on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "b0b657db54354eb918cf872c7e5d3584d52c7f0cecbee68a8e6f51f2abcfedb5"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/model_review/83bd21f8cc684a478251f3ede52c52ea/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/model_review/83bd21f8cc684a478251f3ede52c52ea/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/model_review/83bd21f8cc684a478251f3ede52c52ea/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/model_review/83bd21f8cc684a478251f3ede52c52ea/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/model_review/83bd21f8cc684a478251f3ede52c52ea/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/model_review/83bd21f8cc684a478251f3ede52c52ea/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/model/inbox/325643a9f85a4c95ab81705f35c4686c-e35db0ccf393154b34633dd37f097df312cf7a0d4470c8a500ae0e20802a48a4.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/blender_process/b7a27c7d720642579276d2e44ecace84/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/blender_process/b7a27c7d720642579276d2e44ecace84/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/fbx_check/c985745805384e8baa4c2715ff4ff0be/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/fbx_check/c985745805384e8baa4c2715ff4ff0be/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/blender_process/b7a27c7d720642579276d2e44ecace84/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_4f76994a992447efbcbf94b299ef7d06/blender_process/b7a27c7d720642579276d2e44ecace84/textures/texture_00.png"
+  ]
+}

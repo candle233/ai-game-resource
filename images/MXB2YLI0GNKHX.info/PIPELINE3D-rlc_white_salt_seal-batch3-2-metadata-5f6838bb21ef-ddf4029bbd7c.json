@@ -1,0 +1,663 @@
+{
+  "asset_id": "rlc_white_salt_seal",
+  "revision": "batch3-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "1a4571aab1de70eab00a69c41b9401997c70b0d79e100d7655ef707a09c858b2",
+    "references/01-side.jpeg": "6fc1b6bd7ff2013e6b3d942e9b26f654a7e0437aa77ec56022d7ad2baaf97cfe",
+    "references/02-back.jpeg": "7a7043d634d9bbf89bb9103e4de4f88b33c8e00b3a4a93527a3f4ce614751fce",
+    "raw_model/00-c6f00d0b18e748b380af4608f7948222-9caa407cd523807f1ea718be51848734aa1528e370109f62a05c9699e5bddac5.glb": "9caa407cd523807f1ea718be51848734aa1528e370109f62a05c9699e5bddac5",
+    "blend/00-asset.blend": "4876bb9e7e3f89fd61f399def3e7c72717f36d7b09c049c54ad071e51b1230a1",
+    "preview/00-preview.png": "dd36b3ae0d860ae0fa28aa70a5c0a594f919fa016caf4b42cc9d3a0869b871fc",
+    "reimport_report/00-report.json": "720535af4692ad15e53b116e80d7513f99f9780a616e85fe191e9fbd48130630",
+    "reimport_report/01-blender.log": "4444351aee794ca5d3f7dde415dcf6cd03455e10c6031acf35bcf6fe018523de",
+    "delivery/model.fbx": "e87e29d5746e61ce59cb76c427184e4546da15d88475cb427d02043be2db86b8",
+    "delivery/textures/texture_00.png": "0ee1e91a47470485a22cc0f77e699fe1912bce2ddde28cfbcb9d802061f6d095"
+  },
+  "contract_sha256": "648a31d120b3f110b97ddffd796a7d4ec841ceb06cf3452f609b4717cdf039f6",
+  "specification": {
+    "asset_id": "rlc_white_salt_seal",
+    "revision": "batch3-2",
+    "asset_type": "prop",
+    "name": "White salt seal",
+    "use": "defensive relic",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "white",
+      "salt",
+      "seal"
+    ],
+    "generation": {
+      "description": "A round medallion carved from coarse white rock salt with an eight-pointed star cut deeply into its face and a small suspension hole at the top edge, slightly chipped. One medallion only, face on, no cord, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous back face was a plain dark blue-grey disc, not the same white rock salt as the front. The medallion is coarse white rock salt on every face: the front carries the deeply carved eight-pointed star, the back is the same chipped white salt surface left plain apart from the suspension hole, and the edge rim is white salt too. Keep the hand-painted ink outlines and flat colour, with no dark metal ring and no navy tone anywhere. One medallion only, face on, no cord, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA round medallion carved from coarse white rock salt with an eight-pointed star cut deeply into its face and a small suspension hole at the top edge, slightly chipped. One medallion only, face on, no cord, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous back face was a plain dark blue-grey disc, not the same white rock salt as the front. The medallion is coarse white rock salt on every face: the front carries the deeply carved eight-pointed star, the back is the same chipped white salt surface left plain apart from the suspension hole, and the edge rim is white salt too. Keep the hand-painted ink outlines and flat colour, with no dark metal ring and no navy tone anywhere. One medallion only, face on, no cord, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA round medallion carved from coarse white rock salt with an eight-pointed star cut deeply into its face and a small suspension hole at the top edge, slightly chipped. One medallion only, face on, no cord, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous back face was a plain dark blue-grey disc, not the same white rock salt as the front. The medallion is coarse white rock salt on every face: the front carries the deeply carved eight-pointed star, the back is the same chipped white salt surface left plain apart from the suspension hole, and the edge rim is white salt too. Keep the hand-painted ink outlines and flat colour, with no dark metal ring and no navy tone anywhere. One medallion only, face on, no cord, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA round medallion carved from coarse white rock salt with an eight-pointed star cut deeply into its face and a small suspension hole at the top edge, slightly chipped. One medallion only, face on, no cord, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous back face was a plain dark blue-grey disc, not the same white rock salt as the front. The medallion is coarse white rock salt on every face: the front carries the deeply carved eight-pointed star, the back is the same chipped white salt surface left plain apart from the suspension hole, and the edge rim is white salt too. Keep the hand-painted ink outlines and flat colour, with no dark metal ring and no navy tone anywhere. One medallion only, face on, no cord, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.12
+    },
+    "unity_use": "defensive relic",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "9caa407cd523807f1ea718be51848734aa1528e370109f62a05c9699e5bddac5",
+    "transport": "download",
+    "remote": "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA round medallion carved from coarse white rock salt with an eight-pointed star cut deeply into its face and a small suspension hole at the top edge, slightly chipped. One medallion only, face on, no cord, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous back face was a plain dark blue-grey disc, not the same white rock salt as the front. The medallion is coarse white rock salt on every face: the front carries the deeply carved eight-pointed star, the back is the same chipped white salt surface left plain apart from the suspension hole, and the edge rim is white salt too. Keep the hand-painted ink outlines and flat colour, with no dark metal ring and no navy tone anywhere. One medallion only, face on, no cord, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/e14d89afba3f4fcb9fe099d1aa6b2124/reference-metrics.json",
+    "base": {
+      "operation_id": "0d696bc7c52e4be1a8006286136deffa",
+      "remote": "feed:bfe628f673740069"
+    },
+    "multiview": {
+      "operation_id": "cc90b559b00e455ca94cda0b1051cc81",
+      "remote": "multiview:feed:bfe628f673740069",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "0d696bc7c52e4be1a8006286136deffa",
+      "job_id": "job_aaa83def957c4845a7dae28c8d142ffa",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/fed9bcfd566046b9b1c4fd1c0332e63c/attachments-base.png",
+          "screenshot_sha256": "ec8349f91fe1071067422e03c2276f55ec565927124ca11966ba1872eb131bd7"
+        },
+        "attachment_evidence_sha256": "ac3f0eabe084096769027ad59d75c6677b4d743cb503fb514f001332404093ae",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA round medallion carved from coarse white rock salt with an eight-pointed star cut deeply into its face and a small suspension hole at the top edge, slightly chipped. One medallion only, face on, no cord, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous back face was a plain dark blue-grey disc, not the same white rock salt as the front. The medallion is coarse white rock salt on every face: the front carries the deeply carved eight-pointed star, the back is the same chipped white salt surface left plain apart from the suspension hole, and the edge rim is white salt too. Keep the hand-painted ink outlines and flat colour, with no dark metal ring and no navy tone anywhere. One medallion only, face on, no cord, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "c7f3e4a986a171fc2f8b82c826c76c279e1fce7c76f1562842a31090f9c71895",
+      "intent_utc": "2026-12-05T23:30:52.170621+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/fed9bcfd566046b9b1c4fd1c0332e63c/before-base.json",
+      "remote": "feed:bfe628f673740069",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/1814494b2a3c4da4b2e580345a872edd/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "cc90b559b00e455ca94cda0b1051cc81",
+      "job_id": "job_aaa83def957c4845a7dae28c8d142ffa",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:bfe628f673740069",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/inbox/front.jpeg",
+            "sha256": "1a4571aab1de70eab00a69c41b9401997c70b0d79e100d7655ef707a09c858b2",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/inbox/side.jpeg",
+            "sha256": "6fc1b6bd7ff2013e6b3d942e9b26f654a7e0437aa77ec56022d7ad2baaf97cfe",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/inbox/back.jpeg",
+            "sha256": "7a7043d634d9bbf89bb9103e4de4f88b33c8e00b3a4a93527a3f4ce614751fce",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "c7f3e4a986a171fc2f8b82c826c76c279e1fce7c76f1562842a31090f9c71895",
+      "intent_utc": "2026-12-05T23:32:37.420348+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/1814494b2a3c4da4b2e580345a872edd/before-multiview.json",
+      "remote": "multiview:feed:bfe628f673740069",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/1814494b2a3c4da4b2e580345a872edd/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "c6f00d0b18e748b380af4608f7948222",
+      "job_id": "job_aaa83def957c4845a7dae28c8d142ffa",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/inbox/front.jpeg": "1a4571aab1de70eab00a69c41b9401997c70b0d79e100d7655ef707a09c858b2"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/1c93aeb5-5404-4204-a18d-247706af5373",
+          "/workspace/generate/23a66a60-3885-4347-b29e-2caf232404cf",
+          "/workspace/generate/36d6fe8b-7714-4ae2-8fca-f193da1d0926",
+          "/workspace/generate/676d4fa5-513b-427e-9dc0-6e8d4cee38ad",
+          "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+          "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+          "/workspace/generate/78d23b54-aac5-4fb5-b0ff-d856870151bb",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/98dce04b-70be-4527-80a3-61bd2b47e699",
+          "/workspace/generate/af59a816-6133-4002-9df9-1ff43e5a28b7",
+          "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+          "/workspace/generate/cb68500f-c0b7-4b32-9289-9d8adddd36ab",
+          "/workspace/generate/cc7fa59f-0b5b-4031-9a57-0da15147338b",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "163d29df4165ffc2641e3391011204ca91429bc6ffe717665ace62ea5c506d92",
+      "intent_utc": "2026-12-05T23:45:48.648014+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/model/65466333290c4cb6a4676bac57e30cd8/before-model.json",
+      "remote": "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/model/65466333290c4cb6a4676bac57e30cd8/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/model/inbox/c6f00d0b18e748b380af4608f7948222-9caa407cd523807f1ea718be51848734aa1528e370109f62a05c9699e5bddac5.glb",
+        "sha256": "9caa407cd523807f1ea718be51848734aa1528e370109f62a05c9699e5bddac5"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2249,
+        "before": 10438,
+        "ratio": 0.21556
+      },
+      "dims_m": [
+        0.11984382197260857,
+        0.039450107142329216,
+        0.12006419897079468
+      ],
+      "geometry_max_m": [
+        0.060032617300748825,
+        0.019682379439473152,
+        0.060074612498283386
+      ],
+      "geometry_min_m": [
+        -0.05981120467185974,
+        -0.019767727702856064,
+        -0.05998958647251129
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "d83f49c9_0a9d_474b_8039_00c8b280ec3c"
+      ],
+      "texture_downscale": {
+        "fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2249,
+      "vertices": 4013
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.12,
+        "value": 0.12
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.0596,
+          -0.0194,
+          -0.06
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2249
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2249
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2249
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.12,
+        "value": 0.12006419897079468
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00011070631444454193,
+          -4.267413169145584e-05,
+          4.251301288604736e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "d83f49c9_0a9d_474b_8039_00c8b280ec3c"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "d83f49c9_0a9d_474b_8039_00c8b280ec3c"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.11984382197260857,
+        0.03945012576878071,
+        0.12006420642137527
+      ],
+      "geometry_max_m": [
+        0.060032617300748825,
+        0.0196823887526989,
+        0.060074616223573685
+      ],
+      "geometry_min_m": [
+        -0.05981120467185974,
+        -0.01976773701608181,
+        -0.05998959019780159
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "d83f49c9_0a9d_474b_8039_00c8b280ec3c"
+      ],
+      "textures": 1,
+      "triangles": 2249,
+      "vertices": 4013
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2249
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2249
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.12,
+        "value": 0.12006420642137527
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.00011070631444454193,
+          -4.267413169145584e-05,
+          4.251301288604736e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "d83f49c9_0a9d_474b_8039_00c8b280ec3c"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "d83f49c9_0a9d_474b_8039_00c8b280ec3c"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2249,
+        "value": 2249
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.11984382197260857,
+          0.039450107142329216,
+          0.12006419897079468
+        ],
+        "value": [
+          0.11984382197260857,
+          0.03945012576878071,
+          0.12006420642137527
+        ]
+      }
+    ],
+    "fbx_sha256": "e87e29d5746e61ce59cb76c427184e4546da15d88475cb427d02043be2db86b8",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/blender_process/38bf52eaae1b4ae5a0832600175b2e62/textures/texture_00.png": "0ee1e91a47470485a22cc0f77e699fe1912bce2ddde28cfbcb9d802061f6d095"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "42abdda065078b86f78113ea7de570061e4b5a2ec6e548eb2ad82f2811dc78f2",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one round salt medallion: chipped irregular rim, suspension hole at the top and a deep eight-pointed star carved into the face. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "dd36b3ae0d860ae0fa28aa70a5c0a594f919fa016caf4b42cc9d3a0869b871fc"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The medallion stands face forward with the suspension hole at the top, matching the reference's face-on view. Same import convention as the other accepted relics.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "720535af4692ad15e53b116e80d7513f99f9780a616e85fe191e9fbd48130630"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The reimport report passes pivot_at_origin with residual offsets below 2e-4 m, so the medallion can be hung, placed or carried without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "720535af4692ad15e53b116e80d7513f99f9780a616e85fe191e9fbd48130630"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, 2249 triangles inside the 2500 budget and 0.12 m across as specified, so it works as a charm or ritual seal.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "1608802a9e6727fc23e4ceebdf58954c6c010cc96ea3ce44941e4c2f1d007d63"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Coarse white salt with facets and chips, a pale grey rim and the dark carved star follow the hand-painted reference; the star's interior reads as deep carving shadow rather than a painted shape.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "dd36b3ae0d860ae0fa28aa70a5c0a594f919fa016caf4b42cc9d3a0869b871fc"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; salt, chips and the carved star read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "0ee1e91a47470485a22cc0f77e699fe1912bce2ddde28cfbcb9d802061f6d095"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/model_review/d365b734cddf409bac3be821e34b7a60/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/model_review/d365b734cddf409bac3be821e34b7a60/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/model_review/d365b734cddf409bac3be821e34b7a60/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/model_review/d365b734cddf409bac3be821e34b7a60/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/model_review/d365b734cddf409bac3be821e34b7a60/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/model_review/d365b734cddf409bac3be821e34b7a60/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/model/inbox/c6f00d0b18e748b380af4608f7948222-9caa407cd523807f1ea718be51848734aa1528e370109f62a05c9699e5bddac5.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/blender_process/38bf52eaae1b4ae5a0832600175b2e62/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/blender_process/38bf52eaae1b4ae5a0832600175b2e62/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/fbx_check/996823fb4c40473db7645f560a3e6468/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/fbx_check/996823fb4c40473db7645f560a3e6468/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/blender_process/38bf52eaae1b4ae5a0832600175b2e62/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_aaa83def957c4845a7dae28c8d142ffa/blender_process/38bf52eaae1b4ae5a0832600175b2e62/textures/texture_00.png"
+  ]
+}

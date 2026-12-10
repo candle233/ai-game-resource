@@ -1,0 +1,664 @@
+{
+  "asset_id": "qst_credit_token",
+  "revision": "batch4-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "94abe68b3ee45b318928886bb15a55026515c2fcd42d19e8d9d75a76a2f16cdb",
+    "references/01-side.jpeg": "ea2e3305b8a846c4e8e8340a2bb0176eb409859bc20e98d92bb78a2ab616ec67",
+    "references/02-back.jpeg": "2b39e11cde72396b1f4b23f716bec2162d9723a57386ca45674995e6b2702c84",
+    "raw_model/00-a8f2783bcc60484c9f101de28d9815de-eb2feb4245295fc760b39df714f04ce751c49ecf3c10f370deff395435002cb3.glb": "eb2feb4245295fc760b39df714f04ce751c49ecf3c10f370deff395435002cb3",
+    "blend/00-asset.blend": "44bd1b0fe4883a842d32e6745fad6ac726b68d2f87b8e1e7c9194f5ecab9908c",
+    "preview/00-preview.png": "5b15fc6140d320fc576f41f29203a740412dd572c8fc0f858dd421610f0783d8",
+    "reimport_report/00-report.json": "f9f0be497dcb86f4070b354424d2485527d69f8a01198bb86150ae1cf5c8d98a",
+    "reimport_report/01-blender.log": "27bac1aae1948731596ad7ff5e6d317d47e706168aa265037ca5d065430a8185",
+    "delivery/model.fbx": "a8bd2d2c3334d41fe59637f2790facf4e7bf99e1218adc463db1ef7fe9aba92b",
+    "delivery/textures/texture_00.png": "f9a87b308232b399148d3dd9c33b1f731ee2ddbf9084e7592b0e3fd168c51654"
+  },
+  "contract_sha256": "1cb216eb4e2d1de2429607f419b3bd423f9c5304064df6e53f5dd7e96fb2386a",
+  "specification": {
+    "asset_id": "qst_credit_token",
+    "revision": "batch4-2",
+    "asset_type": "prop",
+    "name": "Twin Anchor credit token",
+    "use": "quest token prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "twin",
+      "anchor",
+      "credit",
+      "token"
+    ],
+    "generation": {
+      "description": "A thick substantial stamped brass trade token with a twin-anchor emblem on the face and a blank reverse, milled edge and a little tarnish in the relief. One token only, face on, no purse, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the token cast a drop shadow and the back repeated the emblem. Remove the shadow completely - the token rests on a plain paper-white background with no shadow and no ground smudge. The reverse must be BLANK: the back view is smooth brass with only the plain rim and a little tarnish, no anchors, no glyphs and no stamps; only the front carries the twin-anchor emblem and the unreadable stamped marks. Keep the thick milled edge and the face-on presentation. Exactly ONE token per image, one view per image, clear margins, no purse, no hand, no legible text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA thick substantial stamped brass trade token with a twin-anchor emblem on the face and a blank reverse, milled edge and a little tarnish in the relief. One token only, face on, no purse, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the token cast a drop shadow and the back repeated the emblem. Remove the shadow completely - the token rests on a plain paper-white background with no shadow and no ground smudge. The reverse must be BLANK: the back view is smooth brass with only the plain rim and a little tarnish, no anchors, no glyphs and no stamps; only the front carries the twin-anchor emblem and the unreadable stamped marks. Keep the thick milled edge and the face-on presentation. Exactly ONE token per image, one view per image, clear margins, no purse, no hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA thick substantial stamped brass trade token with a twin-anchor emblem on the face and a blank reverse, milled edge and a little tarnish in the relief. One token only, face on, no purse, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the token cast a drop shadow and the back repeated the emblem. Remove the shadow completely - the token rests on a plain paper-white background with no shadow and no ground smudge. The reverse must be BLANK: the back view is smooth brass with only the plain rim and a little tarnish, no anchors, no glyphs and no stamps; only the front carries the twin-anchor emblem and the unreadable stamped marks. Keep the thick milled edge and the face-on presentation. Exactly ONE token per image, one view per image, clear margins, no purse, no hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA thick substantial stamped brass trade token with a twin-anchor emblem on the face and a blank reverse, milled edge and a little tarnish in the relief. One token only, face on, no purse, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the token cast a drop shadow and the back repeated the emblem. Remove the shadow completely - the token rests on a plain paper-white background with no shadow and no ground smudge. The reverse must be BLANK: the back view is smooth brass with only the plain rim and a little tarnish, no anchors, no glyphs and no stamps; only the front carries the twin-anchor emblem and the unreadable stamped marks. Keep the thick milled edge and the face-on presentation. Exactly ONE token per image, one view per image, clear margins, no purse, no hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.1
+    },
+    "unity_use": "quest token prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "eb2feb4245295fc760b39df714f04ce751c49ecf3c10f370deff395435002cb3",
+    "transport": "download",
+    "remote": "/workspace/generate/3facf674-ef5a-4bcb-828c-50f3d6220e2f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA thick substantial stamped brass trade token with a twin-anchor emblem on the face and a blank reverse, milled edge and a little tarnish in the relief. One token only, face on, no purse, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the token cast a drop shadow and the back repeated the emblem. Remove the shadow completely - the token rests on a plain paper-white background with no shadow and no ground smudge. The reverse must be BLANK: the back view is smooth brass with only the plain rim and a little tarnish, no anchors, no glyphs and no stamps; only the front carries the twin-anchor emblem and the unreadable stamped marks. Keep the thick milled edge and the face-on presentation. Exactly ONE token per image, one view per image, clear margins, no purse, no hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/4a8e6ecdf4ba4438a608613c8605b8e5/reference-metrics.json",
+    "base": {
+      "operation_id": "c5b532b3c31d474a978b732c8396735a",
+      "remote": "feed:0c7f13366236ad21"
+    },
+    "multiview": {
+      "operation_id": "67c241e2d7144567aea3047f206ceed5",
+      "remote": "multiview:feed:0c7f13366236ad21",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/3facf674-ef5a-4bcb-828c-50f3d6220e2f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "c5b532b3c31d474a978b732c8396735a",
+      "job_id": "job_f52feda937ad440e981b1713e68551d7",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/e2254dbdf40348b7ba282d055897aca4/attachments-base.png",
+          "screenshot_sha256": "589630a2fe234d2523f1aefa5a1142d433116aea9465668b6652f6ef97c68afd"
+        },
+        "attachment_evidence_sha256": "f3767e722fbea774eb253fb1510b50e51dcfa8f8ab6b87a9ac300923b3d2fe72",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA thick substantial stamped brass trade token with a twin-anchor emblem on the face and a blank reverse, milled edge and a little tarnish in the relief. One token only, face on, no purse, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Any writing, print or stamped marking must stay illegible: short ink marks that read as script from a distance but form no letters, no words and no salutation in any language; never write a real word. Second revision: the token cast a drop shadow and the back repeated the emblem. Remove the shadow completely - the token rests on a plain paper-white background with no shadow and no ground smudge. The reverse must be BLANK: the back view is smooth brass with only the plain rim and a little tarnish, no anchors, no glyphs and no stamps; only the front carries the twin-anchor emblem and the unreadable stamped marks. Keep the thick milled edge and the face-on presentation. Exactly ONE token per image, one view per image, clear margins, no purse, no hand, no legible text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "3a5d3b752c1059d5d34507760d6eb2cecf8c48dd99367f4c298c7ce89f1568da",
+      "intent_utc": "2026-12-09T06:57:03.611378+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/e2254dbdf40348b7ba282d055897aca4/before-base.json",
+      "remote": "feed:0c7f13366236ad21",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/b518bec855b14f088fd7762f64bae3d9/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "67c241e2d7144567aea3047f206ceed5",
+      "job_id": "job_f52feda937ad440e981b1713e68551d7",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:0c7f13366236ad21",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/inbox/front.jpeg",
+            "sha256": "94abe68b3ee45b318928886bb15a55026515c2fcd42d19e8d9d75a76a2f16cdb",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/inbox/side.jpeg",
+            "sha256": "ea2e3305b8a846c4e8e8340a2bb0176eb409859bc20e98d92bb78a2ab616ec67",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/inbox/back.jpeg",
+            "sha256": "2b39e11cde72396b1f4b23f716bec2162d9723a57386ca45674995e6b2702c84",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "3a5d3b752c1059d5d34507760d6eb2cecf8c48dd99367f4c298c7ce89f1568da",
+      "intent_utc": "2026-12-09T07:14:41.600250+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/b518bec855b14f088fd7762f64bae3d9/before-multiview.json",
+      "remote": "multiview:feed:0c7f13366236ad21",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/b518bec855b14f088fd7762f64bae3d9/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "a8f2783bcc60484c9f101de28d9815de",
+      "job_id": "job_f52feda937ad440e981b1713e68551d7",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/inbox/front.jpeg": "94abe68b3ee45b318928886bb15a55026515c2fcd42d19e8d9d75a76a2f16cdb"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/1781c683-c6ed-4631-aa8c-6da640404ab6",
+          "/workspace/generate/26e0fe7c-5e3b-466a-bff9-bf93756ca622",
+          "/workspace/generate/2aa9c758-0da3-4404-a947-b01c8378b747",
+          "/workspace/generate/2bc75f4e-00e8-4d41-aebe-a94f6f5a8890",
+          "/workspace/generate/4102ee4a-8d8b-4fa0-84ea-1bae7240dcb6",
+          "/workspace/generate/45b8795b-62dd-49fd-98bc-4def21d7be6c",
+          "/workspace/generate/4a24ab5c-8d43-4e10-8180-7c4192b49b4c",
+          "/workspace/generate/5470fe84-854c-4a5d-bdc5-4e82cc67782e",
+          "/workspace/generate/56dc90d2-7bdf-4b11-b34c-032d7ac5e8f7",
+          "/workspace/generate/62a98bbd-dc82-4f44-ab20-3cf294a5da90",
+          "/workspace/generate/75a6c5c5-2308-489f-b865-4617cdf7f245",
+          "/workspace/generate/7e8e7363-f5b0-4b1c-9d65-ea433df4b864",
+          "/workspace/generate/9493fc3f-6c3a-4870-ba2d-eb9b9d5d6179",
+          "/workspace/generate/b849bf45-3509-4f8c-ab30-8347f79269c0",
+          "/workspace/generate/baa68f78-a55c-4722-a5b3-2809571994b6",
+          "/workspace/generate/c5284610-7f5d-4104-a159-548d99bc5d33",
+          "/workspace/generate/d451fdd9-5d54-42e6-8ea5-0a114e556fce",
+          "/workspace/generate/d525d956-3fac-4e64-8c00-384e1ca6069c",
+          "/workspace/generate/e5536bbc-fa58-45ec-8c59-04a5835773b1",
+          "/workspace/generate/f5a388d3-eb12-4d0d-8428-0c8d03e2dcac",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "b2a6f0014c04b953ac6d4b4348f4ff7893cec2a62d447d2e7563c9da0373a1be",
+      "intent_utc": "2026-12-09T07:26:00.180013+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/model/80ffb041b8d845a58694779f8928ef70/before-model.json",
+      "remote": "/workspace/generate/3facf674-ef5a-4bcb-828c-50f3d6220e2f",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/model/80ffb041b8d845a58694779f8928ef70/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/model/inbox/a8f2783bcc60484c9f101de28d9815de-eb2feb4245295fc760b39df714f04ce751c49ecf3c10f370deff395435002cb3.glb",
+        "sha256": "eb2feb4245295fc760b39df714f04ce751c49ecf3c10f370deff395435002cb3"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 1800,
+        "before": 9497,
+        "ratio": 0.18953
+      },
+      "dims_m": [
+        0.10017620399594307,
+        0.02940948773175478,
+        0.10037240758538246
+      ],
+      "geometry_max_m": [
+        0.04995628446340561,
+        0.014666251838207245,
+        0.050052326172590256
+      ],
+      "geometry_min_m": [
+        -0.05021991953253746,
+        -0.014743235893547535,
+        -0.050320081412792206
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_79c4ae6f_8446_4e7c_8941_ab1a45f061b1"
+      ],
+      "texture_downscale": {
+        "gold_anchor_coin_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 1800,
+      "vertices": 2226
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.1,
+        "value": 0.1
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.05,
+          -0.0146,
+          -0.05
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1800
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1800
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1800
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:gold_anchor_coin_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.1,
+        "value": 0.10037240758538246
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0001318175345659256,
+          -3.8492027670145035e-05,
+          -0.00013387762010097504
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_79c4ae6f_8446_4e7c_8941_ab1a45f061b1"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_79c4ae6f_8446_4e7c_8941_ab1a45f061b1"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.10017620399594307,
+        0.029409504495561123,
+        0.10037241503596306
+      ],
+      "geometry_max_m": [
+        0.04995628446340561,
+        0.014666260220110416,
+        0.050052329897880554
+      ],
+      "geometry_min_m": [
+        -0.05021991953253746,
+        -0.014743244275450706,
+        -0.050320085138082504
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_79c4ae6f_8446_4e7c_8941_ab1a45f061b1"
+      ],
+      "textures": 1,
+      "triangles": 1800,
+      "vertices": 2226
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1800
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1800
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:gold_anchor_coin_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.1,
+        "value": 0.10037241503596306
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.0001318175345659256,
+          -3.8492027670145035e-05,
+          -0.00013387762010097504
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_79c4ae6f_8446_4e7c_8941_ab1a45f061b1"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_79c4ae6f_8446_4e7c_8941_ab1a45f061b1"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 1800,
+        "value": 1800
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.10017620399594307,
+          0.02940948773175478,
+          0.10037240758538246
+        ],
+        "value": [
+          0.10017620399594307,
+          0.029409504495561123,
+          0.10037241503596306
+        ]
+      }
+    ],
+    "fbx_sha256": "a8bd2d2c3334d41fe59637f2790facf4e7bf99e1218adc463db1ef7fe9aba92b",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/blender_process/40a2171420c24c5480ea1cc0ae928586/textures/texture_00.png": "f9a87b308232b399148d3dd9c33b1f731ee2ddbf9084e7592b0e3fd168c51654"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "33bfa688c32d4ebd6dc9160a54683214fbfc09e48334b984096033205b0a240b",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one thick brass token: a circular face with the twin-anchor emblem and the rim of stamped glyphs in relief, a milled edge and a slightly domed blank reverse. The outline closes around the disc.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "5b15fc6140d320fc576f41f29203a740412dd572c8fc0f858dd421610f0783d8"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The emblem face is toward the camera with the blank reverse behind, matching the accepted front reference. Reimport names RootNode plus one mesh and keeps the standard Tripo convention.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "f9f0be497dcb86f4070b354424d2485527d69f8a01198bb86150ae1cf5c8d98a"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin so the token can be dropped or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "f9f0be497dcb86f4070b354424d2485527d69f8a01198bb86150ae1cf5c8d98a"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 1800 triangles inside the 2000 budget and a 0.10 m size, so it works as a quest token picked up and handed over.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "17820155d31660ef83f080f3905cef5d1766963b648ff3745d238fe014c3c68d"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Warm brass with darker tarnish in the relief follows the hand-painted reference; the stamped glyphs stay unreadable marks and the low-poly facets read as cast metal.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "5b15fc6140d320fc576f41f29203a740412dd572c8fc0f858dd421610f0783d8"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture (1024x1024) is present, UV-mapped and shared by the single material; brass tone, tarnish and the stamped ring all read on the mesh with no white voids on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "f9a87b308232b399148d3dd9c33b1f731ee2ddbf9084e7592b0e3fd168c51654"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/model_review/bfc31acafc374be2947d56f04ee2ff44/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/model_review/bfc31acafc374be2947d56f04ee2ff44/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/model_review/bfc31acafc374be2947d56f04ee2ff44/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/model_review/bfc31acafc374be2947d56f04ee2ff44/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/model_review/bfc31acafc374be2947d56f04ee2ff44/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/model_review/bfc31acafc374be2947d56f04ee2ff44/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/model/inbox/a8f2783bcc60484c9f101de28d9815de-eb2feb4245295fc760b39df714f04ce751c49ecf3c10f370deff395435002cb3.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/blender_process/40a2171420c24c5480ea1cc0ae928586/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/blender_process/40a2171420c24c5480ea1cc0ae928586/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/fbx_check/4cdaa74d06554a2192998fcc49f8aedb/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/fbx_check/4cdaa74d06554a2192998fcc49f8aedb/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/blender_process/40a2171420c24c5480ea1cc0ae928586/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_f52feda937ad440e981b1713e68551d7/blender_process/40a2171420c24c5480ea1cc0ae928586/textures/texture_00.png"
+  ]
+}

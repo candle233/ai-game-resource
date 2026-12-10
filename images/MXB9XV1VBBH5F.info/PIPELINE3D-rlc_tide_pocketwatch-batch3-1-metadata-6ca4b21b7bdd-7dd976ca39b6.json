@@ -1,0 +1,663 @@
+{
+  "asset_id": "rlc_tide_pocketwatch",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "49ca6e18abe5208778ed7ae9beef647cc563945c4c1d9e0dbd91b35279a3a28a",
+    "references/01-side.jpeg": "fab562d105f369e0c27844215ec939dff6857191c963658bc9c86cc8b1de699c",
+    "references/02-back.jpeg": "5cd4b36910c6992815d0470fc036e5f4d04a139b96f6163e7de6cb304ed56436",
+    "raw_model/00-8d5ab3b59c494512ab41e0837be94d94-07c26620c12197fdaf0cb33cd19b4a2de8e241b9fd1d79221545381b3a1f9d3b.glb": "07c26620c12197fdaf0cb33cd19b4a2de8e241b9fd1d79221545381b3a1f9d3b",
+    "blend/00-asset.blend": "004a7d84f8dfd567ce8ee44bee6d897a572b169ef01b45336db600c814e65b20",
+    "preview/00-preview.png": "63f98e76141dc4d3ff011f5b32175ea213ecab639ec1f0670c9155edf5ce201c",
+    "reimport_report/00-report.json": "7e897dfda029acc110c51ed88d1e70922d76f11ec4f348ebc99b4cccaca0df2e",
+    "reimport_report/01-blender.log": "06207efc8023294e7d3675c79411cd372a7662c93f94c5d438fb504b345f304a",
+    "delivery/model.fbx": "df43805b8f4f7e61a7d55323c09df02bd3b006bfd97841be6c9f05b06361b5ef",
+    "delivery/textures/texture_00.png": "18ef3fc8e95cfaf4a52c45e3609e26abc821627722be725d5bd5e3a8e5c0d6b3"
+  },
+  "contract_sha256": "3cd753a1181dda800b7b81e8d9695f917213bf080853c2e0a9141066b6466638",
+  "specification": {
+    "asset_id": "rlc_tide_pocketwatch",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Tide pocket watch",
+    "use": "rhythm relic",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "tide",
+      "pocket",
+      "watch"
+    ],
+    "generation": {
+      "description": "An aged brass pocket watch with the lid open, a cracked glass crystal, and a dial marked with tide lines and a single long thin hand instead of numbers, a chain loop at the stem. One watch only, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn aged brass pocket watch with the lid open, a cracked glass crystal, and a dial marked with tide lines and a single long thin hand instead of numbers, a chain loop at the stem. One watch only, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn aged brass pocket watch with the lid open, a cracked glass crystal, and a dial marked with tide lines and a single long thin hand instead of numbers, a chain loop at the stem. One watch only, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn aged brass pocket watch with the lid open, a cracked glass crystal, and a dial marked with tide lines and a single long thin hand instead of numbers, a chain loop at the stem. One watch only, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.09
+    },
+    "unity_use": "rhythm relic",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "07c26620c12197fdaf0cb33cd19b4a2de8e241b9fd1d79221545381b3a1f9d3b",
+    "transport": "download",
+    "remote": "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn aged brass pocket watch with the lid open, a cracked glass crystal, and a dial marked with tide lines and a single long thin hand instead of numbers, a chain loop at the stem. One watch only, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/6be9e73635f74ddd95ff750fa603ceb0/reference-metrics.json",
+    "base": {
+      "operation_id": "92a7ae09cc574525bb4d6effab599afc",
+      "remote": "feed:b86b0d80b379ab55"
+    },
+    "multiview": {
+      "operation_id": "3290c55cf3114bc8ae9abe0ad689ea67",
+      "remote": "multiview:feed:b86b0d80b379ab55",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "92a7ae09cc574525bb4d6effab599afc",
+      "job_id": "job_fd7d1519a2054cbc90050b5a504fcdb9",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/f5107a40d8664f44b8805067aa3b77c4/attachments-base.png",
+          "screenshot_sha256": "abdb87dacc39f4ce0ad635bbc7f89efb5a718887a47fc07b758487b7f3db901d"
+        },
+        "attachment_evidence_sha256": "c29b65964d39bb44f34f053280cc6e1b5e96ff931925b5c7d80787459178d654",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn aged brass pocket watch with the lid open, a cracked glass crystal, and a dial marked with tide lines and a single long thin hand instead of numbers, a chain loop at the stem. One watch only, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "4af4f15ac377134f4516b0f9bc048d1e67cdf2d22ff457e9ea0fc4bb209dbc29",
+      "intent_utc": "2026-12-06T00:37:06.173307+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/f5107a40d8664f44b8805067aa3b77c4/before-base.json",
+      "remote": "feed:b86b0d80b379ab55",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/169839751ba942fb84782e24b5e2186d/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "3290c55cf3114bc8ae9abe0ad689ea67",
+      "job_id": "job_fd7d1519a2054cbc90050b5a504fcdb9",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:b86b0d80b379ab55",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/inbox/front.jpeg",
+            "sha256": "49ca6e18abe5208778ed7ae9beef647cc563945c4c1d9e0dbd91b35279a3a28a",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/inbox/side.jpeg",
+            "sha256": "fab562d105f369e0c27844215ec939dff6857191c963658bc9c86cc8b1de699c",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/inbox/back.jpeg",
+            "sha256": "5cd4b36910c6992815d0470fc036e5f4d04a139b96f6163e7de6cb304ed56436",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "4af4f15ac377134f4516b0f9bc048d1e67cdf2d22ff457e9ea0fc4bb209dbc29",
+      "intent_utc": "2026-12-06T00:40:37.222122+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/169839751ba942fb84782e24b5e2186d/before-multiview.json",
+      "remote": "multiview:feed:b86b0d80b379ab55",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/169839751ba942fb84782e24b5e2186d/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "8d5ab3b59c494512ab41e0837be94d94",
+      "job_id": "job_fd7d1519a2054cbc90050b5a504fcdb9",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/inbox/front.jpeg": "49ca6e18abe5208778ed7ae9beef647cc563945c4c1d9e0dbd91b35279a3a28a"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/1c93aeb5-5404-4204-a18d-247706af5373",
+          "/workspace/generate/36d6fe8b-7714-4ae2-8fca-f193da1d0926",
+          "/workspace/generate/676d4fa5-513b-427e-9dc0-6e8d4cee38ad",
+          "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+          "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+          "/workspace/generate/78d23b54-aac5-4fb5-b0ff-d856870151bb",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/98dce04b-70be-4527-80a3-61bd2b47e699",
+          "/workspace/generate/af59a816-6133-4002-9df9-1ff43e5a28b7",
+          "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+          "/workspace/generate/cb68500f-c0b7-4b32-9289-9d8adddd36ab",
+          "/workspace/generate/cc7fa59f-0b5b-4031-9a57-0da15147338b",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+          "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "35f5674f3b6ebd0fb2d63f6d79c549e4ba178fe8633ad3df0406d796973bb1e6",
+      "intent_utc": "2026-12-06T01:08:07.750341+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/model/07656cbf81054aa2b2258e2e8814d6a7/before-model.json",
+      "remote": "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/model/07656cbf81054aa2b2258e2e8814d6a7/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/model/inbox/8d5ab3b59c494512ab41e0837be94d94-07c26620c12197fdaf0cb33cd19b4a2de8e241b9fd1d79221545381b3a1f9d3b.glb",
+        "sha256": "07c26620c12197fdaf0cb33cd19b4a2de8e241b9fd1d79221545381b3a1f9d3b"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2700,
+        "before": 9842,
+        "ratio": 0.27433
+      },
+      "dims_m": [
+        0.090642299503088,
+        0.07016532495617867,
+        0.08542601764202118
+      ],
+      "geometry_max_m": [
+        0.04521234333515167,
+        0.03505046293139458,
+        0.04264896735548973
+      ],
+      "geometry_min_m": [
+        -0.045429956167936325,
+        -0.03511486202478409,
+        -0.04277705028653145
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_128c2c3c_de83_4149_b597_f7c51306c150"
+      ],
+      "texture_downscale": {
+        "eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 4172
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.09,
+        "value": 0.09
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.045,
+          -0.035,
+          -0.0428
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.09,
+        "value": 0.090642299503088
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.00010880641639232635,
+          -3.2199546694755554e-05,
+          -6.404146552085876e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_128c2c3c_de83_4149_b597_f7c51306c150"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_128c2c3c_de83_4149_b597_f7c51306c150"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.090642299503088,
+        0.07016533985733986,
+        0.08542603254318237
+      ],
+      "geometry_max_m": [
+        0.04521234333515167,
+        0.035050470381975174,
+        0.04264897480607033
+      ],
+      "geometry_min_m": [
+        -0.045429956167936325,
+        -0.035114869475364685,
+        -0.042777057737112045
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_128c2c3c_de83_4149_b597_f7c51306c150"
+      ],
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 4172
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.09,
+        "value": 0.090642299503088
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -0.00010880641639232635,
+          -3.2199546694755554e-05,
+          -6.404146552085876e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_128c2c3c_de83_4149_b597_f7c51306c150"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_128c2c3c_de83_4149_b597_f7c51306c150"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2700,
+        "value": 2700
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.090642299503088,
+          0.07016532495617867,
+          0.08542601764202118
+        ],
+        "value": [
+          0.090642299503088,
+          0.07016533985733986,
+          0.08542603254318237
+        ]
+      }
+    ],
+    "fbx_sha256": "df43805b8f4f7e61a7d55323c09df02bd3b006bfd97841be6c9f05b06361b5ef",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/blender_process/af993202258b4712b97658e45b07a3ae/textures/texture_00.png": "18ef3fc8e95cfaf4a52c45e3609e26abc821627722be725d5bd5e3a8e5c0d6b3"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "a6cf0a16d62bb3a28085a8857f8b4cc9b3179c27297346833235233d6f898e65",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one open pocket watch: brass case, cracked pale dial with tidal rings and a single long hand, chain loop at the stem and the embossed lid opened beside the case. The lid is modelled as an open flap with a thin hinge; at this angle the hinge is barely visible, so the lid reads almost detached and should be visually bridged in Unity if the gap is objectionable.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "63f98e76141dc4d3ff011f5b32175ea213ecab639ec1f0670c9155edf5ce201c"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The watch stands with the dial forward, the stem and bail on top and the lid opened to the left, matching the reference's front view. Same import convention as the other accepted relics.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "7e897dfda029acc110c51ed88d1e70922d76f11ec4f348ebc99b4cccaca0df2e"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The reimport report passes pivot_at_origin with residual offsets below 2e-4 m, so the watch can be held or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "7e897dfda029acc110c51ed88d1e70922d76f11ec4f348ebc99b4cccaca0df2e"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, 2700 triangles inside the 3000 budget and 0.09 m across as specified, so it works as a held relic; the cracked crystal and hand are baked into the geometry and texture.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "c155bc61c23f68413e5a18b91f1d2fa5db5d466ff46967fbe19c71d08bf14bc5"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Aged brass, the embossed wave-and-sun lid and the pale tidal dial follow the hand-painted reference; no glossy studio render or photographic highlights.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "63f98e76141dc4d3ff011f5b32175ea213ecab639ec1f0670c9155edf5ce201c"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; brass, dial, tidal rings and the lid embossing read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "18ef3fc8e95cfaf4a52c45e3609e26abc821627722be725d5bd5e3a8e5c0d6b3"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/model_review/6d6e14bfc196467683e8f95934786488/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/model_review/6d6e14bfc196467683e8f95934786488/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/model_review/6d6e14bfc196467683e8f95934786488/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/model_review/6d6e14bfc196467683e8f95934786488/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/model_review/6d6e14bfc196467683e8f95934786488/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/model_review/6d6e14bfc196467683e8f95934786488/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/model/inbox/8d5ab3b59c494512ab41e0837be94d94-07c26620c12197fdaf0cb33cd19b4a2de8e241b9fd1d79221545381b3a1f9d3b.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/blender_process/af993202258b4712b97658e45b07a3ae/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/blender_process/af993202258b4712b97658e45b07a3ae/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/fbx_check/d86187272d1c420992ba1612b327f6d4/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/fbx_check/d86187272d1c420992ba1612b327f6d4/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/blender_process/af993202258b4712b97658e45b07a3ae/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd7d1519a2054cbc90050b5a504fcdb9/blender_process/af993202258b4712b97658e45b07a3ae/textures/texture_00.png"
+  ]
+}

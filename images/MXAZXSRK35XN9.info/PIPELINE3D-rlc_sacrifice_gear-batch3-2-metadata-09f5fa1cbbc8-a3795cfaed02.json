@@ -1,0 +1,662 @@
+{
+  "asset_id": "rlc_sacrifice_gear",
+  "revision": "batch3-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "2c69a21217f57ac6418c6a01cfdd085b8953bd0ee91daf940d4e7400b98843b2",
+    "references/01-side.jpeg": "6382c4a024cc0329423fed4d0227d7d070cb4f7ab11beeeb46d99f723a4acdd9",
+    "references/02-back.jpeg": "f6384c1a4304d8980531306399bc4456abba73782b101d706ffdaf93d3bcc406",
+    "raw_model/00-d13e9c48ed39429e88c0de15801f2642-165d64c0def5ce3cf29078b10e81c16bebc9f34c716b9542a98be25ee22921f0.glb": "165d64c0def5ce3cf29078b10e81c16bebc9f34c716b9542a98be25ee22921f0",
+    "blend/00-asset.blend": "d7df988d136d103d23c90c45d5cb41a08bdc8a1a7631ae6ef78fb5e7c6410bbb",
+    "preview/00-preview.png": "07f0ed2a881c671d2ef0affc5ae7722e2148fb4a636f19b0f4fe1842bdf1bb81",
+    "reimport_report/00-report.json": "a93a110ee75594c51a61a8e9cf1b4eb52926f9dbfc617d5587081a0b2fd308fd",
+    "reimport_report/01-blender.log": "41ec7ce5fa5c80db8b28d1c26a3314dbb89ba59dcecaee0cbaa3e8a9590646a2",
+    "delivery/model.fbx": "0818b381c9306f4fb50dc961ef8e3aca381544fd0a93ec15ebbd1510fc6fe57b",
+    "delivery/textures/texture_00.png": "2be79bdfdc3b0b858a6d282bf0c33a0113895a5b2849018ac0437cd986cd187a"
+  },
+  "contract_sha256": "ea067863c688d21a8bbd5b1a3d3af1c4b7f5b4012b8c1a27c7e95d1b5a0f2cec",
+  "specification": {
+    "asset_id": "rlc_sacrifice_gear",
+    "revision": "batch3-2",
+    "asset_type": "prop",
+    "name": "Sacrifice gear",
+    "use": "cursed relic",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "sacrifice",
+      "gear"
+    ],
+    "generation": {
+      "description": "An old brass mechanical gear with sharp teeth and dark red rust, its teeth slightly irregular, a faint purple sheen in the seams and a small worn axle hole in the centre. One gear only, face on, no machinery, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth 3D render with glossy bevels and a soft studio shadow. Draw the gear as a flat 2D hand-painted illustration instead: black ink outlines on every edge, flat colour fills with visible brush texture, no 3D bevels, no glossy highlights, no soft shadow under the object and no gradient backdrop. Keep the same brass tone, dark red rust patches, slightly irregular sharp teeth, faint purple sheen in the seams and the worn axle hole. One gear only, face on, no machinery, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old brass mechanical gear with sharp teeth and dark red rust, its teeth slightly irregular, a faint purple sheen in the seams and a small worn axle hole in the centre. One gear only, face on, no machinery, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth 3D render with glossy bevels and a soft studio shadow. Draw the gear as a flat 2D hand-painted illustration instead: black ink outlines on every edge, flat colour fills with visible brush texture, no 3D bevels, no glossy highlights, no soft shadow under the object and no gradient backdrop. Keep the same brass tone, dark red rust patches, slightly irregular sharp teeth, faint purple sheen in the seams and the worn axle hole. One gear only, face on, no machinery, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old brass mechanical gear with sharp teeth and dark red rust, its teeth slightly irregular, a faint purple sheen in the seams and a small worn axle hole in the centre. One gear only, face on, no machinery, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth 3D render with glossy bevels and a soft studio shadow. Draw the gear as a flat 2D hand-painted illustration instead: black ink outlines on every edge, flat colour fills with visible brush texture, no 3D bevels, no glossy highlights, no soft shadow under the object and no gradient backdrop. Keep the same brass tone, dark red rust patches, slightly irregular sharp teeth, faint purple sheen in the seams and the worn axle hole. One gear only, face on, no machinery, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old brass mechanical gear with sharp teeth and dark red rust, its teeth slightly irregular, a faint purple sheen in the seams and a small worn axle hole in the centre. One gear only, face on, no machinery, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth 3D render with glossy bevels and a soft studio shadow. Draw the gear as a flat 2D hand-painted illustration instead: black ink outlines on every edge, flat colour fills with visible brush texture, no 3D bevels, no glossy highlights, no soft shadow under the object and no gradient backdrop. Keep the same brass tone, dark red rust patches, slightly irregular sharp teeth, faint purple sheen in the seams and the worn axle hole. One gear only, face on, no machinery, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.25
+    },
+    "unity_use": "cursed relic",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "165d64c0def5ce3cf29078b10e81c16bebc9f34c716b9542a98be25ee22921f0",
+    "transport": "download",
+    "remote": "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old brass mechanical gear with sharp teeth and dark red rust, its teeth slightly irregular, a faint purple sheen in the seams and a small worn axle hole in the centre. One gear only, face on, no machinery, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth 3D render with glossy bevels and a soft studio shadow. Draw the gear as a flat 2D hand-painted illustration instead: black ink outlines on every edge, flat colour fills with visible brush texture, no 3D bevels, no glossy highlights, no soft shadow under the object and no gradient backdrop. Keep the same brass tone, dark red rust patches, slightly irregular sharp teeth, faint purple sheen in the seams and the worn axle hole. One gear only, face on, no machinery, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/d5a26c879df941028f09109a52b851ee/reference-metrics.json",
+    "base": {
+      "operation_id": "6c80d284bf134167bd715bb92a984dd9",
+      "remote": "feed:834291685d417ca0"
+    },
+    "multiview": {
+      "operation_id": "4959fad5831c4c0c929b0defe72dc3e9",
+      "remote": "multiview:feed:834291685d417ca0",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "6c80d284bf134167bd715bb92a984dd9",
+      "job_id": "job_0857ff53bab24421bbb3ccfc7500b2ad",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/a8772626316f4e8d8ba8480c6a084a18/attachments-base.png",
+          "screenshot_sha256": "aa61c4540ff2625d171381fa80c018b86f89afcf6a3c8267ce0eccff5798bddd"
+        },
+        "attachment_evidence_sha256": "fa635dae968be99aa39335a2c1d3e49f95254c5dede549d2d36d773fab1c16da",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old brass mechanical gear with sharp teeth and dark red rust, its teeth slightly irregular, a faint purple sheen in the seams and a small worn axle hole in the centre. One gear only, face on, no machinery, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth 3D render with glossy bevels and a soft studio shadow. Draw the gear as a flat 2D hand-painted illustration instead: black ink outlines on every edge, flat colour fills with visible brush texture, no 3D bevels, no glossy highlights, no soft shadow under the object and no gradient backdrop. Keep the same brass tone, dark red rust patches, slightly irregular sharp teeth, faint purple sheen in the seams and the worn axle hole. One gear only, face on, no machinery, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "47f70fc0b3ec8c3eb4c5e76bab428a2846866beab19407a94f53828a55af82f2",
+      "intent_utc": "2026-12-05T21:55:15.201354+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/a8772626316f4e8d8ba8480c6a084a18/before-base.json",
+      "remote": "feed:834291685d417ca0",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/a4de4d9fe2494b3e9bcf9d41040e9dcf/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "4959fad5831c4c0c929b0defe72dc3e9",
+      "job_id": "job_0857ff53bab24421bbb3ccfc7500b2ad",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:834291685d417ca0",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/inbox/front.jpeg",
+            "sha256": "2c69a21217f57ac6418c6a01cfdd085b8953bd0ee91daf940d4e7400b98843b2",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/inbox/side.jpeg",
+            "sha256": "6382c4a024cc0329423fed4d0227d7d070cb4f7ab11beeeb46d99f723a4acdd9",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/inbox/back.jpeg",
+            "sha256": "f6384c1a4304d8980531306399bc4456abba73782b101d706ffdaf93d3bcc406",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "47f70fc0b3ec8c3eb4c5e76bab428a2846866beab19407a94f53828a55af82f2",
+      "intent_utc": "2026-12-05T21:58:15.860446+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/a4de4d9fe2494b3e9bcf9d41040e9dcf/before-multiview.json",
+      "remote": "multiview:feed:834291685d417ca0",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/a4de4d9fe2494b3e9bcf9d41040e9dcf/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "d13e9c48ed39429e88c0de15801f2642",
+      "job_id": "job_0857ff53bab24421bbb3ccfc7500b2ad",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/inbox/front.jpeg": "2c69a21217f57ac6418c6a01cfdd085b8953bd0ee91daf940d4e7400b98843b2"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/033b7971-a9fe-4201-904b-d4756af138f0",
+          "/workspace/generate/096dcbff-4e7d-49ea-ba89-3c7bf944181d",
+          "/workspace/generate/167a862a-f9f6-411f-93d4-519c0aadef59",
+          "/workspace/generate/1c93aeb5-5404-4204-a18d-247706af5373",
+          "/workspace/generate/23a66a60-3885-4347-b29e-2caf232404cf",
+          "/workspace/generate/36d6fe8b-7714-4ae2-8fca-f193da1d0926",
+          "/workspace/generate/496b4108-4cc3-479e-8fc6-ddfcac541f1a",
+          "/workspace/generate/676d4fa5-513b-427e-9dc0-6e8d4cee38ad",
+          "/workspace/generate/785a6d1f-2f0c-456d-8df9-86554763f912",
+          "/workspace/generate/78d23b54-aac5-4fb5-b0ff-d856870151bb",
+          "/workspace/generate/988d64d8-f5be-401b-a286-ce46976297d4",
+          "/workspace/generate/98dce04b-70be-4527-80a3-61bd2b47e699",
+          "/workspace/generate/af59a816-6133-4002-9df9-1ff43e5a28b7",
+          "/workspace/generate/b4090486-69c5-4958-abeb-57390f19df05",
+          "/workspace/generate/cb68500f-c0b7-4b32-9289-9d8adddd36ab",
+          "/workspace/generate/cc7fa59f-0b5b-4031-9a57-0da15147338b",
+          "/workspace/generate/f12169b2-ba97-481f-a965-784fb3eb7f0f",
+          "/workspace/generate/fa0ce9d3-b5f1-4cde-82de-5ef403528aea",
+          "/workspace/generate/fe321018-ee58-4f9d-b7d3-d286ede15c80",
+          "/workspace/generate/ff9d72fc-e1ac-4893-9dcd-eb0c59b28d48",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "3302d405f9fc034743aedf57fa73d11f178af670291a2c39626d497a9c4cf94c",
+      "intent_utc": "2026-12-05T22:16:31.071755+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/model/d1f6bdf21a52482fa2ef4c0a68e58f02/before-model.json",
+      "remote": "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/model/d1f6bdf21a52482fa2ef4c0a68e58f02/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/model/inbox/d13e9c48ed39429e88c0de15801f2642-165d64c0def5ce3cf29078b10e81c16bebc9f34c716b9542a98be25ee22921f0.glb",
+        "sha256": "165d64c0def5ce3cf29078b10e81c16bebc9f34c716b9542a98be25ee22921f0"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 3150,
+        "before": 9881,
+        "ratio": 0.31879
+      },
+      "dims_m": [
+        0.2496904507279396,
+        0.04384007677435875,
+        0.2499973252415657
+      ],
+      "geometry_max_m": [
+        0.12479451298713684,
+        0.021793484687805176,
+        0.125
+      ],
+      "geometry_min_m": [
+        -0.12489593774080276,
+        -0.022046592086553574,
+        -0.1249973252415657
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_19bf1888_334b_4ae0_b88a_e50bf7e6b1d0"
+      ],
+      "texture_downscale": {
+        "68c35730-4b14-4c71-9007-56101e33148b_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 4750
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.25,
+        "value": 0.25
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.125,
+          -0.0214,
+          -0.125
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:68c35730-4b14-4c71-9007-56101e33148b_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.25,
+        "value": 0.2499973252415657
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -5.0712376832962036e-05,
+          -0.00012655369937419891,
+          1.3373792171478271e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_19bf1888_334b_4ae0_b88a_e50bf7e6b1d0"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_19bf1888_334b_4ae0_b88a_e50bf7e6b1d0"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.2496904507279396,
+        0.04384011775255203,
+        0.2499973252415657
+      ],
+      "geometry_max_m": [
+        0.12479451298713684,
+        0.021793505176901817,
+        0.125
+      ],
+      "geometry_min_m": [
+        -0.12489593774080276,
+        -0.022046612575650215,
+        -0.1249973252415657
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_19bf1888_334b_4ae0_b88a_e50bf7e6b1d0"
+      ],
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 4750
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:68c35730-4b14-4c71-9007-56101e33148b_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.25,
+        "value": 0.2499973252415657
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -5.0712376832962036e-05,
+          -0.00012655369937419891,
+          1.3373792171478271e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_19bf1888_334b_4ae0_b88a_e50bf7e6b1d0"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_19bf1888_334b_4ae0_b88a_e50bf7e6b1d0"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3150,
+        "value": 3150
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.2496904507279396,
+          0.04384007677435875,
+          0.2499973252415657
+        ],
+        "value": [
+          0.2496904507279396,
+          0.04384011775255203,
+          0.2499973252415657
+        ]
+      }
+    ],
+    "fbx_sha256": "0818b381c9306f4fb50dc961ef8e3aca381544fd0a93ec15ebbd1510fc6fe57b",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/blender_process/37d7cd1ba6db4d51920b86b1343b9522/textures/texture_00.png": "2be79bdfdc3b0b858a6d282bf0c33a0113895a5b2849018ac0437cd986cd187a"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "5d7bbfb19d19ef10ba99506838464b5d98376e5e3214310d91bf37aa447f6cfc",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The render reads as one spoked brass gear: irregular sharp teeth around the rim, six spokes and a raised hub with a worn axle hole; dark red rust patches sit on the rim and spokes. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "07f0ed2a881c671d2ef0affc5ae7722e2148fb4a636f19b0f4fe1842bdf1bb81"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The gear stands with its face forward and the axle hole on the centre axis, matching the reference's face-on view. Same import convention as the other accepted relics.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "a93a110ee75594c51a61a8e9cf1b4eb52926f9dbfc617d5587081a0b2fd308fd"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The reimport report passes pivot_at_origin with residual offsets below 2e-4 m, so the gear can be placed, slotted onto an axle or carried without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "a93a110ee75594c51a61a8e9cf1b4eb52926f9dbfc617d5587081a0b2fd308fd"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh, one material, no armature, 3150 triangles inside the 3500 budget and 0.25 m across as specified, so it works as a ritual relic or a mechanism part.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "31c2c9a5c68a05065d9eeadc84424e81ce938143875d833e914485e175f2e1cf"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Brass tone, rust patches and the rim/spoke layout follow the reference's hand-painted design; the bake keeps the painted edges rather than adding glossy 3D bevels.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "07f0ed2a881c671d2ef0affc5ae7722e2148fb4a636f19b0f4fe1842bdf1bb81"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; brass, rust and the darker hub read on the mesh with no white patches or black voids.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "2be79bdfdc3b0b858a6d282bf0c33a0113895a5b2849018ac0437cd986cd187a"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/model_review/17e23af1acbe4051b2b57e87e2d88577/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/model_review/17e23af1acbe4051b2b57e87e2d88577/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/model_review/17e23af1acbe4051b2b57e87e2d88577/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/model_review/17e23af1acbe4051b2b57e87e2d88577/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/model_review/17e23af1acbe4051b2b57e87e2d88577/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/model_review/17e23af1acbe4051b2b57e87e2d88577/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/model/inbox/d13e9c48ed39429e88c0de15801f2642-165d64c0def5ce3cf29078b10e81c16bebc9f34c716b9542a98be25ee22921f0.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/blender_process/37d7cd1ba6db4d51920b86b1343b9522/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/blender_process/37d7cd1ba6db4d51920b86b1343b9522/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/fbx_check/876bfff2a75243dfa79908c28b4acdd4/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/fbx_check/876bfff2a75243dfa79908c28b4acdd4/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/blender_process/37d7cd1ba6db4d51920b86b1343b9522/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_0857ff53bab24421bbb3ccfc7500b2ad/blender_process/37d7cd1ba6db4d51920b86b1343b9522/textures/texture_00.png"
+  ]
+}

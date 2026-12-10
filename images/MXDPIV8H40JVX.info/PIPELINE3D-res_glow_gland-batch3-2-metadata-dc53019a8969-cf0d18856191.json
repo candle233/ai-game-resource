@@ -1,0 +1,755 @@
+{
+  "asset_id": "res_glow_gland",
+  "revision": "batch3-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.png": "37e030a0881c113e2e7eb9a211b9a09c57db195b350ea47d3c89d6a5d4fb4e01",
+    "references/01-side.png": "de20705b23321150512b8063ca3606643e7c520f2947139925ba38cd298b6b0a",
+    "references/02-back.png": "41aa2dfa3157edc17f3b3e0c2437a3e8cb7f6d1d058cd2e6b9162d1afd2b47d9",
+    "raw_model/00-6a08b9bb4eca467d883dc38b99cf5aaf-9b06dc5777a70dc0adac85bc2a438386a912170e7373d24abf9a88c42b0225e8.glb": "9b06dc5777a70dc0adac85bc2a438386a912170e7373d24abf9a88c42b0225e8",
+    "blend/00-asset.blend": "bc80d03586b79ea9aeda67ed6fabee4dbf57db81d3dba574e6e1f0bfafc76006",
+    "preview/00-preview.png": "eb50cf46f3eeded22530e801e90b1a5be68a4bdae49a96897dfe63e9dcdd5414",
+    "reimport_report/00-report.json": "5deb548a996eb78755155d94aeb4d5179e2fe24a5721c87a5b8327690e4ba2cb",
+    "reimport_report/01-blender.log": "d689d794d1e966536150712b02ead20353340fdd7543f4ff6bc0e8d2ac881478",
+    "delivery/model.fbx": "d6346a6b0e6cc61d681da006c2e5d6c6f1b6ac3c1829e2980eea7f1a60c5b184",
+    "delivery/textures/texture_00.png": "25493cc684bdff9925b3ba91c0bb604166287cbb9f0ed15387fd772cc92da662"
+  },
+  "contract_sha256": "87c38e96e2a0d0e4e37da638eb1aa9398d70eb71a87885959f277574c1983b0c",
+  "specification": {
+    "asset_id": "res_glow_gland",
+    "revision": "batch3-2",
+    "asset_type": "prop",
+    "name": "Glowing gland",
+    "use": "crafting material",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "glowing",
+      "gland"
+    ],
+    "generation": {
+      "description": "A translucent organic sac about the size of a fist, filled with a warm amber-to-white luminous fluid, a short cut stalk at the base and a thin membrane vein across the surface. One gland only, no creature, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth glossy 3D render with specular sheen. Draw the gland flat 2D hand-painted art with black ink outlines on every edge, flat colour blocks, and no glossy highlights, no soft shading and no shadow on the background. Draw exactly ONE single view in each image, never a sheet. Front: the round amber sac with the short cut stalk at the bottom and the thin membrane vein across the surface. Side: the same sac rotated ninety degrees, the stalk at the bottom and the vein silhouetted. Back: the far side of the sac with the vein continuing around it. Runtime glow will come from the engine; paint the fluid as flat amber-to-cream bands inside the translucent membrane. No creature, no hand, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "separate",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA translucent organic sac about the size of a fist, filled with a warm amber-to-white luminous fluid, a short cut stalk at the base and a thin membrane vein across the surface. One gland only, no creature, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth glossy 3D render with specular sheen. Draw the gland flat 2D hand-painted art with black ink outlines on every edge, flat colour blocks, and no glossy highlights, no soft shading and no shadow on the background. Draw exactly ONE single view in each image, never a sheet. Front: the round amber sac with the short cut stalk at the bottom and the thin membrane vein across the surface. Side: the same sac rotated ninety degrees, the stalk at the bottom and the vein silhouetted. Back: the far side of the sac with the vein continuing around it. Runtime glow will come from the engine; paint the fluid as flat amber-to-cream bands inside the translucent membrane. No creature, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA translucent organic sac about the size of a fist, filled with a warm amber-to-white luminous fluid, a short cut stalk at the base and a thin membrane vein across the surface. One gland only, no creature, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth glossy 3D render with specular sheen. Draw the gland flat 2D hand-painted art with black ink outlines on every edge, flat colour blocks, and no glossy highlights, no soft shading and no shadow on the background. Draw exactly ONE single view in each image, never a sheet. Front: the round amber sac with the short cut stalk at the bottom and the thin membrane vein across the surface. Side: the same sac rotated ninety degrees, the stalk at the bottom and the vein silhouetted. Back: the far side of the sac with the vein continuing around it. Runtime glow will come from the engine; paint the fluid as flat amber-to-cream bands inside the translucent membrane. No creature, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA translucent organic sac about the size of a fist, filled with a warm amber-to-white luminous fluid, a short cut stalk at the base and a thin membrane vein across the surface. One gland only, no creature, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth glossy 3D render with specular sheen. Draw the gland flat 2D hand-painted art with black ink outlines on every edge, flat colour blocks, and no glossy highlights, no soft shading and no shadow on the background. Draw exactly ONE single view in each image, never a sheet. Front: the round amber sac with the short cut stalk at the bottom and the thin membrane vein across the surface. Side: the same sac rotated ninety degrees, the stalk at the bottom and the vein silhouetted. Back: the far side of the sac with the vein continuing around it. Runtime glow will come from the engine; paint the fluid as flat amber-to-cream bands inside the translucent membrane. No creature, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.14
+    },
+    "unity_use": "crafting material",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "9b06dc5777a70dc0adac85bc2a438386a912170e7373d24abf9a88c42b0225e8",
+    "transport": "download",
+    "remote": "/workspace/generate/9493fc3f-6c3a-4870-ba2d-eb9b9d5d6179",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/front.png",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/side.png",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/back.png"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA translucent organic sac about the size of a fist, filled with a warm amber-to-white luminous fluid, a short cut stalk at the base and a thin membrane vein across the surface. One gland only, no creature, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth glossy 3D render with specular sheen. Draw the gland flat 2D hand-painted art with black ink outlines on every edge, flat colour blocks, and no glossy highlights, no soft shading and no shadow on the background. Draw exactly ONE single view in each image, never a sheet. Front: the round amber sac with the short cut stalk at the bottom and the thin membrane vein across the surface. Side: the same sac rotated ninety degrees, the stalk at the bottom and the vein silhouetted. Back: the far side of the sac with the vein continuing around it. Runtime glow will come from the engine; paint the fluid as flat amber-to-cream bands inside the translucent membrane. No creature, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA translucent organic sac about the size of a fist, filled with a warm amber-to-white luminous fluid, a short cut stalk at the base and a thin membrane vein across the surface. One gland only, no creature, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth glossy 3D render with specular sheen. Draw the gland flat 2D hand-painted art with black ink outlines on every edge, flat colour blocks, and no glossy highlights, no soft shading and no shadow on the background. Draw exactly ONE single view in each image, never a sheet. Front: the round amber sac with the short cut stalk at the bottom and the thin membrane vein across the surface. Side: the same sac rotated ninety degrees, the stalk at the bottom and the vein silhouetted. Back: the far side of the sac with the vein continuing around it. Runtime glow will come from the engine; paint the fluid as flat amber-to-cream bands inside the translucent membrane. No creature, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA translucent organic sac about the size of a fist, filled with a warm amber-to-white luminous fluid, a short cut stalk at the base and a thin membrane vein across the surface. One gland only, no creature, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth glossy 3D render with specular sheen. Draw the gland flat 2D hand-painted art with black ink outlines on every edge, flat colour blocks, and no glossy highlights, no soft shading and no shadow on the background. Draw exactly ONE single view in each image, never a sheet. Front: the round amber sac with the short cut stalk at the bottom and the thin membrane vein across the surface. Side: the same sac rotated ninety degrees, the stalk at the bottom and the vein silhouetted. Back: the far side of the sac with the vein continuing around it. Runtime glow will come from the engine; paint the fluid as flat amber-to-cream bands inside the translucent membrane. No creature, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/9f5f76cbc10a4dbb85ede78c4bf3290e/reference-metrics.json",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/bfc6b0f9ef00492680d017d0bd483bd9/attachments-front.png",
+          "screenshot_sha256": "9f1e80e522bb4a602fb14210615b74d5a0d0a82a0ec047888537e87d4812cd26"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/front.png": "37e030a0881c113e2e7eb9a211b9a09c57db195b350ea47d3c89d6a5d4fb4e01"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "37e030a0881c113e2e7eb9a211b9a09c57db195b350ea47d3c89d6a5d4fb4e01"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/2e2ac71a048e473d877bb9a3e00be216/attachments-side.png",
+          "screenshot_sha256": "da627e0a52e7779592048ad7aef518605512dfb714408581a11f219360feb9fb"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/front.png": "37e030a0881c113e2e7eb9a211b9a09c57db195b350ea47d3c89d6a5d4fb4e01"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "37e030a0881c113e2e7eb9a211b9a09c57db195b350ea47d3c89d6a5d4fb4e01"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/2e2ac71a048e473d877bb9a3e00be216/attachments-back.png",
+          "screenshot_sha256": "9a2d53031443cc7af28d79f6da3d6be2b6c315fed76f28b25640ecef2bbf4ea0"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/9493fc3f-6c3a-4870-ba2d-eb9b9d5d6179",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "439c3e07773245beadca78e9c3a4be10",
+      "job_id": "job_971a227d54e14d25b05732671616f768",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/bfc6b0f9ef00492680d017d0bd483bd9/attachments-front.png",
+          "screenshot_sha256": "9f1e80e522bb4a602fb14210615b74d5a0d0a82a0ec047888537e87d4812cd26"
+        },
+        "attachment_evidence_sha256": "7aa0e839459644a7692b5c1280fc40d898aa20211946b018666ef06d16507836",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA translucent organic sac about the size of a fist, filled with a warm amber-to-white luminous fluid, a short cut stalk at the base and a thin membrane vein across the surface. One gland only, no creature, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth glossy 3D render with specular sheen. Draw the gland flat 2D hand-painted art with black ink outlines on every edge, flat colour blocks, and no glossy highlights, no soft shading and no shadow on the background. Draw exactly ONE single view in each image, never a sheet. Front: the round amber sac with the short cut stalk at the bottom and the thin membrane vein across the surface. Side: the same sac rotated ninety degrees, the stalk at the bottom and the vein silhouetted. Back: the far side of the sac with the vein continuing around it. Runtime glow will come from the engine; paint the fluid as flat amber-to-cream bands inside the translucent membrane. No creature, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "94170418970d1e151dfdea4043ef9d2478a8bf2218ae0f16b1d805bcd9723410",
+      "intent_utc": "2026-12-07T19:33:58.834162+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/bfc6b0f9ef00492680d017d0bd483bd9/before-front.json",
+      "remote": "feed:d135e4ee16e0ca1b",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/2ba17b61735c437a9745faf4b7ed8a27/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/front.png",
+        "sha256": "37e030a0881c113e2e7eb9a211b9a09c57db195b350ea47d3c89d6a5d4fb4e01"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "ec4f5f6db1cc40c4a0d587f826879434",
+      "job_id": "job_971a227d54e14d25b05732671616f768",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/front.png": "37e030a0881c113e2e7eb9a211b9a09c57db195b350ea47d3c89d6a5d4fb4e01"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "37e030a0881c113e2e7eb9a211b9a09c57db195b350ea47d3c89d6a5d4fb4e01"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/2e2ac71a048e473d877bb9a3e00be216/attachments-side.png",
+          "screenshot_sha256": "da627e0a52e7779592048ad7aef518605512dfb714408581a11f219360feb9fb"
+        },
+        "attachment_evidence_sha256": "b3523b6d781daa57f3c6f0c8baf7e317d86c0ddf78e69e7dee2fdbe70b4612a9",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA translucent organic sac about the size of a fist, filled with a warm amber-to-white luminous fluid, a short cut stalk at the base and a thin membrane vein across the surface. One gland only, no creature, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth glossy 3D render with specular sheen. Draw the gland flat 2D hand-painted art with black ink outlines on every edge, flat colour blocks, and no glossy highlights, no soft shading and no shadow on the background. Draw exactly ONE single view in each image, never a sheet. Front: the round amber sac with the short cut stalk at the bottom and the thin membrane vein across the surface. Side: the same sac rotated ninety degrees, the stalk at the bottom and the vein silhouetted. Back: the far side of the sac with the vein continuing around it. Runtime glow will come from the engine; paint the fluid as flat amber-to-cream bands inside the translucent membrane. No creature, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "94170418970d1e151dfdea4043ef9d2478a8bf2218ae0f16b1d805bcd9723410",
+      "intent_utc": "2026-12-07T19:42:28.673829+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/2e2ac71a048e473d877bb9a3e00be216/before-side.json",
+      "remote": "feed:c8b4f81db3aa7da1",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/2e2ac71a048e473d877bb9a3e00be216/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/side.png",
+        "sha256": "de20705b23321150512b8063ca3606643e7c520f2947139925ba38cd298b6b0a"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "980164e54fb64ec5aea089b342cf6f04",
+      "job_id": "job_971a227d54e14d25b05732671616f768",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/front.png": "37e030a0881c113e2e7eb9a211b9a09c57db195b350ea47d3c89d6a5d4fb4e01"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "37e030a0881c113e2e7eb9a211b9a09c57db195b350ea47d3c89d6a5d4fb4e01"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/2e2ac71a048e473d877bb9a3e00be216/attachments-back.png",
+          "screenshot_sha256": "9a2d53031443cc7af28d79f6da3d6be2b6c315fed76f28b25640ecef2bbf4ea0"
+        },
+        "attachment_evidence_sha256": "1b6784d0a560cdb51a8aac60b867c8329e6ec0fef805b7ca7cd82c1cc6a57e5f",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA translucent organic sac about the size of a fist, filled with a warm amber-to-white luminous fluid, a short cut stalk at the base and a thin membrane vein across the surface. One gland only, no creature, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images came back as a smooth glossy 3D render with specular sheen. Draw the gland flat 2D hand-painted art with black ink outlines on every edge, flat colour blocks, and no glossy highlights, no soft shading and no shadow on the background. Draw exactly ONE single view in each image, never a sheet. Front: the round amber sac with the short cut stalk at the bottom and the thin membrane vein across the surface. Side: the same sac rotated ninety degrees, the stalk at the bottom and the vein silhouetted. Back: the far side of the sac with the vein continuing around it. Runtime glow will come from the engine; paint the fluid as flat amber-to-cream bands inside the translucent membrane. No creature, no hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "94170418970d1e151dfdea4043ef9d2478a8bf2218ae0f16b1d805bcd9723410",
+      "intent_utc": "2026-12-07T19:42:54.827538+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/2e2ac71a048e473d877bb9a3e00be216/before-back.json",
+      "remote": "feed:fdc530fa3264c6db",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/9f5f76cbc10a4dbb85ede78c4bf3290e/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/back.png",
+        "sha256": "41aa2dfa3157edc17f3b3e0c2437a3e8cb7f6d1d058cd2e6b9162d1afd2b47d9"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "6a08b9bb4eca467d883dc38b99cf5aaf",
+      "job_id": "job_971a227d54e14d25b05732671616f768",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/front.png": "37e030a0881c113e2e7eb9a211b9a09c57db195b350ea47d3c89d6a5d4fb4e01"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/00482aa8-679d-40e9-b4a3-f3c669ed3960",
+          "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+          "/workspace/generate/1781c683-c6ed-4631-aa8c-6da640404ab6",
+          "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+          "/workspace/generate/45b8795b-62dd-49fd-98bc-4def21d7be6c",
+          "/workspace/generate/62a98bbd-dc82-4f44-ab20-3cf294a5da90",
+          "/workspace/generate/68c35730-4b14-4c71-9007-56101e33148b",
+          "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+          "/workspace/generate/7e8e7363-f5b0-4b1c-9d65-ea433df4b864",
+          "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+          "/workspace/generate/b849bf45-3509-4f8c-ab30-8347f79269c0",
+          "/workspace/generate/c31378fe-0fa4-49ef-b169-65252426a248",
+          "/workspace/generate/c4175916-63d4-408a-8b3e-161f4a860986",
+          "/workspace/generate/c5284610-7f5d-4104-a159-548d99bc5d33",
+          "/workspace/generate/d451fdd9-5d54-42e6-8ea5-0a114e556fce",
+          "/workspace/generate/d525d956-3fac-4e64-8c00-384e1ca6069c",
+          "/workspace/generate/e5536bbc-fa58-45ec-8c59-04a5835773b1",
+          "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+          "/workspace/generate/fbf7cf76-9f0a-48ee-8d4a-a0387bdabf68",
+          "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d3e8ba80e401d19d84cdc53080f2a5f06c3d284097d37356cea2ea3b86acc5fc",
+      "intent_utc": "2026-12-07T19:45:14.307373+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/model/3af11c2e608d4de287b427ddc459b6ea/before-model.json",
+      "remote": "/workspace/generate/9493fc3f-6c3a-4870-ba2d-eb9b9d5d6179",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/model/3af11c2e608d4de287b427ddc459b6ea/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/model/inbox/6a08b9bb4eca467d883dc38b99cf5aaf-9b06dc5777a70dc0adac85bc2a438386a912170e7373d24abf9a88c42b0225e8.glb",
+        "sha256": "9b06dc5777a70dc0adac85bc2a438386a912170e7373d24abf9a88c42b0225e8"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2250,
+        "before": 9980,
+        "ratio": 0.22545
+      },
+      "dims_m": [
+        0.11810465157032013,
+        0.1167382299900055,
+        0.14017356932163239
+      ],
+      "geometry_max_m": [
+        0.05906906723976135,
+        0.0586128756403923,
+        0.07006801664829254
+      ],
+      "geometry_min_m": [
+        -0.05903558433055878,
+        -0.05812535434961319,
+        -0.07010555267333984
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_428024f5_327f_4a9a_b2c9_9f06ad2405bd"
+      ],
+      "texture_downscale": {
+        "9493fc3f-6c3a-4870-ba2d-eb9b9d5d6179_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 2489
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.14,
+        "value": 0.14
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.0589,
+          -0.0586,
+          -0.07
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:9493fc3f-6c3a-4870-ba2d-eb9b9d5d6179_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.14,
+        "value": 0.14017356932163239
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          1.6741454601287842e-05,
+          0.00024376064538955688,
+          -1.8768012523651123e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_428024f5_327f_4a9a_b2c9_9f06ad2405bd"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_428024f5_327f_4a9a_b2c9_9f06ad2405bd"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.11810465157032013,
+        0.11673825234174728,
+        0.14017358422279358
+      ],
+      "geometry_max_m": [
+        0.05906906723976135,
+        0.0586128868162632,
+        0.07006802409887314
+      ],
+      "geometry_min_m": [
+        -0.05903558433055878,
+        -0.058125365525484085,
+        -0.07010556012392044
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_428024f5_327f_4a9a_b2c9_9f06ad2405bd"
+      ],
+      "textures": 1,
+      "triangles": 2250,
+      "vertices": 2489
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2250
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2250
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:9493fc3f-6c3a-4870-ba2d-eb9b9d5d6179_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.14,
+        "value": 0.14017358422279358
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          1.6741454601287842e-05,
+          0.00024376064538955688,
+          -1.8768012523651123e-05
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_428024f5_327f_4a9a_b2c9_9f06ad2405bd"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_428024f5_327f_4a9a_b2c9_9f06ad2405bd"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2250,
+        "value": 2250
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.11810465157032013,
+          0.1167382299900055,
+          0.14017356932163239
+        ],
+        "value": [
+          0.11810465157032013,
+          0.11673825234174728,
+          0.14017358422279358
+        ]
+      }
+    ],
+    "fbx_sha256": "d6346a6b0e6cc61d681da006c2e5d6c6f1b6ac3c1829e2980eea7f1a60c5b184",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/blender_process/614badf030ff48dc94f46c6027d44339/textures/texture_00.png": "25493cc684bdff9925b3ba91c0bb604166287cbb9f0ed15387fd772cc92da662"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "964525ad9fba332a39a13bc0cc22decc09c6d7093037d4e9135eb8801ff74742",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one organic gland: a rounded amber sac with faint fluid bands, a purple membrane vein over the surface and a short cut stalk at the bottom. The outline closes.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "eb50cf46f3eeded22530e801e90b1a5be68a4bdae49a96897dfe63e9dcdd5414"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The sac sits with the stalk down and the vein toward the viewer, matching the accepted front reference. Import convention matches the other props.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "5deb548a996eb78755155d94aeb4d5179e2fe24a5721c87a5b8327690e4ba2cb"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin so the gland can be dropped or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "5deb548a996eb78755155d94aeb4d5179e2fe24a5721c87a5b8327690e4ba2cb"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 2250 triangles inside the 2500 budget and a 0.14 m gland size, so it works as a dropped crafting material.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "fa95a07e17ec4cbf9d77ecacc0fb4abab8b681c217b5d1d87c81ac2f2242c2d9"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Amber and cream fluid bands with a purple vein follow the hand-painted reference palette; the flat faceted membrane reads as painted flesh at this size.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "eb50cf46f3eeded22530e801e90b1a5be68a4bdae49a96897dfe63e9dcdd5414"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture is present, UV-mapped and shared by the single material; amber fluid, cream highlight bands and the purple vein read on the mesh with no white voids or black patches.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "25493cc684bdff9925b3ba91c0bb604166287cbb9f0ed15387fd772cc92da662"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/model_review/63eaf257e5e5440e9d85b27caa65937b/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/model_review/63eaf257e5e5440e9d85b27caa65937b/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/model_review/63eaf257e5e5440e9d85b27caa65937b/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/model_review/63eaf257e5e5440e9d85b27caa65937b/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/model_review/63eaf257e5e5440e9d85b27caa65937b/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/model_review/63eaf257e5e5440e9d85b27caa65937b/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/front.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/side.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/reference/inbox/back.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/model/inbox/6a08b9bb4eca467d883dc38b99cf5aaf-9b06dc5777a70dc0adac85bc2a438386a912170e7373d24abf9a88c42b0225e8.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/blender_process/614badf030ff48dc94f46c6027d44339/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/blender_process/614badf030ff48dc94f46c6027d44339/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/fbx_check/2a60b36a27e548919e4d9d0f6a385938/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/fbx_check/2a60b36a27e548919e4d9d0f6a385938/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/blender_process/614badf030ff48dc94f46c6027d44339/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_971a227d54e14d25b05732671616f768/blender_process/614badf030ff48dc94f46c6027d44339/textures/texture_00.png"
+  ]
+}

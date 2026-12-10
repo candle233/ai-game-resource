@@ -1,0 +1,758 @@
+{
+  "asset_id": "res_oil_powder_parts",
+  "revision": "batch3-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.png": "b7819ce7b4c5a1613d3853fddf1ba7dc520e1b3409e1bbbafcf3fbec9a68d5ff",
+    "references/01-side.png": "a2b7f546f55cca46ea57eacdd58d61180a5cbdc1e57aa9cd7e01c3996c216e6a",
+    "references/02-back.png": "96d7aea71e352c2d1ccb5d9607ed0cf81a22ba89ffc6ee9ff00109038bfce587",
+    "raw_model/00-658e59080b7a49858bd73f51fd409b34-56aa76657fc8dd24d9821df59b6422335821515d19e744d0c61177ce0fa65a95.glb": "56aa76657fc8dd24d9821df59b6422335821515d19e744d0c61177ce0fa65a95",
+    "blend/00-asset.blend": "aa78615b4ee1284b1f7ad7c3021d40d4c147f9daad93e0313cd24a1e829729df",
+    "preview/00-preview.png": "0f6e47e6f9839732392151d4622315ec046902302380d0b8e912bb9a08471b89",
+    "reimport_report/00-report.json": "b4d8b91ecc297238479d6d9b232b0238dc23efb25dd999cf9098c1688356587f",
+    "reimport_report/01-blender.log": "882c15fae125e0f66aafc5f6d5bc04cf7c95202684376b10f5d4a5066671c1fe",
+    "delivery/model.fbx": "04677f63fd32db22b30269f5715ea52e6282433716daab7ed482b63ff5160217",
+    "delivery/textures/texture_00.png": "54e537c326e1f413231d240d89639404e28e9b52e3166c41075e1d596543d245"
+  },
+  "contract_sha256": "232a4888b27857dd7316934e22686e00d43e6218db7b20d0e6ecf21d8a586d40",
+  "specification": {
+    "asset_id": "res_oil_powder_parts",
+    "revision": "batch3-2",
+    "asset_type": "prop",
+    "name": "Oil powder glue and parts",
+    "use": "crafting material",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "oil",
+      "powder",
+      "glue",
+      "and",
+      "parts"
+    ],
+    "generation": {
+      "description": "A material group: a coarse clay whale-oil jug with a cork, a small black powder sack, a jar of thick green seaweed glue, a broken anchor fragment, a few old pistol parts and a cracked breastplate shard. One grouped set only, no weapon assembled, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images put soft grey drop shadows under the group. Remove them completely: the objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the big clay jug with its iron hoop, the anchor leaning behind it, the tied powder sack at the left, the open jar of green paste in front and the pistol parts with the metal plate across the foreground. Side: the same group rotated ninety degrees around the vertical axis, the jug forward and the anchor behind its right side. Back: the far side, the anchor at the left of the jug and the powder sack at the right. Keep the black ink outlines, flat colour fills, terracotta jug, dark iron, olive paste and tan sack. No hand, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "separate",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA material group: a coarse clay whale-oil jug with a cork, a small black powder sack, a jar of thick green seaweed glue, a broken anchor fragment, a few old pistol parts and a cracked breastplate shard. One grouped set only, no weapon assembled, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images put soft grey drop shadows under the group. Remove them completely: the objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the big clay jug with its iron hoop, the anchor leaning behind it, the tied powder sack at the left, the open jar of green paste in front and the pistol parts with the metal plate across the foreground. Side: the same group rotated ninety degrees around the vertical axis, the jug forward and the anchor behind its right side. Back: the far side, the anchor at the left of the jug and the powder sack at the right. Keep the black ink outlines, flat colour fills, terracotta jug, dark iron, olive paste and tan sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA material group: a coarse clay whale-oil jug with a cork, a small black powder sack, a jar of thick green seaweed glue, a broken anchor fragment, a few old pistol parts and a cracked breastplate shard. One grouped set only, no weapon assembled, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images put soft grey drop shadows under the group. Remove them completely: the objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the big clay jug with its iron hoop, the anchor leaning behind it, the tied powder sack at the left, the open jar of green paste in front and the pistol parts with the metal plate across the foreground. Side: the same group rotated ninety degrees around the vertical axis, the jug forward and the anchor behind its right side. Back: the far side, the anchor at the left of the jug and the powder sack at the right. Keep the black ink outlines, flat colour fills, terracotta jug, dark iron, olive paste and tan sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA material group: a coarse clay whale-oil jug with a cork, a small black powder sack, a jar of thick green seaweed glue, a broken anchor fragment, a few old pistol parts and a cracked breastplate shard. One grouped set only, no weapon assembled, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images put soft grey drop shadows under the group. Remove them completely: the objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the big clay jug with its iron hoop, the anchor leaning behind it, the tied powder sack at the left, the open jar of green paste in front and the pistol parts with the metal plate across the foreground. Side: the same group rotated ninety degrees around the vertical axis, the jug forward and the anchor behind its right side. Back: the far side, the anchor at the left of the jug and the powder sack at the right. Keep the black ink outlines, flat colour fills, terracotta jug, dark iron, olive paste and tan sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.4
+    },
+    "unity_use": "crafting material",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "56aa76657fc8dd24d9821df59b6422335821515d19e744d0c61177ce0fa65a95",
+    "transport": "download",
+    "remote": "/workspace/generate/26e0fe7c-5e3b-466a-bff9-bf93756ca622",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/front.png",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/side.png",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/back.png"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA material group: a coarse clay whale-oil jug with a cork, a small black powder sack, a jar of thick green seaweed glue, a broken anchor fragment, a few old pistol parts and a cracked breastplate shard. One grouped set only, no weapon assembled, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images put soft grey drop shadows under the group. Remove them completely: the objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the big clay jug with its iron hoop, the anchor leaning behind it, the tied powder sack at the left, the open jar of green paste in front and the pistol parts with the metal plate across the foreground. Side: the same group rotated ninety degrees around the vertical axis, the jug forward and the anchor behind its right side. Back: the far side, the anchor at the left of the jug and the powder sack at the right. Keep the black ink outlines, flat colour fills, terracotta jug, dark iron, olive paste and tan sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA material group: a coarse clay whale-oil jug with a cork, a small black powder sack, a jar of thick green seaweed glue, a broken anchor fragment, a few old pistol parts and a cracked breastplate shard. One grouped set only, no weapon assembled, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images put soft grey drop shadows under the group. Remove them completely: the objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the big clay jug with its iron hoop, the anchor leaning behind it, the tied powder sack at the left, the open jar of green paste in front and the pistol parts with the metal plate across the foreground. Side: the same group rotated ninety degrees around the vertical axis, the jug forward and the anchor behind its right side. Back: the far side, the anchor at the left of the jug and the powder sack at the right. Keep the black ink outlines, flat colour fills, terracotta jug, dark iron, olive paste and tan sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA material group: a coarse clay whale-oil jug with a cork, a small black powder sack, a jar of thick green seaweed glue, a broken anchor fragment, a few old pistol parts and a cracked breastplate shard. One grouped set only, no weapon assembled, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images put soft grey drop shadows under the group. Remove them completely: the objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the big clay jug with its iron hoop, the anchor leaning behind it, the tied powder sack at the left, the open jar of green paste in front and the pistol parts with the metal plate across the foreground. Side: the same group rotated ninety degrees around the vertical axis, the jug forward and the anchor behind its right side. Back: the far side, the anchor at the left of the jug and the powder sack at the right. Keep the black ink outlines, flat colour fills, terracotta jug, dark iron, olive paste and tan sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/f089fa1facc04ac981bed67b124edca5/reference-metrics.json",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/eec2a7c5751a40c190b369d04a831757/attachments-front.png",
+          "screenshot_sha256": "73d0e125f53d7bd692d5b11efa43b51953db1616536b4f08a9d172cfa46ba52b"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/front.png": "b7819ce7b4c5a1613d3853fddf1ba7dc520e1b3409e1bbbafcf3fbec9a68d5ff"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "b7819ce7b4c5a1613d3853fddf1ba7dc520e1b3409e1bbbafcf3fbec9a68d5ff"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/e2d75cc699194d22b52e917dd1e7fc49/attachments-side.png",
+          "screenshot_sha256": "a9291d57d9b3673d38e9e9472bfd4d04d6a4a87b71bf3a810de2182541ced854"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/front.png": "b7819ce7b4c5a1613d3853fddf1ba7dc520e1b3409e1bbbafcf3fbec9a68d5ff"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "b7819ce7b4c5a1613d3853fddf1ba7dc520e1b3409e1bbbafcf3fbec9a68d5ff"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/e2d75cc699194d22b52e917dd1e7fc49/attachments-back.png",
+          "screenshot_sha256": "ce492c7ead3c5a57322999b65cc26ec82f8fd47a2ca24c014d69ce098a023a3c"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/26e0fe7c-5e3b-466a-bff9-bf93756ca622",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "bc239cbfd18143e585b64bfefd353296",
+      "job_id": "job_fd9bac276ac14af2882add6ce5f90295",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/eec2a7c5751a40c190b369d04a831757/attachments-front.png",
+          "screenshot_sha256": "73d0e125f53d7bd692d5b11efa43b51953db1616536b4f08a9d172cfa46ba52b"
+        },
+        "attachment_evidence_sha256": "0a803794f0cf164f4abbde53ee166a1623574c7e427208f7df211ea3b979d6a6",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA material group: a coarse clay whale-oil jug with a cork, a small black powder sack, a jar of thick green seaweed glue, a broken anchor fragment, a few old pistol parts and a cracked breastplate shard. One grouped set only, no weapon assembled, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images put soft grey drop shadows under the group. Remove them completely: the objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the big clay jug with its iron hoop, the anchor leaning behind it, the tied powder sack at the left, the open jar of green paste in front and the pistol parts with the metal plate across the foreground. Side: the same group rotated ninety degrees around the vertical axis, the jug forward and the anchor behind its right side. Back: the far side, the anchor at the left of the jug and the powder sack at the right. Keep the black ink outlines, flat colour fills, terracotta jug, dark iron, olive paste and tan sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "f27d7fc88afce3e84b32732457bbc4b57d11b18ea83b0a76299670e41ac1c269",
+      "intent_utc": "2026-12-07T23:54:31.096933+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/eec2a7c5751a40c190b369d04a831757/before-front.json",
+      "remote": "feed:bc4c2dbce6289dc8",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/52c46b83375247ec82420e57496a94d0/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/front.png",
+        "sha256": "b7819ce7b4c5a1613d3853fddf1ba7dc520e1b3409e1bbbafcf3fbec9a68d5ff"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "93180a04ba52484c9b484cd39ee67bf5",
+      "job_id": "job_fd9bac276ac14af2882add6ce5f90295",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/front.png": "b7819ce7b4c5a1613d3853fddf1ba7dc520e1b3409e1bbbafcf3fbec9a68d5ff"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "b7819ce7b4c5a1613d3853fddf1ba7dc520e1b3409e1bbbafcf3fbec9a68d5ff"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/e2d75cc699194d22b52e917dd1e7fc49/attachments-side.png",
+          "screenshot_sha256": "a9291d57d9b3673d38e9e9472bfd4d04d6a4a87b71bf3a810de2182541ced854"
+        },
+        "attachment_evidence_sha256": "9dba6075fa3c4e3272df667a693d3c452c51d3af4e019875f61f09391a697a0a",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA material group: a coarse clay whale-oil jug with a cork, a small black powder sack, a jar of thick green seaweed glue, a broken anchor fragment, a few old pistol parts and a cracked breastplate shard. One grouped set only, no weapon assembled, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images put soft grey drop shadows under the group. Remove them completely: the objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the big clay jug with its iron hoop, the anchor leaning behind it, the tied powder sack at the left, the open jar of green paste in front and the pistol parts with the metal plate across the foreground. Side: the same group rotated ninety degrees around the vertical axis, the jug forward and the anchor behind its right side. Back: the far side, the anchor at the left of the jug and the powder sack at the right. Keep the black ink outlines, flat colour fills, terracotta jug, dark iron, olive paste and tan sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "f27d7fc88afce3e84b32732457bbc4b57d11b18ea83b0a76299670e41ac1c269",
+      "intent_utc": "2026-12-08T00:12:17.166197+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/e2d75cc699194d22b52e917dd1e7fc49/before-side.json",
+      "remote": "feed:28a86301f212fbde",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/e2d75cc699194d22b52e917dd1e7fc49/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/side.png",
+        "sha256": "a2b7f546f55cca46ea57eacdd58d61180a5cbdc1e57aa9cd7e01c3996c216e6a"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "384b6161864b41a59df251cd3d790188",
+      "job_id": "job_fd9bac276ac14af2882add6ce5f90295",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/front.png": "b7819ce7b4c5a1613d3853fddf1ba7dc520e1b3409e1bbbafcf3fbec9a68d5ff"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "b7819ce7b4c5a1613d3853fddf1ba7dc520e1b3409e1bbbafcf3fbec9a68d5ff"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/e2d75cc699194d22b52e917dd1e7fc49/attachments-back.png",
+          "screenshot_sha256": "ce492c7ead3c5a57322999b65cc26ec82f8fd47a2ca24c014d69ce098a023a3c"
+        },
+        "attachment_evidence_sha256": "b321e792291dee9d7fc3045e3f734af5febd6a567099f9ddeeeb9499766f82d6",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA material group: a coarse clay whale-oil jug with a cork, a small black powder sack, a jar of thick green seaweed glue, a broken anchor fragment, a few old pistol parts and a cracked breastplate shard. One grouped set only, no weapon assembled, no hand, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous images put soft grey drop shadows under the group. Remove them completely: the objects rest on a plain paper-white background with no shadow and no ground smudge. Draw exactly ONE single view in each image, never a sheet. Front: the big clay jug with its iron hoop, the anchor leaning behind it, the tied powder sack at the left, the open jar of green paste in front and the pistol parts with the metal plate across the foreground. Side: the same group rotated ninety degrees around the vertical axis, the jug forward and the anchor behind its right side. Back: the far side, the anchor at the left of the jug and the powder sack at the right. Keep the black ink outlines, flat colour fills, terracotta jug, dark iron, olive paste and tan sack. No hand, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "f27d7fc88afce3e84b32732457bbc4b57d11b18ea83b0a76299670e41ac1c269",
+      "intent_utc": "2026-12-08T00:12:50.080031+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/e2d75cc699194d22b52e917dd1e7fc49/before-back.json",
+      "remote": "feed:1f62bab1eb185d7d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/f089fa1facc04ac981bed67b124edca5/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/back.png",
+        "sha256": "96d7aea71e352c2d1ccb5d9607ed0cf81a22ba89ffc6ee9ff00109038bfce587"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "658e59080b7a49858bd73f51fd409b34",
+      "job_id": "job_fd9bac276ac14af2882add6ce5f90295",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/front.png": "b7819ce7b4c5a1613d3853fddf1ba7dc520e1b3409e1bbbafcf3fbec9a68d5ff"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/00482aa8-679d-40e9-b4a3-f3c669ed3960",
+          "/workspace/generate/0510b2ab-88cd-4790-8cea-c8b1b43bba69",
+          "/workspace/generate/1781c683-c6ed-4631-aa8c-6da640404ab6",
+          "/workspace/generate/19b20496-790b-405a-b6ed-d17f0530e563",
+          "/workspace/generate/2bc75f4e-00e8-4d41-aebe-a94f6f5a8890",
+          "/workspace/generate/45b8795b-62dd-49fd-98bc-4def21d7be6c",
+          "/workspace/generate/62a98bbd-dc82-4f44-ab20-3cf294a5da90",
+          "/workspace/generate/7e5bc869-0d83-4e2f-9773-0d35e64feb5c",
+          "/workspace/generate/7e8e7363-f5b0-4b1c-9d65-ea433df4b864",
+          "/workspace/generate/808bbae4-fa67-48bc-a41e-2ec4e1ea48c7",
+          "/workspace/generate/9493fc3f-6c3a-4870-ba2d-eb9b9d5d6179",
+          "/workspace/generate/b849bf45-3509-4f8c-ab30-8347f79269c0",
+          "/workspace/generate/c31378fe-0fa4-49ef-b169-65252426a248",
+          "/workspace/generate/c4175916-63d4-408a-8b3e-161f4a860986",
+          "/workspace/generate/c5284610-7f5d-4104-a159-548d99bc5d33",
+          "/workspace/generate/d451fdd9-5d54-42e6-8ea5-0a114e556fce",
+          "/workspace/generate/d525d956-3fac-4e64-8c00-384e1ca6069c",
+          "/workspace/generate/e5536bbc-fa58-45ec-8c59-04a5835773b1",
+          "/workspace/generate/eb6d3c0b-df65-4a3d-bdd2-e0299addd8f7",
+          "/workspace/generate/fed6784d-2157-46dd-99b3-9290a4980aa5",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "8b4714699e126ded9a663afd5b487d9f7a882b2c3c435c2561aecd04149305a9",
+      "intent_utc": "2026-12-08T00:15:35.021927+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/model/b9fbcbbd34984dee9da5d6214c2a2e81/before-model.json",
+      "remote": "/workspace/generate/26e0fe7c-5e3b-466a-bff9-bf93756ca622",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/model/b9fbcbbd34984dee9da5d6214c2a2e81/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/model/inbox/658e59080b7a49858bd73f51fd409b34-56aa76657fc8dd24d9821df59b6422335821515d19e744d0c61177ce0fa65a95.glb",
+        "sha256": "56aa76657fc8dd24d9821df59b6422335821515d19e744d0c61177ce0fa65a95"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 3150,
+        "before": 10862,
+        "ratio": 0.29
+      },
+      "dims_m": [
+        0.4017693102359772,
+        0.4007102996110916,
+        0.32786861062049866
+      ],
+      "geometry_max_m": [
+        0.20176932215690613,
+        0.20085006952285767,
+        0.1626770943403244
+      ],
+      "geometry_min_m": [
+        -0.19999998807907104,
+        -0.19986023008823395,
+        -0.16519151628017426
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_73079e30_813a_44db_8d92_d28db9ac5b68"
+      ],
+      "texture_downscale": {
+        "pirate_treasure_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 5556
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.4,
+        "value": 0.4
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.2,
+          -0.2,
+          -0.1627
+        ]
+      },
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:pirate_treasure_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.4,
+        "value": 0.4017693102359772
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0008846670389175415,
+          0.0004949197173118591,
+          -0.0012572109699249268
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_73079e30_813a_44db_8d92_d28db9ac5b68"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_73079e30_813a_44db_8d92_d28db9ac5b68"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.4017693102359772,
+        0.4007103592157364,
+        0.32786867022514343
+      ],
+      "geometry_max_m": [
+        0.20176932215690613,
+        0.20085009932518005,
+        0.1626771241426468
+      ],
+      "geometry_min_m": [
+        -0.19999998807907104,
+        -0.19986025989055634,
+        -0.16519154608249664
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_73079e30_813a_44db_8d92_d28db9ac5b68"
+      ],
+      "textures": 1,
+      "triangles": 3150,
+      "vertices": 5556
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3150
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3500,
+        "value": 3150
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:pirate_treasure_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.4,
+        "value": 0.4017693102359772
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0008846670389175415,
+          0.0004949197173118591,
+          -0.0012572109699249268
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_73079e30_813a_44db_8d92_d28db9ac5b68"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_73079e30_813a_44db_8d92_d28db9ac5b68"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3150,
+        "value": 3150
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.4017693102359772,
+          0.4007102996110916,
+          0.32786861062049866
+        ],
+        "value": [
+          0.4017693102359772,
+          0.4007103592157364,
+          0.32786867022514343
+        ]
+      }
+    ],
+    "fbx_sha256": "04677f63fd32db22b30269f5715ea52e6282433716daab7ed482b63ff5160217",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/blender_process/d4722b3e19bd4095830d6c25333b91ae/textures/texture_00.png": "54e537c326e1f413231d240d89639404e28e9b52e3166c41075e1d596543d245"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "33ecba67c75823967e92ce7813bd3e535b6574b7694ca28307c488ac9b722983",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one material group: the corked clay jug with its iron band, the tied powder sack, the rusted anchor leaning behind, the open jar of green paste and the flintlock pistol with its parts and metal plate. The outline closes around the group with no stray fragments.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "0f6e47e6f9839732392151d4622315ec046902302380d0b8e912bb9a08471b89"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The jug stands upright with the anchor at its right rear and the pistol lying at its lower left, matching the accepted front reference. Reimport names RootNode plus one mesh and reports the standard Tripo import convention used by the other props.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "b4d8b91ecc297238479d6d9b232b0238dc23efb25dd999cf9098c1688356587f"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports pivot_at_origin (0.0009, 0.0005, -0.0013 m) so the group can be dropped or placed without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "b4d8b91ecc297238479d6d9b232b0238dc23efb25dd999cf9098c1688356587f"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 3150 triangles inside the 3500 budget and a 0.40 m group size, so it works as a dropped crafting material.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "8df194f4fb2b1174f5d6578521b3d17c84433f0976ec0759b15577cb8c4c0673"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Terracotta orange, grey iron and tan sack with an olive paste fill follow the hand-painted reference palette; the low-poly facets read as painted clay and metal at this size, with no photographic gloss.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "0f6e47e6f9839732392151d4622315ec046902302380d0b8e912bb9a08471b89"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture (1024x1024) is present, UV-mapped and shared by the single material; the orange jug, grey anchor, tan sack and olive paste all read on the mesh with no white voids on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "54e537c326e1f413231d240d89639404e28e9b52e3166c41075e1d596543d245"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/model_review/84a74ac66c804e04996131b8522e4025/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/model_review/84a74ac66c804e04996131b8522e4025/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/model_review/84a74ac66c804e04996131b8522e4025/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/model_review/84a74ac66c804e04996131b8522e4025/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/model_review/84a74ac66c804e04996131b8522e4025/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/model_review/84a74ac66c804e04996131b8522e4025/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/front.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/side.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/reference/inbox/back.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/model/inbox/658e59080b7a49858bd73f51fd409b34-56aa76657fc8dd24d9821df59b6422335821515d19e744d0c61177ce0fa65a95.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/blender_process/d4722b3e19bd4095830d6c25333b91ae/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/blender_process/d4722b3e19bd4095830d6c25333b91ae/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/fbx_check/26009fa66ba249e6a4a1c2959d1438d8/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/fbx_check/26009fa66ba249e6a4a1c2959d1438d8/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/blender_process/d4722b3e19bd4095830d6c25333b91ae/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_fd9bac276ac14af2882add6ce5f90295/blender_process/d4722b3e19bd4095830d6c25333b91ae/textures/texture_00.png"
+  ]
+}
