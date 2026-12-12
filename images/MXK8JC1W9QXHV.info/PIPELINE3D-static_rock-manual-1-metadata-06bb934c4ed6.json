@@ -1,0 +1,83 @@
+{
+  "schema": "ai-game/eagle-metadata@1",
+  "asset_id": "static_rock",
+  "name": "Static rock",
+  "asset_type": "prop",
+  "category": "props",
+  "status": "prototype_only",
+  "provenance": {
+    "route": "PIPELINE3D offline pilot (TASK-009 minimum loop)",
+    "job": "asset_production/PIPELINE3D/jobs/static_rock",
+    "spec": "asset_production/PIPELINE3D/specs/static_rock.json",
+    "note": "Only model.fbx was originally archived into Eagle; this record fills the rest."
+  },
+  "files": {
+    "raw_model": "jobs/static_rock/model/raw_model.glb",
+    "model_fbx": "Assets/Game/Art/Models/static_rock/model.fbx",
+    "model_fbx_sha256": "a7b01dd085cf61c0254ccd8ee670dcf809e62a48ada5f6935af80c0f3d093892",
+    "lod1": "Assets/Game/Art/Models/static_rock/model_lod1.fbx",
+    "lod2": "Assets/Game/Art/Models/static_rock/model_lod2.fbx",
+    "collider": "Assets/Game/Art/Models/static_rock/model_collider.fbx",
+    "texture_basecolor": "Assets/Game/Art/Models/static_rock/basecolor.png",
+    "preview": "jobs/static_rock/process/preview.png",
+    "reference": "jobs/static_rock/image/reference.png",
+    "unity_prefab": "Assets/Game/Prefabs/Art/static_rock.prefab"
+  },
+  "spec": {
+    "asset_id": "static_rock",
+    "name": "验收岩石",
+    "kind": "static",
+    "use": "prototype_only",
+    "style_profile": {
+      "palette": [
+        "#5E6A6E",
+        "#8A9094",
+        "#5F7A4A",
+        "#2E5E63"
+      ],
+      "mood": "风化海岸巨岩，安静粗糙，teal 灰蓝基调",
+      "notes": "TASK-009 验收资产 A：Blender 程序化确定性岩石，底部压平，origin=base_center"
+    },
+    "prompt": {
+      "positive": "single weathered coastal boulder, stone grey with teal-moss accents, clean silhouette, flat bottom, hand-painted stylized look",
+      "negative": "text, watermark, background clutter, multiple rocks, artifacts"
+    },
+    "reference": {
+      "size": [
+        1024,
+        1024
+      ],
+      "count": 1,
+      "note": "单张参考图"
+    },
+    "model": {
+      "poly_budget": 3000,
+      "texture_size": 1024,
+      "target_size_m": 1.5,
+      "origin": "base_center",
+      "forward": "-Y",
+      "decimate_if_over_budget": true
+    },
+    "skeleton": {
+      "profile": "none",
+      "animations": []
+    },
+    "unity": {
+      "scale_factor": 1.0,
+      "collider": "mesh",
+      "motion": "static"
+    },
+    "source": {
+      "provider": "mock",
+      "backend": "procedural_static",
+      "license": "operator-commissioned original; prototype_only",
+      "origin": "pipeline procedural mock generation (offline, no external source)",
+      "author": "AI-assisted (ZCode agents), operator-commissioned",
+      "evidence_file": "docs/asset-rights/pipeline3d-rights.md",
+      "attribution_required": false
+    }
+  },
+  "known_gaps": [
+    "no delivery bundle zip (offline pilot, pre-bundle archiving)"
+  ]
+}

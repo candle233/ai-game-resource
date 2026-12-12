@@ -1,0 +1,334 @@
+{
+  "schema": "ai-game/eagle-metadata@1",
+  "asset_id": "wpn_ship_cutlass",
+  "name": "Sailor's cutlass",
+  "asset_type": "prop",
+  "category": "weapon",
+  "status": "prototype_only",
+  "style": "coastal-prototype@2",
+  "provenance": {
+    "route": "Tripo Studio manual export (Playwright CLI)",
+    "studio_page": "https://studio.tripo3d.ai/workspace/generate/6cfa0d9d-6272-431f-8984-875e8fc137e7",
+    "generation_uuid": "6cfa0d9d-6272-431f-8984-875e8fc137e7",
+    "archived_in_eagle": "2026-12-10",
+    "note": "Manual export; not a controlled PIPELINE3D job, so no bundle zip or separate texture maps."
+  },
+  "files": {
+    "studio_glb": "3D模型 wpn_ship_cutlass (glb 2546308 bytes, in Eagle)",
+    "studio_render": "output/playwright/cutlass-previews/wpn_ship_cutlass_render.webp",
+    "reference_image": "output/playwright/cutlass-previews/wpn_ship_cutlass_reference.jpg",
+    "unity_model_fbx": "Assets/Game/Art/Models/weapons/wpn_ship_cutlass.fbx",
+    "unity_model_fbx_sha256": "342cd12f75591122327df0798caba7dc9c2b0a39d26b0563fe68e52eee6163d9",
+    "unity_prefab": "Assets/Game/Prefabs/Art/Weapons/wpn_ship_cutlass.prefab",
+    "preview_render": "output/task061/previews/wpn_ship_cutlass.png (512x512)"
+  },
+  "textures": {
+    "count": 0,
+    "note": "Material is embedded in the Studio GLB; no separate PBR map set was exported."
+  },
+  "requests": [
+    {
+      "file": "wpn_ship_cutlass.batch2-1.json",
+      "spec": {
+        "asset_id": "wpn_ship_cutlass",
+        "revision": "batch2-1",
+        "asset_type": "prop",
+        "name": "Sailor's cutlass",
+        "use": "Melee weapon prop for the island survival prototype, wielded by the player and dropped as loot",
+        "target_platform": "StandaloneWindows64",
+        "camera": "Third-person combat and inventory inspection; the curved blade silhouette must read at gameplay distance",
+        "style": "coastal-prototype@2",
+        "batch": "island-batch2",
+        "synonyms": [
+          "cutlass",
+          "sword",
+          "sabre",
+          "blade"
+        ],
+        "generation": {
+          "description": "A single 1740s sailor's cutlass standing point-up, hand-painted concept art with ink outlines and flat colour blocks: a broad curved single-edged steel blade with a blunt back and a short fuller, a simple brass cross guard with a knuckle bow, and a dark wrapped grip with a brass pommel, nothing else at all. The sword is one rigid object drawn upright so its narrow silhouette leaves wide white space on both sides. One cutlass only, drawn once, centred on plain white. No scabbard, no belt, no hand, no second blade, no other views, no layout or contact sheet.",
+          "pose": "single cutlass standing point-up with the grip at the bottom, seen from a slightly raised three-quarter angle",
+          "model_label": "H3.1",
+          "model_input_mode": "single",
+          "model_views": [
+            "front"
+          ],
+          "views_mode": "multiview"
+        },
+        "technical": {
+          "size_m": 0.9,
+          "max_triangles": 3000,
+          "max_materials": 4,
+          "max_texture_size": 1024,
+          "rig": "none",
+          "animations": [],
+          "collider": "none",
+          "pivot": "base_center",
+          "forward": "-Y"
+        },
+        "unity_use": "melee weapon prop"
+      }
+    },
+    {
+      "file": "wpn_ship_cutlass.batch2-2.json",
+      "spec": {
+        "asset_id": "wpn_ship_cutlass",
+        "revision": "batch2-2",
+        "asset_type": "prop",
+        "name": "Sailor's cutlass",
+        "use": "Melee weapon prop for the island survival prototype, wielded by the player and dropped as loot",
+        "target_platform": "StandaloneWindows64",
+        "camera": "Third-person combat and inventory inspection; the curved blade silhouette must read at gameplay distance",
+        "style": "coastal-prototype@2",
+        "batch": "island-batch2",
+        "synonyms": [
+          "cutlass",
+          "sword",
+          "sabre",
+          "blade"
+        ],
+        "generation": {
+          "description": "A single 1740s sailor's cutlass, hand-painted concept art with ink outlines and flat colour blocks: a broad curved single-edged steel blade with a blunt back and a short fuller, a simple brass cross guard with a knuckle bow, and a dark wrapped grip with a brass pommel, nothing else at all. The sword is drawn perfectly vertical, the point at the top and the pommel at the bottom, the whole weapon along the vertical centre line of the picture, straight up and down and never tilted or lying diagonally, so its narrow silhouette leaves wide white space on the left and on the right, with empty white above the point and below the pommel. One cutlass only, drawn once, centred on plain white. No scabbard, no belt, no hand, no second blade, no other views, no layout or contact sheet. Second revision: the sword must stand strictly upright inside the frame with white margin at top and bottom.",
+          "pose": "single cutlass standing perfectly upright, point at the top and grip at the bottom on the vertical centre line, seen from a slightly raised three-quarter angle",
+          "model_label": "H3.1",
+          "model_input_mode": "single",
+          "model_views": [
+            "front"
+          ],
+          "views_mode": "multiview"
+        },
+        "technical": {
+          "size_m": 0.9,
+          "max_triangles": 3000,
+          "max_materials": 4,
+          "max_texture_size": 1024,
+          "rig": "none",
+          "animations": [],
+          "collider": "none",
+          "pivot": "base_center",
+          "forward": "-Y"
+        },
+        "unity_use": "melee weapon prop"
+      }
+    },
+    {
+      "file": "wpn_ship_cutlass.batch2-3.json",
+      "spec": {
+        "asset_id": "wpn_ship_cutlass",
+        "revision": "batch2-3",
+        "asset_type": "prop",
+        "name": "Sailor's cutlass",
+        "use": "Melee weapon prop for the island survival prototype, wielded by the player and dropped as loot",
+        "target_platform": "StandaloneWindows64",
+        "camera": "Third-person combat and inventory inspection; the curved blade silhouette must read at gameplay distance",
+        "style": "coastal-prototype@2",
+        "batch": "island-batch2",
+        "synonyms": [
+          "cutlass",
+          "sword",
+          "sabre",
+          "blade"
+        ],
+        "generation": {
+          "description": "A single 1740s sailor's cutlass, hand-painted concept art with ink outlines and flat colour blocks: a broad curved single-edged steel blade with a blunt back and a short fuller, a simple brass cross guard with a knuckle bow, and a dark wrapped grip with a brass pommel, nothing else at all. The sword is drawn perfectly vertical, the point at the top and the pommel at the bottom, the whole weapon along the vertical centre line of the picture, straight up and down and never tilted or lying diagonally, so its narrow silhouette leaves wide white space on the left and on the right, with empty white above the point and below the pommel. One cutlass only, drawn once, centred on plain white. No scabbard, no belt, no hand, no second blade, no other views, no layout or contact sheet. Second revision: the sword must stand strictly upright inside the frame with white margin at top and bottom. Third revision: identical to the second, reissued so the pipeline may decimate the generated mesh into the triangle budget.",
+          "pose": "single cutlass standing perfectly upright, point at the top and grip at the bottom on the vertical centre line, seen from a slightly raised three-quarter angle",
+          "model_label": "H3.1",
+          "model_input_mode": "single",
+          "model_views": [
+            "front"
+          ],
+          "views_mode": "multiview"
+        },
+        "technical": {
+          "size_m": 0.9,
+          "max_triangles": 3000,
+          "max_materials": 4,
+          "max_texture_size": 1024,
+          "rig": "none",
+          "animations": [],
+          "collider": "none",
+          "pivot": "base_center",
+          "forward": "-Y",
+          "decimate": true
+        },
+        "unity_use": "melee weapon prop"
+      }
+    },
+    {
+      "file": "wpn_ship_cutlass.batch2-4.json",
+      "spec": {
+        "asset_id": "wpn_ship_cutlass",
+        "revision": "batch2-4",
+        "asset_type": "prop",
+        "name": "Sailor's cutlass",
+        "use": "Melee weapon prop for the island survival prototype, wielded by the player and dropped as loot",
+        "target_platform": "StandaloneWindows64",
+        "camera": "Third-person combat and inventory inspection; the curved blade silhouette must read at gameplay distance",
+        "style": "coastal-prototype@2",
+        "batch": "island-batch2",
+        "synonyms": [
+          "cutlass",
+          "sword",
+          "sabre",
+          "blade"
+        ],
+        "generation": {
+          "description": "A single 1740s sailor's cutlass, hand-painted concept art with ink outlines and flat colour blocks: a broad curved single-edged steel blade with a blunt back and a short fuller, a simple brass cross guard with a knuckle bow, and a dark wrapped grip with a brass pommel, nothing else at all. The sword is drawn perfectly vertical, the point at the top and the pommel at the bottom, the whole weapon along the vertical centre line of the picture, straight up and down and never tilted or lying diagonally, so its narrow silhouette leaves wide white space on the left and on the right, with empty white above the point and below the pommel. One cutlass only, drawn once, centred on plain white. No scabbard, no belt, no hand, no second blade, no other views, no layout or contact sheet. Second revision: the sword must stand strictly upright inside the frame with white margin at top and bottom. Fourth revision: identical to the second, reissued so the pipeline may decimate the generated mesh into the triangle budget.",
+          "pose": "single cutlass standing perfectly upright, point at the top and grip at the bottom on the vertical centre line, seen from a slightly raised three-quarter angle",
+          "model_label": "H3.1",
+          "model_input_mode": "single",
+          "model_views": [
+            "front"
+          ],
+          "views_mode": "multiview"
+        },
+        "technical": {
+          "size_m": 0.9,
+          "max_triangles": 3000,
+          "max_materials": 4,
+          "max_texture_size": 1024,
+          "rig": "none",
+          "animations": [],
+          "collider": "none",
+          "pivot": "base_center",
+          "forward": "-Y",
+          "decimate": true
+        },
+        "unity_use": "melee weapon prop"
+      }
+    },
+    {
+      "file": "wpn_ship_cutlass.batch2-5.json",
+      "spec": {
+        "asset_id": "wpn_ship_cutlass",
+        "revision": "batch2-5",
+        "asset_type": "prop",
+        "name": "Sailor's cutlass",
+        "use": "Melee weapon prop for the island survival prototype, wielded by the player and dropped as loot",
+        "target_platform": "StandaloneWindows64",
+        "camera": "Third-person combat and inventory inspection; the curved blade silhouette must read at gameplay distance",
+        "style": "coastal-prototype@2",
+        "batch": "island-batch2",
+        "synonyms": [
+          "cutlass",
+          "sword",
+          "sabre",
+          "blade"
+        ],
+        "generation": {
+          "description": "A single 1740s sailor's cutlass, hand-painted concept art with ink outlines and flat colour blocks: a broad curved single-edged steel blade with a blunt back and a short fuller, a simple brass cross guard with a knuckle bow, and a dark wrapped grip with a brass pommel, nothing else at all. The sword is drawn perfectly vertical, the point at the top and the pommel at the bottom, the whole weapon along the vertical centre line of the picture, straight up and down and never tilted or lying diagonally, so its narrow silhouette leaves wide white space on the left and on the right, with empty white above the point and below the pommel. One cutlass only, drawn once, centred on plain white. No scabbard, no belt, no hand, no second blade, no other views, no layout or contact sheet. Second revision: the sword must stand strictly upright inside the frame with white margin at top and bottom. Fifth revision: identical to the second, reissued so the pipeline may decimate the generated mesh into the triangle budget.",
+          "pose": "single cutlass standing perfectly upright, point at the top and grip at the bottom on the vertical centre line, seen from a slightly raised three-quarter angle",
+          "model_label": "H3.1",
+          "model_input_mode": "single",
+          "model_views": [
+            "front"
+          ],
+          "views_mode": "separate"
+        },
+        "technical": {
+          "size_m": 0.9,
+          "max_triangles": 3000,
+          "max_materials": 4,
+          "max_texture_size": 1024,
+          "rig": "none",
+          "animations": [],
+          "collider": "none",
+          "pivot": "base_center",
+          "forward": "-Y",
+          "decimate": true
+        },
+        "unity_use": "melee weapon prop"
+      }
+    },
+    {
+      "file": "wpn_ship_cutlass.batch2-6.json",
+      "spec": {
+        "asset_id": "wpn_ship_cutlass",
+        "revision": "batch2-6",
+        "asset_type": "prop",
+        "name": "Sailor's cutlass",
+        "use": "Melee weapon prop for the island survival prototype, wielded by the player and dropped as loot",
+        "target_platform": "StandaloneWindows64",
+        "camera": "Third-person combat and inventory inspection; the curved blade silhouette must read at gameplay distance",
+        "style": "coastal-prototype@2",
+        "batch": "island-batch2",
+        "synonyms": [
+          "cutlass",
+          "sword",
+          "sabre",
+          "blade"
+        ],
+        "generation": {
+          "description": "A single 1740s sailor's cutlass, hand-painted concept art with ink outlines and flat colour blocks: a broad curved single-edged steel blade with a blunt back and a short fuller, a simple brass cross guard with a knuckle bow, and a dark wrapped grip with a brass pommel, nothing else at all. The sword is drawn perfectly vertical, the point at the top and the pommel at the bottom, the whole weapon along the vertical centre line of the picture, straight up and down and never tilted or lying diagonally, so its narrow silhouette leaves wide white space on the left and on the right, with empty white above the point and below the pommel. One cutlass only, drawn once, centred on plain white. No scabbard, no belt, no hand, no second blade, no other views, no layout or contact sheet. Second revision: the sword must stand strictly upright inside the frame with white margin at top and bottom. Sixth revision: identical to the second, reissued so the pipeline may decimate the generated mesh into the triangle budget. The picture background must be pure white, not a grey or off-white field.",
+          "pose": "single cutlass standing perfectly upright, point at the top and grip at the bottom on the vertical centre line, seen from a slightly raised three-quarter angle",
+          "model_label": "H3.1",
+          "model_input_mode": "single",
+          "model_views": [
+            "front"
+          ],
+          "views_mode": "multiview"
+        },
+        "technical": {
+          "size_m": 0.9,
+          "max_triangles": 3000,
+          "max_materials": 4,
+          "max_texture_size": 1024,
+          "rig": "none",
+          "animations": [],
+          "collider": "none",
+          "pivot": "base_center",
+          "forward": "-Y",
+          "decimate": true
+        },
+        "unity_use": "melee weapon prop"
+      }
+    },
+    {
+      "file": "wpn_ship_cutlass.batch2-7.json",
+      "spec": {
+        "asset_id": "wpn_ship_cutlass",
+        "revision": "batch2-7",
+        "asset_type": "prop",
+        "name": "Sailor's cutlass",
+        "use": "Melee weapon prop for the island survival prototype, wielded by the player and dropped as loot",
+        "target_platform": "StandaloneWindows64",
+        "camera": "Third-person combat and inventory inspection; the curved blade silhouette must read at gameplay distance",
+        "style": "coastal-prototype@2",
+        "batch": "island-batch2",
+        "synonyms": [
+          "cutlass",
+          "sword",
+          "sabre",
+          "blade"
+        ],
+        "generation": {
+          "description": "A single 1740s sailor's cutlass, hand-painted concept art with ink outlines and flat colour blocks: a broad curved single-edged steel blade with a blunt back and a short fuller, a simple brass cross guard with a knuckle bow, and a dark wrapped grip with a brass pommel, nothing else at all. The sword is drawn perfectly vertical, the point at the top and the pommel at the bottom, the whole weapon along the vertical centre line of the picture, straight up and down and never tilted or lying diagonally, so its narrow silhouette leaves wide white space on the left and on the right, with empty white above the point and below the pommel. One cutlass only, drawn once, centred on plain white. No scabbard, no belt, no hand, no second blade, no other views, no layout or contact sheet. Second revision: the sword must stand strictly upright inside the frame with white margin at top and bottom. Seventh revision: identical to the second, reissued so the pipeline may decimate the generated mesh into the triangle budget. The picture background must be pure white, not a grey or off-white field.",
+          "pose": "single cutlass standing perfectly upright, point at the top and grip at the bottom on the vertical centre line, seen from a slightly raised three-quarter angle",
+          "model_label": "H3.1",
+          "model_input_mode": "single",
+          "model_views": [
+            "front"
+          ],
+          "views_mode": "multiview"
+        },
+        "technical": {
+          "size_m": 0.9,
+          "max_triangles": 3000,
+          "max_materials": 4,
+          "max_texture_size": 1024,
+          "rig": "none",
+          "animations": [],
+          "collider": "none",
+          "pivot": "base_center",
+          "forward": "-Y",
+          "decimate": true
+        },
+        "unity_use": "melee weapon prop"
+      }
+    }
+  ],
+  "known_gaps": [
+    "no PIPELINE3D delivery bundle zip",
+    "no separate PBR texture maps"
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "blender": "5.2.3 LTS",
+  "checks": [
+    {
+      "name": "skeleton_bones",
+      "note": "profile unity_humanoid_v1 scaled x1.0174",
+      "status": "pass",
+      "threshold": 21,
+      "value": 21
+    },
+    {
+      "name": "bone_weight_coverage",
+      "status": "pass",
+      "threshold": 21,
+      "value": 21
+    },
+    {
+      "name": "vertex_weight_coverage",
+      "status": "pass",
+      "threshold": 3248,
+      "value": 3248
+    },
+    {
+      "name": "deform_check",
+      "note": "extreme pose (arms raised, legs +/-30deg)",
+      "status": "pass",
+      "threshold": 1.0938,
+      "value": 1.0154
+    },
+    {
+      "name": "limb_follow",
+      "status": "pass",
+      "threshold": "ratio 0.55..1.6",
+      "value": "LeftHand 0.95, RightHand 0.71, LeftFoot 1.01, RightFoot 0.99"
+    },
+    {
+      "name": "hand_dominance",
+      "status": "pass",
+      "threshold": "LeftHand=109 RightHand=47",
+      "value": 156
+    },
+    {
+      "name": "arm_weight_reach",
+      "status": "pass",
+      "threshold": "<=1.5",
+      "value": 1.33
+    },
+    {
+      "name": "cloth_edge_stretch",
+      "note": "extreme pose opens a 0.320 m gap in loose cloth; judge the clip renders",
+      "status": "warn",
+      "threshold": "<=0.15 m",
+      "value": 0.3197
+    },
+    {
+      "name": "clip_idle",
+      "note": "frames [1, 31, 61] loop=True",
+      "status": "pass",
+      "threshold": ">0",
+      "value": 87
+    },
+    {
+      "name": "clip_walk",
+      "note": "frames [1, 9, 17, 25, 33] loop=True",
+      "status": "pass",
+      "threshold": ">0",
+      "value": 87
+    },
+    {
+      "name": "clip_attack",
+      "note": "frames [1, 8, 15, 25] loop=False",
+      "status": "pass",
+      "threshold": ">0",
+      "value": 87
+    },
+    {
+      "name": "clip_death",
+      "note": "frames [1, 20, 35, 49] loop=False",
+      "status": "pass",
+      "threshold": ">0",
+      "value": 87
+    },
+    {
+      "name": "preview_rendered",
+      "status": "pass",
+      "value": "preview.png"
+    }
+  ],
+  "errors": [],
+  "files": [
+    "textures/tex_wizard_girl_3d_model_basecolor.jpg.png",
+    "textures/tex_wizard_girl_3d_model_normal.png.png",
+    "textures/tex_wizard_girl_3d_model_rm.jpg.png",
+    "export/model.fbx",
+    "export/model@idle.fbx",
+    "export/model@walk.fbx",
+    "export/model@attack.fbx",
+    "export/model@death.fbx",
+    "rigged.blend",
+    "preview.png",
+    "report.json"
+  ],
+  "stage": "rig",
+  "stats": {
+    "arm_fit": {
+      "Left": {
+        "angle_deg": 56.42,
+        "dir": [
+          0.553,
+          -0.833
+        ],
+        "length_m": 0.635
+      },
+      "Right": {
+        "angle_deg": -58.61,
+        "dir": [
+          -0.521,
+          -0.854
+        ],
+        "length_m": 0.531
+      }
+    },
+    "arm_reach_bone": "RightHand",
+    "arm_reach_max_ratio": 1.329,
+    "armature_scale": 1.01744,
+    "clips": {
+      "attack": {
+        "fcurves": 87,
+        "frame_end": 25,
+        "frame_start": 1,
+        "frames": [
+          1,
+          8,
+          15,
+          25
+        ],
+        "loop": false
+      },
+      "death": {
+        "fcurves": 87,
+        "frame_end": 49,
+        "frame_start": 1,
+        "frames": [
+          1,
+          20,
+          35,
+          49
+        ],
+        "loop": false
+      },
+      "idle": {
+        "fcurves": 87,
+        "frame_end": 61,
+        "frame_start": 1,
+        "frames": [
+          1,
+          31,
+          61
+        ],
+        "loop": true
+      },
+      "walk": {
+        "fcurves": 87,
+        "frame_end": 33,
+        "frame_start": 1,
+        "frames": [
+          1,
+          9,
+          17,
+          25,
+          33
+        ],
+        "loop": true
+      }
+    },
+    "cloth_edge_count": 5461,
+    "cloth_gap_max_m": 0.3197,
+    "cloth_gap_p99_m": 0.0975,
+    "cloth_stretch_ratio_max": 3.78,
+    "deform_bound": "geometric",
+    "deform_factor_threshold": 1.0938,
+    "deform_geometric_bound": 1.0241,
+    "deform_max_disp": 1.0154,
+    "deform_threshold": 1.0938,
+    "dominant_counts": {
+      "Chest": 238,
+      "Head": 234,
+      "Hips": 290,
+      "LeftFoot": 74,
+      "LeftHand": 109,
+      "LeftLowerArm": 98,
+      "LeftLowerLeg": 376,
+      "LeftShoulder": 47,
+      "LeftToes": 0,
+      "LeftUpperArm": 38,
+      "LeftUpperLeg": 489,
+      "Neck": 65,
+      "RightFoot": 67,
+      "RightHand": 47,
+      "RightLowerArm": 76,
+      "RightLowerLeg": 367,
+      "RightShoulder": 50,
+      "RightToes": 0,
+      "RightUpperArm": 49,
+      "RightUpperLeg": 275,
+      "Spine": 259
+    },
+    "fbx_clip_bytes": {
+      "attack": 2131916,
+      "death": 2157132,
+      "idle": 2160876,
+      "walk": 2132172
+    },
+    "fbx_main_bytes": 1974556,
+    "limb_follow": {
+      "LeftFoot": {
+        "bone_m": 0.4859,
+        "mean_m": 0.4888,
+        "ratio": 1.006,
+        "verts": 74
+      },
+      "LeftHand": {
+        "bone_m": 0.8978,
+        "mean_m": 0.8501,
+        "ratio": 0.947,
+        "verts": 109
+      },
+      "RightFoot": {
+        "bone_m": 0.4859,
+        "mean_m": 0.4835,
+        "ratio": 0.995,
+        "verts": 67
+      },
+      "RightHand": {
+        "bone_m": 0.7516,
+        "mean_m": 0.5349,
+        "ratio": 0.712,
+        "verts": 47
+      }
+    },
+    "limb_outside_capsule": 1530,
+    "longest_bone_m": 0.4375,
+    "max_influences": 4,
+    "model_height_m": 1.75,
+    "skin_method": "limb_capsule",
+    "smoothing_passes": 2,
+    "verts": 3248,
+    "verts_with_weight": 3248,
+    "zero_bones": []
+  },
+  "status": "PASS",
+  "time_utc": "2026-12-10T08:05:25Z",
+  "warnings": []
+}
