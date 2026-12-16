@@ -1,0 +1,823 @@
+{
+  "asset_id": "enm_shield_raider",
+  "revision": "batch3-2",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "72a10ce690e3a89c38b6ac6beaea03d5ecbeef9e6d21c68ea43149463f897f39",
+    "references/01-side.jpeg": "899b05fe64054d4ed10a5165b0ca91a0f85b3f347efca6edd68475dd069519b5",
+    "references/02-back.jpeg": "ae937b84495a9c4c565cc50073a92057ab05cc73c249fa4e95edeb51021a5843",
+    "raw_model/00-684be765d6f14a0c836a176056c5a7c3-4214498c17fd9076bed2fd7ffb6eeddd1fd2af9a8cae7608f34a216fa38d9238.glb": "4214498c17fd9076bed2fd7ffb6eeddd1fd2af9a8cae7608f34a216fa38d9238",
+    "blend/00-asset.blend": "0b00cc6296093e16a4034739e0a4ca8c9426161cdf0c78d05e652157e7a27d33",
+    "preview/00-preview.png": "866b569a5ad497d2844cc8870abdbddac06ca68a3b5f1d60f2a7aea121e16d51",
+    "reimport_report/00-report.json": "40acc279cb6b7884fb5dcf96f7e23029850ab3140d794c7b4448a5400ca7097c",
+    "reimport_report/01-blender.log": "603bc70def27d367ff41fbab25059b44cb57e03bc078b2c3c590508fb4885e0c",
+    "delivery/model.fbx": "3d9f29f5ce5930118f0419c5a6a0b8a59438d11de1a9f9eadbbed8c3829acc04",
+    "delivery/textures/tex_armored_warrior_3d_model_basecolor.png": "f76fc339522f4c5e664062419a22e6d2691563ded398b9bd5d9bab67347ffd8c",
+    "delivery/textures/tex_armored_warrior_3d_model_normal.png": "ee97e786111e9ca99bfa5cf20ffc31e82a8b0168bb6be2c68dc4fa1aa7a68002",
+    "delivery/textures/tex_armored_warrior_3d_model_rm_metallic.png": "d9d9c6f8973cd010c7041c68bc4f84de58f4896f9dd4f7f932b12a4c7269b833",
+    "delivery/textures/tex_armored_warrior_3d_model_rm_roughness.png": "976cdb0bf13f1563fd5489085f9a0f8528e1f1879e61f9367bd793af647dad67"
+  },
+  "contract_sha256": "ae282fb9524ec249594b9cf291b77b665553cfb9353d033b460e44971e9cf052",
+  "specification": {
+    "asset_id": "enm_shield_raider",
+    "revision": "batch3-2",
+    "asset_type": "character",
+    "name": "Shield raider",
+    "use": "front-armored enemy",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action camera; headgear, shoulders and weapon silhouette must read from above at 45 degrees",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "shield",
+      "raider"
+    ],
+    "generation": {
+      "description": "A broad brutish pirate in patched scrap-iron armour holding a huge riveted iron tower shield in front of the body, the back left deliberately exposed, a short axe in the other hand. Wide, front-loaded silhouette. One figure only, shield forward, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the broad brutish pirate in patched scrap-iron armour with the wide front-loaded silhouette, but draw him with BOTH HANDS EMPTY and open in a neutral A-pose, arms hanging clear of the body with a visible gap at the sides, palms forward, fingers separated. No shield, no tower shield, no axe, no weapon, no held object of any kind. The shield and axe are separate gameplay assets attached at runtime; a held prop prevents the hand bones from owning their geometry and fails the rig.",
+      "pose": "single figure standing in a neutral A-pose, arms clear of the body, one figure only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA broad brutish pirate in patched scrap-iron armour holding a huge riveted iron tower shield in front of the body, the back left deliberately exposed, a short axe in the other hand. Wide, front-loaded silhouette. One figure only, shield forward, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the broad brutish pirate in patched scrap-iron armour with the wide front-loaded silhouette, but draw him with BOTH HANDS EMPTY and open in a neutral A-pose, arms hanging clear of the body with a visible gap at the sides, palms forward, fingers separated. No shield, no tower shield, no axe, no weapon, no held object of any kind. The shield and axe are separate gameplay assets attached at runtime; a held prop prevents the hand bones from owning their geometry and fails the rig.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA broad brutish pirate in patched scrap-iron armour holding a huge riveted iron tower shield in front of the body, the back left deliberately exposed, a short axe in the other hand. Wide, front-loaded silhouette. One figure only, shield forward, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the broad brutish pirate in patched scrap-iron armour with the wide front-loaded silhouette, but draw him with BOTH HANDS EMPTY and open in a neutral A-pose, arms hanging clear of the body with a visible gap at the sides, palms forward, fingers separated. No shield, no tower shield, no axe, no weapon, no held object of any kind. The shield and axe are separate gameplay assets attached at runtime; a held prop prevents the hand bones from owning their geometry and fails the rig.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA broad brutish pirate in patched scrap-iron armour holding a huge riveted iron tower shield in front of the body, the back left deliberately exposed, a short axe in the other hand. Wide, front-loaded silhouette. One figure only, shield forward, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the broad brutish pirate in patched scrap-iron armour with the wide front-loaded silhouette, but draw him with BOTH HANDS EMPTY and open in a neutral A-pose, arms hanging clear of the body with a visible gap at the sides, palms forward, fingers separated. No shield, no tower shield, no axe, no weapon, no held object of any kind. The shield and axe are separate gameplay assets attached at runtime; a held prop prevents the hand bones from owning their geometry and fails the rig.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 1.85
+    },
+    "unity_use": "front-armored enemy",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "4214498c17fd9076bed2fd7ffb6eeddd1fd2af9a8cae7608f34a216fa38d9238",
+    "transport": "download",
+    "remote": "/workspace/generate/5cde0739-0cb7-4ec4-a630-c0dd84ebfbba",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA broad brutish pirate in patched scrap-iron armour holding a huge riveted iron tower shield in front of the body, the back left deliberately exposed, a short axe in the other hand. Wide, front-loaded silhouette. One figure only, shield forward, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the broad brutish pirate in patched scrap-iron armour with the wide front-loaded silhouette, but draw him with BOTH HANDS EMPTY and open in a neutral A-pose, arms hanging clear of the body with a visible gap at the sides, palms forward, fingers separated. No shield, no tower shield, no axe, no weapon, no held object of any kind. The shield and axe are separate gameplay assets attached at runtime; a held prop prevents the hand bones from owning their geometry and fails the rig.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/8e2f51214d754d3cbf50e9ca41e7f892/reference-metrics.json",
+    "base": {
+      "operation_id": "925f98ec1371471b9110fa5b7281a473",
+      "remote": "feed:1e6677d2dbade831"
+    },
+    "multiview": {
+      "operation_id": "2ae3553275c64c1d93a8640aa92e6ce7",
+      "remote": "multiview:feed:1e6677d2dbade831",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/5cde0739-0cb7-4ec4-a630-c0dd84ebfbba",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "925f98ec1371471b9110fa5b7281a473",
+      "job_id": "job_4a6489e25e5b40958a97cea7c1e30c5e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/5291f70a9c304160b2a73d80164d06df/attachments-base.png",
+          "screenshot_sha256": "5aad9b60805ee25d93eaa28b6f0eba7b8a8d4da2329fcad8b92fa52fd480f15d"
+        },
+        "attachment_evidence_sha256": "da948c66b7bb2e7c3ac4299d3bf6bc58155107e1f2f28dec6b902daf9496e3bc",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA broad brutish pirate in patched scrap-iron armour holding a huge riveted iron tower shield in front of the body, the back left deliberately exposed, a short axe in the other hand. Wide, front-loaded silhouette. One figure only, shield forward, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the broad brutish pirate in patched scrap-iron armour with the wide front-loaded silhouette, but draw him with BOTH HANDS EMPTY and open in a neutral A-pose, arms hanging clear of the body with a visible gap at the sides, palms forward, fingers separated. No shield, no tower shield, no axe, no weapon, no held object of any kind. The shield and axe are separate gameplay assets attached at runtime; a held prop prevents the hand bones from owning their geometry and fails the rig.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A broad brutish pirate in patched scrap-iron armour holding a huge riveted iron ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d00c1545aaa0c68474e5ae935b1a01e1a60e6758a88ea3d8ab51547785ebbf38",
+      "intent_utc": "2026-12-15T05:38:58.807474+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/5291f70a9c304160b2a73d80164d06df/before-base.json",
+      "remote": "feed:1e6677d2dbade831",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/6489c5ccdf3c42d38e4be40601167a4d/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "2ae3553275c64c1d93a8640aa92e6ce7",
+      "job_id": "job_4a6489e25e5b40958a97cea7c1e30c5e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:1e6677d2dbade831",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 21:06": 1,
+          "2026.12.14 20:39": 1,
+          "2026.12.14 20:32": 1,
+          "2026.12.14 20:05": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/inbox/front.jpeg",
+            "sha256": "72a10ce690e3a89c38b6ac6beaea03d5ecbeef9e6d21c68ea43149463f897f39",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/inbox/side.jpeg",
+            "sha256": "899b05fe64054d4ed10a5165b0ca91a0f85b3f347efca6edd68475dd069519b5",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/inbox/back.jpeg",
+            "sha256": "ae937b84495a9c4c565cc50073a92057ab05cc73c249fa4e95edeb51021a5843",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "d00c1545aaa0c68474e5ae935b1a01e1a60e6758a88ea3d8ab51547785ebbf38",
+      "intent_utc": "2026-12-15T05:45:26.277283+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/6489c5ccdf3c42d38e4be40601167a4d/before-multiview.json",
+      "remote": "multiview:feed:1e6677d2dbade831",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/57d033194a984ee2b41da1e51dd59587/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "684be765d6f14a0c836a176056c5a7c3",
+      "job_id": "job_4a6489e25e5b40958a97cea7c1e30c5e",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/inbox/front.jpeg": "72a10ce690e3a89c38b6ac6beaea03d5ecbeef9e6d21c68ea43149463f897f39"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/01427f86-840e-4b9e-8a98-6096adbf4583",
+          "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+          "/workspace/generate/17be2a56-a894-4e7b-89ac-0cfc366e44cf",
+          "/workspace/generate/38d6464a-22e5-446a-81b8-c1f5385c1e49",
+          "/workspace/generate/4784ce9d-7f35-4dcf-bc8a-d3d31702e1dc",
+          "/workspace/generate/4e04a400-4c5e-43b0-acb9-fd642b7acca4",
+          "/workspace/generate/5338e926-1721-4889-8580-25b9262918b7",
+          "/workspace/generate/5520acc9-9590-43b7-b1ef-07d7b77e69fc",
+          "/workspace/generate/56c18a58-e2a2-472e-91e7-e3c469139e5d",
+          "/workspace/generate/72ae2a9e-116a-4c0c-88ab-e8b713dd2267",
+          "/workspace/generate/8ad830a3-88bf-45bb-a49b-debced247013",
+          "/workspace/generate/906e03ef-7028-4d7a-b121-3d3bae490466",
+          "/workspace/generate/94c906af-62ef-4fc0-9949-41f4dee2c166",
+          "/workspace/generate/cbd6e0f7-9a0e-4404-84b2-25a13645f292",
+          "/workspace/generate/d2f014e6-3257-4a4e-8834-9b203c8c2336",
+          "/workspace/generate/d50951e3-a928-47aa-9072-c4a0d944d96d",
+          "/workspace/generate/e2818fd3-00be-4e73-aeeb-3344c9ac3dba",
+          "/workspace/generate/e5b80463-95ef-4a30-b0f0-105908958f5f",
+          "/workspace/generate/ece738e6-d235-48b6-a0e4-b60113eb10b5",
+          "/workspace/generate/f016d81b-4dbd-4377-b97c-706db07ba901",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "7c94d46f4f972a354a1dc1818755b0947cb8dd81abd9b47c4612c4ab848ed6e0",
+      "intent_utc": "2026-12-15T05:54:18.732911+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/model/185b7da12ad84d26a27a6b29be986ee3/before-model.json",
+      "remote": "/workspace/generate/5cde0739-0cb7-4ec4-a630-c0dd84ebfbba",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/model/185b7da12ad84d26a27a6b29be986ee3/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/model/inbox/684be765d6f14a0c836a176056c5a7c3-4214498c17fd9076bed2fd7ffb6eeddd1fd2af9a8cae7608f34a216fa38d9238.glb",
+        "sha256": "4214498c17fd9076bed2fd7ffb6eeddd1fd2af9a8cae7608f34a216fa38d9238"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.7459475994110107,
+        0.6131283044815063,
+        1.8499999046325684
+      ],
+      "geometry_max_m": [
+        0.8729737997055054,
+        0.3065641522407532,
+        1.8499999046325684
+      ],
+      "geometry_min_m": [
+        -0.8729737997055054,
+        -0.3065641522407532,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_c43d8cc5-d441-4f56-9d2d-5352efc6d684"
+      ],
+      "roughness_floor": {
+        "min": 0.25,
+        "texels": 23634
+      },
+      "texture_downscale": {
+        "armored_warrior_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "armored_warrior_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "armored_warrior_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "armored_warrior_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "armored_warrior_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "armored_warrior_3d_model_rm_metallic",
+        "armored_warrior_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 11999,
+      "vertices": 10092
+    },
+    "checks": [
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 1.85,
+        "value": 1.85
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -0.873,
+          -0.3066,
+          0.0
+        ]
+      },
+      {
+        "name": "rig_deferred",
+        "note": "skeleton, skin weights and clips are produced by the RIG stage",
+        "status": "pass",
+        "threshold": "RIG",
+        "value": "humanoid"
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 11999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 11999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:armored_warrior_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:armored_warrior_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:armored_warrior_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:armored_warrior_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.85,
+        "value": 1.8499999046325684
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_c43d8cc5-d441-4f56-9d2d-5352efc6d684"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_c43d8cc5-d441-4f56-9d2d-5352efc6d684"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.7459475994110107,
+        0.6131285727024078,
+        1.8500000973322344
+      ],
+      "geometry_max_m": [
+        0.8729737997055054,
+        0.30656442046165466,
+        1.8500001430511475
+      ],
+      "geometry_min_m": [
+        -0.8729737997055054,
+        -0.3065641522407532,
+        4.571891309979037e-08
+      ],
+      "materials": 1,
+      "names": [
+        "Armature",
+        "tripo_node_c43d8cc5-d441-4f56-9d2d-5352efc6d684"
+      ],
+      "textures": 4,
+      "triangles": 11999,
+      "vertices": 10092
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 11999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 11999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:armored_warrior_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:armored_warrior_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:armored_warrior_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:armored_warrior_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.85,
+        "value": 1.8500000973322344
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          1.341104507446289e-07,
+          4.571891309979037e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_c43d8cc5-d441-4f56-9d2d-5352efc6d684"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_c43d8cc5-d441-4f56-9d2d-5352efc6d684"
+        ]
+      },
+      {
+        "name": "armature",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "deform_weights:tripo_node_c43d8cc5-d441-4f56-9d2d-5352efc6d684",
+        "status": "pass",
+        "threshold": 0,
+        "value": 0
+      },
+      {
+        "name": "clip_file:idle",
+        "status": "pass",
+        "threshold": "duration 60 frames",
+        "value": [
+          [
+            2.0,
+            62.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:walk",
+        "status": "pass",
+        "threshold": "duration 32 frames",
+        "value": [
+          [
+            2.0,
+            34.0
+          ]
+        ]
+      },
+      {
+        "name": "required_animations",
+        "status": "pass",
+        "threshold": [
+          "idle",
+          "walk"
+        ],
+        "value": {
+          "idle": [
+            [
+              2.0,
+              62.0
+            ]
+          ],
+          "walk": [
+            [
+              2.0,
+              34.0
+            ]
+          ]
+        }
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 11999,
+        "value": 11999
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.7459475994110107,
+          0.6131285727024078,
+          1.8500000973322344
+        ],
+        "value": [
+          1.7459475994110107,
+          0.6131285727024078,
+          1.8500000973322344
+        ]
+      }
+    ],
+    "fbx_sha256": "3d9f29f5ce5930118f0419c5a6a0b8a59438d11de1a9f9eadbbed8c3829acc04",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/rig/0d802d1ce2f042d1bb8a6d02b6770309/textures/tex_armored_warrior_3d_model_basecolor.png": "f76fc339522f4c5e664062419a22e6d2691563ded398b9bd5d9bab67347ffd8c",
+      "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/rig/0d802d1ce2f042d1bb8a6d02b6770309/textures/tex_armored_warrior_3d_model_normal.png": "ee97e786111e9ca99bfa5cf20ffc31e82a8b0168bb6be2c68dc4fa1aa7a68002",
+      "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/rig/0d802d1ce2f042d1bb8a6d02b6770309/textures/tex_armored_warrior_3d_model_rm_metallic.png": "d9d9c6f8973cd010c7041c68bc4f84de58f4896f9dd4f7f932b12a4c7269b833",
+      "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/rig/0d802d1ce2f042d1bb8a6d02b6770309/textures/tex_armored_warrior_3d_model_rm_roughness.png": "976cdb0bf13f1563fd5489085f9a0f8528e1f1879e61f9367bd793af647dad67"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "8ce6642dfb3fc390a2dac3845ed2390392c4dc80e700dbbbc84c1e341932551a",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The rigged preview reads as one broad armoured brute: a riveted chestplate, oversized stacked pauldrons, banded bracers, a wide belt and plated boots, with a bare scarred head and both hands empty. The wide front-loaded mass is the silhouette the brief asks for, and no shield or axe is present.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "55efb5af968992297f5b3a6bc948b350d9c6c6fe7c33bad31e414e27e394e990"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The figure faces -Y with no residual rotation; the chestplate, belt buckle and boots all face the same way, and the back plate is on the rear as in the reference.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "40acc279cb6b7884fb5dcf96f7e23029850ab3140d794c7b4448a5400ca7097c"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "geometry_min_z is 4.6e-08 and pivot_at_origin is at the origin, so the boot soles rest on the ground plane. Height 1.85 m matches size_m.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "40acc279cb6b7884fb5dcf96f7e23029850ab3140d794c7b4448a5400ca7097c"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "One armature on the 21-bone unity_humanoid_v1 profile; every bone carries weight (21/21 bones, 10092/10092 vertices) and both clips exist on it (idle 60 frames, walk 32 frames, looping). The reimport keeps 11999 triangles and identical dims of 1.746 x 0.613 x 1.850 m.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "b00149ed2666cdf332efd49a274a787bcaf64dc555cb558bf0d35a506b066c85"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "The accepted bind is limb_capsule from the automatic retry and every deformation check passes: deform_check, limb_follow, hand_dominance and arm_weight_reach. That is the concrete effect of removing the shield and axe: with both hands empty the hand bones own their geometry, where the original brief's two-handed loadout would have welded them to the props. cloth_edge_stretch warns on the tasset skirt in the extreme test pose.",
+        "evidence": "MODEL_REVIEW-deformation.json",
+        "sha256": "b00149ed2666cdf332efd49a274a787bcaf64dc555cb558bf0d35a506b066c85"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "No attachments are declared and the FBX contains one armature and one mesh. Every plate, bracer and boot is part of the body mesh, so nothing detaches; the shield and axe the brief originally described are runtime gameplay assets and are deliberately absent from this body.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "40acc279cb6b7884fb5dcf96f7e23029850ab3140d794c7b4448a5400ca7097c"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Patched scrap-iron plating with rivet lines, a rope-and-leather belt and a bare scarred head follow the reference's construction and hand-painted contour treatment. Recorded deviation: the delivered patina is more saturated than the reference. The atlas shows brick-red rust mottling against pale blue-grey steel patches, while the reference paints the same two families as muted brown-copper and cooler grey. The hue families match; the saturation is higher and the brown has shifted toward red. Accepted for a mid-distance enemy rather than spending another revision on a colour balance, and recorded here so it is visible instead of silently shipped.",
+        "evidence": "MODEL_REVIEW-style.jpg",
+        "sha256": "d578d4d048b9405a7d413cdae63d9b41b194b158e652eac5c030388c71d047b9"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 11999-triangle decimation and the atlas keeps the plate seams, rivet lines and patch edges readable. The metal reads as flat painted plate rather than a glossy PBR surface.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "40acc279cb6b7884fb5dcf96f7e23029850ab3140d794c7b4448a5400ca7097c"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/model_review/418a74ac4f0244eb92dd5285c632f450/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/model_review/418a74ac4f0244eb92dd5285c632f450/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/model_review/418a74ac4f0244eb92dd5285c632f450/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/model_review/418a74ac4f0244eb92dd5285c632f450/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/model_review/418a74ac4f0244eb92dd5285c632f450/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/model_review/418a74ac4f0244eb92dd5285c632f450/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/model_review/418a74ac4f0244eb92dd5285c632f450/evidence-06.jpg",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/model_review/418a74ac4f0244eb92dd5285c632f450/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/model/inbox/684be765d6f14a0c836a176056c5a7c3-4214498c17fd9076bed2fd7ffb6eeddd1fd2af9a8cae7608f34a216fa38d9238.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/blender_process/ef83cc6a38cd4949b4fc2c38ea0a6d4b/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/blender_process/ef83cc6a38cd4949b4fc2c38ea0a6d4b/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/fbx_check/386f04e98b684b95906d98855f44b92b/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/fbx_check/386f04e98b684b95906d98855f44b92b/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/rig/0d802d1ce2f042d1bb8a6d02b6770309/export/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/rig/0d802d1ce2f042d1bb8a6d02b6770309/textures/tex_armored_warrior_3d_model_basecolor.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/rig/0d802d1ce2f042d1bb8a6d02b6770309/textures/tex_armored_warrior_3d_model_normal.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/rig/0d802d1ce2f042d1bb8a6d02b6770309/textures/tex_armored_warrior_3d_model_rm_metallic.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_4a6489e25e5b40958a97cea7c1e30c5e/rig/0d802d1ce2f042d1bb8a6d02b6770309/textures/tex_armored_warrior_3d_model_rm_roughness.png"
+  ]
+}

@@ -1,0 +1,890 @@
+{
+  "asset_id": "env_first_morning",
+  "revision": "batch4-6",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.png": "d0698402b0f24ecc0f07b232efda2a50ad2ae4146e207cabc9d183de22cd2db2",
+    "references/01-side.png": "441b8a6bf25217f1b1989be0965d082a47e869d31c2ad01c0e79ecf13d7860e1",
+    "references/02-back.png": "04bd5f4ed85eadf3aa47e1ea97bbfadf6c64d1f873d93acd4460ede9060addaa",
+    "raw_model/00-raw_model.glb": "f9bb6d84a7c1fc4c98d5aa2f5dae7457f1a6f0ef1143d575d24fe99a21a86f42",
+    "blend/00-asset.blend": "b64a7c1e961a61f9bff7a6eb82bfa139dc987cc3a4e6eaf30218fa3d5a6f66d8",
+    "preview/00-preview.png": "d1ad96e334df87bc909eb6adf027aed6c152b7ef76cce97be6ed8cb1d098abc6",
+    "reimport_report/00-report.json": "ebebb02b3ea6f9fb2667cb07bf11991e3942a7e168ae9c6d6d4924c71af1228b",
+    "reimport_report/01-blender.log": "595e88154a605ad45c494397fee85647821d0d0812f4164018d48e91e34e733c",
+    "delivery/model.fbx": "793cb5cd6db65335fafd7b9c664bd6de78fc4f0dfbd35b9f9ff30910d1bcb217",
+    "delivery/textures/texture_00.png": "677f325bf62dc54199da965e509bbf5b7ab74205901ec1e02d5aef8d5b2c08b4",
+    "delivery/textures/texture_01.png": "77096ae1dc43dd2d9c8535f2885962dac47418939cec575a81f017c12873ca1c",
+    "delivery/textures/texture_02.png": "b81577d2b0f8891d462c3054700dd60e3c4c65dabae1a27f3f9f9ce769766df9",
+    "delivery/textures/texture_03.png": "dc97884f5b398b4b6bf876e5997b176278f8f8b6977c02732019fa4e4171d540",
+    "delivery/textures/ocean_landscape_3d_model_rm_metallic_smoothness.png": "8390d577e03e4d32f54dab6906dd3e6b3689f23aba30a2bde34e9674f55881b8"
+  },
+  "contract_sha256": "5caff13b3f17361bb6d3f7cb7d544528622d0bb400963ea1b754834ab248d994",
+  "specification": {
+    "asset_id": "env_first_morning",
+    "revision": "batch4-6",
+    "asset_type": "environment",
+    "name": "First morning cutscene set",
+    "use": "true-ending cutscene set",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "first",
+      "morning",
+      "cutscene",
+      "set"
+    ],
+    "generation": {
+      "description": "A hand-painted MINIATURE DIORAMA of a dawn seascape, built as ONE SOLID PHYSICAL SET rather than a flat painting: a wide flat dark-grey sea surface on a low oval base with a visible rim; a single carved rune stone slab standing upright in the left foreground; a long low island-silhouette ridge on the horizon, raised slightly above the sea; and behind everything a tall curved backdrop wall painted as a grey tide-curtain sky split by a thin golden dawn light. The backdrop is part of the same solid object and joins the base, so the set has real depth. Hand-painted concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no soft studio render and no shadows cast on a backdrop. One diorama only: no characters, no boats, no extra buildings, no text on the stone. Version note: the same solid diorama, unchanged.",
+      "pose": "single diorama set seen from a three-quarter top-down angle, the whole solid set inside the frame, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "separate",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "image_model": "GPT Image 2.5",
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hand-painted MINIATURE DIORAMA of a dawn seascape, built as ONE SOLID PHYSICAL SET rather than a flat painting: a wide flat dark-grey sea surface on a low oval base with a visible rim; a single carved rune stone slab standing upright in the left foreground; a long low island-silhouette ridge on the horizon, raised slightly above the sea; and behind everything a tall curved backdrop wall painted as a grey tide-curtain sky split by a thin golden dawn light. The backdrop is part of the same solid object and joins the base, so the set has real depth. Hand-painted concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no soft studio render and no shadows cast on a backdrop. One diorama only: no characters, no boats, no extra buildings, no text on the stone. Version note: the same solid diorama, unchanged.\nPose: single diorama set seen from a three-quarter top-down angle, the whole solid set inside the frame, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hand-painted MINIATURE DIORAMA of a dawn seascape, built as ONE SOLID PHYSICAL SET rather than a flat painting: a wide flat dark-grey sea surface on a low oval base with a visible rim; a single carved rune stone slab standing upright in the left foreground; a long low island-silhouette ridge on the horizon, raised slightly above the sea; and behind everything a tall curved backdrop wall painted as a grey tide-curtain sky split by a thin golden dawn light. The backdrop is part of the same solid object and joins the base, so the set has real depth. Hand-painted concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no soft studio render and no shadows cast on a backdrop. One diorama only: no characters, no boats, no extra buildings, no text on the stone. Version note: the same solid diorama, unchanged.\nPose: single diorama set seen from a three-quarter top-down angle, the whole solid set inside the frame, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hand-painted MINIATURE DIORAMA of a dawn seascape, built as ONE SOLID PHYSICAL SET rather than a flat painting: a wide flat dark-grey sea surface on a low oval base with a visible rim; a single carved rune stone slab standing upright in the left foreground; a long low island-silhouette ridge on the horizon, raised slightly above the sea; and behind everything a tall curved backdrop wall painted as a grey tide-curtain sky split by a thin golden dawn light. The backdrop is part of the same solid object and joins the base, so the set has real depth. Hand-painted concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no soft studio render and no shadows cast on a backdrop. One diorama only: no characters, no boats, no extra buildings, no text on the stone. Version note: the same solid diorama, unchanged.\nPose: single diorama set seen from a three-quarter top-down angle, the whole solid set inside the frame, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 8000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": true,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 100.0
+    },
+    "unity_use": "true-ending cutscene set",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "f9bb6d84a7c1fc4c98d5aa2f5dae7457f1a6f0ef1143d575d24fe99a21a86f42",
+    "transport": "download",
+    "remote": "/workspace/generate/a0cf03dc-561e-4c51-9849-46439764a83f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/front.png",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/side.png",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/back.png"
+    },
+    "image_model": "GPT Image 2.5",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hand-painted MINIATURE DIORAMA of a dawn seascape, built as ONE SOLID PHYSICAL SET rather than a flat painting: a wide flat dark-grey sea surface on a low oval base with a visible rim; a single carved rune stone slab standing upright in the left foreground; a long low island-silhouette ridge on the horizon, raised slightly above the sea; and behind everything a tall curved backdrop wall painted as a grey tide-curtain sky split by a thin golden dawn light. The backdrop is part of the same solid object and joins the base, so the set has real depth. Hand-painted concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no soft studio render and no shadows cast on a backdrop. One diorama only: no characters, no boats, no extra buildings, no text on the stone. Version note: the same solid diorama, unchanged.\nPose: single diorama set seen from a three-quarter top-down angle, the whole solid set inside the frame, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hand-painted MINIATURE DIORAMA of a dawn seascape, built as ONE SOLID PHYSICAL SET rather than a flat painting: a wide flat dark-grey sea surface on a low oval base with a visible rim; a single carved rune stone slab standing upright in the left foreground; a long low island-silhouette ridge on the horizon, raised slightly above the sea; and behind everything a tall curved backdrop wall painted as a grey tide-curtain sky split by a thin golden dawn light. The backdrop is part of the same solid object and joins the base, so the set has real depth. Hand-painted concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no soft studio render and no shadows cast on a backdrop. One diorama only: no characters, no boats, no extra buildings, no text on the stone. Version note: the same solid diorama, unchanged.\nPose: single diorama set seen from a three-quarter top-down angle, the whole solid set inside the frame, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hand-painted MINIATURE DIORAMA of a dawn seascape, built as ONE SOLID PHYSICAL SET rather than a flat painting: a wide flat dark-grey sea surface on a low oval base with a visible rim; a single carved rune stone slab standing upright in the left foreground; a long low island-silhouette ridge on the horizon, raised slightly above the sea; and behind everything a tall curved backdrop wall painted as a grey tide-curtain sky split by a thin golden dawn light. The backdrop is part of the same solid object and joins the base, so the set has real depth. Hand-painted concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no soft studio render and no shadows cast on a backdrop. One diorama only: no characters, no boats, no extra buildings, no text on the stone. Version note: the same solid diorama, unchanged.\nPose: single diorama set seen from a three-quarter top-down angle, the whole solid set inside the frame, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/14b5cd6694ac4a96984b7cec1e935434/reference-metrics.json",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/cab1b731dcb540ed8376b3f61d282063/attachments-front.png",
+          "screenshot_sha256": "aacd2de4937149192e3d6ddef63739efe3e36c83cf6d6a8de4364aa9cfabad1b"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/front.png": "d0698402b0f24ecc0f07b232efda2a50ad2ae4146e207cabc9d183de22cd2db2"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "d0698402b0f24ecc0f07b232efda2a50ad2ae4146e207cabc9d183de22cd2db2"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/2f24b33ac5a7457cbbe398e52abd774a/attachments-side.png",
+          "screenshot_sha256": "13035f8be5c4dfc953bbb5c340e3a1ed1a02b414528b6fd273fbcc6c71149fa3"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/front.png": "d0698402b0f24ecc0f07b232efda2a50ad2ae4146e207cabc9d183de22cd2db2"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "d0698402b0f24ecc0f07b232efda2a50ad2ae4146e207cabc9d183de22cd2db2"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/2f24b33ac5a7457cbbe398e52abd774a/attachments-back.png",
+          "screenshot_sha256": "ea30e1620a42fedac4361767456ebfe2cbab4c7a20eaba1070f8c8c14237331e"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/a0cf03dc-561e-4c51-9849-46439764a83f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "eee49e831ade41b69f8286379a729c56",
+      "job_id": "job_6e08ec4d6a354e2c899704857e3b663d",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/cab1b731dcb540ed8376b3f61d282063/attachments-front.png",
+          "screenshot_sha256": "aacd2de4937149192e3d6ddef63739efe3e36c83cf6d6a8de4364aa9cfabad1b"
+        },
+        "attachment_evidence_sha256": "e58b3ba05de037f74723633e4f8417344467f44204cdebbc1f18b076b05b2788",
+        "model": "GPT Image 2.5",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hand-painted MINIATURE DIORAMA of a dawn seascape, built as ONE SOLID PHYSICAL SET rather than a flat painting: a wide flat dark-grey sea surface on a low oval base with a visible rim; a single carved rune stone slab standing upright in the left foreground; a long low island-silhouette ridge on the horizon, raised slightly above the sea; and behind everything a tall curved backdrop wall painted as a grey tide-curtain sky split by a thin golden dawn light. The backdrop is part of the same solid object and joins the base, so the set has real depth. Hand-painted concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no soft studio render and no shadows cast on a backdrop. One diorama only: no characters, no boats, no extra buildings, no text on the stone. Version note: the same solid diorama, unchanged.\nPose: single diorama set seen from a three-quarter top-down angle, the whole solid set inside the frame, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A hand-painted MINIATURE DIORAMA of a dawn seascape, built as ONE SOLID PHYSICAL",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "e1fba87ac377d1d22212df8b902e307c70d7873c577a7aa02aaad0313feaf042",
+      "intent_utc": "2026-12-16T09:06:19.045575+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/cab1b731dcb540ed8376b3f61d282063/before-front.json",
+      "remote": "feed:451fabce811e70c3",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/2f24b33ac5a7457cbbe398e52abd774a/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/front.png",
+        "sha256": "d0698402b0f24ecc0f07b232efda2a50ad2ae4146e207cabc9d183de22cd2db2"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "43d6f1cf1f3a4f89baf68784495cb563",
+      "job_id": "job_6e08ec4d6a354e2c899704857e3b663d",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/front.png": "d0698402b0f24ecc0f07b232efda2a50ad2ae4146e207cabc9d183de22cd2db2"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "d0698402b0f24ecc0f07b232efda2a50ad2ae4146e207cabc9d183de22cd2db2"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/2f24b33ac5a7457cbbe398e52abd774a/attachments-side.png",
+          "screenshot_sha256": "13035f8be5c4dfc953bbb5c340e3a1ed1a02b414528b6fd273fbcc6c71149fa3"
+        },
+        "attachment_evidence_sha256": "3f96ee6575a4b02bef2aa50b6c6f9827b3c5f5785d8eb3d8e4f6f84ed99834f9",
+        "model": "GPT Image 2.5",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hand-painted MINIATURE DIORAMA of a dawn seascape, built as ONE SOLID PHYSICAL SET rather than a flat painting: a wide flat dark-grey sea surface on a low oval base with a visible rim; a single carved rune stone slab standing upright in the left foreground; a long low island-silhouette ridge on the horizon, raised slightly above the sea; and behind everything a tall curved backdrop wall painted as a grey tide-curtain sky split by a thin golden dawn light. The backdrop is part of the same solid object and joins the base, so the set has real depth. Hand-painted concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no soft studio render and no shadows cast on a backdrop. One diorama only: no characters, no boats, no extra buildings, no text on the stone. Version note: the same solid diorama, unchanged.\nPose: single diorama set seen from a three-quarter top-down angle, the whole solid set inside the frame, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "A hand-painted MINIATURE DIORAMA of a dawn seascape, built as ONE SOLID PHYSICAL",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "e1fba87ac377d1d22212df8b902e307c70d7873c577a7aa02aaad0313feaf042",
+      "intent_utc": "2026-12-16T09:08:24.574543+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/2f24b33ac5a7457cbbe398e52abd774a/before-side.json",
+      "remote": "feed:56d16986e32b1820",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/2f24b33ac5a7457cbbe398e52abd774a/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/side.png",
+        "sha256": "441b8a6bf25217f1b1989be0965d082a47e869d31c2ad01c0e79ecf13d7860e1"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "e5034e2930534eb29656fd265df4e94d",
+      "job_id": "job_6e08ec4d6a354e2c899704857e3b663d",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/front.png": "d0698402b0f24ecc0f07b232efda2a50ad2ae4146e207cabc9d183de22cd2db2"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "d0698402b0f24ecc0f07b232efda2a50ad2ae4146e207cabc9d183de22cd2db2"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/2f24b33ac5a7457cbbe398e52abd774a/attachments-back.png",
+          "screenshot_sha256": "ea30e1620a42fedac4361767456ebfe2cbab4c7a20eaba1070f8c8c14237331e"
+        },
+        "attachment_evidence_sha256": "67ded19a8ea1b1152c6bd4268cccc2e257c7aa222715944b2b1e4f6e97731e65",
+        "model": "GPT Image 2.5",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hand-painted MINIATURE DIORAMA of a dawn seascape, built as ONE SOLID PHYSICAL SET rather than a flat painting: a wide flat dark-grey sea surface on a low oval base with a visible rim; a single carved rune stone slab standing upright in the left foreground; a long low island-silhouette ridge on the horizon, raised slightly above the sea; and behind everything a tall curved backdrop wall painted as a grey tide-curtain sky split by a thin golden dawn light. The backdrop is part of the same solid object and joins the base, so the set has real depth. Hand-painted concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no soft studio render and no shadows cast on a backdrop. One diorama only: no characters, no boats, no extra buildings, no text on the stone. Version note: the same solid diorama, unchanged.\nPose: single diorama set seen from a three-quarter top-down angle, the whole solid set inside the frame, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "A hand-painted MINIATURE DIORAMA of a dawn seascape, built as ONE SOLID PHYSICAL",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "e1fba87ac377d1d22212df8b902e307c70d7873c577a7aa02aaad0313feaf042",
+      "intent_utc": "2026-12-16T09:08:58.346846+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/2f24b33ac5a7457cbbe398e52abd774a/before-back.json",
+      "remote": "feed:7f6d9f212aa05cae",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/14b5cd6694ac4a96984b7cec1e935434/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/back.png",
+        "sha256": "04bd5f4ed85eadf3aa47e1ea97bbfadf6c64d1f873d93acd4460ede9060addaa"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "5967918db1fc4ed18653a457b7cbb7fc",
+      "job_id": "job_6e08ec4d6a354e2c899704857e3b663d",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/front.png": "d0698402b0f24ecc0f07b232efda2a50ad2ae4146e207cabc9d183de22cd2db2"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0b09c338-843a-4291-b199-cedb3cc15417",
+          "/workspace/generate/2cd1f596-6858-4933-93a0-7b2390f48a1a",
+          "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+          "/workspace/generate/45899ef9-21cd-43a2-8973-007037bab71d",
+          "/workspace/generate/4853ea12-69af-4d43-a365-3d28a8dd3ac7",
+          "/workspace/generate/593513de-2a8f-41ec-be7b-fa40849ed489",
+          "/workspace/generate/5f72ed4b-cb95-47e0-a878-8a8d68aae8c8",
+          "/workspace/generate/6464f00f-7dbf-48e9-b06d-a3f4b2c268fa",
+          "/workspace/generate/877a2dc3-f6a4-43db-a132-438e63a97365",
+          "/workspace/generate/8a437ec8-0845-4418-84f0-308e48f79357",
+          "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+          "/workspace/generate/8bab191a-6036-4de8-ab88-e864827bc24b",
+          "/workspace/generate/a78bbd56-5729-4318-9f5c-b0e6a94728b4",
+          "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+          "/workspace/generate/b1d651b2-fa8e-4b85-a0c7-5abcaee395fc",
+          "/workspace/generate/c512df31-88f4-48e0-a09c-713709f45b51",
+          "/workspace/generate/c58f835c-a690-4cb5-adc8-d7e1208623f8",
+          "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+          "/workspace/generate/e74b2d7d-45ae-4738-a9dc-15ac3ad66e2b",
+          "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "1b260a8e0fbb5414ea7a628d5fd590441de359db6ce54275692adfd1b737dec7",
+      "intent_utc": "2026-12-16T09:12:32.765354+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/model/fef2f8f26b4f4fda8b1206b3a870f4bf/before-model.json",
+      "remote": "/workspace/generate/a0cf03dc-561e-4c51-9849-46439764a83f",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/model/fef2f8f26b4f4fda8b1206b3a870f4bf/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/model/inbox/raw_model.glb",
+        "sha256": "f9bb6d84a7c1fc4c98d5aa2f5dae7457f1a6f0ef1143d575d24fe99a21a86f42"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 7200,
+        "before": 4999408,
+        "ratio": 0.00144
+      },
+      "dims_m": [
+        91.74833679199219,
+        100.0,
+        46.733070373535156
+      ],
+      "forward_aligned": {
+        "dims_after_m": [
+          91.7483,
+          100.0,
+          46.7331
+        ],
+        "end_widths_m": [
+          32.9171,
+          32.9974
+        ],
+        "long_axis": "x",
+        "rotation_deg": 90.0
+      },
+      "geometry_max_m": [
+        45.874168395996094,
+        50.0,
+        46.733070373535156
+      ],
+      "geometry_min_m": [
+        -45.874168395996094,
+        -50.0,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_6ffa1837-282e-4784-a28c-b965670157e3"
+      ],
+      "texture_downscale": {
+        "ocean_landscape_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "ocean_landscape_3d_model_normal.png": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "ocean_landscape_3d_model_rm.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "ocean_landscape_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "ocean_landscape_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "ocean_landscape_3d_model_rm_metallic",
+        "ocean_landscape_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 7200,
+      "vertices": 6816
+    },
+    "checks": [
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 8000,
+        "value": 7200
+      },
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 100.0,
+        "value": 100.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -50.0,
+          -45.8742,
+          0.0
+        ]
+      },
+      {
+        "name": "forward_aligned",
+        "status": "pass",
+        "threshold": "long axis onto Y, bow toward -Y",
+        "value": 90.0
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 7200
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 8000,
+        "value": 7200
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:ocean_landscape_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ocean_landscape_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ocean_landscape_3d_model_normal.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ocean_landscape_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 100.0,
+        "value": 100.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_6ffa1837-282e-4784-a28c-b965670157e3"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_6ffa1837-282e-4784-a28c-b965670157e3"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        91.74833679199219,
+        100.00000762939453,
+        46.733086148963594
+      ],
+      "geometry_max_m": [
+        45.874168395996094,
+        50.00000762939453,
+        46.73307800292969
+      ],
+      "geometry_min_m": [
+        -45.874168395996094,
+        -50.0,
+        -8.146033906086814e-06
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_6ffa1837-282e-4784-a28c-b965670157e3"
+      ],
+      "textures": 4,
+      "triangles": 7200,
+      "vertices": 6816
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 7200
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 8000,
+        "value": 7200
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:ocean_landscape_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ocean_landscape_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ocean_landscape_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ocean_landscape_3d_model_normal.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 100.0,
+        "value": 100.00000762939453
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          3.814697265625e-06,
+          -8.146033906086814e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_6ffa1837-282e-4784-a28c-b965670157e3"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_6ffa1837-282e-4784-a28c-b965670157e3"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 7200,
+        "value": 7200
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          91.74833679199219,
+          100.0,
+          46.733070373535156
+        ],
+        "value": [
+          91.74833679199219,
+          100.00000762939453,
+          46.733086148963594
+        ]
+      }
+    ],
+    "fbx_sha256": "793cb5cd6db65335fafd7b9c664bd6de78fc4f0dfbd35b9f9ff30910d1bcb217",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/blender_process/31edeaed74e64fa8b077bf8dcca1bbb1/textures/texture_00.png": "677f325bf62dc54199da965e509bbf5b7ab74205901ec1e02d5aef8d5b2c08b4",
+      "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/blender_process/31edeaed74e64fa8b077bf8dcca1bbb1/textures/texture_01.png": "77096ae1dc43dd2d9c8535f2885962dac47418939cec575a81f017c12873ca1c",
+      "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/blender_process/31edeaed74e64fa8b077bf8dcca1bbb1/textures/texture_02.png": "b81577d2b0f8891d462c3054700dd60e3c4c65dabae1a27f3f9f9ce769766df9",
+      "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/blender_process/31edeaed74e64fa8b077bf8dcca1bbb1/textures/texture_03.png": "dc97884f5b398b4b6bf876e5997b176278f8f8b6977c02732019fa4e4171d540",
+      "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/blender_process/31edeaed74e64fa8b077bf8dcca1bbb1/textures/ocean_landscape_3d_model_rm_metallic_smoothness.png": "8390d577e03e4d32f54dab6906dd3e6b3689f23aba30a2bde34e9674f55881b8"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "750b817c85a7842d6cef167e2e2433bb706fd4c435d4aab206c94bab592cfdba",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The 7200-triangle mesh keeps the whole diorama readable: oval base rim, curved dome wall, flat sea inside, carved stone slab and the low island ridge. Nothing merges into the wall at this budget, and the cutscene-set outline is clear from above.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "d1ad96e334df87bc909eb6adf027aed6c152b7ef76cce97be6ed8cb1d098abc6"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The source was normalised with forward -Y: report records forward_aligned 90 deg, dims 91.7 x 100 x 46.7 m, pivot base centre on the ground (origin_base_center z=0).",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "f08874cb68085e9491d0fd95c77dd394bf8c5e6ea1dc119874286fe482b931ef"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "pivot_at_origin measured [0,0,0] and size_m 100 m on the longest axis; the base sits at z=0 with the stage extending upward.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "f08874cb68085e9491d0fd95c77dd394bf8c5e6ea1dc119874286fe482b931ef"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "This asset is a standalone true-ending cutscene diorama, not a tiled environment module, so it is not placed on the modular grid: its 91.7 x 46.7 m footprint fits inside the 100 m cap with the base centred at the origin. Recorded as a cutscene-set scope decision, not a grid fit.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "f08874cb68085e9491d0fd95c77dd394bf8c5e6ea1dc119874286fe482b931ef"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "The decimated set is a single joined mesh with no visible cracks or detached panels in the render; the dome crown line is painted/carved detail, not a geometry seam.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "d1ad96e334df87bc909eb6adf027aed6c152b7ef76cce97be6ed8cb1d098abc6"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "One mesh object with no armature and no moving parts forms a solid closed stage: the oval base and dome wall are continuous, so the set has a stable collision shell for placement as cutscene dressing.",
+        "evidence": "MODEL_REVIEW-collision.json",
+        "sha256": "f08874cb68085e9491d0fd95c77dd394bf8c5e6ea1dc119874286fe482b931ef"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "The set is a diorama stage, not a traversable environment: the dome wall encloses the sea on three sides and the open front edge faces the cutscene camera. No walkable passage is required for a true-ending cutscene set, so the check is recorded as not applicable for this use rather than failed.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "d1ad96e334df87bc909eb6adf027aed6c152b7ef76cce97be6ed8cb1d098abc6"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "The painted base texture keeps the coastal ink-outline look: grey cloud masses with the golden dawn band, dark blue-grey sea and mossy stone. The washed-out Blender preview is the neutral lighting; the base map carries the intended palette.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "677f325bf62dc54199da965e509bbf5b7ab74205901ec1e02d5aef8d5b2c08b4"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 textures wired (base, normal, metallic, roughness) and valid UVs after the metallic-roughness split; the appearance is the painted dawn diorama rather than a flat untextured shape.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "77096ae1dc43dd2d9c8535f2885962dac47418939cec575a81f017c12873ca1c"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/model_review/34afe448ba0e44fe9c22a36b30fe9fdc/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/model_review/34afe448ba0e44fe9c22a36b30fe9fdc/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/model_review/34afe448ba0e44fe9c22a36b30fe9fdc/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/model_review/34afe448ba0e44fe9c22a36b30fe9fdc/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/model_review/34afe448ba0e44fe9c22a36b30fe9fdc/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/model_review/34afe448ba0e44fe9c22a36b30fe9fdc/evidence-05.json",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/model_review/34afe448ba0e44fe9c22a36b30fe9fdc/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/model_review/34afe448ba0e44fe9c22a36b30fe9fdc/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/model_review/34afe448ba0e44fe9c22a36b30fe9fdc/evidence-08.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/front.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/side.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/reference/inbox/back.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/model/inbox/raw_model.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/blender_process/31edeaed74e64fa8b077bf8dcca1bbb1/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/blender_process/31edeaed74e64fa8b077bf8dcca1bbb1/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/fbx_check/822003f9c91f448b80a93a6c212b0053/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/fbx_check/822003f9c91f448b80a93a6c212b0053/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/blender_process/31edeaed74e64fa8b077bf8dcca1bbb1/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/blender_process/31edeaed74e64fa8b077bf8dcca1bbb1/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/blender_process/31edeaed74e64fa8b077bf8dcca1bbb1/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/blender_process/31edeaed74e64fa8b077bf8dcca1bbb1/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/blender_process/31edeaed74e64fa8b077bf8dcca1bbb1/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6e08ec4d6a354e2c899704857e3b663d/blender_process/31edeaed74e64fa8b077bf8dcca1bbb1/textures/ocean_landscape_3d_model_rm_metallic_smoothness.png"
+  ]
+}

@@ -1,0 +1,789 @@
+{
+  "asset_id": "env_no_day_island",
+  "revision": "batch4-2",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "13f2996b24da95b7dd42fc66e2190f36008ba8f56b0d8b4a3b66f7e5e52c0281",
+    "references/01-side.jpeg": "3db9e8d8946d7d799d7012737dae57a043112b09db8b20cf3a17f670ab91a23c",
+    "references/02-back.jpeg": "1ce92174f13675fe5da2169cb879edae787ce853affd81870682e86107d6be83",
+    "raw_model/00-53b225610dad432c961c479e77c63509-b3a26f660936394492f123a03ef5cffaf1d2d5e467d8776d06135270beb30b1f.glb": "b3a26f660936394492f123a03ef5cffaf1d2d5e467d8776d06135270beb30b1f",
+    "blend/00-asset.blend": "711c94d21689ca29905c371145f174ad2692d259c0545c5005dd25b3c9e9c42f",
+    "preview/00-preview.png": "16c64b053a6881e367549603c8ff7e569b57f84d1edbf5d7b3212dfd49b63dad",
+    "reimport_report/00-report.json": "e2984a5f7e25dfd2eb2de75f4485597aa2958e0f57beddb65bd8e725d13f7068",
+    "reimport_report/01-blender.log": "5c90cd6309618a370cddd8ea621405b1907b668d9335d0b75129d05db53102c2",
+    "delivery/model.fbx": "32d583c80df957a803807f257b79a85809825f9cacf2f6fbb9904366d01eae3a",
+    "delivery/textures/texture_00.png": "bea6b94ee0bf0ac25a5978ee8663eeaf79e47c5cf03d633384be39fe2ade17ac",
+    "delivery/textures/texture_01.png": "ef2e160aa1f45f7ec110baa805698d49cf301fdd5e147dd736dddaf610b91ef0",
+    "delivery/textures/texture_02.png": "7cdef441e71ad4d4f22acda0a76e24dfe99244dc83d01b829975bc26b02975f3",
+    "delivery/textures/texture_03.png": "3a09a2fcb7e16dead650b9c6b34cb4c39190f19e965de14c9f718bd8070784f9",
+    "delivery/textures/island_lagoon_3d_model_rm_metallic_smoothness.png": "8f95812bc4ec5158be015304f99aa6b808959db5672efb1cbd4c8d9c9cb692a2"
+  },
+  "contract_sha256": "c12626bad3bf9369cf530f1e79f0a94bccaa0e20e4bc74030813b627b9e12d8c",
+  "specification": {
+    "asset_id": "env_no_day_island",
+    "revision": "batch4-2",
+    "asset_type": "environment",
+    "name": "No-Day Island overview",
+    "use": "macro island terrain shell",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "day",
+      "island",
+      "overview"
+    ],
+    "generation": {
+      "description": "A single black volcanic caldera island flooded by the sea, seen as a giant ring of basalt plugs with concentric reef shelves around it and a dark deep-water ring; fog wall on the horizon; a few suspended wave crests and seabirds near the breach. Render the island mass only, as one isolated landform floating on plain water, no boats, no buildings, no labels, no map lines, no second island. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the last images drew a ruined stone archway instead of the island. No archway, no doorway, no gate, no building and no rubble pile: the subject is a whole island seen from a high angle, a broad flooded volcanic crater with a broken ring of dark basalt cliffs around a lagoon, shallow reefs and a dark deep-water ring, a fog bank on the horizon and a few small ship silhouettes. It is one landscape module, wide and low, with the sea as its base. Flat hand-painted art with ink contours, no shadow, no hand, no text.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA single black volcanic caldera island flooded by the sea, seen as a giant ring of basalt plugs with concentric reef shelves around it and a dark deep-water ring; fog wall on the horizon; a few suspended wave crests and seabirds near the breach. Render the island mass only, as one isolated landform floating on plain water, no boats, no buildings, no labels, no map lines, no second island. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the last images drew a ruined stone archway instead of the island. No archway, no doorway, no gate, no building and no rubble pile: the subject is a whole island seen from a high angle, a broad flooded volcanic crater with a broken ring of dark basalt cliffs around a lagoon, shallow reefs and a dark deep-water ring, a fog bank on the horizon and a few small ship silhouettes. It is one landscape module, wide and low, with the sea as its base. Flat hand-painted art with ink contours, no shadow, no hand, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA single black volcanic caldera island flooded by the sea, seen as a giant ring of basalt plugs with concentric reef shelves around it and a dark deep-water ring; fog wall on the horizon; a few suspended wave crests and seabirds near the breach. Render the island mass only, as one isolated landform floating on plain water, no boats, no buildings, no labels, no map lines, no second island. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the last images drew a ruined stone archway instead of the island. No archway, no doorway, no gate, no building and no rubble pile: the subject is a whole island seen from a high angle, a broad flooded volcanic crater with a broken ring of dark basalt cliffs around a lagoon, shallow reefs and a dark deep-water ring, a fog bank on the horizon and a few small ship silhouettes. It is one landscape module, wide and low, with the sea as its base. Flat hand-painted art with ink contours, no shadow, no hand, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA single black volcanic caldera island flooded by the sea, seen as a giant ring of basalt plugs with concentric reef shelves around it and a dark deep-water ring; fog wall on the horizon; a few suspended wave crests and seabirds near the breach. Render the island mass only, as one isolated landform floating on plain water, no boats, no buildings, no labels, no map lines, no second island. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the last images drew a ruined stone archway instead of the island. No archway, no doorway, no gate, no building and no rubble pile: the subject is a whole island seen from a high angle, a broad flooded volcanic crater with a broken ring of dark basalt cliffs around a lagoon, shallow reefs and a dark deep-water ring, a fog bank on the horizon and a few small ship silhouettes. It is one landscape module, wide and low, with the sea as its base. Flat hand-painted art with ink contours, no shadow, no hand, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 100.0
+    },
+    "unity_use": "macro island terrain shell",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "b3a26f660936394492f123a03ef5cffaf1d2d5e467d8776d06135270beb30b1f",
+    "transport": "download",
+    "remote": "/workspace/generate/67e95b6a-4cb3-48f4-b577-2474fd3db321",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA single black volcanic caldera island flooded by the sea, seen as a giant ring of basalt plugs with concentric reef shelves around it and a dark deep-water ring; fog wall on the horizon; a few suspended wave crests and seabirds near the breach. Render the island mass only, as one isolated landform floating on plain water, no boats, no buildings, no labels, no map lines, no second island. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the last images drew a ruined stone archway instead of the island. No archway, no doorway, no gate, no building and no rubble pile: the subject is a whole island seen from a high angle, a broad flooded volcanic crater with a broken ring of dark basalt cliffs around a lagoon, shallow reefs and a dark deep-water ring, a fog bank on the horizon and a few small ship silhouettes. It is one landscape module, wide and low, with the sea as its base. Flat hand-painted art with ink contours, no shadow, no hand, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/b7986bc2ff8a499d852ae8a49d20f817/reference-metrics.json",
+    "base": {
+      "operation_id": "3eea4d4cc6934a8f9837c05188badcf1",
+      "remote": "feed:4ad2c4ac1a87a3db"
+    },
+    "multiview": {
+      "operation_id": "84e89af6f841407fa8d579bb10e9c8b8",
+      "remote": "multiview:feed:4ad2c4ac1a87a3db",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/67e95b6a-4cb3-48f4-b577-2474fd3db321",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "3eea4d4cc6934a8f9837c05188badcf1",
+      "job_id": "job_8f9176129b3847fead13bdb7aeb397d7",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/5ff669e7236f4d54a0347ee249e69188/attachments-base.png",
+          "screenshot_sha256": "0f4301eeeb4a72088bbc42b9462639175bea820436fe5df43f0b0da9f04f5fb5"
+        },
+        "attachment_evidence_sha256": "cc490990d8cc9b54c0ebc4440c6b216afd7b77e56236fd4a50854b933ba69f63",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA single black volcanic caldera island flooded by the sea, seen as a giant ring of basalt plugs with concentric reef shelves around it and a dark deep-water ring; fog wall on the horizon; a few suspended wave crests and seabirds near the breach. Render the island mass only, as one isolated landform floating on plain water, no boats, no buildings, no labels, no map lines, no second island. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the last images drew a ruined stone archway instead of the island. No archway, no doorway, no gate, no building and no rubble pile: the subject is a whole island seen from a high angle, a broad flooded volcanic crater with a broken ring of dark basalt cliffs around a lagoon, shallow reefs and a dark deep-water ring, a fog bank on the horizon and a few small ship silhouettes. It is one landscape module, wide and low, with the sea as its base. Flat hand-painted art with ink contours, no shadow, no hand, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A single black volcanic caldera island flooded by the sea, seen as a giant ring ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "f38005006c241794a3c1d514d6c524f232e1a48ad6a2489112511cddf18d2f59",
+      "intent_utc": "2026-12-14T03:16:43.062433+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/5ff669e7236f4d54a0347ee249e69188/before-base.json",
+      "remote": "feed:4ad2c4ac1a87a3db",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/fb01ee7f77a94d5d9385b8aab0d96768/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "84e89af6f841407fa8d579bb10e9c8b8",
+      "job_id": "job_8f9176129b3847fead13bdb7aeb397d7",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:4ad2c4ac1a87a3db",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.13 18:45": 1,
+          "2026.12.13 18:29": 1,
+          "2026.12.13 18:20": 1,
+          "2026.12.13 10:16": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/inbox/front.jpeg",
+            "sha256": "13f2996b24da95b7dd42fc66e2190f36008ba8f56b0d8b4a3b66f7e5e52c0281",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/inbox/side.jpeg",
+            "sha256": "3db9e8d8946d7d799d7012737dae57a043112b09db8b20cf3a17f670ab91a23c",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/inbox/back.jpeg",
+            "sha256": "1ce92174f13675fe5da2169cb879edae787ce853affd81870682e86107d6be83",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "f38005006c241794a3c1d514d6c524f232e1a48ad6a2489112511cddf18d2f59",
+      "intent_utc": "2026-12-14T03:35:11.529936+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/fb01ee7f77a94d5d9385b8aab0d96768/before-multiview.json",
+      "remote": "multiview:feed:4ad2c4ac1a87a3db",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/9033cdefa0984580acc83eaf382fa259/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "53b225610dad432c961c479e77c63509",
+      "job_id": "job_8f9176129b3847fead13bdb7aeb397d7",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/inbox/front.jpeg": "13f2996b24da95b7dd42fc66e2190f36008ba8f56b0d8b4a3b66f7e5e52c0281"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/1822343b-aa6c-467a-98f2-b27754e02626",
+          "/workspace/generate/2999148c-2f47-4e8e-8d4c-7a0ee59127e7",
+          "/workspace/generate/2e8df997-aad6-4d02-b697-54d475a54130",
+          "/workspace/generate/2fd7d48f-c1f7-491b-a392-1945e5772447",
+          "/workspace/generate/32b06b56-d1fa-4173-a0c2-eaefad293212",
+          "/workspace/generate/62546e24-a506-4dd4-91de-498cb3ff2c63",
+          "/workspace/generate/6c428c1f-beeb-4e72-8da9-465d50afd3fa",
+          "/workspace/generate/7b4c0599-9cc2-4d9e-b0fa-969e46b16dce",
+          "/workspace/generate/9029f831-db71-437f-abdf-c7b18661fd14",
+          "/workspace/generate/923ff600-817d-4fc6-8dd9-29508fb6d991",
+          "/workspace/generate/92c56f85-a205-4cfd-84cc-5d5b0858bf78",
+          "/workspace/generate/965f1497-381f-4157-adca-fe63eea6fb82",
+          "/workspace/generate/a0cc62c9-6cd4-49a4-92cb-01376ce7f1af",
+          "/workspace/generate/a9f277db-e8bd-4fbe-b31b-e4e217fda360",
+          "/workspace/generate/aab9615e-625b-490a-8d10-c49df40e2eb1",
+          "/workspace/generate/bdf6a836-b68e-40cc-a07a-fb214963353f",
+          "/workspace/generate/bf9164a9-5df9-4986-b418-43688c29b3ff",
+          "/workspace/generate/cbe55c63-5431-4685-bb85-25ea8d67fdba",
+          "/workspace/generate/ed5fec37-0786-4f44-afad-1cf662d7491c",
+          "/workspace/generate/f0843b13-ad69-49d2-8876-caa271f6eb33",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "146eeb0dc9f94554445b1aca74d2c580db5a2c2d5c500b2e583df4a2767d7b22",
+      "intent_utc": "2026-12-14T03:43:01.603395+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/model/05e55a00723d4591a8112239c0737df9/before-model.json",
+      "remote": "/workspace/generate/67e95b6a-4cb3-48f4-b577-2474fd3db321",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/model/05e55a00723d4591a8112239c0737df9/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/model/inbox/53b225610dad432c961c479e77c63509-b3a26f660936394492f123a03ef5cffaf1d2d5e467d8776d06135270beb30b1f.glb",
+        "sha256": "b3a26f660936394492f123a03ef5cffaf1d2d5e467d8776d06135270beb30b1f"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        99.64480590820312,
+        100.0,
+        18.721778869628906
+      ],
+      "forward_aligned": {
+        "dims_after_m": [
+          99.6448,
+          100.0,
+          18.7218
+        ],
+        "end_widths_m": [
+          35.5076,
+          34.9842
+        ],
+        "long_axis": "x",
+        "rotation_deg": -90.0
+      },
+      "geometry_max_m": [
+        49.82240295410156,
+        50.0,
+        18.721778869628906
+      ],
+      "geometry_min_m": [
+        -49.82240295410156,
+        -50.0,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_aa26b4ae-7009-48a4-9f54-bd15653e38b4"
+      ],
+      "texture_downscale": {
+        "island_lagoon_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "island_lagoon_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "island_lagoon_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "island_lagoon_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "island_lagoon_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "island_lagoon_3d_model_rm_metallic",
+        "island_lagoon_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 13497
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 100.0,
+        "value": 100.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -50.0,
+          -49.8224,
+          0.0
+        ]
+      },
+      {
+        "name": "forward_aligned",
+        "status": "pass",
+        "threshold": "long axis onto Y, bow toward -Y",
+        "value": -90.0
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:island_lagoon_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:island_lagoon_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:island_lagoon_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:island_lagoon_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 100.0,
+        "value": 100.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_aa26b4ae-7009-48a4-9f54-bd15653e38b4"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_aa26b4ae-7009-48a4-9f54-bd15653e38b4"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        99.64480590820312,
+        100.00000381469727,
+        18.721794645057344
+      ],
+      "geometry_max_m": [
+        49.82240295410156,
+        50.000003814697266,
+        18.721786499023438
+      ],
+      "geometry_min_m": [
+        -49.82240295410156,
+        -50.0,
+        -8.146033906086814e-06
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_aa26b4ae-7009-48a4-9f54-bd15653e38b4"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 13497
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:island_lagoon_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:island_lagoon_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:island_lagoon_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:island_lagoon_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 100.0,
+        "value": 100.00000381469727
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          1.9073486328125e-06,
+          -8.146033906086814e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_aa26b4ae-7009-48a4-9f54-bd15653e38b4"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_aa26b4ae-7009-48a4-9f54-bd15653e38b4"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          99.64480590820312,
+          100.0,
+          18.721778869628906
+        ],
+        "value": [
+          99.64480590820312,
+          100.00000381469727,
+          18.721794645057344
+        ]
+      }
+    ],
+    "fbx_sha256": "32d583c80df957a803807f257b79a85809825f9cacf2f6fbb9904366d01eae3a",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/blender_process/d94b444e7fd7455b9ebc2af759666195/textures/texture_00.png": "bea6b94ee0bf0ac25a5978ee8663eeaf79e47c5cf03d633384be39fe2ade17ac",
+      "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/blender_process/d94b444e7fd7455b9ebc2af759666195/textures/texture_01.png": "ef2e160aa1f45f7ec110baa805698d49cf301fdd5e147dd736dddaf610b91ef0",
+      "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/blender_process/d94b444e7fd7455b9ebc2af759666195/textures/texture_02.png": "7cdef441e71ad4d4f22acda0a76e24dfe99244dc83d01b829975bc26b02975f3",
+      "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/blender_process/d94b444e7fd7455b9ebc2af759666195/textures/texture_03.png": "3a09a2fcb7e16dead650b9c6b34cb4c39190f19e965de14c9f718bd8070784f9",
+      "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/blender_process/d94b444e7fd7455b9ebc2af759666195/textures/island_lagoon_3d_model_rm_metallic_smoothness.png": "8f95812bc4ec5158be015304f99aa6b808959db5672efb1cbd4c8d9c9cb692a2"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "4966ebbc84d3236b918f464eeb469da0a8a860765a73c3f6400987a10e1d6aa9",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one flooded volcanic island: a broken ring of dark cliff plugs around a pale turquoise lagoon with reef shelves and surrounding shallow sea. The outline closes around the island and its water base.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "16c64b053a6881e367549603c8ff7e569b57f84d1edbf5d7b3212dfd49b63dad"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The island lies flat with the lagoon up and the cliff gap at the front, matching the accepted reference; the pipeline aligned the long axis to the world forward with a 90-degree yaw so the module composes correctly.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "e2984a5f7e25dfd2eb2de75f4485597aa2958e0f57beddb65bd8e725d13f7068"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports base_center origin with the base at Y=0 and a symmetric footprint (99.6 x 100 m), so the island can be placed at sea level without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "e2984a5f7e25dfd2eb2de75f4485597aa2958e0f57beddb65bd8e725d13f7068"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "The normalised footprint measures 99.64 x 100.0 m, so the module fits the 100 m environment cell with under 0.4% deviation on its longer axis and no rotation drift after the forward alignment.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "e2984a5f7e25dfd2eb2de75f4485597aa2958e0f57beddb65bd8e725d13f7068"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "The outer sea disc ends in a closed rim at the module boundary with no ragged edge or exposed underside, so adjacent water or beach modules can abut without a visible gap.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "16c64b053a6881e367549603c8ff7e569b57f84d1edbf5d7b3212dfd49b63dad"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The request declares a mesh collider for this environment module and the delivered surface is a closed 12000-triangle island shell, so the UNITY step can attach the terrain collision directly; the prefab itself is assembled by that step.",
+        "evidence": "MODEL_REVIEW-collision.json",
+        "sha256": "be1107bfd7b3526084790f887be73b97d6e911f962c51b60be99db5c5e46deb6"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "The cliff ring has a clear water channel at the front, matching the reference gap, so a boat route can enter the lagoon; the passage is open on the mesh and no geometry blocks it.",
+        "evidence": "MODEL_REVIEW-passage.jpeg",
+        "sha256": "13f2996b24da95b7dd42fc66e2190f36008ba8f56b0d8b4a3b66f7e5e52c0281"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Dark basalt cliffs, turquoise lagoon and pale reef shelves follow the hand-painted reference palette; the 12k mesh keeps the ring readable at island scale.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "16c64b053a6881e367549603c8ff7e569b57f84d1edbf5d7b3212dfd49b63dad"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "Four textures (baseColor, normal, metallic and roughness at 1024) are present, UV-mapped and shared by the single material; rock, water and reef tones read on the mesh with no white voids on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "bea6b94ee0bf0ac25a5978ee8663eeaf79e47c5cf03d633384be39fe2ade17ac"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/model_review/f7fcc9bbd94845998528695d86d870fe/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/model_review/f7fcc9bbd94845998528695d86d870fe/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/model_review/f7fcc9bbd94845998528695d86d870fe/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/model_review/f7fcc9bbd94845998528695d86d870fe/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/model_review/f7fcc9bbd94845998528695d86d870fe/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/model_review/f7fcc9bbd94845998528695d86d870fe/evidence-05.json",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/model_review/f7fcc9bbd94845998528695d86d870fe/evidence-06.jpeg",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/model_review/f7fcc9bbd94845998528695d86d870fe/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/model_review/f7fcc9bbd94845998528695d86d870fe/evidence-08.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/model/inbox/53b225610dad432c961c479e77c63509-b3a26f660936394492f123a03ef5cffaf1d2d5e467d8776d06135270beb30b1f.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/blender_process/d94b444e7fd7455b9ebc2af759666195/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/blender_process/d94b444e7fd7455b9ebc2af759666195/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/fbx_check/25bde80cbd694a0498db75597654636b/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/fbx_check/25bde80cbd694a0498db75597654636b/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/blender_process/d94b444e7fd7455b9ebc2af759666195/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/blender_process/d94b444e7fd7455b9ebc2af759666195/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/blender_process/d94b444e7fd7455b9ebc2af759666195/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/blender_process/d94b444e7fd7455b9ebc2af759666195/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/blender_process/d94b444e7fd7455b9ebc2af759666195/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_8f9176129b3847fead13bdb7aeb397d7/blender_process/d94b444e7fd7455b9ebc2af759666195/textures/island_lagoon_3d_model_rm_metallic_smoothness.png"
+  ]
+}

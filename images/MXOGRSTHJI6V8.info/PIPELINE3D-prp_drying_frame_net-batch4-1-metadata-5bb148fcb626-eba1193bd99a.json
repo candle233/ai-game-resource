@@ -1,0 +1,753 @@
+{
+  "asset_id": "prp_drying_frame_net",
+  "revision": "batch4-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "26a67ba1b5a6e47f1adeb045ac1c237938f53ac4a66e7891c8b2698573836d8c",
+    "references/01-side.jpeg": "f7cddb8632796c2be213a16dcd4cf172cf62bb4111b30a357b1a4558ca449b19",
+    "references/02-back.jpeg": "7200f8fbcd5ec2b2a0e2047247559379323953cbea831eee5a04bf9aa01b1b11",
+    "raw_model/00-2341a5d5ed2d4c7b92da11d1aa28f9d4-1f2f527461643ce045b871c2b3507c4f1235e12bc04da1bf599fa5b2473dc9f0.glb": "1f2f527461643ce045b871c2b3507c4f1235e12bc04da1bf599fa5b2473dc9f0",
+    "blend/00-asset.blend": "65d53c96855207310c75901ad832efa72f5f348978d76bc36485ac9574c07829",
+    "preview/00-preview.png": "67a8280fc81dde291317b80bf1e725fa0ec1b1a3155a4aae414a14e87242e5d8",
+    "reimport_report/00-report.json": "b51a606866f5ec36570cfe68123dc2a7b615aca74f8a80cf0a42ce564cdc5a95",
+    "reimport_report/01-blender.log": "3073b38ec713cb7c635732489395399a6cf3f2fe03440416b7254e659ddda6f8",
+    "delivery/model.fbx": "cf2b7e2c8d869a95022c6cc530da954a057db5816e0bf4905a03abea7629a77f",
+    "delivery/textures/texture_00.png": "0435d1c0c22a4908c2cd5f8dd9a9dac5b97fd800ab1777fb6b4ca74c5ed43cdb",
+    "delivery/textures/texture_01.png": "d87d1b6da0f1c1dee7631f4a78156d9230878b56d6a2eaeef3e5ca1c2be133c2",
+    "delivery/textures/texture_02.png": "5c0bd23307ff26ae6f1f7655ae04882491f5d2af56b8fee9d852f09aa8afc7e4",
+    "delivery/textures/texture_03.png": "6a410a5a9463c194576eb0d826d6f1dc8977dd5ff24aae8a9d13734e60120fbd",
+    "delivery/textures/fishing_net_3d_model_rm_metallic_smoothness.png": "042faa6e6f5535231cd13431a85796735a009d32e697df9e9af0ac2e34ed4583"
+  },
+  "contract_sha256": "814e80c7dcdb8bb674ca6a49f2b031c58e0edaa10a746ca1967e674729c301f2",
+  "specification": {
+    "asset_id": "prp_drying_frame_net",
+    "revision": "batch4-1",
+    "asset_type": "prop",
+    "name": "Drying frame and hemp net",
+    "use": "environment detail group",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "drying",
+      "frame",
+      "and",
+      "hemp",
+      "net"
+    ],
+    "generation": {
+      "description": "A coastal village drying frame: two lashed driftwood posts braced by a crossbeam, a coarse hemp net draped over the beam and hanging in a sagging pouch, with a short rope tie at each post and a coil of mooring rope on the sand at one foot. One frame group only, the net clearly a woven lattice with visible openings between cords, no bird, no anchor, no buildings, no people, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA coastal village drying frame: two lashed driftwood posts braced by a crossbeam, a coarse hemp net draped over the beam and hanging in a sagging pouch, with a short rope tie at each post and a coil of mooring rope on the sand at one foot. One frame group only, the net clearly a woven lattice with visible openings between cords, no bird, no anchor, no buildings, no people, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA coastal village drying frame: two lashed driftwood posts braced by a crossbeam, a coarse hemp net draped over the beam and hanging in a sagging pouch, with a short rope tie at each post and a coil of mooring rope on the sand at one foot. One frame group only, the net clearly a woven lattice with visible openings between cords, no bird, no anchor, no buildings, no people, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA coastal village drying frame: two lashed driftwood posts braced by a crossbeam, a coarse hemp net draped over the beam and hanging in a sagging pouch, with a short rope tie at each post and a coil of mooring rope on the sand at one foot. One frame group only, the net clearly a woven lattice with visible openings between cords, no bird, no anchor, no buildings, no people, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 4000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 2.5
+    },
+    "unity_use": "environment detail group",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "1f2f527461643ce045b871c2b3507c4f1235e12bc04da1bf599fa5b2473dc9f0",
+    "transport": "download",
+    "remote": "/workspace/generate/c82b9ef9-89e6-4f2f-94f4-64f9f058bfb3",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA coastal village drying frame: two lashed driftwood posts braced by a crossbeam, a coarse hemp net draped over the beam and hanging in a sagging pouch, with a short rope tie at each post and a coil of mooring rope on the sand at one foot. One frame group only, the net clearly a woven lattice with visible openings between cords, no bird, no anchor, no buildings, no people, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/088df61b079348699dd31258b20baefa/reference-metrics.json",
+    "base": {
+      "operation_id": "41f42e09d9074b659360086d3192585c",
+      "remote": "feed:af38fc078b77a639"
+    },
+    "multiview": {
+      "operation_id": "d5012e0a8ebd407bbff771bf8fddb1d1",
+      "remote": "multiview:feed:af38fc078b77a639",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/c82b9ef9-89e6-4f2f-94f4-64f9f058bfb3",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "41f42e09d9074b659360086d3192585c",
+      "job_id": "job_1c390350b4804062ab690b9646e239cd",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/3f168eaeccd340c9a675143e8006e3a3/attachments-base.png",
+          "screenshot_sha256": "a95ce0a023d084791ef2340832919951784ca429c04847e94d69e3db05463267"
+        },
+        "attachment_evidence_sha256": "ae659d41fbf118e7bf5906b7e07ef1eed13a0d36cfc128e2135070d8174dae29",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA coastal village drying frame: two lashed driftwood posts braced by a crossbeam, a coarse hemp net draped over the beam and hanging in a sagging pouch, with a short rope tie at each post and a coil of mooring rope on the sand at one foot. One frame group only, the net clearly a woven lattice with visible openings between cords, no bird, no anchor, no buildings, no people, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A coastal village drying frame: two lashed driftwood posts braced by a crossbeam",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "3ca50ff84943e5aacbe1da302f6e85e2af7676bbaaee71ba09fc46d4fba8f278",
+      "intent_utc": "2026-12-15T07:27:59.345985+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/3f168eaeccd340c9a675143e8006e3a3/before-base.json",
+      "remote": "feed:af38fc078b77a639",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/048a3e2f73c54152a43bdbc184a60138/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "d5012e0a8ebd407bbff771bf8fddb1d1",
+      "job_id": "job_1c390350b4804062ab690b9646e239cd",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:af38fc078b77a639",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 22:48": 1,
+          "2026.12.14 21:45": 1,
+          "2026.12.14 21:06": 1,
+          "2026.12.14 20:39": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/inbox/front.jpeg",
+            "sha256": "26a67ba1b5a6e47f1adeb045ac1c237938f53ac4a66e7891c8b2698573836d8c",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/inbox/side.jpeg",
+            "sha256": "f7cddb8632796c2be213a16dcd4cf172cf62bb4111b30a357b1a4558ca449b19",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/inbox/back.jpeg",
+            "sha256": "7200f8fbcd5ec2b2a0e2047247559379323953cbea831eee5a04bf9aa01b1b11",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "3ca50ff84943e5aacbe1da302f6e85e2af7676bbaaee71ba09fc46d4fba8f278",
+      "intent_utc": "2026-12-15T07:31:02.142653+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/048a3e2f73c54152a43bdbc184a60138/before-multiview.json",
+      "remote": "multiview:feed:af38fc078b77a639",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/088df61b079348699dd31258b20baefa/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "2341a5d5ed2d4c7b92da11d1aa28f9d4",
+      "job_id": "job_1c390350b4804062ab690b9646e239cd",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/inbox/front.jpeg": "26a67ba1b5a6e47f1adeb045ac1c237938f53ac4a66e7891c8b2698573836d8c"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/01427f86-840e-4b9e-8a98-6096adbf4583",
+          "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+          "/workspace/generate/17be2a56-a894-4e7b-89ac-0cfc366e44cf",
+          "/workspace/generate/30d075bf-6583-49bf-b208-e70425fe3d6e",
+          "/workspace/generate/31adc316-f1bd-43bd-a1e4-16bebe2e82b7",
+          "/workspace/generate/38d6464a-22e5-446a-81b8-c1f5385c1e49",
+          "/workspace/generate/4784ce9d-7f35-4dcf-bc8a-d3d31702e1dc",
+          "/workspace/generate/4e04a400-4c5e-43b0-acb9-fd642b7acca4",
+          "/workspace/generate/5338e926-1721-4889-8580-25b9262918b7",
+          "/workspace/generate/5520acc9-9590-43b7-b1ef-07d7b77e69fc",
+          "/workspace/generate/5cde0739-0cb7-4ec4-a630-c0dd84ebfbba",
+          "/workspace/generate/8ad830a3-88bf-45bb-a49b-debced247013",
+          "/workspace/generate/906e03ef-7028-4d7a-b121-3d3bae490466",
+          "/workspace/generate/94c906af-62ef-4fc0-9949-41f4dee2c166",
+          "/workspace/generate/cbd6e0f7-9a0e-4404-84b2-25a13645f292",
+          "/workspace/generate/d2f014e6-3257-4a4e-8834-9b203c8c2336",
+          "/workspace/generate/d50951e3-a928-47aa-9072-c4a0d944d96d",
+          "/workspace/generate/e2818fd3-00be-4e73-aeeb-3344c9ac3dba",
+          "/workspace/generate/ece738e6-d235-48b6-a0e4-b60113eb10b5",
+          "/workspace/generate/f016d81b-4dbd-4377-b97c-706db07ba901",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "467a8ed99194e940691826899747cb3efc0ddd2faf914834d0d8428d845c92b6",
+      "intent_utc": "2026-12-15T08:12:46.333308+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/model/dc45dc76b2db434da6ec2739b6140bf3/before-model.json",
+      "remote": "/workspace/generate/c82b9ef9-89e6-4f2f-94f4-64f9f058bfb3",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/model/fd9bd12236ec4b79b6c6cf7c00f47c71/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/model/inbox/2341a5d5ed2d4c7b92da11d1aa28f9d4-1f2f527461643ce045b871c2b3507c4f1235e12bc04da1bf599fa5b2473dc9f0.glb",
+        "sha256": "1f2f527461643ce045b871c2b3507c4f1235e12bc04da1bf599fa5b2473dc9f0"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        2.5,
+        0.623199462890625,
+        2.2485777139663696
+      ],
+      "geometry_max_m": [
+        1.25,
+        0.3115997314453125,
+        1.1242889165878296
+      ],
+      "geometry_min_m": [
+        -1.25,
+        -0.3115997314453125,
+        -1.12428879737854
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_62ccdaef-718e-4b0e-9279-e604dfae6a89"
+      ],
+      "texture_downscale": {
+        "fishing_net_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "fishing_net_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "fishing_net_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "fishing_net_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "fishing_net_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "fishing_net_3d_model_rm_metallic",
+        "fishing_net_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 4000,
+      "vertices": 4674
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 2.5,
+        "value": 2.5
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -1.25,
+          -0.3116,
+          -1.1243
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 4000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:fishing_net_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fishing_net_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fishing_net_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fishing_net_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 2.5,
+        "value": 2.5
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          5.960464477539063e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_62ccdaef-718e-4b0e-9279-e604dfae6a89"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_62ccdaef-718e-4b0e-9279-e604dfae6a89"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        2.5,
+        0.6231998205184937,
+        2.2485777139663696
+      ],
+      "geometry_max_m": [
+        1.25,
+        0.3115999102592468,
+        1.1242889165878296
+      ],
+      "geometry_min_m": [
+        -1.25,
+        -0.3115999102592468,
+        -1.12428879737854
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_62ccdaef-718e-4b0e-9279-e604dfae6a89"
+      ],
+      "textures": 4,
+      "triangles": 4000,
+      "vertices": 4674
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 4000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:fishing_net_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fishing_net_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fishing_net_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fishing_net_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 2.5,
+        "value": 2.5
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          5.960464477539063e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_62ccdaef-718e-4b0e-9279-e604dfae6a89"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_62ccdaef-718e-4b0e-9279-e604dfae6a89"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 4000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          2.5,
+          0.623199462890625,
+          2.2485777139663696
+        ],
+        "value": [
+          2.5,
+          0.6231998205184937,
+          2.2485777139663696
+        ]
+      }
+    ],
+    "fbx_sha256": "cf2b7e2c8d869a95022c6cc530da954a057db5816e0bf4905a03abea7629a77f",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/blender_process/2d3ccf7f83784e4b8c12720e6976cf2f/textures/texture_00.png": "0435d1c0c22a4908c2cd5f8dd9a9dac5b97fd800ab1777fb6b4ca74c5ed43cdb",
+      "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/blender_process/2d3ccf7f83784e4b8c12720e6976cf2f/textures/texture_01.png": "d87d1b6da0f1c1dee7631f4a78156d9230878b56d6a2eaeef3e5ca1c2be133c2",
+      "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/blender_process/2d3ccf7f83784e4b8c12720e6976cf2f/textures/texture_02.png": "5c0bd23307ff26ae6f1f7655ae04882491f5d2af56b8fee9d852f09aa8afc7e4",
+      "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/blender_process/2d3ccf7f83784e4b8c12720e6976cf2f/textures/texture_03.png": "6a410a5a9463c194576eb0d826d6f1dc8977dd5ff24aae8a9d13734e60120fbd",
+      "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/blender_process/2d3ccf7f83784e4b8c12720e6976cf2f/textures/fishing_net_3d_model_rm_metallic_smoothness.png": "042faa6e6f5535231cd13431a85796735a009d32e697df9e9af0ac2e34ed4583"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "d7718b21c7c125068c13d34bb87b98545fd5e2fc6ebff2bb41e006ef02289f05",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one drying frame: two upright driftwood posts braced by a lashed crossbeam with a coarse hemp net hanging from it in a deep sagging pouch, rope bindings at all four corners and a coiled rope on the sand at the left foot. No bird, no anchor and no second structure.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "67a8280fc81dde291317b80bf1e725fa0ec1b1a3155a4aae414a14e87242e5d8"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The frame faces -Y with the beam horizontal and the net hanging downward; the pipeline reports the long axis on Y with no residual rotation, so the pouch hangs on the side the top-down camera reads.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "b51a606866f5ec36570cfe68123dc2a7b615aca74f8a80cf0a42ce564cdc5a95"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "origin_center is [-1.2500, -0.3116, -1.1243] with pivot_at_origin [0.0, 0.0, 5.96e-08], so the group pivots about its own centre as the request declares; size 2.500 m matches size_m exactly.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "b51a606866f5ec36570cfe68123dc2a7b615aca74f8a80cf0a42ce564cdc5a95"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Static decoration: no collider, rig, animation or attachment is declared or present. Attachments and moving parts list only the single mesh node, no_armature is 0, and the net is modelled lattice rather than a simulated cloth object.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "b51a606866f5ec36570cfe68123dc2a7b615aca74f8a80cf0a42ce564cdc5a95"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Weathered grey-brown wood, warm tan hemp cord and pale sand follow the reference's flat hand-painted palette with bold ink contours; surfaces stay matte.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "67a8280fc81dde291317b80bf1e725fa0ec1b1a3155a4aae414a14e87242e5d8"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness) plus the combined metallic-smoothness map for Unity. UVs survive the 4000-triangle decimation and the atlas keeps the rope twist, the net mesh and the wood grain readable. The net's lattice is continuous rather than shattered, which is the specific result the operator's split decision was made to achieve: this asset alone carries the fine geometry, so 4000 triangles are enough.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "67a8280fc81dde291317b80bf1e725fa0ec1b1a3155a4aae414a14e87242e5d8"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/model_review/4f78d881ada44f4da234f809af3105c1/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/model_review/4f78d881ada44f4da234f809af3105c1/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/model_review/4f78d881ada44f4da234f809af3105c1/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/model_review/4f78d881ada44f4da234f809af3105c1/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/model_review/4f78d881ada44f4da234f809af3105c1/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/model_review/4f78d881ada44f4da234f809af3105c1/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/model/inbox/2341a5d5ed2d4c7b92da11d1aa28f9d4-1f2f527461643ce045b871c2b3507c4f1235e12bc04da1bf599fa5b2473dc9f0.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/blender_process/2d3ccf7f83784e4b8c12720e6976cf2f/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/blender_process/2d3ccf7f83784e4b8c12720e6976cf2f/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/fbx_check/e5c170af86d741068a5200fd6f1c0b6d/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/fbx_check/e5c170af86d741068a5200fd6f1c0b6d/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/blender_process/2d3ccf7f83784e4b8c12720e6976cf2f/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/blender_process/2d3ccf7f83784e4b8c12720e6976cf2f/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/blender_process/2d3ccf7f83784e4b8c12720e6976cf2f/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/blender_process/2d3ccf7f83784e4b8c12720e6976cf2f/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/blender_process/2d3ccf7f83784e4b8c12720e6976cf2f/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1c390350b4804062ab690b9646e239cd/blender_process/2d3ccf7f83784e4b8c12720e6976cf2f/textures/fishing_net_3d_model_rm_metallic_smoothness.png"
+  ]
+}

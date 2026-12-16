@@ -1,0 +1,819 @@
+{
+  "asset_id": "enm_pirate_gunner",
+  "revision": "batch3-3",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "f2e29beb01bdbb1f516705b74e81db28098436345e5f7d390b82f3d82c6ac007",
+    "references/01-side.jpeg": "211c25558d7a62058671a521ed949206a897b0f1d102822eecf85c6a45ee6d82",
+    "references/02-back.jpeg": "01ea84f1776ea3fcebde0df08db3a6df2f2898f9fb44536b8ac75b3c51846e3d",
+    "raw_model/00-5cd45a52784644bbbb1e59b0c5fa109c-8a06a7234f2ed051100ae8feb4d03891230b534d646f4b71e615ba700d8bcbaa.glb": "8a06a7234f2ed051100ae8feb4d03891230b534d646f4b71e615ba700d8bcbaa",
+    "blend/00-asset.blend": "5f8f5a1462fac8bbafae60e5a0f8e8ad193a83b7011e9f15885643812b72c5bf",
+    "preview/00-preview.png": "2f3c84fa5e4d22ce6977624e110a07961ac49872d052ea727072848fe1e85982",
+    "reimport_report/00-report.json": "f8639461818e89d13c2e3e443835e563abd0ef666a31a41e06fd18701fca27cd",
+    "reimport_report/01-blender.log": "6310e53a8434a0a1b9313574e8e040a7dcd2d26abff1e6d0b9321f2371a87a11",
+    "delivery/model.fbx": "ee8d2a5e0ae74b657828adbc3b9a397a8c420b673c49eac39067d1ffaf970576",
+    "delivery/textures/tex_sailor_character_3d_model_basecolor.png": "3306ed40768e789225417e18ad0d2a7f8f5ffdf03df0d55239646cc5685e7cc3",
+    "delivery/textures/tex_sailor_character_3d_model_normal.png": "cdd11d1f1999bab149d55cac079dc782267c943d3d1867c892dbcc948dc17e48",
+    "delivery/textures/tex_sailor_character_3d_model_rm_metallic.png": "54e9d7acd419dc7a317621c7ac6cdb9edd79b5cdec4f4ec6bf7a035e0c5913be",
+    "delivery/textures/tex_sailor_character_3d_model_rm_roughness.png": "bf61d84491c7008ff43952d8c2a842fb2689b59026ea24486a90c967ad78da89"
+  },
+  "contract_sha256": "4ee502dcdbdbea095adca2aa55a8d82dc6ed9a7ea0a9c4ae782265cf88db3fed",
+  "specification": {
+    "asset_id": "enm_pirate_gunner",
+    "revision": "batch3-3",
+    "asset_type": "character",
+    "name": "Pirate gunner",
+    "use": "ranged cover enemy",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action camera; headgear, shoulders and weapon silhouette must read from above at 45 degrees",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "pirate",
+      "gunner"
+    ],
+    "generation": {
+      "description": "A 1930s sea raider: worn sailor jacket, head scarf, patched trousers, holding an old bolt-action rifle at low ready. Low, side-on aiming stance readable from above. One figure only, rifle held in both hands, no second person, no ship, no background, no text. Single figure only. Draw exactly ONE sea raider filling the frame, standing alone, not a turnaround or three-view sheet. The previous revision returned a sheet with two or three copies of the character, which cannot be split into front/side/back. Empty hands in a relaxed neutral A-pose, arms clear of the body, palms forward, fingers separated. No rifle, no weapon, no tool, no strap, no second person, no extra copy of the figure.",
+      "pose": "single figure standing in a neutral A-pose, arms clear of the body, one figure only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s sea raider: worn sailor jacket, head scarf, patched trousers, holding an old bolt-action rifle at low ready. Low, side-on aiming stance readable from above. One figure only, rifle held in both hands, no second person, no ship, no background, no text. Single figure only. Draw exactly ONE sea raider filling the frame, standing alone, not a turnaround or three-view sheet. The previous revision returned a sheet with two or three copies of the character, which cannot be split into front/side/back. Empty hands in a relaxed neutral A-pose, arms clear of the body, palms forward, fingers separated. No rifle, no weapon, no tool, no strap, no second person, no extra copy of the figure.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s sea raider: worn sailor jacket, head scarf, patched trousers, holding an old bolt-action rifle at low ready. Low, side-on aiming stance readable from above. One figure only, rifle held in both hands, no second person, no ship, no background, no text. Single figure only. Draw exactly ONE sea raider filling the frame, standing alone, not a turnaround or three-view sheet. The previous revision returned a sheet with two or three copies of the character, which cannot be split into front/side/back. Empty hands in a relaxed neutral A-pose, arms clear of the body, palms forward, fingers separated. No rifle, no weapon, no tool, no strap, no second person, no extra copy of the figure.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s sea raider: worn sailor jacket, head scarf, patched trousers, holding an old bolt-action rifle at low ready. Low, side-on aiming stance readable from above. One figure only, rifle held in both hands, no second person, no ship, no background, no text. Single figure only. Draw exactly ONE sea raider filling the frame, standing alone, not a turnaround or three-view sheet. The previous revision returned a sheet with two or three copies of the character, which cannot be split into front/side/back. Empty hands in a relaxed neutral A-pose, arms clear of the body, palms forward, fingers separated. No rifle, no weapon, no tool, no strap, no second person, no extra copy of the figure.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 1.78
+    },
+    "unity_use": "ranged cover enemy",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "8a06a7234f2ed051100ae8feb4d03891230b534d646f4b71e615ba700d8bcbaa",
+    "transport": "download",
+    "remote": "/workspace/generate/01427f86-840e-4b9e-8a98-6096adbf4583",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s sea raider: worn sailor jacket, head scarf, patched trousers, holding an old bolt-action rifle at low ready. Low, side-on aiming stance readable from above. One figure only, rifle held in both hands, no second person, no ship, no background, no text. Single figure only. Draw exactly ONE sea raider filling the frame, standing alone, not a turnaround or three-view sheet. The previous revision returned a sheet with two or three copies of the character, which cannot be split into front/side/back. Empty hands in a relaxed neutral A-pose, arms clear of the body, palms forward, fingers separated. No rifle, no weapon, no tool, no strap, no second person, no extra copy of the figure.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/0200b7eb06454b648768aa151b1f79c8/reference-metrics.json",
+    "base": {
+      "operation_id": "70e0b2354c46404baaa61da204bbf90c",
+      "remote": "feed:772bfb73657de73a"
+    },
+    "multiview": {
+      "operation_id": "7028ea4123464265a61c570e50dcc1a8",
+      "remote": "multiview:feed:772bfb73657de73a",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/01427f86-840e-4b9e-8a98-6096adbf4583",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "70e0b2354c46404baaa61da204bbf90c",
+      "job_id": "job_52d5a19116e54ebeb79015bc63c0386b",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/e11d95dca421405e80c31909ca97cc7a/attachments-base.png",
+          "screenshot_sha256": "b2a2c9f49d150a0204bdeb324699c015540769204bc87d7873ab328223e42752"
+        },
+        "attachment_evidence_sha256": "a5a6f7cfeb42de813ad18f3bbaf338b109ce23362e7d28342d6a74374bbc38dd",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s sea raider: worn sailor jacket, head scarf, patched trousers, holding an old bolt-action rifle at low ready. Low, side-on aiming stance readable from above. One figure only, rifle held in both hands, no second person, no ship, no background, no text. Single figure only. Draw exactly ONE sea raider filling the frame, standing alone, not a turnaround or three-view sheet. The previous revision returned a sheet with two or three copies of the character, which cannot be split into front/side/back. Empty hands in a relaxed neutral A-pose, arms clear of the body, palms forward, fingers separated. No rifle, no weapon, no tool, no strap, no second person, no extra copy of the figure.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A 1930s sea raider: worn sailor jacket, head scarf, patched trousers, holding an",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "0bc7476570411848d5e65933e9fb6fd983420c68ba82faeabf3375326561430c",
+      "intent_utc": "2026-12-15T00:35:35.547759+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/e11d95dca421405e80c31909ca97cc7a/before-base.json",
+      "remote": "feed:772bfb73657de73a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/e53aed0f3ba947d3a73f35a311b6af5f/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "7028ea4123464265a61c570e50dcc1a8",
+      "job_id": "job_52d5a19116e54ebeb79015bc63c0386b",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:772bfb73657de73a",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 16:29": 1,
+          "2026.12.14 16:10": 1,
+          "2026.12.14 15:53": 1,
+          "2026.12.14 13:51": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/inbox/front.jpeg",
+            "sha256": "f2e29beb01bdbb1f516705b74e81db28098436345e5f7d390b82f3d82c6ac007",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/inbox/side.jpeg",
+            "sha256": "211c25558d7a62058671a521ed949206a897b0f1d102822eecf85c6a45ee6d82",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/inbox/back.jpeg",
+            "sha256": "01ea84f1776ea3fcebde0df08db3a6df2f2898f9fb44536b8ac75b3c51846e3d",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "0bc7476570411848d5e65933e9fb6fd983420c68ba82faeabf3375326561430c",
+      "intent_utc": "2026-12-15T00:36:40.172213+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/e53aed0f3ba947d3a73f35a311b6af5f/before-multiview.json",
+      "remote": "multiview:feed:772bfb73657de73a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/74d966534c7d4c9fbcd79189bc87ffed/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "5cd45a52784644bbbb1e59b0c5fa109c",
+      "job_id": "job_52d5a19116e54ebeb79015bc63c0386b",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/inbox/front.jpeg": "f2e29beb01bdbb1f516705b74e81db28098436345e5f7d390b82f3d82c6ac007"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0ab8ba5a-12f3-4743-91a4-d09f802a579b",
+          "/workspace/generate/17be2a56-a894-4e7b-89ac-0cfc366e44cf",
+          "/workspace/generate/31318ff4-ebef-4691-870a-602f2758c398",
+          "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+          "/workspace/generate/5338e926-1721-4889-8580-25b9262918b7",
+          "/workspace/generate/5520acc9-9590-43b7-b1ef-07d7b77e69fc",
+          "/workspace/generate/56c18a58-e2a2-472e-91e7-e3c469139e5d",
+          "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+          "/workspace/generate/671e8ff4-ca55-40f1-b2aa-f20b1224d8a0",
+          "/workspace/generate/72ae2a9e-116a-4c0c-88ab-e8b713dd2267",
+          "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+          "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+          "/workspace/generate/906e03ef-7028-4d7a-b121-3d3bae490466",
+          "/workspace/generate/b1ba3315-0749-45cc-94de-b348292ff27e",
+          "/workspace/generate/cbd6e0f7-9a0e-4404-84b2-25a13645f292",
+          "/workspace/generate/d50951e3-a928-47aa-9072-c4a0d944d96d",
+          "/workspace/generate/e058c1d0-88f5-4604-a6e1-1234e588ea52",
+          "/workspace/generate/e2818fd3-00be-4e73-aeeb-3344c9ac3dba",
+          "/workspace/generate/e5b80463-95ef-4a30-b0f0-105908958f5f",
+          "/workspace/generate/f6ebb993-08fe-4238-98f6-5f3fc5bc4ec0",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "2f3271481cf7539786ea3aa2488000d8cbdbe5342e02600228d72b332f08e531",
+      "intent_utc": "2026-12-15T00:40:02.573413+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/model/53f473f0de374de89bee45ffea7f27b4/before-model.json",
+      "remote": "/workspace/generate/01427f86-840e-4b9e-8a98-6096adbf4583",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/model/53f473f0de374de89bee45ffea7f27b4/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/model/inbox/5cd45a52784644bbbb1e59b0c5fa109c-8a06a7234f2ed051100ae8feb4d03891230b534d646f4b71e615ba700d8bcbaa.glb",
+        "sha256": "8a06a7234f2ed051100ae8feb4d03891230b534d646f4b71e615ba700d8bcbaa"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.2228853702545166,
+        0.4325876533985138,
+        1.7799999713897705
+      ],
+      "geometry_max_m": [
+        0.6114426851272583,
+        0.2162938266992569,
+        1.7799999713897705
+      ],
+      "geometry_min_m": [
+        -0.6114426851272583,
+        -0.2162938266992569,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_c971da57-8bef-471f-9449-4a5dbf7f56c9"
+      ],
+      "texture_downscale": {
+        "sailor_character_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "sailor_character_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "sailor_character_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "sailor_character_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "sailor_character_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "sailor_character_3d_model_rm_metallic",
+        "sailor_character_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 11999,
+      "vertices": 10311
+    },
+    "checks": [
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 1.78,
+        "value": 1.78
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -0.6114,
+          -0.2163,
+          0.0
+        ]
+      },
+      {
+        "name": "rig_deferred",
+        "note": "skeleton, skin weights and clips are produced by the RIG stage",
+        "status": "pass",
+        "threshold": "RIG",
+        "value": "humanoid"
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 11999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 11999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:sailor_character_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:sailor_character_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:sailor_character_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:sailor_character_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.78,
+        "value": 1.7799999713897705
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_c971da57-8bef-471f-9449-4a5dbf7f56c9"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_c971da57-8bef-471f-9449-4a5dbf7f56c9"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.2228853702545166,
+        0.4325878173112869,
+        1.7800002819483822
+      ],
+      "geometry_max_m": [
+        0.6114426851272583,
+        0.2162940353155136,
+        1.7800002098083496
+      ],
+      "geometry_min_m": [
+        -0.6114426851272583,
+        -0.21629378199577332,
+        -7.214003261424295e-08
+      ],
+      "materials": 1,
+      "names": [
+        "Armature",
+        "tripo_node_c971da57-8bef-471f-9449-4a5dbf7f56c9"
+      ],
+      "textures": 4,
+      "triangles": 11999,
+      "vertices": 10311
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 11999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 11999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:sailor_character_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:sailor_character_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:sailor_character_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:sailor_character_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.78,
+        "value": 1.7800002819483822
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          1.2665987014770508e-07,
+          -7.214003261424295e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_c971da57-8bef-471f-9449-4a5dbf7f56c9"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_c971da57-8bef-471f-9449-4a5dbf7f56c9"
+        ]
+      },
+      {
+        "name": "armature",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "deform_weights:tripo_node_c971da57-8bef-471f-9449-4a5dbf7f56c9",
+        "status": "pass",
+        "threshold": 0,
+        "value": 0
+      },
+      {
+        "name": "clip_file:idle",
+        "status": "pass",
+        "threshold": "duration 60 frames",
+        "value": [
+          [
+            2.0,
+            62.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:walk",
+        "status": "pass",
+        "threshold": "duration 32 frames",
+        "value": [
+          [
+            2.0,
+            34.0
+          ]
+        ]
+      },
+      {
+        "name": "required_animations",
+        "status": "pass",
+        "threshold": [
+          "idle",
+          "walk"
+        ],
+        "value": {
+          "idle": [
+            [
+              2.0,
+              62.0
+            ]
+          ],
+          "walk": [
+            [
+              2.0,
+              34.0
+            ]
+          ]
+        }
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 11999,
+        "value": 11999
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.2228853702545166,
+          0.4325878173112869,
+          1.7800002819483822
+        ],
+        "value": [
+          1.2228853702545166,
+          0.4325878173112869,
+          1.7800002819483822
+        ]
+      }
+    ],
+    "fbx_sha256": "ee8d2a5e0ae74b657828adbc3b9a397a8c420b673c49eac39067d1ffaf970576",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/rig/a1a9a32f4c3a4735b780f245af619205/textures/tex_sailor_character_3d_model_basecolor.png": "3306ed40768e789225417e18ad0d2a7f8f5ffdf03df0d55239646cc5685e7cc3",
+      "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/rig/a1a9a32f4c3a4735b780f245af619205/textures/tex_sailor_character_3d_model_normal.png": "cdd11d1f1999bab149d55cac079dc782267c943d3d1867c892dbcc948dc17e48",
+      "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/rig/a1a9a32f4c3a4735b780f245af619205/textures/tex_sailor_character_3d_model_rm_metallic.png": "54e9d7acd419dc7a317621c7ac6cdb9edd79b5cdec4f4ec6bf7a035e0c5913be",
+      "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/rig/a1a9a32f4c3a4735b780f245af619205/textures/tex_sailor_character_3d_model_rm_roughness.png": "bf61d84491c7008ff43952d8c2a842fb2689b59026ea24486a90c967ad78da89"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "751ebb03df57dac1291dbec96555ae5c1b19327237c10a046a40ef627b6c9268",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The rigged preview reads as one sea raider: rust-red bandana, worn navy pea coat with shoulder patches, wide belt with pouches, a rope coil over the left shoulder, patched trousers and heavy boots, both hands empty. The head-down, slightly heavy stance still reads at gameplay distance.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "9f83ee16eca79c178f6c08a930e8a6779078648ab62c4e7f76b6dfd3d10c9b4a"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The figure faces -Y with no residual rotation; the coat opening, face and belt all point the same way and the rope coil stays on the left shoulder, matching the reference rather than a mirrored rebuild.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "f8639461818e89d13c2e3e443835e563abd0ef666a31a41e06fd18701fca27cd"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "geometry_min_z is -7.2e-08 and pivot_at_origin is [0.0, 1.3e-07, -7.2e-08], so the boot soles rest on the ground plane. Height 1.78 m matches size_m.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "f8639461818e89d13c2e3e443835e563abd0ef666a31a41e06fd18701fca27cd"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "One armature with the 21-bone unity_humanoid_v1 profile, scaled x1.0349 to the 1.78 m body; every bone carries weight (21/21 bones, 10311/10311 vertices) and both clips exist on that skeleton (idle 60 frames, walk 32 frames, looping). The reimport round-trip keeps 11999 triangles and the same dimensions.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "4f3b9bc51fb8eede566cae5dbaf952bf5cd5f827ea6fbfe008486ffcd9c246d0"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "The accepted bind is limb_capsule from the automatic retry (skin_retried true). Every deformation check passes: deform_check, limb_follow, hand_dominance and arm_weight_reach. This is the concrete result of the rifle removal: with empty hands the hand bones own their geometry, so a swing rotates the arm instead of dragging a prop.",
+        "evidence": "MODEL_REVIEW-deformation.json",
+        "sha256": "4f3b9bc51fb8eede566cae5dbaf952bf5cd5f827ea6fbfe008486ffcd9c246d0"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "No attachments are declared and none exist: the FBX lists one armature and one mesh. The rope coil, belt and pouches are modelled into the body, so nothing has to detach as the enemy animates. The gun is a separate weapon asset and is not part of this body.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "f8639461818e89d13c2e3e443835e563abd0ef666a31a41e06fd18701fca27cd"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Faded navy wool, rust-red bandana, tan patches and olive webbing match the reference's flat hand-painted palette; the surfaces stay matte with no metallic sheen.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "9f83ee16eca79c178f6c08a930e8a6779078648ab62c4e7f76b6dfd3d10c9b4a"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 11999-triangle decimation and the atlas carries the cloth fading, patch stitching and rope twist.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "f8639461818e89d13c2e3e443835e563abd0ef666a31a41e06fd18701fca27cd"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/model_review/3d94d3b26a4c48b593dad8ff6f12db56/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/model_review/3d94d3b26a4c48b593dad8ff6f12db56/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/model_review/3d94d3b26a4c48b593dad8ff6f12db56/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/model_review/3d94d3b26a4c48b593dad8ff6f12db56/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/model_review/3d94d3b26a4c48b593dad8ff6f12db56/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/model_review/3d94d3b26a4c48b593dad8ff6f12db56/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/model_review/3d94d3b26a4c48b593dad8ff6f12db56/evidence-06.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/model_review/3d94d3b26a4c48b593dad8ff6f12db56/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/model/inbox/5cd45a52784644bbbb1e59b0c5fa109c-8a06a7234f2ed051100ae8feb4d03891230b534d646f4b71e615ba700d8bcbaa.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/blender_process/84bdbc8efd2049e089ef78f0087753e2/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/blender_process/84bdbc8efd2049e089ef78f0087753e2/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/fbx_check/e8d3460ae2354f0fa7b4884befb3d485/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/fbx_check/e8d3460ae2354f0fa7b4884befb3d485/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/rig/a1a9a32f4c3a4735b780f245af619205/export/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/rig/a1a9a32f4c3a4735b780f245af619205/textures/tex_sailor_character_3d_model_basecolor.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/rig/a1a9a32f4c3a4735b780f245af619205/textures/tex_sailor_character_3d_model_normal.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/rig/a1a9a32f4c3a4735b780f245af619205/textures/tex_sailor_character_3d_model_rm_metallic.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_52d5a19116e54ebeb79015bc63c0386b/rig/a1a9a32f4c3a4735b780f245af619205/textures/tex_sailor_character_3d_model_rm_roughness.png"
+  ]
+}

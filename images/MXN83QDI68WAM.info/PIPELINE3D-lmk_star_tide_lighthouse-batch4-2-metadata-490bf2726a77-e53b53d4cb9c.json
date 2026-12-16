@@ -1,0 +1,787 @@
+{
+  "asset_id": "lmk_star_tide_lighthouse",
+  "revision": "batch4-2",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "8b44526e98606a352b1bdb3b17ea8fb3586e9e6b0937db1d15235e1426716014",
+    "references/01-side.jpeg": "a774061476b0a21bbe5af05d290f6f6ebab31b229441e6da8ca4c671115a774f",
+    "references/02-back.jpeg": "9e126aa4f712dd70ce33363f733370bb9789a24d030fc9fec77002244cb2c00d",
+    "raw_model/00-16971303d9eb4220adaa2b3c26662383-58fef129aa960603e85473ccb6be7449f6fbee30a2b31916528f018ba3eccd94.glb": "58fef129aa960603e85473ccb6be7449f6fbee30a2b31916528f018ba3eccd94",
+    "blend/00-asset.blend": "7467ca79f5065d508cde2f28a6d833e2184137452b6e13b81fb3d096b6cceb19",
+    "preview/00-preview.png": "72e6c1fc966233e33ad38a045e38e18105c76ce1151729b777de2cd6a5b7b248",
+    "reimport_report/00-report.json": "05053101e7e89d1a3ab7e49801a2bebdcbcbeee946a2cfb2bdc5d6eb0840618b",
+    "reimport_report/01-blender.log": "0f2ee81d46bef2ae6aaa6511c0c0c5fdadca1f2fca80f2d7a071ed698ca6ceb8",
+    "delivery/model.fbx": "63ca62ccde5a99d26ffff30a9285ba1efd6a0ee7d146e95d14e45ffe9129cb86",
+    "delivery/textures/texture_00.png": "a777e6e7c7977cdd91c30a0858e1be96a276a11fab1c56c60ee3e15901905418",
+    "delivery/textures/texture_01.png": "d038af321cb178ca9899f4d8635a618510b4f2eb1640337a53813ce4b6c8d22f",
+    "delivery/textures/texture_02.png": "e99ddc393519ba394d5cd2bfa0c55e782a56fca4e9497023d8846139ca7209bd",
+    "delivery/textures/texture_03.png": "6f405f9e7657e7168941cf81b34b01bb45cbd0c0e52f893c98a4de1c050210c3",
+    "delivery/textures/stone_lighthouse_3d_model_rm_metallic_smoothness.png": "a8a8514e3ef2ea6a83f061b229316232a8b49c77bfc9bd31889f4d28201d5aff"
+  },
+  "contract_sha256": "773095d25ba22ae99c2ebd244d659cd1b800d43b1c06be30bdc2e170b35054d8",
+  "specification": {
+    "asset_id": "lmk_star_tide_lighthouse",
+    "revision": "batch4-2",
+    "asset_type": "environment",
+    "name": "Star Tide lighthouse",
+    "use": "core landmark with lamp room",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "star",
+      "tide",
+      "lighthouse"
+    ],
+    "generation": {
+      "description": "An 1874 cylindrical thick-stone lighthouse: tapered masonry tower, a metal-and-glass lamp room at the top whose interior gear is wrapped in pale translucent living membrane, a heavy iron door at the base and a small stone store annex. One tower only, full height in frame, no shoreline, no beam effect, no text. Second revision: the previous reference image was a sealed stone temple door, not a lighthouse. The subject is exactly one cylindrical stone lighthouse tower with its lamp room and base door; no temple door, no archway, no shoreline, no beam effect, no text. Retry revision: the previous batch lost its multiview step before any reference existed. One cylindrical stone lighthouse tower only, full height in frame, no temple door, no shoreline, no beam effect, no text.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn 1874 cylindrical thick-stone lighthouse: tapered masonry tower, a metal-and-glass lamp room at the top whose interior gear is wrapped in pale translucent living membrane, a heavy iron door at the base and a small stone store annex. One tower only, full height in frame, no shoreline, no beam effect, no text. Second revision: the previous reference image was a sealed stone temple door, not a lighthouse. The subject is exactly one cylindrical stone lighthouse tower with its lamp room and base door; no temple door, no archway, no shoreline, no beam effect, no text. Retry revision: the previous batch lost its multiview step before any reference existed. One cylindrical stone lighthouse tower only, full height in frame, no temple door, no shoreline, no beam effect, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn 1874 cylindrical thick-stone lighthouse: tapered masonry tower, a metal-and-glass lamp room at the top whose interior gear is wrapped in pale translucent living membrane, a heavy iron door at the base and a small stone store annex. One tower only, full height in frame, no shoreline, no beam effect, no text. Second revision: the previous reference image was a sealed stone temple door, not a lighthouse. The subject is exactly one cylindrical stone lighthouse tower with its lamp room and base door; no temple door, no archway, no shoreline, no beam effect, no text. Retry revision: the previous batch lost its multiview step before any reference existed. One cylindrical stone lighthouse tower only, full height in frame, no temple door, no shoreline, no beam effect, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn 1874 cylindrical thick-stone lighthouse: tapered masonry tower, a metal-and-glass lamp room at the top whose interior gear is wrapped in pale translucent living membrane, a heavy iron door at the base and a small stone store annex. One tower only, full height in frame, no shoreline, no beam effect, no text. Second revision: the previous reference image was a sealed stone temple door, not a lighthouse. The subject is exactly one cylindrical stone lighthouse tower with its lamp room and base door; no temple door, no archway, no shoreline, no beam effect, no text. Retry revision: the previous batch lost its multiview step before any reference existed. One cylindrical stone lighthouse tower only, full height in frame, no temple door, no shoreline, no beam effect, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 26.0
+    },
+    "unity_use": "core landmark with lamp room",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "58fef129aa960603e85473ccb6be7449f6fbee30a2b31916528f018ba3eccd94",
+    "transport": "download",
+    "remote": "/workspace/generate/e058c1d0-88f5-4604-a6e1-1234e588ea52",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn 1874 cylindrical thick-stone lighthouse: tapered masonry tower, a metal-and-glass lamp room at the top whose interior gear is wrapped in pale translucent living membrane, a heavy iron door at the base and a small stone store annex. One tower only, full height in frame, no shoreline, no beam effect, no text. Second revision: the previous reference image was a sealed stone temple door, not a lighthouse. The subject is exactly one cylindrical stone lighthouse tower with its lamp room and base door; no temple door, no archway, no shoreline, no beam effect, no text. Retry revision: the previous batch lost its multiview step before any reference existed. One cylindrical stone lighthouse tower only, full height in frame, no temple door, no shoreline, no beam effect, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/36bd2c536ab745fd96bc0bfcb5c86900/reference-metrics.json",
+    "base": {
+      "operation_id": "d54972d11a7f49308a927555e74062d4",
+      "remote": "feed:39ee918c676e5c07"
+    },
+    "multiview": {
+      "operation_id": "b97e64f40cac46eaa099010d1ca8e2c4",
+      "remote": "multiview:feed:39ee918c676e5c07",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/e058c1d0-88f5-4604-a6e1-1234e588ea52",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "d54972d11a7f49308a927555e74062d4",
+      "job_id": "job_9d0dda4056bf4f239ca564f8c7c55b2e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/713b96808e974c1baea090600a2be085/attachments-base.png",
+          "screenshot_sha256": "1191180007c9a162a1cdbad1eebf678ed3421419e008468aa7f92412543901c0"
+        },
+        "attachment_evidence_sha256": "bf2358776e9bbf80dc2caf3d32e66eb11751556c1ca30e43dd834286d8281ccc",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn 1874 cylindrical thick-stone lighthouse: tapered masonry tower, a metal-and-glass lamp room at the top whose interior gear is wrapped in pale translucent living membrane, a heavy iron door at the base and a small stone store annex. One tower only, full height in frame, no shoreline, no beam effect, no text. Second revision: the previous reference image was a sealed stone temple door, not a lighthouse. The subject is exactly one cylindrical stone lighthouse tower with its lamp room and base door; no temple door, no archway, no shoreline, no beam effect, no text. Retry revision: the previous batch lost its multiview step before any reference existed. One cylindrical stone lighthouse tower only, full height in frame, no temple door, no shoreline, no beam effect, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "An 1874 cylindrical thick-stone lighthouse: tapered masonry tower, a metal-and-g",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "17deac28315f211d55b3eda0ee327c6e336da5f49d49cad6446119d93259f438",
+      "intent_utc": "2026-12-14T10:48:16.043764+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/713b96808e974c1baea090600a2be085/before-base.json",
+      "remote": "feed:39ee918c676e5c07",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/289c40dde0054b0ea1d135e9c033d85d/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "b97e64f40cac46eaa099010d1ca8e2c4",
+      "job_id": "job_9d0dda4056bf4f239ca564f8c7c55b2e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:39ee918c676e5c07",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 02:28": 1,
+          "2026.12.14 02:19": 2
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/inbox/front.jpeg",
+            "sha256": "8b44526e98606a352b1bdb3b17ea8fb3586e9e6b0937db1d15235e1426716014",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/inbox/side.jpeg",
+            "sha256": "a774061476b0a21bbe5af05d290f6f6ebab31b229441e6da8ca4c671115a774f",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/inbox/back.jpeg",
+            "sha256": "9e126aa4f712dd70ce33363f733370bb9789a24d030fc9fec77002244cb2c00d",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "17deac28315f211d55b3eda0ee327c6e336da5f49d49cad6446119d93259f438",
+      "intent_utc": "2026-12-14T11:04:38.719162+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/289c40dde0054b0ea1d135e9c033d85d/before-multiview.json",
+      "remote": "multiview:feed:39ee918c676e5c07",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/36bd2c536ab745fd96bc0bfcb5c86900/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "16971303d9eb4220adaa2b3c26662383",
+      "job_id": "job_9d0dda4056bf4f239ca564f8c7c55b2e",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/inbox/front.jpeg": "8b44526e98606a352b1bdb3b17ea8fb3586e9e6b0937db1d15235e1426716014"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0641f8d7-30a1-4c02-bfc1-6b6630e94162",
+          "/workspace/generate/1fa2df9b-4e67-4a8e-ac4f-ef1658d99fe5",
+          "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+          "/workspace/generate/3f416b1e-d871-4d13-bd85-2d14e27dee48",
+          "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+          "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+          "/workspace/generate/63cb49fb-b6dc-41dd-b151-3d4869611bbc",
+          "/workspace/generate/671e8ff4-ca55-40f1-b2aa-f20b1224d8a0",
+          "/workspace/generate/6c48f647-4573-4485-a8fb-847b7819290a",
+          "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+          "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+          "/workspace/generate/814583f9-5ee7-4656-b7eb-e8df9bb1ddc0",
+          "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+          "/workspace/generate/99b055a3-66a3-480e-b80f-ce8e88781103",
+          "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+          "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+          "/workspace/generate/c4748e16-fd1c-482a-aa98-5766392860bc",
+          "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+          "/workspace/generate/e8a14aba-7672-41eb-b09e-798c5f5ead94",
+          "/workspace/generate/f6ebb993-08fe-4238-98f6-5f3fc5bc4ec0",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "4777417694737f33b299a5d4ff4691374bf7f616c0682aa313546d418a0cc0a7",
+      "intent_utc": "2026-12-14T11:14:08.072690+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/model/95d729d2aec7406292630b9c527da48a/before-model.json",
+      "remote": "/workspace/generate/e058c1d0-88f5-4604-a6e1-1234e588ea52",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/model/95d729d2aec7406292630b9c527da48a/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/model/inbox/16971303d9eb4220adaa2b3c26662383-58fef129aa960603e85473ccb6be7449f6fbee30a2b31916528f018ba3eccd94.glb",
+        "sha256": "58fef129aa960603e85473ccb6be7449f6fbee30a2b31916528f018ba3eccd94"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        10.547959327697754,
+        12.363113403320312,
+        26.0
+      ],
+      "forward_aligned": {
+        "dims_after_m": [
+          10.548,
+          12.3631,
+          26.0
+        ],
+        "end_widths_m": [
+          4.1411,
+          2.6744
+        ],
+        "long_axis": "x",
+        "rotation_deg": -90.0
+      },
+      "geometry_max_m": [
+        5.273979663848877,
+        6.181556701660156,
+        26.0
+      ],
+      "geometry_min_m": [
+        -5.273979663848877,
+        -6.181556701660156,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_9ed5b412-0dde-477d-8430-1d5439df9f34"
+      ],
+      "texture_downscale": {
+        "stone_lighthouse_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "stone_lighthouse_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "stone_lighthouse_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "stone_lighthouse_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "stone_lighthouse_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "stone_lighthouse_3d_model_rm_metallic",
+        "stone_lighthouse_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 11999,
+      "vertices": 10483
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 26.0,
+        "value": 26.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -6.1816,
+          -5.274,
+          0.0
+        ]
+      },
+      {
+        "name": "forward_aligned",
+        "status": "pass",
+        "threshold": "long axis onto Y, bow toward -Y",
+        "value": -90.0
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 11999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 11999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:stone_lighthouse_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_lighthouse_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_lighthouse_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_lighthouse_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 26.0,
+        "value": 26.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_9ed5b412-0dde-477d-8430-1d5439df9f34"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_9ed5b412-0dde-477d-8430-1d5439df9f34"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        10.547959327697754,
+        12.363117694854736,
+        26.00000291445201
+      ],
+      "geometry_max_m": [
+        5.273979663848877,
+        6.18156099319458,
+        26.000001907348633
+      ],
+      "geometry_min_m": [
+        -5.273979663848877,
+        -6.181556701660156,
+        -1.0071033784697647e-06
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_9ed5b412-0dde-477d-8430-1d5439df9f34"
+      ],
+      "textures": 4,
+      "triangles": 11999,
+      "vertices": 10483
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 11999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 11999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:stone_lighthouse_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_lighthouse_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_lighthouse_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_lighthouse_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 26.0,
+        "value": 26.00000291445201
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          2.1457672119140625e-06,
+          -1.0071033784697647e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_9ed5b412-0dde-477d-8430-1d5439df9f34"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_9ed5b412-0dde-477d-8430-1d5439df9f34"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 11999,
+        "value": 11999
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          10.547959327697754,
+          12.363113403320312,
+          26.0
+        ],
+        "value": [
+          10.547959327697754,
+          12.363117694854736,
+          26.00000291445201
+        ]
+      }
+    ],
+    "fbx_sha256": "63ca62ccde5a99d26ffff30a9285ba1efd6a0ee7d146e95d14e45ffe9129cb86",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/blender_process/bbfabbed6a97406587a74d9b8b842a56/textures/texture_00.png": "a777e6e7c7977cdd91c30a0858e1be96a276a11fab1c56c60ee3e15901905418",
+      "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/blender_process/bbfabbed6a97406587a74d9b8b842a56/textures/texture_01.png": "d038af321cb178ca9899f4d8635a618510b4f2eb1640337a53813ce4b6c8d22f",
+      "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/blender_process/bbfabbed6a97406587a74d9b8b842a56/textures/texture_02.png": "e99ddc393519ba394d5cd2bfa0c55e782a56fca4e9497023d8846139ca7209bd",
+      "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/blender_process/bbfabbed6a97406587a74d9b8b842a56/textures/texture_03.png": "6f405f9e7657e7168941cf81b34b01bb45cbd0c0e52f893c98a4de1c050210c3",
+      "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/blender_process/bbfabbed6a97406587a74d9b8b842a56/textures/stone_lighthouse_3d_model_rm_metallic_smoothness.png": "a8a8514e3ef2ea6a83f061b229316232a8b49c77bfc9bd31889f4d28201d5aff"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "32745cec0fcd5cf5767972db88c47d1b0e00a45890ddb8f3e0186d7f0c8666f2",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one Star-Tide lighthouse: a tapered stone tower with a railed gallery, a dome-capped lamp room whose glass is veiled by a pale membrane, and a small gabled stone annex at the base. No second tower and no beam effect.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "72e6c1fc966233e33ad38a045e38e18105c76ce1151729b777de2cd6a5b7b248"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline rotated the long axis into Y (-90 degrees, zero residual); the base door and annex face the -Y front while the tower rises straight up, matching the accepted reference.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "05053101e7e89d1a3ab7e49801a2bebdcbcbeee946a2cfb2bdc5d6eb0840618b"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports base_center at the origin with the base course at z~0 (min z -1.0e-06) and pivot_at_origin [0.0, 0.0, 0.0], so the tower stands on the ground without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "05053101e7e89d1a3ab7e49801a2bebdcbcbeee946a2cfb2bdc5d6eb0840618b"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "The normalised dimensions are 10.5 x 12.4 x 26.0 m with the 26.0 m overall height matching the frozen size_m on its longest side; the footprint fits inside the 26 m landmark cell with no rotation drift.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "05053101e7e89d1a3ab7e49801a2bebdcbcbeee946a2cfb2bdc5d6eb0840618b"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "The tower shaft, gallery, lamp room and annex all close in continuous surfaces; the membrane panels meet the gallery rail cleanly, and no ragged tear or exposed underside shows at the base.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "72e6c1fc966233e33ad38a045e38e18105c76ce1151729b777de2cd6a5b7b248"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The request declares a mesh collider; the 11999-triangle shell covers the tower wall, gallery, lamp room and annex. The controlled_static import attaches the MeshCollider from the render mesh and the TASK-097 bounds probe verifies it, so the landmark blocks movement and supports the camera.",
+        "evidence": "MODEL_REVIEW-collision.json",
+        "sha256": "05053101e7e89d1a3ab7e49801a2bebdcbcbeee946a2cfb2bdc5d6eb0840618b"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "The base door and annex stand open on the front face, and the ground around the tower is clear; the tower interior is closed as a landmark, but nothing seals a route past it.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "72e6c1fc966233e33ad38a045e38e18105c76ce1151729b777de2cd6a5b7b248"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Warm sandstone blocks, dark iron railings, brass lamp gear and the pale green membrane veil follow the reference's flat hand-painted palette; the surfaces stay matte and stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "72e6c1fc966233e33ad38a045e38e18105c76ce1151729b777de2cd6a5b7b248"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the stone, iron and membrane tones read on the mesh, and no white voids appear on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "a777e6e7c7977cdd91c30a0858e1be96a276a11fab1c56c60ee3e15901905418"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/model_review/4e9eff1b7aa84f3597a9378d15fd745b/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/model_review/4e9eff1b7aa84f3597a9378d15fd745b/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/model_review/4e9eff1b7aa84f3597a9378d15fd745b/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/model_review/4e9eff1b7aa84f3597a9378d15fd745b/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/model_review/4e9eff1b7aa84f3597a9378d15fd745b/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/model_review/4e9eff1b7aa84f3597a9378d15fd745b/evidence-05.json",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/model_review/4e9eff1b7aa84f3597a9378d15fd745b/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/model_review/4e9eff1b7aa84f3597a9378d15fd745b/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/model_review/4e9eff1b7aa84f3597a9378d15fd745b/evidence-08.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/model/inbox/16971303d9eb4220adaa2b3c26662383-58fef129aa960603e85473ccb6be7449f6fbee30a2b31916528f018ba3eccd94.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/blender_process/bbfabbed6a97406587a74d9b8b842a56/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/blender_process/bbfabbed6a97406587a74d9b8b842a56/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/fbx_check/bca1073be4cf4ccb934bf27a19297a58/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/fbx_check/bca1073be4cf4ccb934bf27a19297a58/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/blender_process/bbfabbed6a97406587a74d9b8b842a56/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/blender_process/bbfabbed6a97406587a74d9b8b842a56/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/blender_process/bbfabbed6a97406587a74d9b8b842a56/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/blender_process/bbfabbed6a97406587a74d9b8b842a56/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/blender_process/bbfabbed6a97406587a74d9b8b842a56/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d0dda4056bf4f239ca564f8c7c55b2e/blender_process/bbfabbed6a97406587a74d9b8b842a56/textures/stone_lighthouse_3d_model_rm_metallic_smoothness.png"
+  ]
+}

@@ -1,0 +1,792 @@
+{
+  "asset_id": "shp_crushed_rowboat",
+  "revision": "batch4-1",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "1516eda8cdd0dabd823156b25c7a091b7d3a0a7b9dd1832ab883803deb940912",
+    "references/01-side.jpeg": "853546443a0883f88541e463668d4358b208d04f00d3a6d1749633fef0d38088",
+    "references/02-back.jpeg": "a5a6b1a4271d0652ea1740129e25fe3863ce9274e7054a17230bd8c2d8679593",
+    "raw_model/00-ef0489ee2e4e406cb85eb71d7ae59887-4dcf9e2071d66d0ec9b01f9a8980360c59dae60143d1d39846434e786c61a710.glb": "4dcf9e2071d66d0ec9b01f9a8980360c59dae60143d1d39846434e786c61a710",
+    "blend/00-asset.blend": "c21982632e1379758da72888bedde3bb417197b0bb206c4444b329ba4033a77f",
+    "preview/00-preview.png": "8c6f34ab3b19c354c6867cb3cd667c98b8d6084926149d7929359370226e5383",
+    "reimport_report/00-report.json": "bf9fa19bc38345d6ad053e0c072e0eef838d836754d3c0cb724e006038726626",
+    "reimport_report/01-blender.log": "af794bda2cb2bba8a6a1e55dabdf542a4c7d68304abc3de96256a9d9f12f85fa",
+    "delivery/model.fbx": "213d37caa3d30c45ba22f9953fe39bbedb50ad5b7bc01840ef121abcd38252ee",
+    "delivery/textures/texture_00.png": "e8130e0f8eb12686ed2e35e7e69c5f99ebb0206ee7f9133045f6ac6c193f02af",
+    "delivery/textures/texture_01.png": "cb6d33e1688b31e75198c3192acdf38ade68d2e9bf3a0c1280fae0f4bda88190",
+    "delivery/textures/texture_02.png": "c69ca158bac94bdc158155a8f4e0e4567272c219c1b8f6da145bc45920962d84",
+    "delivery/textures/texture_03.png": "ee6379742aa2cd0f0dd2b85e5447525a6efd8e8a2f22dca4498fafdbc1209d72",
+    "delivery/textures/broken_boat_3d_model_rm_metallic_smoothness.png": "e51b7d343fab5aa193911e80e602b2c4058ae0a95cb66a4ffdc9d2ebae769797"
+  },
+  "contract_sha256": "5e584261006db36b6ca2cb65f0ab7bde66d34c96a6ee51aa24c969d69d46473d",
+  "specification": {
+    "asset_id": "shp_crushed_rowboat",
+    "revision": "batch4-1",
+    "asset_type": "environment",
+    "name": "Crushed rowboat debris",
+    "use": "shoreline debris prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "crushed",
+      "rowboat",
+      "debris"
+    ],
+    "generation": {
+      "description": "The splintered remains of a small wooden rowboat crushed against the fog wall: broken planks, a snapped keel, one intact thwart and a trailing length of rope, scattered on wet rock. Debris cluster only, no boat hull shape, no figures, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThe splintered remains of a small wooden rowboat crushed against the fog wall: broken planks, a snapped keel, one intact thwart and a trailing length of rope, scattered on wet rock. Debris cluster only, no boat hull shape, no figures, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThe splintered remains of a small wooden rowboat crushed against the fog wall: broken planks, a snapped keel, one intact thwart and a trailing length of rope, scattered on wet rock. Debris cluster only, no boat hull shape, no figures, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThe splintered remains of a small wooden rowboat crushed against the fog wall: broken planks, a snapped keel, one intact thwart and a trailing length of rope, scattered on wet rock. Debris cluster only, no boat hull shape, no figures, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 5000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 7.0
+    },
+    "unity_use": "shoreline debris prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "4dcf9e2071d66d0ec9b01f9a8980360c59dae60143d1d39846434e786c61a710",
+    "transport": "download",
+    "remote": "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThe splintered remains of a small wooden rowboat crushed against the fog wall: broken planks, a snapped keel, one intact thwart and a trailing length of rope, scattered on wet rock. Debris cluster only, no boat hull shape, no figures, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/90f50cf9484a4d34832552bbaad9e37f/reference-metrics.json",
+    "base": {
+      "operation_id": "fa673842055a4dacbd591903db39e0d4",
+      "remote": "feed:059798e0b664ca63"
+    },
+    "multiview": {
+      "operation_id": "b19a9f576ff74ed3ba65a51b9736342b",
+      "remote": "multiview:feed:059798e0b664ca63",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "fa673842055a4dacbd591903db39e0d4",
+      "job_id": "job_e97015bf1dfc4e91953130a4a2e71a05",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/cc165af84b89485f91467ac5b03b3123/attachments-base.png",
+          "screenshot_sha256": "0228852e9f769d6742bdd815a9a4dfd41b4eaab387087297dfb9c4209461d6b6"
+        },
+        "attachment_evidence_sha256": "93e18bc92578e0d172f2218cb3550486d9764a63528befb5234075f3f409def7",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nThe splintered remains of a small wooden rowboat crushed against the fog wall: broken planks, a snapped keel, one intact thwart and a trailing length of rope, scattered on wet rock. Debris cluster only, no boat hull shape, no figures, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "The splintered remains of a small wooden rowboat crushed against the fog wall: b",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "3bd04475c93d3227fde5227d399ad769495b099b8ea546b8440b6a51c065d7ac",
+      "intent_utc": "2026-12-14T08:07:12.195351+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/cc165af84b89485f91467ac5b03b3123/before-base.json",
+      "remote": "feed:059798e0b664ca63",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/e87032d7fd814ef1837f351718e3518b/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "b19a9f576ff74ed3ba65a51b9736342b",
+      "job_id": "job_e97015bf1dfc4e91953130a4a2e71a05",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:059798e0b664ca63",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.13 23:11": 1,
+          "2026.12.13 23:10": 1,
+          "2026.12.13 22:58": 2
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/inbox/front.jpeg",
+            "sha256": "1516eda8cdd0dabd823156b25c7a091b7d3a0a7b9dd1832ab883803deb940912",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/inbox/side.jpeg",
+            "sha256": "853546443a0883f88541e463668d4358b208d04f00d3a6d1749633fef0d38088",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/inbox/back.jpeg",
+            "sha256": "a5a6b1a4271d0652ea1740129e25fe3863ce9274e7054a17230bd8c2d8679593",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "3bd04475c93d3227fde5227d399ad769495b099b8ea546b8440b6a51c065d7ac",
+      "intent_utc": "2026-12-14T08:12:48.877705+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/e87032d7fd814ef1837f351718e3518b/before-multiview.json",
+      "remote": "multiview:feed:059798e0b664ca63",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/90f50cf9484a4d34832552bbaad9e37f/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "ef0489ee2e4e406cb85eb71d7ae59887",
+      "job_id": "job_e97015bf1dfc4e91953130a4a2e71a05",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/inbox/front.jpeg": "1516eda8cdd0dabd823156b25c7a091b7d3a0a7b9dd1832ab883803deb940912"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0641f8d7-30a1-4c02-bfc1-6b6630e94162",
+          "/workspace/generate/1fa2df9b-4e67-4a8e-ac4f-ef1658d99fe5",
+          "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+          "/workspace/generate/2999148c-2f47-4e8e-8d4c-7a0ee59127e7",
+          "/workspace/generate/2fd7d48f-c1f7-491b-a392-1945e5772447",
+          "/workspace/generate/32b06b56-d1fa-4173-a0c2-eaefad293212",
+          "/workspace/generate/3f416b1e-d871-4d13-bd85-2d14e27dee48",
+          "/workspace/generate/5e543558-2477-4aa7-b80e-e4a9ab970389",
+          "/workspace/generate/63cb49fb-b6dc-41dd-b151-3d4869611bbc",
+          "/workspace/generate/67e95b6a-4cb3-48f4-b577-2474fd3db321",
+          "/workspace/generate/6c48f647-4573-4485-a8fb-847b7819290a",
+          "/workspace/generate/814583f9-5ee7-4656-b7eb-e8df9bb1ddc0",
+          "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+          "/workspace/generate/a0cc62c9-6cd4-49a4-92cb-01376ce7f1af",
+          "/workspace/generate/aab9615e-625b-490a-8d10-c49df40e2eb1",
+          "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+          "/workspace/generate/c4748e16-fd1c-482a-aa98-5766392860bc",
+          "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+          "/workspace/generate/e8a14aba-7672-41eb-b09e-798c5f5ead94",
+          "/workspace/generate/ed5fec37-0786-4f44-afad-1cf662d7491c",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "9553222edfa992651fb275d2ca67c0e9c8cfbfbb376722ddac9e1dab707308a0",
+      "intent_utc": "2026-12-14T08:39:07.098526+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/model/9fd218e46e44493aa50ced553ac82d97/before-model.json",
+      "remote": "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/model/9fd218e46e44493aa50ced553ac82d97/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/model/inbox/ef0489ee2e4e406cb85eb71d7ae59887-4dcf9e2071d66d0ec9b01f9a8980360c59dae60143d1d39846434e786c61a710.glb",
+        "sha256": "4dcf9e2071d66d0ec9b01f9a8980360c59dae60143d1d39846434e786c61a710"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        5.251840353012085,
+        7.0,
+        3.217118740081787
+      ],
+      "forward_aligned": {
+        "dims_after_m": [
+          5.2518,
+          7.0,
+          3.2171
+        ],
+        "end_widths_m": [
+          2.6259,
+          2.1725
+        ],
+        "long_axis": "x",
+        "rotation_deg": -90.0
+      },
+      "geometry_max_m": [
+        2.625920295715332,
+        3.5,
+        3.217118740081787
+      ],
+      "geometry_min_m": [
+        -2.625920057296753,
+        -3.5,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_4f91f966-9372-43f3-83c8-c97bd52c7377"
+      ],
+      "roughness_floor": {
+        "min": 0.25,
+        "texels": 14
+      },
+      "texture_downscale": {
+        "broken_boat_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "broken_boat_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "broken_boat_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "broken_boat_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "broken_boat_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "broken_boat_3d_model_rm_metallic",
+        "broken_boat_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 5000,
+      "vertices": 5340
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 7.0,
+        "value": 7.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -3.5,
+          -2.6259,
+          0.0
+        ]
+      },
+      {
+        "name": "forward_aligned",
+        "status": "pass",
+        "threshold": "long axis onto Y, bow toward -Y",
+        "value": -90.0
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 5000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 5000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:broken_boat_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:broken_boat_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:broken_boat_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:broken_boat_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 7.0,
+        "value": 7.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          1.1920928955078125e-07,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4f91f966-9372-43f3-83c8-c97bd52c7377"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4f91f966-9372-43f3-83c8-c97bd52c7377"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        5.251840353012085,
+        7.000000476837158,
+        3.217119787141314
+      ],
+      "geometry_max_m": [
+        2.625920295715332,
+        3.500000476837158,
+        3.2171192169189453
+      ],
+      "geometry_min_m": [
+        -2.625920057296753,
+        -3.5,
+        -5.702223688786034e-07
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_4f91f966-9372-43f3-83c8-c97bd52c7377"
+      ],
+      "textures": 4,
+      "triangles": 5000,
+      "vertices": 5340
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 5000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 5000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:broken_boat_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:broken_boat_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:broken_boat_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:broken_boat_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 7.0,
+        "value": 7.000000476837158
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          1.1920928955078125e-07,
+          2.384185791015625e-07,
+          -5.702223688786034e-07
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4f91f966-9372-43f3-83c8-c97bd52c7377"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4f91f966-9372-43f3-83c8-c97bd52c7377"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 5000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          5.251840353012085,
+          7.0,
+          3.217118740081787
+        ],
+        "value": [
+          5.251840353012085,
+          7.000000476837158,
+          3.217119787141314
+        ]
+      }
+    ],
+    "fbx_sha256": "213d37caa3d30c45ba22f9953fe39bbedb50ad5b7bc01840ef121abcd38252ee",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/blender_process/2a35652cabe4405ca81f3a41ed43dfd6/textures/texture_00.png": "e8130e0f8eb12686ed2e35e7e69c5f99ebb0206ee7f9133045f6ac6c193f02af",
+      "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/blender_process/2a35652cabe4405ca81f3a41ed43dfd6/textures/texture_01.png": "cb6d33e1688b31e75198c3192acdf38ade68d2e9bf3a0c1280fae0f4bda88190",
+      "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/blender_process/2a35652cabe4405ca81f3a41ed43dfd6/textures/texture_02.png": "c69ca158bac94bdc158155a8f4e0e4567272c219c1b8f6da145bc45920962d84",
+      "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/blender_process/2a35652cabe4405ca81f3a41ed43dfd6/textures/texture_03.png": "ee6379742aa2cd0f0dd2b85e5447525a6efd8e8a2f22dca4498fafdbc1209d72",
+      "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/blender_process/2a35652cabe4405ca81f3a41ed43dfd6/textures/broken_boat_3d_model_rm_metallic_smoothness.png": "e51b7d343fab5aa193911e80e602b2c4058ae0a95cb66a4ffdc9d2ebae769797"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "ff397fd55b67e468f754be2dc043781e63eb061f967ed666c50a659fe99b4167",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one crushed rowboat: the hull snapped into two splintered halves resting on two pale rocks, with the torn plank edges clearly separated. The outline closes around the debris group and no second boat appears.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "8c6f34ab3b19c354c6867cb3cd667c98b8d6084926149d7929359370226e5383"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline rotated the long axis into Y (-90 degrees, zero residual); the two halves lie along the 7 m axis with the bigger half forward, matching the accepted reference when turned to the game camera.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "bf9fa19bc38345d6ad053e0c072e0eef838d836754d3c0cb724e006038726626"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports base_center at the origin with the lowest rock at z~0 (min z -5.7e-07) and pivot_at_origin [0.0, 0.0, 0.0], so the debris sits on the ground without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "bf9fa19bc38345d6ad053e0c072e0eef838d836754d3c0cb724e006038726626"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "The normalised footprint is 5.25 x 7.0 m with the 7.0 m long side matching the frozen size_m exactly, so the debris occupies a 7 m shoreline cell without rotation drift.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "bf9fa19bc38345d6ad053e0c072e0eef838d836754d3c0cb724e006038726626"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "The two halves and the rocks meet the ground in a compact footprint with no long thin bridge or exposed underside; the splintered edges are the authored breaks, not tears in the module boundary.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "8c6f34ab3b19c354c6867cb3cd667c98b8d6084926149d7929359370226e5383"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The request declares a mesh collider; the hull halves and rocks form one 5000-triangle shell whose planks and rocks are collidable. The controlled_static import attaches the MeshCollider from the render mesh and the TASK-097 bounds probe covers the debris, so collision is verified rather than assumed.",
+        "evidence": "MODEL_REVIEW-collision.json",
+        "sha256": "bf9fa19bc38345d6ad053e0c072e0eef838d836754d3c0cb724e006038726626"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "This is a low shoreline debris prop: the halves and rocks stand under a player's knee height in module scale, leaving the surrounding shore walkable with no sealed perimeter.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "8c6f34ab3b19c354c6867cb3cd667c98b8d6084926149d7929359370226e5383"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Bleached grey driftwood and pale grey rocks reproduce the reference's flat hand-painted palette with matte blocking; the surfaces stay stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "8c6f34ab3b19c354c6867cb3cd667c98b8d6084926149d7929359370226e5383"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the wood and rock tones read on the mesh, and no white voids appear on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "e8130e0f8eb12686ed2e35e7e69c5f99ebb0206ee7f9133045f6ac6c193f02af"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/model_review/b6c63a395759491dae9112a47918eb9c/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/model_review/b6c63a395759491dae9112a47918eb9c/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/model_review/b6c63a395759491dae9112a47918eb9c/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/model_review/b6c63a395759491dae9112a47918eb9c/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/model_review/b6c63a395759491dae9112a47918eb9c/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/model_review/b6c63a395759491dae9112a47918eb9c/evidence-05.json",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/model_review/b6c63a395759491dae9112a47918eb9c/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/model_review/b6c63a395759491dae9112a47918eb9c/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/model_review/b6c63a395759491dae9112a47918eb9c/evidence-08.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/model/inbox/ef0489ee2e4e406cb85eb71d7ae59887-4dcf9e2071d66d0ec9b01f9a8980360c59dae60143d1d39846434e786c61a710.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/blender_process/2a35652cabe4405ca81f3a41ed43dfd6/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/blender_process/2a35652cabe4405ca81f3a41ed43dfd6/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/fbx_check/262d86af70f84e82a4f9927a601be768/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/fbx_check/262d86af70f84e82a4f9927a601be768/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/blender_process/2a35652cabe4405ca81f3a41ed43dfd6/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/blender_process/2a35652cabe4405ca81f3a41ed43dfd6/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/blender_process/2a35652cabe4405ca81f3a41ed43dfd6/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/blender_process/2a35652cabe4405ca81f3a41ed43dfd6/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/blender_process/2a35652cabe4405ca81f3a41ed43dfd6/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e97015bf1dfc4e91953130a4a2e71a05/blender_process/2a35652cabe4405ca81f3a41ed43dfd6/textures/broken_boat_3d_model_rm_metallic_smoothness.png"
+  ]
+}

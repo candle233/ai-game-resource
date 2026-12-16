@@ -1,0 +1,672 @@
+{
+  "asset_id": "qst_hold_keys",
+  "revision": "batch4-13",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "d480bc08728a3e996dee13e70e13b64d493ac19d6d2f748cda4240eb844be8a9",
+    "references/01-side.jpeg": "b610edc835efdcb710be72e86d9e2acee463b4824805965ef10c3a4885767ff7",
+    "references/02-back.jpeg": "64ff72cbb6fe46c107e35fd36c3553c1cbef38449f000ce98c014365f5e34037",
+    "raw_model/00-raw_model_textured.glb": "5fba52a8c89ba3a42b7a4bb002f83638c2ed3f815fb708a8725acc23c63c0e12",
+    "blend/00-asset.blend": "8327197839b903f7341c3ac18ca85ac84057bd1cbd62db2ba427e97e611aaf28",
+    "preview/00-preview.png": "c346a83e8168bbe124fe100ef2850665b665b2ca61db0295e756d4c491b7ab9c",
+    "reimport_report/00-report.json": "fe7bd060f93f8520ae8e0f44c02ee554a9fe2613029ebe2e693f83a19bd09c85",
+    "reimport_report/01-blender.log": "218af1e297821952299934516eba0572a2a707917222d4697a73bdf757e5cdef",
+    "delivery/model.fbx": "f0546c8dabd6dd599933f80ac07973a76794f0423c6102c2716e88008496ebc1",
+    "delivery/textures/texture_00.png": "95ccb1482ebbed0623d185aff6e8597e2d3bad3e74c69123185a42aef7ee5489"
+  },
+  "contract_sha256": "4a9344a77ac7b44014cd1b27cf4f2035a88d3a173daf418274cb51a954bc7086",
+  "specification": {
+    "asset_id": "qst_hold_keys",
+    "revision": "batch4-13",
+    "asset_type": "prop",
+    "name": "Santa Anna hold keys",
+    "use": "quest key prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "santa",
+      "anna",
+      "hold",
+      "keys"
+    ],
+    "generation": {
+      "description": "A FLAT TWO-COLOUR WOODCUT PRINT of THREE HEAVY OLD IRON KEYS, drawn as a simple black pictogram on plain cream paper rather than a rendered metal object: every shape is PURE BLACK ink, with NO grey, NO gradient, NO highlight, NO reflection, NO shadow and NO texture. The image shows THREE SEPARATE KEYS standing side by side, all three fully visible: each key has a large round or oval bow, a short thick shaft and a blunt square bit, and the three bows are three clearly different shapes. Their bow holes are joined by ONE SHORT THIN IRON LINK RING, like a small split keyring. One arrangement only, plain cream background with clear margins, no hands, no letters, no numbers, no grid and no frame. It must read as a hand-cut block print from a children's book, never as a photograph, a chest, a box or an anchor. Version note: the same three-key design, unchanged.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "GPT Image 2.5",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA FLAT TWO-COLOUR WOODCUT PRINT of THREE HEAVY OLD IRON KEYS, drawn as a simple black pictogram on plain cream paper rather than a rendered metal object: every shape is PURE BLACK ink, with NO grey, NO gradient, NO highlight, NO reflection, NO shadow and NO texture. The image shows THREE SEPARATE KEYS standing side by side, all three fully visible: each key has a large round or oval bow, a short thick shaft and a blunt square bit, and the three bows are three clearly different shapes. Their bow holes are joined by ONE SHORT THIN IRON LINK RING, like a small split keyring. One arrangement only, plain cream background with clear margins, no hands, no letters, no numbers, no grid and no frame. It must read as a hand-cut block print from a children's book, never as a photograph, a chest, a box or an anchor. Version note: the same three-key design, unchanged.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA FLAT TWO-COLOUR WOODCUT PRINT of THREE HEAVY OLD IRON KEYS, drawn as a simple black pictogram on plain cream paper rather than a rendered metal object: every shape is PURE BLACK ink, with NO grey, NO gradient, NO highlight, NO reflection, NO shadow and NO texture. The image shows THREE SEPARATE KEYS standing side by side, all three fully visible: each key has a large round or oval bow, a short thick shaft and a blunt square bit, and the three bows are three clearly different shapes. Their bow holes are joined by ONE SHORT THIN IRON LINK RING, like a small split keyring. One arrangement only, plain cream background with clear margins, no hands, no letters, no numbers, no grid and no frame. It must read as a hand-cut block print from a children's book, never as a photograph, a chest, a box or an anchor. Version note: the same three-key design, unchanged.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA FLAT TWO-COLOUR WOODCUT PRINT of THREE HEAVY OLD IRON KEYS, drawn as a simple black pictogram on plain cream paper rather than a rendered metal object: every shape is PURE BLACK ink, with NO grey, NO gradient, NO highlight, NO reflection, NO shadow and NO texture. The image shows THREE SEPARATE KEYS standing side by side, all three fully visible: each key has a large round or oval bow, a short thick shaft and a blunt square bit, and the three bows are three clearly different shapes. Their bow holes are joined by ONE SHORT THIN IRON LINK RING, like a small split keyring. One arrangement only, plain cream background with clear margins, no hands, no letters, no numbers, no grid and no frame. It must read as a hand-cut block print from a children's book, never as a photograph, a chest, a box or an anchor. Version note: the same three-key design, unchanged.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": true,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 0.2
+    },
+    "unity_use": "quest key prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "5fba52a8c89ba3a42b7a4bb002f83638c2ed3f815fb708a8725acc23c63c0e12",
+    "transport": "download",
+    "remote": "/workspace/generate/8a437ec8-0845-4418-84f0-308e48f79357",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/inbox/back.jpeg"
+    },
+    "image_model": "GPT Image 2.5",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA FLAT TWO-COLOUR WOODCUT PRINT of THREE HEAVY OLD IRON KEYS, drawn as a simple black pictogram on plain cream paper rather than a rendered metal object: every shape is PURE BLACK ink, with NO grey, NO gradient, NO highlight, NO reflection, NO shadow and NO texture. The image shows THREE SEPARATE KEYS standing side by side, all three fully visible: each key has a large round or oval bow, a short thick shaft and a blunt square bit, and the three bows are three clearly different shapes. Their bow holes are joined by ONE SHORT THIN IRON LINK RING, like a small split keyring. One arrangement only, plain cream background with clear margins, no hands, no letters, no numbers, no grid and no frame. It must read as a hand-cut block print from a children's book, never as a photograph, a chest, a box or an anchor. Version note: the same three-key design, unchanged.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/bfb27270b41849f2ab5a2c30e7dc61b1/reference-metrics.json",
+    "base": {
+      "operation_id": "2e843ba2fc5e4b3ebaaf6ea0bc296e04",
+      "remote": "feed:a52865541edf6be6"
+    },
+    "multiview": {
+      "operation_id": "5eb1bed4fca04b4ab86dcc2976827ffa",
+      "remote": "multiview:feed:a52865541edf6be6",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/8a437ec8-0845-4418-84f0-308e48f79357",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "2e843ba2fc5e4b3ebaaf6ea0bc296e04",
+      "job_id": "job_f5741617d0b44f72a7e4763428f06f04",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/13ac774e941b46d4865b9ef24b139aa5/attachments-base.png",
+          "screenshot_sha256": "a0d42bf89f3520cc73a21d1d021b86bef267fb343b2a4d41703568292dca6e9a"
+        },
+        "attachment_evidence_sha256": "40964cae5f96f38c281a342877a3ebd25ffe4712a1e0692d73d35159a74fc2d8",
+        "model": "GPT Image 2.5",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA FLAT TWO-COLOUR WOODCUT PRINT of THREE HEAVY OLD IRON KEYS, drawn as a simple black pictogram on plain cream paper rather than a rendered metal object: every shape is PURE BLACK ink, with NO grey, NO gradient, NO highlight, NO reflection, NO shadow and NO texture. The image shows THREE SEPARATE KEYS standing side by side, all three fully visible: each key has a large round or oval bow, a short thick shaft and a blunt square bit, and the three bows are three clearly different shapes. Their bow holes are joined by ONE SHORT THIN IRON LINK RING, like a small split keyring. One arrangement only, plain cream background with clear margins, no hands, no letters, no numbers, no grid and no frame. It must read as a hand-cut block print from a children's book, never as a photograph, a chest, a box or an anchor. Version note: the same three-key design, unchanged.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A FLAT TWO-COLOUR WOODCUT PRINT of THREE HEAVY OLD IRON KEYS, drawn as a simple ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "8dcd25848a39edb63062f33a29e5802b34ba37db7a456e6b466d55035e520b73",
+      "intent_utc": "2026-12-16T07:21:25.363213+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/13ac774e941b46d4865b9ef24b139aa5/before-base.json",
+      "remote": "feed:a52865541edf6be6",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/0d3c055c06de41af9805e3ae0d14aaf7/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "5eb1bed4fca04b4ab86dcc2976827ffa",
+      "job_id": "job_f5741617d0b44f72a7e4763428f06f04",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:a52865541edf6be6",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.15 23:01": 1,
+          "2026.12.15 22:46": 1,
+          "2026.12.15 22:24": 1,
+          "2026.12.15 22:00": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/inbox/front.jpeg",
+            "sha256": "d480bc08728a3e996dee13e70e13b64d493ac19d6d2f748cda4240eb844be8a9",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/inbox/side.jpeg",
+            "sha256": "b610edc835efdcb710be72e86d9e2acee463b4824805965ef10c3a4885767ff7",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/inbox/back.jpeg",
+            "sha256": "64ff72cbb6fe46c107e35fd36c3553c1cbef38449f000ce98c014365f5e34037",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "8dcd25848a39edb63062f33a29e5802b34ba37db7a456e6b466d55035e520b73",
+      "intent_utc": "2026-12-16T07:22:15.969045+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/0d3c055c06de41af9805e3ae0d14aaf7/before-multiview.json",
+      "remote": "multiview:feed:a52865541edf6be6",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/ed9d1d13eb4e4ecca80cbc8acb891f50/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "ac0a0bd8adb544b2b53d081560c94f86",
+      "job_id": "job_f5741617d0b44f72a7e4763428f06f04",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/inbox/front.jpeg": "d480bc08728a3e996dee13e70e13b64d493ac19d6d2f748cda4240eb844be8a9"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0b09c338-843a-4291-b199-cedb3cc15417",
+          "/workspace/generate/2cd1f596-6858-4933-93a0-7b2390f48a1a",
+          "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+          "/workspace/generate/45899ef9-21cd-43a2-8973-007037bab71d",
+          "/workspace/generate/4853ea12-69af-4d43-a365-3d28a8dd3ac7",
+          "/workspace/generate/4b2060c4-d18c-4c78-827f-b2deffc71c87",
+          "/workspace/generate/593513de-2a8f-41ec-be7b-fa40849ed489",
+          "/workspace/generate/5f72ed4b-cb95-47e0-a878-8a8d68aae8c8",
+          "/workspace/generate/877a2dc3-f6a4-43db-a132-438e63a97365",
+          "/workspace/generate/89f36866-6e86-4cf8-8e2c-8bd4711ece82",
+          "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+          "/workspace/generate/8bab191a-6036-4de8-ab88-e864827bc24b",
+          "/workspace/generate/a78bbd56-5729-4318-9f5c-b0e6a94728b4",
+          "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+          "/workspace/generate/b1d651b2-fa8e-4b85-a0c7-5abcaee395fc",
+          "/workspace/generate/c512df31-88f4-48e0-a09c-713709f45b51",
+          "/workspace/generate/c58f835c-a690-4cb5-adc8-d7e1208623f8",
+          "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+          "/workspace/generate/e74b2d7d-45ae-4738-a9dc-15ac3ad66e2b",
+          "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "c6c53e550586c75b0abc85541992f4c4f266174b4cebb83cc668362c1381effc",
+      "intent_utc": "2026-12-16T07:25:49.750481+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/model/8d3232911e054be4be41eb9a7b2774bc/before-model.json",
+      "remote": "/workspace/generate/8a437ec8-0845-4418-84f0-308e48f79357",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/model/8d3232911e054be4be41eb9a7b2774bc/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/model/inbox/raw_model_textured.glb",
+        "sha256": "5fba52a8c89ba3a42b7a4bb002f83638c2ed3f815fb708a8725acc23c63c0e12"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2249,
+        "before": 11283,
+        "ratio": 0.19942
+      },
+      "dims_m": [
+        0.1922655999660492,
+        0.04013766348361969,
+        0.19999998807907104
+      ],
+      "geometry_max_m": [
+        0.0961327999830246,
+        0.020068831741809845,
+        0.09999999403953552
+      ],
+      "geometry_min_m": [
+        -0.0961327999830246,
+        -0.020068831741809845,
+        -0.09999999403953552
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_9188f9f4_12f8_4e7f_9575_2a7fba920151"
+      ],
+      "texture_downscale": {
+        "black_key_ring_3d_model_basecolor.png": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2249,
+      "vertices": 1976
+    },
+    "checks": [
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2249
+      },
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.2,
+        "value": 0.2
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.0961,
+          -0.0201,
+          -0.1
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2249
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2249
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:black_key_ring_3d_model_basecolor.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.2,
+        "value": 0.19999998807907104
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9188f9f4_12f8_4e7f_9575_2a7fba920151"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9188f9f4_12f8_4e7f_9575_2a7fba920151"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.1922655999660492,
+        0.040137697011232376,
+        0.19999998807907104
+      ],
+      "geometry_max_m": [
+        0.0961327999830246,
+        0.020068848505616188,
+        0.09999999403953552
+      ],
+      "geometry_min_m": [
+        -0.0961327999830246,
+        -0.020068848505616188,
+        -0.09999999403953552
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_9188f9f4_12f8_4e7f_9575_2a7fba920151"
+      ],
+      "textures": 1,
+      "triangles": 2249,
+      "vertices": 1976
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2249
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2249
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:black_key_ring_3d_model_basecolor.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.2,
+        "value": 0.19999998807907104
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9188f9f4_12f8_4e7f_9575_2a7fba920151"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_9188f9f4_12f8_4e7f_9575_2a7fba920151"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2249,
+        "value": 2249
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.1922655999660492,
+          0.04013766348361969,
+          0.19999998807907104
+        ],
+        "value": [
+          0.1922655999660492,
+          0.040137697011232376,
+          0.19999998807907104
+        ]
+      }
+    ],
+    "fbx_sha256": "f0546c8dabd6dd599933f80ac07973a76794f0423c6102c2716e88008496ebc1",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/blender_process/2e7554076f5f4b4493c1f5389211c1d0/textures/texture_00.png": "95ccb1482ebbed0623d185aff6e8597e2d3bad3e74c69123185a42aef7ee5489"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "502bef6536bfd5a8ed85d711e107e36e5f3b13ef821e659dc747b00fbbfb226a",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The 2249-triangle mesh keeps three clearly separate keys and one ring: each bow shape (round loop, trefoil, diamond) is distinct, the shafts and square bits read, and nothing merges or collapses at this budget.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "c346a83e8168bbe124fe100ef2850665b665b2ca61db0295e756d4c491b7ab9c"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The source was normalised to the frozen forward -Y convention with the pivot centred; the report records size_m 0.2 and pivot_at_origin [0,0,0] with no transform drift.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "1f77634566e9d59d6d377e0dee6bc284438facebf0e8a3590c1cd982f865a6ce"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "pivot_at_origin measured [0.0, 0.0, 0.0], dims 0.192 x 0.040 x 0.200 m; the requested 0.2 m longest axis is preserved.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "1f77634566e9d59d6d377e0dee6bc284438facebf0e8a3590c1cd982f865a6ce"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "No moving parts and no armature: the only hierarchy entries are the root node and the mesh node (no_armature 0, moving_parts limited to those nodes), so a placed quest-key prop has nothing that can detach or animate.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "1f77634566e9d59d6d377e0dee6bc284438facebf0e8a3590c1cd982f865a6ce"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "The textured model reads as the approved black key set: matte dark material, no metallic sheen, no colour drift, three different bows and one ring, matching the delivered reference views.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "c346a83e8168bbe124fe100ef2850665b665b2ca61db0295e756d4c491b7ab9c"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with one baked basecolor texture (8192 downscaled to 1024) and valid UVs; the texture is the black key finish from the Studio texture pass, roughness 0.5 and metallic 0 in the source, so the asset renders as flat black iron rather than untextured grey.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "95ccb1482ebbed0623d185aff6e8597e2d3bad3e74c69123185a42aef7ee5489"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/model_review/d8a425cd7be64df897a8e8f9f454ce5d/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/model_review/d8a425cd7be64df897a8e8f9f454ce5d/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/model_review/d8a425cd7be64df897a8e8f9f454ce5d/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/model_review/d8a425cd7be64df897a8e8f9f454ce5d/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/model_review/d8a425cd7be64df897a8e8f9f454ce5d/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/model_review/d8a425cd7be64df897a8e8f9f454ce5d/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/model/inbox/raw_model_textured.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/blender_process/2e7554076f5f4b4493c1f5389211c1d0/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/blender_process/2e7554076f5f4b4493c1f5389211c1d0/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/fbx_check/4f9f76710801423abb0ac0498d53f833/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/fbx_check/4f9f76710801423abb0ac0498d53f833/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/blender_process/2e7554076f5f4b4493c1f5389211c1d0/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_f5741617d0b44f72a7e4763428f06f04/blender_process/2e7554076f5f4b4493c1f5389211c1d0/textures/texture_00.png"
+  ]
+}

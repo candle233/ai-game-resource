@@ -1,0 +1,752 @@
+{
+  "asset_id": "fac_sentry_autogun",
+  "revision": "batch4-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "d711a7ce23061e55a96de40bedcf471449546cdfe23f54ece8e5b4d3b7f50b8a",
+    "references/01-side.jpeg": "9744d84b704a9784681e0f54dcff78dc6074e00f404614c1962b3ba164e58b1e",
+    "references/02-back.jpeg": "7df21dc97a2ad18fc858db59b3971372e21c148c67d50a13180fbe6e5a0850c4",
+    "raw_model/00-a35dc6f9939a44f19ecc64b58cbd4fdc-ba4f20f463b8e1f331826fc2c6e9e702fa20de0183aaf271306456118b2f6d76.glb": "ba4f20f463b8e1f331826fc2c6e9e702fa20de0183aaf271306456118b2f6d76",
+    "blend/00-asset.blend": "6d05ed13d8c2243c22f485b7fa05ddf0f8a1458cc24c4df1df45e5a6ddf80c91",
+    "preview/00-preview.png": "4527c331024cb41cce98f17b8e19a73e747db96e836b2bb2eb4bec67dbe5ea20",
+    "reimport_report/00-report.json": "055409513ddb0896ba0c991069eab43b2ed06da1124652bf8fe0f3ab48bc314d",
+    "reimport_report/01-blender.log": "f8f33c4549bb48238f0ef514c38c9e183c3831164948f5b387c180a385e6cc97",
+    "delivery/model.fbx": "1ac8336977438794521629be89e212d4e13d359585dc582b815edeb4d1c1ed6f",
+    "delivery/textures/texture_00.png": "2ec7f0541a4047d7904e09c4cbb584b3611f846ffb4cfe1a372e1b30a2b029ab",
+    "delivery/textures/texture_01.png": "20a8923c6fe3b3c8ee056b0741e408231dee681e46010dcbd71962c68d4ac226",
+    "delivery/textures/texture_02.png": "a67b61dc5d3a9ddd9f86f83446ebb6c485b2f75b1eabec13a9866f18d6639a32",
+    "delivery/textures/texture_03.png": "21935b81d6a4c11a28fa9a4a2f3744286eddd56056b6a60baa2b97bed9645262",
+    "delivery/textures/steampunk_cannon_3d_model_rm_metallic_smoothness.png": "c57865d04d82973923e33ef867e7c0539ebbc36c429bc440819224002a90b4e4"
+  },
+  "contract_sha256": "f5a2fbf17c2e4851f35a035c04bb9a10be0f25f63b189b3c8c488c9fe25bbd4b",
+  "specification": {
+    "asset_id": "fac_sentry_autogun",
+    "revision": "batch4-1",
+    "asset_type": "prop",
+    "name": "Sentry autogun turret",
+    "use": "defense facility prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "sentry",
+      "autogun",
+      "turret"
+    ],
+    "generation": {
+      "description": "A 1930s retro-industrial tripod sentry gun: three splayed steel legs, a boxy riveted receiver with crude weld beads, a short perforated barrel shroud, an external ammunition drum and a small brass sight. One turret only, upright on its tripod, no sandbags, no figures, no text. Second revision: the previous reference image was a bundle of dynamite, not the gun. The subject is exactly one tripod sentry gun with three splayed legs, a riveted receiver, a perforated barrel shroud, an ammunition drum and a brass sight; no dynamite, no sandbags, no figures, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s retro-industrial tripod sentry gun: three splayed steel legs, a boxy riveted receiver with crude weld beads, a short perforated barrel shroud, an external ammunition drum and a small brass sight. One turret only, upright on its tripod, no sandbags, no figures, no text. Second revision: the previous reference image was a bundle of dynamite, not the gun. The subject is exactly one tripod sentry gun with three splayed legs, a riveted receiver, a perforated barrel shroud, an ammunition drum and a brass sight; no dynamite, no sandbags, no figures, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s retro-industrial tripod sentry gun: three splayed steel legs, a boxy riveted receiver with crude weld beads, a short perforated barrel shroud, an external ammunition drum and a small brass sight. One turret only, upright on its tripod, no sandbags, no figures, no text. Second revision: the previous reference image was a bundle of dynamite, not the gun. The subject is exactly one tripod sentry gun with three splayed legs, a riveted receiver, a perforated barrel shroud, an ammunition drum and a brass sight; no dynamite, no sandbags, no figures, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s retro-industrial tripod sentry gun: three splayed steel legs, a boxy riveted receiver with crude weld beads, a short perforated barrel shroud, an external ammunition drum and a small brass sight. One turret only, upright on its tripod, no sandbags, no figures, no text. Second revision: the previous reference image was a bundle of dynamite, not the gun. The subject is exactly one tripod sentry gun with three splayed legs, a riveted receiver, a perforated barrel shroud, an ammunition drum and a brass sight; no dynamite, no sandbags, no figures, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 5000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.2
+    },
+    "unity_use": "defense facility prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "ba4f20f463b8e1f331826fc2c6e9e702fa20de0183aaf271306456118b2f6d76",
+    "transport": "download",
+    "remote": "/workspace/generate/0ab8ba5a-12f3-4743-91a4-d09f802a579b",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s retro-industrial tripod sentry gun: three splayed steel legs, a boxy riveted receiver with crude weld beads, a short perforated barrel shroud, an external ammunition drum and a small brass sight. One turret only, upright on its tripod, no sandbags, no figures, no text. Second revision: the previous reference image was a bundle of dynamite, not the gun. The subject is exactly one tripod sentry gun with three splayed legs, a riveted receiver, a perforated barrel shroud, an ammunition drum and a brass sight; no dynamite, no sandbags, no figures, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/0cedc5e8fcc94384a34c86c55c3cb07c/reference-metrics.json",
+    "base": {
+      "operation_id": "f489004a1fbb452297ff111a5ef337e8",
+      "remote": "feed:41098e20359f575e"
+    },
+    "multiview": {
+      "operation_id": "7431905d2cfc46e59062fddee01a3ffd",
+      "remote": "multiview:feed:41098e20359f575e",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/0ab8ba5a-12f3-4743-91a4-d09f802a579b",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "f489004a1fbb452297ff111a5ef337e8",
+      "job_id": "job_ee585c019d7547c3a3cf4014f94f6394",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/c6465a42e03341bfa428677082d4ecde/attachments-base.png",
+          "screenshot_sha256": "2a1da3a0dfabebb161f20f5bd35a1e0919f2ab4a1028d805e2b039843fae3eef"
+        },
+        "attachment_evidence_sha256": "cdfa53995937780554690e2d9900734e1f0ed30a0452ed8241349b0a2c7a4a66",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s retro-industrial tripod sentry gun: three splayed steel legs, a boxy riveted receiver with crude weld beads, a short perforated barrel shroud, an external ammunition drum and a small brass sight. One turret only, upright on its tripod, no sandbags, no figures, no text. Second revision: the previous reference image was a bundle of dynamite, not the gun. The subject is exactly one tripod sentry gun with three splayed legs, a riveted receiver, a perforated barrel shroud, an ammunition drum and a brass sight; no dynamite, no sandbags, no figures, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A 1930s retro-industrial tripod sentry gun: three splayed steel legs, a boxy riv",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "8d92548e0970131e7015301c64f43fb330763e6e52d2331a51e06ec80d8ec40f",
+      "intent_utc": "2026-12-14T11:35:51.558176+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/c6465a42e03341bfa428677082d4ecde/before-base.json",
+      "remote": "feed:41098e20359f575e",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/aa6af1ba49ff492fb6b737bdda118aa1/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "7431905d2cfc46e59062fddee01a3ffd",
+      "job_id": "job_ee585c019d7547c3a3cf4014f94f6394",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:41098e20359f575e",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 03:14": 1,
+          "2026.12.14 03:04": 2,
+          "2026.12.14 02:28": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/inbox/front.jpeg",
+            "sha256": "d711a7ce23061e55a96de40bedcf471449546cdfe23f54ece8e5b4d3b7f50b8a",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/inbox/side.jpeg",
+            "sha256": "9744d84b704a9784681e0f54dcff78dc6074e00f404614c1962b3ba164e58b1e",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/inbox/back.jpeg",
+            "sha256": "7df21dc97a2ad18fc858db59b3971372e21c148c67d50a13180fbe6e5a0850c4",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "8d92548e0970131e7015301c64f43fb330763e6e52d2331a51e06ec80d8ec40f",
+      "intent_utc": "2026-12-14T11:48:41.038362+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/aa6af1ba49ff492fb6b737bdda118aa1/before-multiview.json",
+      "remote": "multiview:feed:41098e20359f575e",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/5b4753aa5f494e2ea55294ba98cdbca9/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "a35dc6f9939a44f19ecc64b58cbd4fdc",
+      "job_id": "job_ee585c019d7547c3a3cf4014f94f6394",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/inbox/front.jpeg": "d711a7ce23061e55a96de40bedcf471449546cdfe23f54ece8e5b4d3b7f50b8a"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/1fa2df9b-4e67-4a8e-ac4f-ef1658d99fe5",
+          "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+          "/workspace/generate/31318ff4-ebef-4691-870a-602f2758c398",
+          "/workspace/generate/3f416b1e-d871-4d13-bd85-2d14e27dee48",
+          "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+          "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+          "/workspace/generate/63cb49fb-b6dc-41dd-b151-3d4869611bbc",
+          "/workspace/generate/671e8ff4-ca55-40f1-b2aa-f20b1224d8a0",
+          "/workspace/generate/6c48f647-4573-4485-a8fb-847b7819290a",
+          "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+          "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+          "/workspace/generate/814583f9-5ee7-4656-b7eb-e8df9bb1ddc0",
+          "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+          "/workspace/generate/99b055a3-66a3-480e-b80f-ce8e88781103",
+          "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+          "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+          "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+          "/workspace/generate/e058c1d0-88f5-4604-a6e1-1234e588ea52",
+          "/workspace/generate/e8a14aba-7672-41eb-b09e-798c5f5ead94",
+          "/workspace/generate/f6ebb993-08fe-4238-98f6-5f3fc5bc4ec0",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "fc25006a936d3fca9f64cb2144a582ebdc2f08e86547c6165db220da5eee7699",
+      "intent_utc": "2026-12-14T12:11:33.581889+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/model/6341e23384ae42ce8a6cc6e4c0e0bdcd/before-model.json",
+      "remote": "/workspace/generate/0ab8ba5a-12f3-4743-91a4-d09f802a579b",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/model/6341e23384ae42ce8a6cc6e4c0e0bdcd/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/model/inbox/a35dc6f9939a44f19ecc64b58cbd4fdc-ba4f20f463b8e1f331826fc2c6e9e702fa20de0183aaf271306456118b2f6d76.glb",
+        "sha256": "ba4f20f463b8e1f331826fc2c6e9e702fa20de0183aaf271306456118b2f6d76"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.1999999284744263,
+        0.8159499764442444,
+        1.0762606263160706
+      ],
+      "geometry_max_m": [
+        0.5999999642372131,
+        0.4079749882221222,
+        0.5381303429603577
+      ],
+      "geometry_min_m": [
+        -0.5999999642372131,
+        -0.4079749882221222,
+        -0.5381302833557129
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_091f6a1b-9e63-4ee1-9620-5beb3325c9af"
+      ],
+      "roughness_floor": {
+        "min": 0.25,
+        "texels": 133
+      },
+      "texture_downscale": {
+        "steampunk_cannon_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "steampunk_cannon_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "steampunk_cannon_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "steampunk_cannon_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "steampunk_cannon_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "steampunk_cannon_3d_model_rm_metallic",
+        "steampunk_cannon_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 5000,
+      "vertices": 5378
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.2
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.6,
+          -0.408,
+          -0.5381
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 5000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 5000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:steampunk_cannon_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:steampunk_cannon_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:steampunk_cannon_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:steampunk_cannon_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.1999999284744263
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          2.9802322387695312e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_091f6a1b-9e63-4ee1-9620-5beb3325c9af"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_091f6a1b-9e63-4ee1-9620-5beb3325c9af"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.1999999284744263,
+        0.8159501552581787,
+        1.07626074552536
+      ],
+      "geometry_max_m": [
+        0.5999999642372131,
+        0.40797507762908936,
+        0.5381304025650024
+      ],
+      "geometry_min_m": [
+        -0.5999999642372131,
+        -0.40797507762908936,
+        -0.5381303429603577
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_091f6a1b-9e63-4ee1-9620-5beb3325c9af"
+      ],
+      "textures": 4,
+      "triangles": 5000,
+      "vertices": 5378
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 5000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 5000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:steampunk_cannon_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:steampunk_cannon_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:steampunk_cannon_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:steampunk_cannon_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.1999999284744263
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          2.9802322387695312e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_091f6a1b-9e63-4ee1-9620-5beb3325c9af"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_091f6a1b-9e63-4ee1-9620-5beb3325c9af"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 5000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.1999999284744263,
+          0.8159499764442444,
+          1.0762606263160706
+        ],
+        "value": [
+          1.1999999284744263,
+          0.8159501552581787,
+          1.07626074552536
+        ]
+      }
+    ],
+    "fbx_sha256": "1ac8336977438794521629be89e212d4e13d359585dc582b815edeb4d1c1ed6f",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/blender_process/e4c47fb3481c4f62b93d19c8caedae27/textures/texture_00.png": "2ec7f0541a4047d7904e09c4cbb584b3611f846ffb4cfe1a372e1b30a2b029ab",
+      "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/blender_process/e4c47fb3481c4f62b93d19c8caedae27/textures/texture_01.png": "20a8923c6fe3b3c8ee056b0741e408231dee681e46010dcbd71962c68d4ac226",
+      "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/blender_process/e4c47fb3481c4f62b93d19c8caedae27/textures/texture_02.png": "a67b61dc5d3a9ddd9f86f83446ebb6c485b2f75b1eabec13a9866f18d6639a32",
+      "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/blender_process/e4c47fb3481c4f62b93d19c8caedae27/textures/texture_03.png": "21935b81d6a4c11a28fa9a4a2f3744286eddd56056b6a60baa2b97bed9645262",
+      "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/blender_process/e4c47fb3481c4f62b93d19c8caedae27/textures/steampunk_cannon_3d_model_rm_metallic_smoothness.png": "c57865d04d82973923e33ef867e7c0539ebbc36c429bc440819224002a90b4e4"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "f5fc91e22825ebf2d802dcc93bca18b754eb1c368e533a216ff05fb39b091ed4",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one tripod sentry gun: a riveted steel receiver with a short perforated barrel, an external drum, a brass lifting ring and three splayed legs with round foot pads. No sandbags, figures or second turret appear.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "4527c331024cb41cce98f17b8e19a73e747db96e836b2bb2eb4bec67dbe5ea20"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The model matches the accepted front view: the barrel points along the reference's horizontal axis with the drum on the opposite side, and the tripod feet sit level below, so the prefab can be yawed onto its firing direction in the scene.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "055409513ddb0896ba0c991069eab43b2ed06da1124652bf8fe0f3ab48bc314d"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The frozen pivot for this prop is center: reimport reports the turret centred at the origin (z -0.538..0.538, 1.2 m long) and pivot_at_origin ~0, so it pivots on its mount point for placement or rotation.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "055409513ddb0896ba0c991069eab43b2ed06da1124652bf8fe0f3ab48bc314d"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "One static 5000-triangle mesh with a single material, no armature and no collider by design (the request sets collider=none), so it can be deployed and aimed by the gameplay system as one turret entity.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "bb8350d2e7d845bc519222237c138ba2b3761df87158a41f319e13f76fdf1976"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Gunmetal-grey riveted steel, brown wood-clad legs, a brass ring and a dark barrel bore follow the reference's flat hand-painted palette; the surfaces stay matte and stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "4527c331024cb41cce98f17b8e19a73e747db96e836b2bb2eb4bec67dbe5ea20"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the steel, wood and brass tones read on the mesh, and the roughness floor (min 0.25) keeps the metal from mirroring.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "2ec7f0541a4047d7904e09c4cbb584b3611f846ffb4cfe1a372e1b30a2b029ab"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/model_review/33c4bc2162b44d5ebef78012e7fd203f/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/model_review/33c4bc2162b44d5ebef78012e7fd203f/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/model_review/33c4bc2162b44d5ebef78012e7fd203f/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/model_review/33c4bc2162b44d5ebef78012e7fd203f/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/model_review/33c4bc2162b44d5ebef78012e7fd203f/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/model_review/33c4bc2162b44d5ebef78012e7fd203f/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/model/inbox/a35dc6f9939a44f19ecc64b58cbd4fdc-ba4f20f463b8e1f331826fc2c6e9e702fa20de0183aaf271306456118b2f6d76.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/blender_process/e4c47fb3481c4f62b93d19c8caedae27/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/blender_process/e4c47fb3481c4f62b93d19c8caedae27/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/fbx_check/e658ae7c03444d03914392dbb4e7afeb/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/fbx_check/e658ae7c03444d03914392dbb4e7afeb/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/blender_process/e4c47fb3481c4f62b93d19c8caedae27/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/blender_process/e4c47fb3481c4f62b93d19c8caedae27/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/blender_process/e4c47fb3481c4f62b93d19c8caedae27/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/blender_process/e4c47fb3481c4f62b93d19c8caedae27/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/blender_process/e4c47fb3481c4f62b93d19c8caedae27/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_ee585c019d7547c3a3cf4014f94f6394/blender_process/e4c47fb3481c4f62b93d19c8caedae27/textures/steampunk_cannon_3d_model_rm_metallic_smoothness.png"
+  ]
+}

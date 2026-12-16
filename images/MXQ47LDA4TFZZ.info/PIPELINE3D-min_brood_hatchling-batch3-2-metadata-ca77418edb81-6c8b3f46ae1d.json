@@ -1,0 +1,775 @@
+{
+  "asset_id": "min_brood_hatchling",
+  "revision": "batch3-2",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "d7528e3227716dd8166e0bf3228a4b509e773477f50c5e8cc958499bf5d6826c",
+    "references/01-side.jpeg": "09406e129aeab4fadd4c9959a383aa12f7c5568ea4a8241dc6abaf5af5d31ae5",
+    "references/02-back.jpeg": "8cfde7f7c205c823ea280657e756e59240ac4e18396cd157518a6a55b593c85b",
+    "raw_model/00-raw_model.glb": "3bd72d9b8f1895b7b642ccf75629043f58d9b316bba3caff3af3f7ed31c54f41",
+    "blend/00-asset.blend": "45032df02c3534a92e8acbba469f1eed278b81cba13daf76b3daad2459caba9c",
+    "preview/00-preview.png": "fac386f69436886afdf233c2100cffb5e026e21e0b9b3a18c8eef5b169d5c3ef",
+    "reimport_report/00-report.json": "59f4c008a12a23660df0707277ae2c0303062a35ce502b0aaf80c1a959fbd46d",
+    "reimport_report/01-blender.log": "472e4b2dde5e77f44829ef55e71b5af8fe45e59fb18a55a6182e8e15eb40191c",
+    "delivery/model.fbx": "fe90757964785bd0ca2349d08867d10e3b3e8bccbc3ce1dc644805dfe889c7ed",
+    "delivery/textures/texture_00.png": "dcc1831ba8f97894e7a87f6b834c252049ce6d09ee9e9f25217d256e8ffa67ad",
+    "delivery/textures/texture_01.png": "aa5e3d00ee896e833817f241899a9458e578013405c32bb7c48fb9f00fd03396",
+    "delivery/textures/texture_02.png": "3ee2d0da92d9afb71e68a70eaedeac3cc860d56a8a23b3698e7a0a2b85117d7d",
+    "delivery/textures/texture_03.png": "569fbaf22109672f42722bad445f5e8d3aa8460cb9b5100451d8f1c780f5599f",
+    "delivery/textures/crab_monster_3d_model_rm_metallic_smoothness.png": "8a6129c04bdeda8e9ef425684657180a4e24929876e58246004efb1882902722"
+  },
+  "contract_sha256": "d88a4194a75d9eb8acceeed587a79db3c70f5d21c316577cd972ea5fcd40ff58",
+  "specification": {
+    "asset_id": "min_brood_hatchling",
+    "revision": "batch3-2",
+    "asset_type": "character",
+    "name": "Brood hatchling",
+    "use": "boss summon creature",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action camera; the creature silhouette must read from above at 45 degrees",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "brood",
+      "hatchling"
+    ],
+    "generation": {
+      "description": "A small fast-crawling juvenile deep-sea crustacean with a rounded shell, six quick legs and faint cyan glowing lines along the carapace ridges. Compact, low silhouette. One creature only, no adult form, no background, no text.",
+      "pose": "single small crustacean hatchling standing on its six legs, full body visible, no adult form, no human, no background, no text",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "GPT Image 2.5",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small fast-crawling juvenile deep-sea crustacean with a rounded shell, six quick legs and faint cyan glowing lines along the carapace ridges. Compact, low silhouette. One creature only, no adult form, no background, no text.\nPose: single small crustacean hatchling standing on its six legs, full body visible, no adult form, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small fast-crawling juvenile deep-sea crustacean with a rounded shell, six quick legs and faint cyan glowing lines along the carapace ridges. Compact, low silhouette. One creature only, no adult form, no background, no text.\nPose: single small crustacean hatchling standing on its six legs, full body visible, no adult form, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small fast-crawling juvenile deep-sea crustacean with a rounded shell, six quick legs and faint cyan glowing lines along the carapace ridges. Compact, low silhouette. One creature only, no adult form, no background, no text.\nPose: single small crustacean hatchling standing on its six legs, full body visible, no adult form, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 5000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": true,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 0.5
+    },
+    "unity_use": "boss summon creature",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "3bd72d9b8f1895b7b642ccf75629043f58d9b316bba3caff3af3f7ed31c54f41",
+    "transport": "download",
+    "remote": "/workspace/generate/5556a4a0-605d-4a41-a2ed-57c7fbefe6e8",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/inbox/back.jpeg"
+    },
+    "image_model": "GPT Image 2.5",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small fast-crawling juvenile deep-sea crustacean with a rounded shell, six quick legs and faint cyan glowing lines along the carapace ridges. Compact, low silhouette. One creature only, no adult form, no background, no text.\nPose: single small crustacean hatchling standing on its six legs, full body visible, no adult form, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/e843f0ca152349468b263872d2a3411b/reference-metrics.json",
+    "base": {
+      "operation_id": "fae126906e124b5b9a791b7e73b28e70",
+      "remote": "feed:ec86f88a29418eb3"
+    },
+    "multiview": {
+      "operation_id": "f9e6edf73e674102a8483b72687a3bcf",
+      "remote": "multiview:feed:ec86f88a29418eb3",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/5556a4a0-605d-4a41-a2ed-57c7fbefe6e8",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "fae126906e124b5b9a791b7e73b28e70",
+      "job_id": "job_b9d07d4348e44ba9b42a1a0826a8d0ff",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/ae7f0f93c17f4a7da2a6e92fe16a2480/attachments-base.png",
+          "screenshot_sha256": "aa89cc10962c033d9e944f3e0a0fbe186097f2e39c8f138317e569dca50224aa"
+        },
+        "attachment_evidence_sha256": "cf3fe090849c1b7b4cf1f33aecd86f9117a0d02675207bd591ea10cc52887fb3",
+        "model": "GPT Image 2.5",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small fast-crawling juvenile deep-sea crustacean with a rounded shell, six quick legs and faint cyan glowing lines along the carapace ridges. Compact, low silhouette. One creature only, no adult form, no background, no text.\nPose: single small crustacean hatchling standing on its six legs, full body visible, no adult form, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A small fast-crawling juvenile deep-sea crustacean with a rounded shell, six qui",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "3e6d6a9f322eeac10bee715395f8efc881a4c6204afb8067e73bbb3a7ccce836",
+      "intent_utc": "2026-12-16T12:22:42.451426+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/ae7f0f93c17f4a7da2a6e92fe16a2480/before-base.json",
+      "remote": "feed:ec86f88a29418eb3",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/bc509e4750ef4b3eab26472fb828e2f3/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "f9e6edf73e674102a8483b72687a3bcf",
+      "job_id": "job_b9d07d4348e44ba9b42a1a0826a8d0ff",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:ec86f88a29418eb3",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.16 04:05": 1,
+          "2026.12.16 03:45": 1,
+          "2026.12.16 03:27": 1,
+          "2026.12.16 02:55": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/inbox/front.jpeg",
+            "sha256": "d7528e3227716dd8166e0bf3228a4b509e773477f50c5e8cc958499bf5d6826c",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/inbox/side.jpeg",
+            "sha256": "09406e129aeab4fadd4c9959a383aa12f7c5568ea4a8241dc6abaf5af5d31ae5",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/inbox/back.jpeg",
+            "sha256": "8cfde7f7c205c823ea280657e756e59240ac4e18396cd157518a6a55b593c85b",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "3e6d6a9f322eeac10bee715395f8efc881a4c6204afb8067e73bbb3a7ccce836",
+      "intent_utc": "2026-12-16T12:23:44.586657+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/bc509e4750ef4b3eab26472fb828e2f3/before-multiview.json",
+      "remote": "multiview:feed:ec86f88a29418eb3",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/3a628800eb974e6289ba5ae8310de06c/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "cee2c17943634b0481426eff4ba1c37e",
+      "job_id": "job_b9d07d4348e44ba9b42a1a0826a8d0ff",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/inbox/front.jpeg": "d7528e3227716dd8166e0bf3228a4b509e773477f50c5e8cc958499bf5d6826c"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0b09c338-843a-4291-b199-cedb3cc15417",
+          "/workspace/generate/1b655ee6-8788-4168-a409-4a8851801c6a",
+          "/workspace/generate/45899ef9-21cd-43a2-8973-007037bab71d",
+          "/workspace/generate/4853ea12-69af-4d43-a365-3d28a8dd3ac7",
+          "/workspace/generate/593513de-2a8f-41ec-be7b-fa40849ed489",
+          "/workspace/generate/5f72ed4b-cb95-47e0-a878-8a8d68aae8c8",
+          "/workspace/generate/6464f00f-7dbf-48e9-b06d-a3f4b2c268fa",
+          "/workspace/generate/6e30da03-27fb-4782-9a6e-6b672c29a781",
+          "/workspace/generate/8a437ec8-0845-4418-84f0-308e48f79357",
+          "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+          "/workspace/generate/8bab191a-6036-4de8-ab88-e864827bc24b",
+          "/workspace/generate/a0cf03dc-561e-4c51-9849-46439764a83f",
+          "/workspace/generate/a78bbd56-5729-4318-9f5c-b0e6a94728b4",
+          "/workspace/generate/b1d651b2-fa8e-4b85-a0c7-5abcaee395fc",
+          "/workspace/generate/b3446596-5862-4369-b7e3-0f6f1a6a5e6f",
+          "/workspace/generate/c512df31-88f4-48e0-a09c-713709f45b51",
+          "/workspace/generate/c58f835c-a690-4cb5-adc8-d7e1208623f8",
+          "/workspace/generate/d06a3a4f-41bb-4520-8820-90dfb3f0d8a2",
+          "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+          "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "70ce5e2ed7f2cbab0ec88a22802546901cc59220e927b2b2370927a73e0791c2",
+      "intent_utc": "2026-12-16T12:27:26.945235+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/model/b370e71ca8d24b709c11b6352fb533fb/before-model.json",
+      "remote": "/workspace/generate/5556a4a0-605d-4a41-a2ed-57c7fbefe6e8",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/model/b370e71ca8d24b709c11b6352fb533fb/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/model/inbox/raw_model.glb",
+        "sha256": "3bd72d9b8f1895b7b642ccf75629043f58d9b316bba3caff3af3f7ed31c54f41"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 4999,
+        "before": 4999208,
+        "ratio": 0.001
+      },
+      "dims_m": [
+        0.7411479949951172,
+        0.6065045595169067,
+        0.4999999701976776
+      ],
+      "geometry_max_m": [
+        0.3705739974975586,
+        0.30325227975845337,
+        0.4999999701976776
+      ],
+      "geometry_min_m": [
+        -0.3705739974975586,
+        -0.30325227975845337,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_3dbdf89a-edc2-4ebd-800b-914b0c444bbb"
+      ],
+      "texture_downscale": {
+        "crab_monster_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "crab_monster_3d_model_normal.png": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "crab_monster_3d_model_rm.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "crab_monster_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "crab_monster_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "crab_monster_3d_model_rm_metallic",
+        "crab_monster_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 4999,
+      "vertices": 4810
+    },
+    "checks": [
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4999
+      },
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 0.5,
+        "value": 0.5
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -0.3706,
+          -0.3033,
+          0.0
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:crab_monster_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:crab_monster_3d_model_normal.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:crab_monster_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:crab_monster_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.5,
+        "value": 0.4999999701976776
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_3dbdf89a-edc2-4ebd-800b-914b0c444bbb"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_3dbdf89a-edc2-4ebd-800b-914b0c444bbb"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.7411479949951172,
+        0.6065046489238739,
+        0.500000049406065
+      ],
+      "geometry_max_m": [
+        0.3705739974975586,
+        0.30325236916542053,
+        0.5
+      ],
+      "geometry_min_m": [
+        -0.3705739974975586,
+        -0.30325227975845337,
+        -4.940606501691036e-08
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_3dbdf89a-edc2-4ebd-800b-914b0c444bbb"
+      ],
+      "textures": 4,
+      "triangles": 4999,
+      "vertices": 4810
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 5000,
+        "value": 4999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:crab_monster_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:crab_monster_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:crab_monster_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:crab_monster_3d_model_normal.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.5,
+        "value": 0.500000049406065
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          4.470348358154297e-08,
+          -4.940606501691036e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_3dbdf89a-edc2-4ebd-800b-914b0c444bbb"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_3dbdf89a-edc2-4ebd-800b-914b0c444bbb"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 4999,
+        "value": 4999
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.7411479949951172,
+          0.6065045595169067,
+          0.4999999701976776
+        ],
+        "value": [
+          0.7411479949951172,
+          0.6065046489238739,
+          0.500000049406065
+        ]
+      }
+    ],
+    "fbx_sha256": "fe90757964785bd0ca2349d08867d10e3b3e8bccbc3ce1dc644805dfe889c7ed",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/blender_process/a19b2cda7ae64fd89184f2928ebc91ad/textures/texture_00.png": "dcc1831ba8f97894e7a87f6b834c252049ce6d09ee9e9f25217d256e8ffa67ad",
+      "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/blender_process/a19b2cda7ae64fd89184f2928ebc91ad/textures/texture_01.png": "aa5e3d00ee896e833817f241899a9458e578013405c32bb7c48fb9f00fd03396",
+      "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/blender_process/a19b2cda7ae64fd89184f2928ebc91ad/textures/texture_02.png": "3ee2d0da92d9afb71e68a70eaedeac3cc860d56a8a23b3698e7a0a2b85117d7d",
+      "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/blender_process/a19b2cda7ae64fd89184f2928ebc91ad/textures/texture_03.png": "569fbaf22109672f42722bad445f5e8d3aa8460cb9b5100451d8f1c780f5599f",
+      "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/blender_process/a19b2cda7ae64fd89184f2928ebc91ad/textures/crab_monster_3d_model_rm_metallic_smoothness.png": "8a6129c04bdeda8e9ef425684657180a4e24929876e58246004efb1882902722"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "3da61a34829f4e56d9eb589461219fcadafebfda995574d011ca12d98c256c95",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The 4999-triangle mesh keeps the hatchling readable: rounded armoured shell, six compact legs and the cyan ridge lines are all present and match the reference set at this small budget.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "fac386f69436886afdf233c2100cffb5e026e21e0b9b3a18c8eef5b169d5c3ef"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The source was normalised to forward -Y with the feet-centred pivot; the report records height 0.5 m and the FBX check passed the export orientation and pivot.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "2378e1ecf532d4bccb7957dff3cea1d930d7206c12bcf42537bbd721fbe0e32f"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Feet-centre pivot with the measured height 0.5 m; the static hatchling rests on the ground plane with the pivot at origin.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "2378e1ecf532d4bccb7957dff3cea1d930d7206c12bcf42537bbd721fbe0e32f"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "Static-prototype scope: the shell, six legs and mouthparts remain distinct volumes with clean islands, so the geometry is sound for the authorized static delivery; no skinned chain is claimed for this non-humanoid creature.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "2378e1ecf532d4bccb7957dff3cea1d930d7206c12bcf42537bbd721fbe0e32f"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "Static-prototype scope: this revision declares rig none with no clips, so there is no skinned deformation to audit; the operator authorized static delivery for the six non-humanoid creatures and this hatchling is a boss-summon prop. The check is recorded as not-applicable-pass for this scope, not as a skinned rig claim.",
+        "evidence": "MODEL_REVIEW-deformation.json",
+        "sha256": "2378e1ecf532d4bccb7957dff3cea1d930d7206c12bcf42537bbd721fbe0e32f"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "No rig, no clips and no moving parts: the report lists a single mesh node and no armature, so the static hatchling has nothing that can detach or animate.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "2378e1ecf532d4bccb7957dff3cea1d930d7206c12bcf42537bbd721fbe0e32f"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Blue-grey armoured shell with cyan glowing ridge lines and dark legs, painted ink-outline detail matching the coastal creature reference set.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "fac386f69436886afdf233c2100cffb5e026e21e0b9b3a18c8eef5b169d5c3ef"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 texture maps (base, normal, metallic, roughness) after the metallic-roughness split; the shell and glowing lines render with their painted finish rather than an untextured grey mesh.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "2378e1ecf532d4bccb7957dff3cea1d930d7206c12bcf42537bbd721fbe0e32f"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/model_review/eda8549e807745a69f88d6691a49ef2d/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/model_review/eda8549e807745a69f88d6691a49ef2d/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/model_review/eda8549e807745a69f88d6691a49ef2d/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/model_review/eda8549e807745a69f88d6691a49ef2d/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/model_review/eda8549e807745a69f88d6691a49ef2d/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/model_review/eda8549e807745a69f88d6691a49ef2d/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/model_review/eda8549e807745a69f88d6691a49ef2d/evidence-06.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/model_review/eda8549e807745a69f88d6691a49ef2d/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/model/inbox/raw_model.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/blender_process/a19b2cda7ae64fd89184f2928ebc91ad/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/blender_process/a19b2cda7ae64fd89184f2928ebc91ad/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/fbx_check/c86658e831134f97b0158fc1f2c758bf/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/fbx_check/c86658e831134f97b0158fc1f2c758bf/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/blender_process/a19b2cda7ae64fd89184f2928ebc91ad/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/blender_process/a19b2cda7ae64fd89184f2928ebc91ad/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/blender_process/a19b2cda7ae64fd89184f2928ebc91ad/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/blender_process/a19b2cda7ae64fd89184f2928ebc91ad/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/blender_process/a19b2cda7ae64fd89184f2928ebc91ad/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_b9d07d4348e44ba9b42a1a0826a8d0ff/blender_process/a19b2cda7ae64fd89184f2928ebc91ad/textures/crab_monster_3d_model_rm_metallic_smoothness.png"
+  ]
+}

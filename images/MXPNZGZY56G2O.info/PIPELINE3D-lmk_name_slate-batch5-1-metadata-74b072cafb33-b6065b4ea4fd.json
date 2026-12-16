@@ -1,0 +1,788 @@
+{
+  "asset_id": "lmk_name_slate",
+  "revision": "batch5-1",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "1d4302f3913bafb7d80e79627892419d82ed580e9c8dc1c958a36c61023c9b62",
+    "references/01-side.jpeg": "b9e4b678dddee9c4834348894e6323779030dc1360aaeb49d05f06c00167752e",
+    "references/02-back.jpeg": "aa20e2d0d3adfce9cdf5a1273819a6f0c07afb6453d248713fd8b50f0a21e7d3",
+    "raw_model/00-58d7621d8a614950b443dae010898cdd-0a258e50e4e66fc8bb7739c312eaa0ce47543bc3e8d1f270f88a3a9b83b916eb.glb": "0a258e50e4e66fc8bb7739c312eaa0ce47543bc3e8d1f270f88a3a9b83b916eb",
+    "blend/00-asset.blend": "8a85a25f8397e11bdedf9a79444122319d947bcc71886e6be86909303dd5059f",
+    "preview/00-preview.png": "92fc0764467bd5f56376a921e66abd5a824af2dc1cc36fe6b72921f4b8a7857f",
+    "reimport_report/00-report.json": "ffcfce943ad1ed9de130fcf73900aacd2b12af4731ddc229d17ded315a003827",
+    "reimport_report/01-blender.log": "7921fc31948b56534cf31ae6c764ecebb8847c8859703305b647508539cca52f",
+    "delivery/model.fbx": "9796d30f8504101e56d90d538a95bddb56183b7cca8fe3fc4d2deb83c19b4a6c",
+    "delivery/textures/texture_00.png": "67dfb550c9b1c2d9a531aae03a3aa8c4c92a18ed36af1138ead14cf9d34af974",
+    "delivery/textures/texture_01.png": "03788a8cbe31b3fc2426390db5ebd8456273448b2c2dc17d4fc277d1dd6e61d9",
+    "delivery/textures/texture_02.png": "976cb006aa7a4e8c91cd20d58345c2202e01d044fb31d157dd6bb600848c7f26",
+    "delivery/textures/texture_03.png": "4b8daf77fed7b46a90ce24ce25af54526505a57763f70390a91a6bee7e9b644e",
+    "delivery/textures/gravestone_3d_model_rm_metallic_smoothness.png": "6130a08817343f8da04ee8add49a5c74251d134c0576c0f275d7de02fd16c7df"
+  },
+  "contract_sha256": "ac49e90dfb68f2aa1b54eca2019214298cbf2450de7ca36c7eaaab9e415f4c9a",
+  "specification": {
+    "asset_id": "lmk_name_slate",
+    "revision": "batch5-1",
+    "asset_type": "environment",
+    "name": "Camp name slate",
+    "use": "narrative prop slab",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "camp",
+      "name",
+      "slate"
+    ],
+    "generation": {
+      "description": "A weathered slate slab half-buried in camp soil, its face covered with rows of shallow chiselled investigator names, the last row left blank; hairline cracks and moss in the cut letters. One slab only, readable engraved rows, no readable modern text, no figures. Composition note: the slab is the whole subject, standing upright with its lower third buried in a small mound of camp soil, the chiselled name rows facing the camera. This is a weathered slate slab, never a bell, a chain or a hanging object.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA weathered slate slab half-buried in camp soil, its face covered with rows of shallow chiselled investigator names, the last row left blank; hairline cracks and moss in the cut letters. One slab only, readable engraved rows, no readable modern text, no figures. Composition note: the slab is the whole subject, standing upright with its lower third buried in a small mound of camp soil, the chiselled name rows facing the camera. This is a weathered slate slab, never a bell, a chain or a hanging object.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA weathered slate slab half-buried in camp soil, its face covered with rows of shallow chiselled investigator names, the last row left blank; hairline cracks and moss in the cut letters. One slab only, readable engraved rows, no readable modern text, no figures. Composition note: the slab is the whole subject, standing upright with its lower third buried in a small mound of camp soil, the chiselled name rows facing the camera. This is a weathered slate slab, never a bell, a chain or a hanging object.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA weathered slate slab half-buried in camp soil, its face covered with rows of shallow chiselled investigator names, the last row left blank; hairline cracks and moss in the cut letters. One slab only, readable engraved rows, no readable modern text, no figures. Composition note: the slab is the whole subject, standing upright with its lower third buried in a small mound of camp soil, the chiselled name rows facing the camera. This is a weathered slate slab, never a bell, a chain or a hanging object.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 1.6
+    },
+    "unity_use": "narrative prop slab",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "0a258e50e4e66fc8bb7739c312eaa0ce47543bc3e8d1f270f88a3a9b83b916eb",
+    "transport": "download",
+    "remote": "/workspace/generate/5f72ed4b-cb95-47e0-a878-8a8d68aae8c8",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA weathered slate slab half-buried in camp soil, its face covered with rows of shallow chiselled investigator names, the last row left blank; hairline cracks and moss in the cut letters. One slab only, readable engraved rows, no readable modern text, no figures. Composition note: the slab is the whole subject, standing upright with its lower third buried in a small mound of camp soil, the chiselled name rows facing the camera. This is a weathered slate slab, never a bell, a chain or a hanging object.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/166f8a8c47e9430da3b4be56f3cf5d5c/reference-metrics.json",
+    "base": {
+      "operation_id": "312bfa8ee0074cbb9fb710e27f5c5086",
+      "remote": "feed:ee5afe43585c7492"
+    },
+    "multiview": {
+      "operation_id": "cd227701f59d4cbe886e93e846be99e2",
+      "remote": "multiview:feed:ee5afe43585c7492",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/5f72ed4b-cb95-47e0-a878-8a8d68aae8c8",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "312bfa8ee0074cbb9fb710e27f5c5086",
+      "job_id": "job_3d9606e9233c4dd3a06f1cd81ec19b9c",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/51dba6d307304ed99ad5fe5ebca69fb9/attachments-base.png",
+          "screenshot_sha256": "b965f89b608c826d4e88acee7724bda42cbf32acdf2ae2a6e0dc5eef528f9d2f"
+        },
+        "attachment_evidence_sha256": "cf26feebcb699be2f9dea0b341f5b2706f782cc3952a6b95ae59f82442a9bd8c",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA weathered slate slab half-buried in camp soil, its face covered with rows of shallow chiselled investigator names, the last row left blank; hairline cracks and moss in the cut letters. One slab only, readable engraved rows, no readable modern text, no figures. Composition note: the slab is the whole subject, standing upright with its lower third buried in a small mound of camp soil, the chiselled name rows facing the camera. This is a weathered slate slab, never a bell, a chain or a hanging object.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A weathered slate slab half-buried in camp soil, its face covered with rows of s",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "ad32bd156b3d091e35422b461416ec84cb64f68c10b3dc839636b60318378258",
+      "intent_utc": "2026-12-16T04:38:31.619219+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/51dba6d307304ed99ad5fe5ebca69fb9/before-base.json",
+      "remote": "feed:ee5afe43585c7492",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/6204bcefa7444d679a9e90bf1eea5e56/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "cd227701f59d4cbe886e93e846be99e2",
+      "job_id": "job_3d9606e9233c4dd3a06f1cd81ec19b9c",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:ee5afe43585c7492",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.15 15:07": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/inbox/front.jpeg",
+            "sha256": "1d4302f3913bafb7d80e79627892419d82ed580e9c8dc1c958a36c61023c9b62",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/inbox/side.jpeg",
+            "sha256": "b9e4b678dddee9c4834348894e6323779030dc1360aaeb49d05f06c00167752e",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/inbox/back.jpeg",
+            "sha256": "aa20e2d0d3adfce9cdf5a1273819a6f0c07afb6453d248713fd8b50f0a21e7d3",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "ad32bd156b3d091e35422b461416ec84cb64f68c10b3dc839636b60318378258",
+      "intent_utc": "2026-12-16T04:38:48.578740+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/6204bcefa7444d679a9e90bf1eea5e56/before-multiview.json",
+      "remote": "multiview:feed:ee5afe43585c7492",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/347e2f1676d6418985ad9382d6e831f2/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "58d7621d8a614950b443dae010898cdd",
+      "job_id": "job_3d9606e9233c4dd3a06f1cd81ec19b9c",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/inbox/front.jpeg": "1d4302f3913bafb7d80e79627892419d82ed580e9c8dc1c958a36c61023c9b62"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0b09c338-843a-4291-b199-cedb3cc15417",
+          "/workspace/generate/2cd1f596-6858-4933-93a0-7b2390f48a1a",
+          "/workspace/generate/30d075bf-6583-49bf-b208-e70425fe3d6e",
+          "/workspace/generate/31adc316-f1bd-43bd-a1e4-16bebe2e82b7",
+          "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+          "/workspace/generate/4853ea12-69af-4d43-a365-3d28a8dd3ac7",
+          "/workspace/generate/4b2060c4-d18c-4c78-827f-b2deffc71c87",
+          "/workspace/generate/80d8944b-c369-48ea-b55e-5d4650967e99",
+          "/workspace/generate/877a2dc3-f6a4-43db-a132-438e63a97365",
+          "/workspace/generate/89f36866-6e86-4cf8-8e2c-8bd4711ece82",
+          "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+          "/workspace/generate/8bab191a-6036-4de8-ab88-e864827bc24b",
+          "/workspace/generate/a78bbd56-5729-4318-9f5c-b0e6a94728b4",
+          "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+          "/workspace/generate/c512df31-88f4-48e0-a09c-713709f45b51",
+          "/workspace/generate/c58f835c-a690-4cb5-adc8-d7e1208623f8",
+          "/workspace/generate/c82b9ef9-89e6-4f2f-94f4-64f9f058bfb3",
+          "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+          "/workspace/generate/e74b2d7d-45ae-4738-a9dc-15ac3ad66e2b",
+          "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "1635c26d074af0177f352f27a3cfdc82b02ba66e33e4385bede16fa5e61728f0",
+      "intent_utc": "2026-12-16T04:49:30.844447+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/model/413880177e0c47358e38d3a07fc9b78b/before-model.json",
+      "remote": "/workspace/generate/5f72ed4b-cb95-47e0-a878-8a8d68aae8c8",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/model/413880177e0c47358e38d3a07fc9b78b/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/model/inbox/58d7621d8a614950b443dae010898cdd-0a258e50e4e66fc8bb7739c312eaa0ce47543bc3e8d1f270f88a3a9b83b916eb.glb",
+        "sha256": "0a258e50e4e66fc8bb7739c312eaa0ce47543bc3e8d1f270f88a3a9b83b916eb"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.4547288417816162,
+        1.600000023841858,
+        1.488653302192688
+      ],
+      "forward_aligned": {
+        "dims_after_m": [
+          1.4547,
+          1.6,
+          1.4887
+        ],
+        "end_widths_m": [
+          0.4092,
+          0.4262
+        ],
+        "long_axis": "x",
+        "rotation_deg": 90.0
+      },
+      "geometry_max_m": [
+        0.7273644208908081,
+        0.800000011920929,
+        1.488653302192688
+      ],
+      "geometry_min_m": [
+        -0.7273644208908081,
+        -0.800000011920929,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_d83afeae-b4c1-46e6-9ea0-28a8e9d3a561"
+      ],
+      "texture_downscale": {
+        "gravestone_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "gravestone_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "gravestone_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "gravestone_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "gravestone_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "gravestone_3d_model_rm_metallic",
+        "gravestone_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 3000,
+      "vertices": 3425
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 1.6,
+        "value": 1.6
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -0.8,
+          -0.7274,
+          0.0
+        ]
+      },
+      {
+        "name": "forward_aligned",
+        "status": "pass",
+        "threshold": "long axis onto Y, bow toward -Y",
+        "value": 90.0
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 3000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:gravestone_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:gravestone_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:gravestone_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:gravestone_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.6,
+        "value": 1.600000023841858
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_d83afeae-b4c1-46e6-9ea0-28a8e9d3a561"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_d83afeae-b4c1-46e6-9ea0-28a8e9d3a561"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.4547288417816162,
+        1.600000262260437,
+        1.4886535517385227
+      ],
+      "geometry_max_m": [
+        0.7273644208908081,
+        0.8000002503395081,
+        1.4886534214019775
+      ],
+      "geometry_min_m": [
+        -0.7273644208908081,
+        -0.800000011920929,
+        -1.3033654511218629e-07
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_d83afeae-b4c1-46e6-9ea0-28a8e9d3a561"
+      ],
+      "textures": 4,
+      "triangles": 3000,
+      "vertices": 3425
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 3000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:gravestone_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:gravestone_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:gravestone_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:gravestone_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.6,
+        "value": 1.600000262260437
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          1.1920928955078125e-07,
+          -1.3033654511218629e-07
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_d83afeae-b4c1-46e6-9ea0-28a8e9d3a561"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_d83afeae-b4c1-46e6-9ea0-28a8e9d3a561"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 3000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.4547288417816162,
+          1.600000023841858,
+          1.488653302192688
+        ],
+        "value": [
+          1.4547288417816162,
+          1.600000262260437,
+          1.4886535517385227
+        ]
+      }
+    ],
+    "fbx_sha256": "9796d30f8504101e56d90d538a95bddb56183b7cca8fe3fc4d2deb83c19b4a6c",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/blender_process/de1119c4f20142d9bbee4e7addc1ffd1/textures/texture_00.png": "67dfb550c9b1c2d9a531aae03a3aa8c4c92a18ed36af1138ead14cf9d34af974",
+      "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/blender_process/de1119c4f20142d9bbee4e7addc1ffd1/textures/texture_01.png": "03788a8cbe31b3fc2426390db5ebd8456273448b2c2dc17d4fc277d1dd6e61d9",
+      "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/blender_process/de1119c4f20142d9bbee4e7addc1ffd1/textures/texture_02.png": "976cb006aa7a4e8c91cd20d58345c2202e01d044fb31d157dd6bb600848c7f26",
+      "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/blender_process/de1119c4f20142d9bbee4e7addc1ffd1/textures/texture_03.png": "4b8daf77fed7b46a90ce24ce25af54526505a57763f70390a91a6bee7e9b644e",
+      "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/blender_process/de1119c4f20142d9bbee4e7addc1ffd1/textures/gravestone_3d_model_rm_metallic_smoothness.png": "6130a08817343f8da04ee8add49a5c74251d134c0576c0f275d7de02fd16c7df"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "5a32f0703c05a31c0ebc64bec0cab4dbc89740f53c9bc9b310bdcdadab70f0d2",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The Blender preview reads as the camp name slate: a 1.6 m grey stone slab with a rounded weathered top and cracked surface, standing with its lower third buried in a low soil mound, and rows of chiselled names visible across its face. The silhouette survives the 3000-triangle budget.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "92fc0764467bd5f56376a921e66abd5a824af2dc1cc36fe6b72921f4b8a7857f"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The slab faces -Y: the name rows and the recessed blank panel face the camera, the depth axis is 1.489 m against a 1.455 m width, and pivot_at_origin is (0, 1.2e-07, -1.3e-07) with no residual rotation.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "ffcfce943ad1ed9de130fcf73900aacd2b12af4731ddc229d17ded315a003827"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "pivot_at_origin is (0, 1.2e-07, -1.3e-07) and the soil mound's base sits at the origin, so the module drops onto the ground plane. Height 1.6 m matches size_m and the roundtrip dims are 1.455 x 1.600 x 1.489 m.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "ffcfce943ad1ed9de130fcf73900aacd2b12af4731ddc229d17ded315a003827"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "The module is centred on the origin with a 1.45 x 1.49 m footprint, so it snaps to the 1 m grid as a single camp landmark without rotation; the soil skirt stays inside that footprint.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "ffcfce943ad1ed9de130fcf73900aacd2b12af4731ddc229d17ded315a003827"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "One welded mesh: the soil mound and the slab meet along the buried base with no floating gap, and the moss patches at the joint are baked into the same surface. There is no separate piece to drift.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "92fc0764467bd5f56376a921e66abd5a824af2dc1cc36fe6b72921f4b8a7857f"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The slab and its soil mound are solid, so the module provides a collision volume that a player can walk up to without clipping; the frozen specification declares a mesh collider for this environment.",
+        "evidence": "MODEL_REVIEW-collision.png",
+        "sha256": "92fc0764467bd5f56376a921e66abd5a824af2dc1cc36fe6b72921f4b8a7857f"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "The slate is a small 1.5 m-footprint landmark with clear ground around the soil skirt, so it can stand at the edge of a camp clearing without blocking a path; no passage is built into the module and none is required for a narrative slab.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "92fc0764467bd5f56376a921e66abd5a824af2dc1cc36fe6b72921f4b8a7857f"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Cool grey slate against warm brown soil with green moss and dark letter cuts, painted flat with soft edges and no photographic highlight. RECORDED NOTE: the decimation softens the chiselled letter grooves, so the name rows read as inscribed marks at thumbnail size rather than crisp carved lettering; the rows, the blank bottom panel, the cracks and the moss are all present.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "92fc0764467bd5f56376a921e66abd5a824af2dc1cc36fe6b72921f4b8a7857f"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 3000-triangle decimation and the atlas keeps the name rows, the moss patches, the cracks and the soil stones readable.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "ffcfce943ad1ed9de130fcf73900aacd2b12af4731ddc229d17ded315a003827"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/model_review/0e2536446b9843db91cffcc2a59ed4b6/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/model_review/0e2536446b9843db91cffcc2a59ed4b6/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/model_review/0e2536446b9843db91cffcc2a59ed4b6/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/model_review/0e2536446b9843db91cffcc2a59ed4b6/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/model_review/0e2536446b9843db91cffcc2a59ed4b6/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/model_review/0e2536446b9843db91cffcc2a59ed4b6/evidence-05.png",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/model_review/0e2536446b9843db91cffcc2a59ed4b6/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/model_review/0e2536446b9843db91cffcc2a59ed4b6/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/model_review/0e2536446b9843db91cffcc2a59ed4b6/evidence-08.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/model/inbox/58d7621d8a614950b443dae010898cdd-0a258e50e4e66fc8bb7739c312eaa0ce47543bc3e8d1f270f88a3a9b83b916eb.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/blender_process/de1119c4f20142d9bbee4e7addc1ffd1/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/blender_process/de1119c4f20142d9bbee4e7addc1ffd1/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/fbx_check/c85ac71f898d433794ffa7dd6e5beab6/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/fbx_check/c85ac71f898d433794ffa7dd6e5beab6/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/blender_process/de1119c4f20142d9bbee4e7addc1ffd1/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/blender_process/de1119c4f20142d9bbee4e7addc1ffd1/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/blender_process/de1119c4f20142d9bbee4e7addc1ffd1/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/blender_process/de1119c4f20142d9bbee4e7addc1ffd1/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/blender_process/de1119c4f20142d9bbee4e7addc1ffd1/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_3d9606e9233c4dd3a06f1cd81ec19b9c/blender_process/de1119c4f20142d9bbee4e7addc1ffd1/textures/gravestone_3d_model_rm_metallic_smoothness.png"
+  ]
+}

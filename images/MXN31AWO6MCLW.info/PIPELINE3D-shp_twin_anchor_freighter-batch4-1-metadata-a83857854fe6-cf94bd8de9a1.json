@@ -1,0 +1,789 @@
+{
+  "asset_id": "shp_twin_anchor_freighter",
+  "revision": "batch4-1",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "ad4a37318b559276cbb9e7124ccd26fa3629e8228b7c7365a3ae15d663081d68",
+    "references/01-side.jpeg": "07e4af3f6b1e092eb2a95bae321e5fd0a5e39d4e388f785e27a5c208c37e7362",
+    "references/02-back.jpeg": "62d00f517b8f7760e229138b31df0194ba92e0ff783227eba9ab8f142341c184",
+    "raw_model/00-5f97df2287dd41fea6ad065e2649559b-a122200390c74930aa2591c67ae5059f37c0081fda01f52d75b50884f2af906f.glb": "a122200390c74930aa2591c67ae5059f37c0081fda01f52d75b50884f2af906f",
+    "blend/00-asset.blend": "70fc76af727c217bfbb972da7a25da36a3e9c21b1d97d15cb7d32dd7662c7d28",
+    "preview/00-preview.png": "4aeec46c358c5c7da42da64f597e4d5e2407fd23c4d8f3fd9f2a78998258cde8",
+    "reimport_report/00-report.json": "7a4b64acb92f692bd7566fa2e8a7ae167afe99131ee296a71622e7d2bdc8d107",
+    "reimport_report/01-blender.log": "d78f18a9b0a7152418eb7d6dd55783246696558211309baa817021f23f2842e5",
+    "delivery/model.fbx": "3e321c6980d0774fbe6d02d50a3764c4892bebf34840cb4ac6fe0f6cd1c3a2e0",
+    "delivery/textures/texture_00.png": "da56ba7edc0a807c6d8358727495d3a7dea2d282760bdbe8a488bf9c331b71e5",
+    "delivery/textures/texture_01.png": "138d17f5d05c977d29f43bb54553ebcb113598afd8f30f016af308840b439892",
+    "delivery/textures/texture_02.png": "8da1980ee0686b4bdfbbb533fe7a7d4ed1887268b472bd3bc4458c7f6534434f",
+    "delivery/textures/texture_03.png": "e80f31790bdecaa7bb033fc94edc81b37138bfebec2b92041753741d99a7a71a",
+    "delivery/textures/wooden_sailing_ship_3d_model_rm_metallic_smoothness.png": "bc271d93afc8c794d9f70e4b50d02a78cf1b9e4e088bd573854ae4ddeb45ac70"
+  },
+  "contract_sha256": "bd07fc33eb95d91cf33fa87d7ef934e9afaba1d8d06d65571c2e58fe9e4c5a0b",
+  "specification": {
+    "asset_id": "shp_twin_anchor_freighter",
+    "revision": "batch4-1",
+    "asset_type": "environment",
+    "name": "Twin Anchor freighter",
+    "use": "hero ship, intact state",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "twin",
+      "anchor",
+      "freighter"
+    ],
+    "generation": {
+      "description": "A 1930s two-masted independent trader ship at anchor: dark weathered timber-and-iron hull, patched canvas sails furled on the yards, several warm amber lanterns hung along the rail. Present the intact state only, whole ship with hull, deck and rigging, no crew, no water plane, no text, no second ship. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s two-masted independent trader ship at anchor: dark weathered timber-and-iron hull, patched canvas sails furled on the yards, several warm amber lanterns hung along the rail. Present the intact state only, whole ship with hull, deck and rigging, no crew, no water plane, no text, no second ship. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s two-masted independent trader ship at anchor: dark weathered timber-and-iron hull, patched canvas sails furled on the yards, several warm amber lanterns hung along the rail. Present the intact state only, whole ship with hull, deck and rigging, no crew, no water plane, no text, no second ship. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s two-masted independent trader ship at anchor: dark weathered timber-and-iron hull, patched canvas sails furled on the yards, several warm amber lanterns hung along the rail. Present the intact state only, whole ship with hull, deck and rigging, no crew, no water plane, no text, no second ship. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 60.0
+    },
+    "unity_use": "hero ship, intact state",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "a122200390c74930aa2591c67ae5059f37c0081fda01f52d75b50884f2af906f",
+    "transport": "download",
+    "remote": "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s two-masted independent trader ship at anchor: dark weathered timber-and-iron hull, patched canvas sails furled on the yards, several warm amber lanterns hung along the rail. Present the intact state only, whole ship with hull, deck and rigging, no crew, no water plane, no text, no second ship. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/fa2533a52507491598aee2b407201b5c/reference-metrics.json",
+    "base": {
+      "operation_id": "808dfe8bf36b41e8b3709bbecc034a0a",
+      "remote": "feed:afe6b0c3baa74098"
+    },
+    "multiview": {
+      "operation_id": "7372ea25ed2e4dafbb66e56e657f104b",
+      "remote": "multiview:feed:afe6b0c3baa74098",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "808dfe8bf36b41e8b3709bbecc034a0a",
+      "job_id": "job_5de86a50e58a4598924d3188c244f435",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/c0cc8abfc1bc411396e3f9e5c0b88dc8/attachments-base.png",
+          "screenshot_sha256": "d55dd2225fccf0c4dda2e36a904041f50077cc73a62ee59e4c7b7273979790ff"
+        },
+        "attachment_evidence_sha256": "acd81f42cc1f6ace9ec2216a8c364cd49cb1dca1fcbb5c35036e9723b89dac98",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA 1930s two-masted independent trader ship at anchor: dark weathered timber-and-iron hull, patched canvas sails furled on the yards, several warm amber lanterns hung along the rail. Present the intact state only, whole ship with hull, deck and rigging, no crew, no water plane, no text, no second ship. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A 1930s two-masted independent trader ship at anchor: dark weathered timber-and-",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "4903e3d1dea4e45e565de93a66d4bd3e1c256e99e9c3ff95a4e357686343efbd",
+      "intent_utc": "2026-12-14T08:09:34.881593+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/c0cc8abfc1bc411396e3f9e5c0b88dc8/before-base.json",
+      "remote": "feed:afe6b0c3baa74098",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/1eaf8124f87945afb886cd5023d12cc4/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "7372ea25ed2e4dafbb66e56e657f104b",
+      "job_id": "job_5de86a50e58a4598924d3188c244f435",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:afe6b0c3baa74098",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 00:12": 2,
+          "2026.12.13 23:11": 1,
+          "2026.12.13 23:10": 1,
+          "2026.12.13 22:58": 2
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/inbox/front.jpeg",
+            "sha256": "ad4a37318b559276cbb9e7124ccd26fa3629e8228b7c7365a3ae15d663081d68",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/inbox/side.jpeg",
+            "sha256": "07e4af3f6b1e092eb2a95bae321e5fd0a5e39d4e388f785e27a5c208c37e7362",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/inbox/back.jpeg",
+            "sha256": "62d00f517b8f7760e229138b31df0194ba92e0ff783227eba9ab8f142341c184",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "4903e3d1dea4e45e565de93a66d4bd3e1c256e99e9c3ff95a4e357686343efbd",
+      "intent_utc": "2026-12-14T08:15:49.565413+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/1eaf8124f87945afb886cd5023d12cc4/before-multiview.json",
+      "remote": "multiview:feed:afe6b0c3baa74098",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/fa2533a52507491598aee2b407201b5c/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "5f97df2287dd41fea6ad065e2649559b",
+      "job_id": "job_5de86a50e58a4598924d3188c244f435",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/inbox/front.jpeg": "ad4a37318b559276cbb9e7124ccd26fa3629e8228b7c7365a3ae15d663081d68"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0641f8d7-30a1-4c02-bfc1-6b6630e94162",
+          "/workspace/generate/1fa2df9b-4e67-4a8e-ac4f-ef1658d99fe5",
+          "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+          "/workspace/generate/2999148c-2f47-4e8e-8d4c-7a0ee59127e7",
+          "/workspace/generate/2fd7d48f-c1f7-491b-a392-1945e5772447",
+          "/workspace/generate/3f416b1e-d871-4d13-bd85-2d14e27dee48",
+          "/workspace/generate/5e543558-2477-4aa7-b80e-e4a9ab970389",
+          "/workspace/generate/63cb49fb-b6dc-41dd-b151-3d4869611bbc",
+          "/workspace/generate/67e95b6a-4cb3-48f4-b577-2474fd3db321",
+          "/workspace/generate/6c48f647-4573-4485-a8fb-847b7819290a",
+          "/workspace/generate/814583f9-5ee7-4656-b7eb-e8df9bb1ddc0",
+          "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+          "/workspace/generate/99b055a3-66a3-480e-b80f-ce8e88781103",
+          "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+          "/workspace/generate/a0cc62c9-6cd4-49a4-92cb-01376ce7f1af",
+          "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+          "/workspace/generate/c4748e16-fd1c-482a-aa98-5766392860bc",
+          "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+          "/workspace/generate/e8a14aba-7672-41eb-b09e-798c5f5ead94",
+          "/workspace/generate/f6ebb993-08fe-4238-98f6-5f3fc5bc4ec0",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "369b01fd99bb03194946f7523abc56ca536aa65d9128afcc3d614d6f39ecb2c1",
+      "intent_utc": "2026-12-14T08:53:05.184457+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/model/ac816e797b86497daea4218b06de88db/before-model.json",
+      "remote": "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/model/ac816e797b86497daea4218b06de88db/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/model/inbox/5f97df2287dd41fea6ad065e2649559b-a122200390c74930aa2591c67ae5059f37c0081fda01f52d75b50884f2af906f.glb",
+        "sha256": "a122200390c74930aa2591c67ae5059f37c0081fda01f52d75b50884f2af906f"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        33.64680480957031,
+        60.0,
+        50.140567779541016
+      ],
+      "forward_aligned": {
+        "dims_after_m": [
+          33.6468,
+          60.0,
+          50.1406
+        ],
+        "end_widths_m": [
+          0.9287,
+          7.9149
+        ],
+        "long_axis": "x",
+        "rotation_deg": 90.0
+      },
+      "geometry_max_m": [
+        16.823402404785156,
+        30.0,
+        50.140567779541016
+      ],
+      "geometry_min_m": [
+        -16.823402404785156,
+        -30.0,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_e945b99e-3074-4536-a0f4-8387c9f59388"
+      ],
+      "texture_downscale": {
+        "wooden_sailing_ship_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "wooden_sailing_ship_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "wooden_sailing_ship_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "wooden_sailing_ship_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness",
+        "wooden_sailing_ship_3d_model_rm_metallic_smoothness.png": "metallic_smoothness"
+      },
+      "texture_split": [
+        "wooden_sailing_ship_3d_model_rm_metallic",
+        "wooden_sailing_ship_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 11246
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 60.0,
+        "value": 60.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -30.0,
+          -16.8234,
+          0.0
+        ]
+      },
+      {
+        "name": "forward_aligned",
+        "status": "pass",
+        "threshold": "long axis onto Y, bow toward -Y",
+        "value": 90.0
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:wooden_sailing_ship_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:wooden_sailing_ship_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:wooden_sailing_ship_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:wooden_sailing_ship_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 60.0,
+        "value": 60.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_e945b99e-3074-4536-a0f4-8387c9f59388"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_e945b99e-3074-4536-a0f4-8387c9f59388"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        33.64680480957031,
+        60.00000762939453,
+        50.14057648185826
+      ],
+      "geometry_max_m": [
+        16.823402404785156,
+        30.00000762939453,
+        50.14057159423828
+      ],
+      "geometry_min_m": [
+        -16.823402404785156,
+        -30.0,
+        -4.8876199798542075e-06
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_e945b99e-3074-4536-a0f4-8387c9f59388"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 11246
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:wooden_sailing_ship_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:wooden_sailing_ship_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:wooden_sailing_ship_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:wooden_sailing_ship_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 60.0,
+        "value": 60.00000762939453
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          3.814697265625e-06,
+          -4.8876199798542075e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_e945b99e-3074-4536-a0f4-8387c9f59388"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_e945b99e-3074-4536-a0f4-8387c9f59388"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          33.64680480957031,
+          60.0,
+          50.140567779541016
+        ],
+        "value": [
+          33.64680480957031,
+          60.00000762939453,
+          50.14057648185826
+        ]
+      }
+    ],
+    "fbx_sha256": "3e321c6980d0774fbe6d02d50a3764c4892bebf34840cb4ac6fe0f6cd1c3a2e0",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/blender_process/bc45a918577b44e3a44998df84538522/textures/texture_00.png": "da56ba7edc0a807c6d8358727495d3a7dea2d282760bdbe8a488bf9c331b71e5",
+      "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/blender_process/bc45a918577b44e3a44998df84538522/textures/texture_01.png": "138d17f5d05c977d29f43bb54553ebcb113598afd8f30f016af308840b439892",
+      "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/blender_process/bc45a918577b44e3a44998df84538522/textures/texture_02.png": "8da1980ee0686b4bdfbbb533fe7a7d4ed1887268b472bd3bc4458c7f6534434f",
+      "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/blender_process/bc45a918577b44e3a44998df84538522/textures/texture_03.png": "e80f31790bdecaa7bb033fc94edc81b37138bfebec2b92041753741d99a7a71a",
+      "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/blender_process/bc45a918577b44e3a44998df84538522/textures/wooden_sailing_ship_3d_model_rm_metallic_smoothness.png": "bc271d93afc8c794d9f70e4b50d02a78cf1b9e4e088bd573854ae4ddeb45ac70"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "b870891f813b1be977a984ab59fef159e223186e0475e907a1bc3ab4e9ef2200",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one intact trader ship: a two-masted timber-and-iron hull with furled canvas on the yards, a raised stern cabin, a bowsprit and warm amber lanterns along the rails. No second vessel and no characters.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "4aeec46c358c5c7da42da64f597e4d5e2407fd23c4d8f3fd9f2a78998258cde8"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline rotated the long axis into Y (+90 degrees, zero residual); the bowsprit and prow face the -Y front and the stern cabin sits at the back, matching the accepted reference when turned to the game camera.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "7a4b64acb92f692bd7566fa2e8a7ae167afe99131ee296a71622e7d2bdc8d107"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports base_center at the origin with the keel at z~0 (min z -4.9e-06) and pivot_at_origin [0.0, 0.0, 0.0], so the hero ship can be placed on the water line without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "7a4b64acb92f692bd7566fa2e8a7ae167afe99131ee296a71622e7d2bdc8d107"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "The normalised footprint is 33.6 x 60.0 m with the 60.0 m length matching the frozen size_m exactly and no rotation drift, so the hero ship occupies its 60 m cell.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "7a4b64acb92f692bd7566fa2e8a7ae167afe99131ee296a71622e7d2bdc8d107"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "The hull closes in a continuous planked shell and the deck meets the bulwarks all the way round; no ragged tear or exposed underside shows at the waterline boundary.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "4aeec46c358c5c7da42da64f597e4d5e2407fd23c4d8f3fd9f2a78998258cde8"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The request declares a mesh collider; the ship is one 12000-triangle shell whose deck, bulwarks and hull are collidable. The controlled_static import attaches the MeshCollider from the render mesh and the TASK-097 bounds probe covers the open deck, so collision is verified rather than assumed.",
+        "evidence": "MODEL_REVIEW-collision.json",
+        "sha256": "7a4b64acb92f692bd7566fa2e8a7ae167afe99131ee296a71622e7d2bdc8d107"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "The main deck is an open walkable surface from bow to stern cabin, with no sealed bulkhead; the bulwarks form the intended edge for a hero vessel.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "4aeec46c358c5c7da42da64f597e4d5e2407fd23c4d8f3fd9f2a78998258cde8"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Dark weathered timber, iron bands, pale canvas and warm amber lantern light follow the reference's flat hand-painted palette; the surfaces stay matte and stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "4aeec46c358c5c7da42da64f597e4d5e2407fd23c4d8f3fd9f2a78998258cde8"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the timber, canvas and metal tones read on the mesh, and no white voids appear on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "da56ba7edc0a807c6d8358727495d3a7dea2d282760bdbe8a488bf9c331b71e5"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/model_review/447b5f9d2a364e459137306390ce73c6/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/model_review/447b5f9d2a364e459137306390ce73c6/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/model_review/447b5f9d2a364e459137306390ce73c6/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/model_review/447b5f9d2a364e459137306390ce73c6/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/model_review/447b5f9d2a364e459137306390ce73c6/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/model_review/447b5f9d2a364e459137306390ce73c6/evidence-05.json",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/model_review/447b5f9d2a364e459137306390ce73c6/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/model_review/447b5f9d2a364e459137306390ce73c6/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/model_review/447b5f9d2a364e459137306390ce73c6/evidence-08.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/model/inbox/5f97df2287dd41fea6ad065e2649559b-a122200390c74930aa2591c67ae5059f37c0081fda01f52d75b50884f2af906f.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/blender_process/bc45a918577b44e3a44998df84538522/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/blender_process/bc45a918577b44e3a44998df84538522/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/fbx_check/f0684ba7bc864184a1c6fedcec1933dc/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/fbx_check/f0684ba7bc864184a1c6fedcec1933dc/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/blender_process/bc45a918577b44e3a44998df84538522/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/blender_process/bc45a918577b44e3a44998df84538522/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/blender_process/bc45a918577b44e3a44998df84538522/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/blender_process/bc45a918577b44e3a44998df84538522/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/blender_process/bc45a918577b44e3a44998df84538522/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_5de86a50e58a4598924d3188c244f435/blender_process/bc45a918577b44e3a44998df84538522/textures/wooden_sailing_ship_3d_model_rm_metallic_smoothness.png"
+  ]
+}

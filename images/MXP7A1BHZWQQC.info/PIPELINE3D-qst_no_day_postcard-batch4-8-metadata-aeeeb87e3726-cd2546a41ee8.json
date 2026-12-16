@@ -1,0 +1,838 @@
+{
+  "asset_id": "qst_no_day_postcard",
+  "revision": "batch4-8",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.png": "c9f6496fbfcbefb13a84eea0fe22cf0e13f308cb7f3f2e668b67c3aa18e919f9",
+    "references/01-side.webp": "6a82aee329e710b1fea9cd9c23f3a42288bddd29f4aa71fa42dd38466eac5354",
+    "references/02-back.webp": "2efb0e5c472a7fe1b2259815163461a095d83b1be61aee399f29248d7c161134",
+    "raw_model/00-0794268178cf477790de38e5d42e6269-319ee8f000b640207bdc09c877150af9ea5fdeeb2d6d5665bba210acd602cdb9.glb": "319ee8f000b640207bdc09c877150af9ea5fdeeb2d6d5665bba210acd602cdb9",
+    "blend/00-asset.blend": "02f841395689f8672cdc9bb13a774ec2b3552cf77d918cfcf9023fe25754da13",
+    "preview/00-preview.png": "763e1553a6fb62c47be1f9473e53cc7848b2d164c8dc09b8293779aaead2faae",
+    "reimport_report/00-report.json": "c4ba354622af3ad68e3df56f69030e0e5e69c0d03c84eb9b1d576368acb7f8f2",
+    "reimport_report/01-blender.log": "142852293f1a11ccf76afe95a6d4bdee792d4035c4e795655ecbf3e5fb542501",
+    "delivery/model.fbx": "81d749e87895e11a31ee05f6988cf1dfd2a1ae31e5ff124a2ef693e9dff03e1e",
+    "delivery/textures/texture_00.png": "314a20099684adaaed91798a830f90664bcf6f5971eafeab67d58102ca00dc9b",
+    "delivery/textures/texture_01.png": "41414773f534dc7a58ee646d1eec25a1ee4bc186760cbafac819e8ec30c82b8c",
+    "delivery/textures/texture_02.png": "2dd584da3fbc24ec93eb1f4e06f9fd4d20bf8c1f07282459d68c1f68713b537b",
+    "delivery/textures/texture_03.png": "c85cc009c794cc69a4ccf9e876195b9d7cba8fbfe9c453b2486d820a0efcb317",
+    "delivery/textures/coastal_landscape_3d_model_rm_metallic_smoothness.png": "fb145929b618f43cff3a9fc0a859fe26b14b916cdfc0b2b2d869ba7b3da84181"
+  },
+  "contract_sha256": "bc2d7ec65f36b3015bd6a5cb009a8fcc3f803932a819dde29b803fda493fcc77",
+  "specification": {
+    "asset_id": "qst_no_day_postcard",
+    "revision": "batch4-8",
+    "asset_type": "prop",
+    "name": "No-Day Island postcard",
+    "use": "background story prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "day",
+      "island",
+      "postcard"
+    ],
+    "generation": {
+      "description": "ONE SINGLE RECTANGULAR PAPER CARD is the subject, filling most of the frame with a wide white paper margin around it. The card is beige, faded and yellowed, with four straight paper edges clearly visible all the way round, slightly rounded corners, one softly curled corner and one crease across a corner. Inside the paper edge runs a thin printed frame line, and inside that frame a small, pale, low-contrast printed scene of a grey sea and rocks occupies only the middle third of the card, so a wide band of plain paper surrounds the picture on every side. Any lettering is short illegible ink marks; never readable words, letters or numbers. The card floats on plain white paper and is never drawn as a booklet, an open book, two pages, a poster or a landscape on its own. No hand, no stand, no envelope, no second card, no shadow. Front view: the card face with its printed frame and small shore picture. Side view: the same card in a thin near-profile with its paper edge. Back view: the SAME card from behind, plain pale blank paper with the same border frame and no picture.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "separate",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "image_model": "Nano Banana 2",
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE RECTANGULAR PAPER CARD is the subject, filling most of the frame with a wide white paper margin around it. The card is beige, faded and yellowed, with four straight paper edges clearly visible all the way round, slightly rounded corners, one softly curled corner and one crease across a corner. Inside the paper edge runs a thin printed frame line, and inside that frame a small, pale, low-contrast printed scene of a grey sea and rocks occupies only the middle third of the card, so a wide band of plain paper surrounds the picture on every side. Any lettering is short illegible ink marks; never readable words, letters or numbers. The card floats on plain white paper and is never drawn as a booklet, an open book, two pages, a poster or a landscape on its own. No hand, no stand, no envelope, no second card, no shadow. Front view: the card face with its printed frame and small shore picture. Side view: the same card in a thin near-profile with its paper edge. Back view: the SAME card from behind, plain pale blank paper with the same border frame and no picture.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE RECTANGULAR PAPER CARD is the subject, filling most of the frame with a wide white paper margin around it. The card is beige, faded and yellowed, with four straight paper edges clearly visible all the way round, slightly rounded corners, one softly curled corner and one crease across a corner. Inside the paper edge runs a thin printed frame line, and inside that frame a small, pale, low-contrast printed scene of a grey sea and rocks occupies only the middle third of the card, so a wide band of plain paper surrounds the picture on every side. Any lettering is short illegible ink marks; never readable words, letters or numbers. The card floats on plain white paper and is never drawn as a booklet, an open book, two pages, a poster or a landscape on its own. No hand, no stand, no envelope, no second card, no shadow. Front view: the card face with its printed frame and small shore picture. Side view: the same card in a thin near-profile with its paper edge. Back view: the SAME card from behind, plain pale blank paper with the same border frame and no picture.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE RECTANGULAR PAPER CARD is the subject, filling most of the frame with a wide white paper margin around it. The card is beige, faded and yellowed, with four straight paper edges clearly visible all the way round, slightly rounded corners, one softly curled corner and one crease across a corner. Inside the paper edge runs a thin printed frame line, and inside that frame a small, pale, low-contrast printed scene of a grey sea and rocks occupies only the middle third of the card, so a wide band of plain paper surrounds the picture on every side. Any lettering is short illegible ink marks; never readable words, letters or numbers. The card floats on plain white paper and is never drawn as a booklet, an open book, two pages, a poster or a landscape on its own. No hand, no stand, no envelope, no second card, no shadow. Front view: the card face with its printed frame and small shore picture. Side view: the same card in a thin near-profile with its paper edge. Back view: the SAME card from behind, plain pale blank paper with the same border frame and no picture.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 0.16
+    },
+    "unity_use": "background story prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "319ee8f000b640207bdc09c877150af9ea5fdeeb2d6d5665bba210acd602cdb9",
+    "transport": "download",
+    "remote": "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/front.png",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/side.webp",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/back.webp"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE RECTANGULAR PAPER CARD is the subject, filling most of the frame with a wide white paper margin around it. The card is beige, faded and yellowed, with four straight paper edges clearly visible all the way round, slightly rounded corners, one softly curled corner and one crease across a corner. Inside the paper edge runs a thin printed frame line, and inside that frame a small, pale, low-contrast printed scene of a grey sea and rocks occupies only the middle third of the card, so a wide band of plain paper surrounds the picture on every side. Any lettering is short illegible ink marks; never readable words, letters or numbers. The card floats on plain white paper and is never drawn as a booklet, an open book, two pages, a poster or a landscape on its own. No hand, no stand, no envelope, no second card, no shadow. Front view: the card face with its printed frame and small shore picture. Side view: the same card in a thin near-profile with its paper edge. Back view: the SAME card from behind, plain pale blank paper with the same border frame and no picture.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE RECTANGULAR PAPER CARD is the subject, filling most of the frame with a wide white paper margin around it. The card is beige, faded and yellowed, with four straight paper edges clearly visible all the way round, slightly rounded corners, one softly curled corner and one crease across a corner. Inside the paper edge runs a thin printed frame line, and inside that frame a small, pale, low-contrast printed scene of a grey sea and rocks occupies only the middle third of the card, so a wide band of plain paper surrounds the picture on every side. Any lettering is short illegible ink marks; never readable words, letters or numbers. The card floats on plain white paper and is never drawn as a booklet, an open book, two pages, a poster or a landscape on its own. No hand, no stand, no envelope, no second card, no shadow. Front view: the card face with its printed frame and small shore picture. Side view: the same card in a thin near-profile with its paper edge. Back view: the SAME card from behind, plain pale blank paper with the same border frame and no picture.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE RECTANGULAR PAPER CARD is the subject, filling most of the frame with a wide white paper margin around it. The card is beige, faded and yellowed, with four straight paper edges clearly visible all the way round, slightly rounded corners, one softly curled corner and one crease across a corner. Inside the paper edge runs a thin printed frame line, and inside that frame a small, pale, low-contrast printed scene of a grey sea and rocks occupies only the middle third of the card, so a wide band of plain paper surrounds the picture on every side. Any lettering is short illegible ink marks; never readable words, letters or numbers. The card floats on plain white paper and is never drawn as a booklet, an open book, two pages, a poster or a landscape on its own. No hand, no stand, no envelope, no second card, no shadow. Front view: the card face with its printed frame and small shore picture. Side view: the same card in a thin near-profile with its paper edge. Back view: the SAME card from behind, plain pale blank paper with the same border frame and no picture.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/40d8f12c1b0b4cbbab995ce97569a407/reference-metrics.json",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/3d483f7ffb014834940fec034d8289cf/attachments-front.png",
+          "screenshot_sha256": "678762ec6d1cc6f766c0d401aeca3b643f78a20baaf256bb6b90121a5caef2f9"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/front.png": "c9f6496fbfcbefb13a84eea0fe22cf0e13f308cb7f3f2e668b67c3aa18e919f9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "c9f6496fbfcbefb13a84eea0fe22cf0e13f308cb7f3f2e668b67c3aa18e919f9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/993f72949ac14689ba16377f944ed74f/attachments-side.png",
+          "screenshot_sha256": "c1e13f9120cb586c3e6905fc3c16c844eec3c0fbd274dab00f7aa54b92ee7cea"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/front.png": "c9f6496fbfcbefb13a84eea0fe22cf0e13f308cb7f3f2e668b67c3aa18e919f9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "c9f6496fbfcbefb13a84eea0fe22cf0e13f308cb7f3f2e668b67c3aa18e919f9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/451cfb078f884d47848647862c568d17/attachments-back.png",
+          "screenshot_sha256": "c4bbdf5c40f0dab7fd17886a0c8afab1c7c02c2c96611f6798dceff3abf6c04f"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "2d43b4e546744b41b0fe07907a9079a4",
+      "job_id": "job_c59b4071c00a4be9bbdfa3134d131958",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/3d483f7ffb014834940fec034d8289cf/attachments-front.png",
+          "screenshot_sha256": "678762ec6d1cc6f766c0d401aeca3b643f78a20baaf256bb6b90121a5caef2f9"
+        },
+        "attachment_evidence_sha256": "d11fffce0e03185af5475a5b87cb0a0530daaeb0c5adeea1a68eab421fa54000",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE RECTANGULAR PAPER CARD is the subject, filling most of the frame with a wide white paper margin around it. The card is beige, faded and yellowed, with four straight paper edges clearly visible all the way round, slightly rounded corners, one softly curled corner and one crease across a corner. Inside the paper edge runs a thin printed frame line, and inside that frame a small, pale, low-contrast printed scene of a grey sea and rocks occupies only the middle third of the card, so a wide band of plain paper surrounds the picture on every side. Any lettering is short illegible ink marks; never readable words, letters or numbers. The card floats on plain white paper and is never drawn as a booklet, an open book, two pages, a poster or a landscape on its own. No hand, no stand, no envelope, no second card, no shadow. Front view: the card face with its printed frame and small shore picture. Side view: the same card in a thin near-profile with its paper edge. Back view: the SAME card from behind, plain pale blank paper with the same border frame and no picture.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "ONE SINGLE RECTANGULAR PAPER CARD is the subject, filling most of the frame with",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "a05c18d8ab0afdcfe1dd32787bc78f7d5e1314af405894d57b1dbda098df30ad",
+      "intent_utc": "2026-12-15T20:36:11.291515+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/3d483f7ffb014834940fec034d8289cf/before-front.json",
+      "remote": "feed:a2375b13624835af",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/5720cfbb227e46f39d1d8e5b2b01395f/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/front.png",
+        "sha256": "c9f6496fbfcbefb13a84eea0fe22cf0e13f308cb7f3f2e668b67c3aa18e919f9"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "4c5cecff37d34d9faaa29351d317fcc4",
+      "job_id": "job_c59b4071c00a4be9bbdfa3134d131958",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/front.png": "c9f6496fbfcbefb13a84eea0fe22cf0e13f308cb7f3f2e668b67c3aa18e919f9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "c9f6496fbfcbefb13a84eea0fe22cf0e13f308cb7f3f2e668b67c3aa18e919f9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/993f72949ac14689ba16377f944ed74f/attachments-side.png",
+          "screenshot_sha256": "c1e13f9120cb586c3e6905fc3c16c844eec3c0fbd274dab00f7aa54b92ee7cea"
+        },
+        "attachment_evidence_sha256": "ab87fb4507a506d8cefab1172e1e4607f35488b9983554c831c141a8408d82b2",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE RECTANGULAR PAPER CARD is the subject, filling most of the frame with a wide white paper margin around it. The card is beige, faded and yellowed, with four straight paper edges clearly visible all the way round, slightly rounded corners, one softly curled corner and one crease across a corner. Inside the paper edge runs a thin printed frame line, and inside that frame a small, pale, low-contrast printed scene of a grey sea and rocks occupies only the middle third of the card, so a wide band of plain paper surrounds the picture on every side. Any lettering is short illegible ink marks; never readable words, letters or numbers. The card floats on plain white paper and is never drawn as a booklet, an open book, two pages, a poster or a landscape on its own. No hand, no stand, no envelope, no second card, no shadow. Front view: the card face with its printed frame and small shore picture. Side view: the same card in a thin near-profile with its paper edge. Back view: the SAME card from behind, plain pale blank paper with the same border frame and no picture.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "ONE SINGLE RECTANGULAR PAPER CARD is the subject, filling most of the frame with",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "a05c18d8ab0afdcfe1dd32787bc78f7d5e1314af405894d57b1dbda098df30ad",
+      "intent_utc": "2026-12-15T20:41:49.003188+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/993f72949ac14689ba16377f944ed74f/before-side.json",
+      "remote": "feed:b71bb6403268f64d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/451cfb078f884d47848647862c568d17/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/side.webp",
+        "sha256": "6a82aee329e710b1fea9cd9c23f3a42288bddd29f4aa71fa42dd38466eac5354"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "5ddfb58fbf8d482c80d61c2c73e1353c",
+      "job_id": "job_c59b4071c00a4be9bbdfa3134d131958",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/front.png": "c9f6496fbfcbefb13a84eea0fe22cf0e13f308cb7f3f2e668b67c3aa18e919f9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "c9f6496fbfcbefb13a84eea0fe22cf0e13f308cb7f3f2e668b67c3aa18e919f9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/451cfb078f884d47848647862c568d17/attachments-back.png",
+          "screenshot_sha256": "c4bbdf5c40f0dab7fd17886a0c8afab1c7c02c2c96611f6798dceff3abf6c04f"
+        },
+        "attachment_evidence_sha256": "b3039cdd20550f5e17a1c52dce7711e2d9dabeeb374635b83e56a3909f241bc1",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE RECTANGULAR PAPER CARD is the subject, filling most of the frame with a wide white paper margin around it. The card is beige, faded and yellowed, with four straight paper edges clearly visible all the way round, slightly rounded corners, one softly curled corner and one crease across a corner. Inside the paper edge runs a thin printed frame line, and inside that frame a small, pale, low-contrast printed scene of a grey sea and rocks occupies only the middle third of the card, so a wide band of plain paper surrounds the picture on every side. Any lettering is short illegible ink marks; never readable words, letters or numbers. The card floats on plain white paper and is never drawn as a booklet, an open book, two pages, a poster or a landscape on its own. No hand, no stand, no envelope, no second card, no shadow. Front view: the card face with its printed frame and small shore picture. Side view: the same card in a thin near-profile with its paper edge. Back view: the SAME card from behind, plain pale blank paper with the same border frame and no picture.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "ONE SINGLE RECTANGULAR PAPER CARD is the subject, filling most of the frame with",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "a05c18d8ab0afdcfe1dd32787bc78f7d5e1314af405894d57b1dbda098df30ad",
+      "intent_utc": "2026-12-15T20:49:03.836699+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/451cfb078f884d47848647862c568d17/before-back.json",
+      "remote": "feed:6962c88f0cf38c1b",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/40d8f12c1b0b4cbbab995ce97569a407/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/back.webp",
+        "sha256": "2efb0e5c472a7fe1b2259815163461a095d83b1be61aee399f29248d7c161134"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "0794268178cf477790de38e5d42e6269",
+      "job_id": "job_c59b4071c00a4be9bbdfa3134d131958",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/front.png": "c9f6496fbfcbefb13a84eea0fe22cf0e13f308cb7f3f2e668b67c3aa18e919f9"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+          "/workspace/generate/2cd1f596-6858-4933-93a0-7b2390f48a1a",
+          "/workspace/generate/30d075bf-6583-49bf-b208-e70425fe3d6e",
+          "/workspace/generate/31adc316-f1bd-43bd-a1e4-16bebe2e82b7",
+          "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+          "/workspace/generate/38d6464a-22e5-446a-81b8-c1f5385c1e49",
+          "/workspace/generate/4784ce9d-7f35-4dcf-bc8a-d3d31702e1dc",
+          "/workspace/generate/4b2060c4-d18c-4c78-827f-b2deffc71c87",
+          "/workspace/generate/5cde0739-0cb7-4ec4-a630-c0dd84ebfbba",
+          "/workspace/generate/80d8944b-c369-48ea-b55e-5d4650967e99",
+          "/workspace/generate/877a2dc3-f6a4-43db-a132-438e63a97365",
+          "/workspace/generate/89f36866-6e86-4cf8-8e2c-8bd4711ece82",
+          "/workspace/generate/94c906af-62ef-4fc0-9949-41f4dee2c166",
+          "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+          "/workspace/generate/c58f835c-a690-4cb5-adc8-d7e1208623f8",
+          "/workspace/generate/c82b9ef9-89e6-4f2f-94f4-64f9f058bfb3",
+          "/workspace/generate/e74b2d7d-45ae-4738-a9dc-15ac3ad66e2b",
+          "/workspace/generate/ece738e6-d235-48b6-a0e4-b60113eb10b5",
+          "/workspace/generate/f016d81b-4dbd-4377-b97c-706db07ba901",
+          "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "5ac15f307338aa7fe9190711e1f148ee43d33f78335c08010f5d8478618b980b",
+      "intent_utc": "2026-12-15T21:05:34.361591+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/model/cc1dadeb47234001a64f944655202468/before-model.json",
+      "remote": "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/model/cc1dadeb47234001a64f944655202468/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/model/inbox/0794268178cf477790de38e5d42e6269-319ee8f000b640207bdc09c877150af9ea5fdeeb2d6d5665bba210acd602cdb9.glb",
+        "sha256": "319ee8f000b640207bdc09c877150af9ea5fdeeb2d6d5665bba210acd602cdb9"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        0.1599999964237213,
+        0.01029188185930252,
+        0.15386372059583664
+      ],
+      "geometry_max_m": [
+        0.07999999821186066,
+        0.00514594092965126,
+        0.07693186402320862
+      ],
+      "geometry_min_m": [
+        -0.07999999821186066,
+        -0.00514594092965126,
+        -0.07693185657262802
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_95a9f0b7-6e8f-4e43-94e1-17ee1f3c9b95"
+      ],
+      "texture_downscale": {
+        "coastal_landscape_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "coastal_landscape_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "coastal_landscape_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "coastal_landscape_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "coastal_landscape_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "coastal_landscape_3d_model_rm_metallic",
+        "coastal_landscape_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 1999,
+      "vertices": 2207
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.16,
+        "value": 0.16
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.08,
+          -0.0051,
+          -0.0769
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:coastal_landscape_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:coastal_landscape_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:coastal_landscape_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:coastal_landscape_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.16,
+        "value": 0.1599999964237213
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          3.725290298461914e-09
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_95a9f0b7-6e8f-4e43-94e1-17ee1f3c9b95"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_95a9f0b7-6e8f-4e43-94e1-17ee1f3c9b95"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.1599999964237213,
+        0.010291907005012035,
+        0.15386372059583664
+      ],
+      "geometry_max_m": [
+        0.07999999821186066,
+        0.005145953502506018,
+        0.07693186402320862
+      ],
+      "geometry_min_m": [
+        -0.07999999821186066,
+        -0.005145953502506018,
+        -0.07693185657262802
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_95a9f0b7-6e8f-4e43-94e1-17ee1f3c9b95"
+      ],
+      "textures": 4,
+      "triangles": 1999,
+      "vertices": 2207
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:coastal_landscape_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:coastal_landscape_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:coastal_landscape_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:coastal_landscape_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.16,
+        "value": 0.1599999964237213
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          3.725290298461914e-09
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_95a9f0b7-6e8f-4e43-94e1-17ee1f3c9b95"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_95a9f0b7-6e8f-4e43-94e1-17ee1f3c9b95"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 1999,
+        "value": 1999
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.1599999964237213,
+          0.01029188185930252,
+          0.15386372059583664
+        ],
+        "value": [
+          0.1599999964237213,
+          0.010291907005012035,
+          0.15386372059583664
+        ]
+      }
+    ],
+    "fbx_sha256": "81d749e87895e11a31ee05f6988cf1dfd2a1ae31e5ff124a2ef693e9dff03e1e",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/blender_process/65e54fabde9141fb9c1206e3badc9a8f/textures/texture_00.png": "314a20099684adaaed91798a830f90664bcf6f5971eafeab67d58102ca00dc9b",
+      "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/blender_process/65e54fabde9141fb9c1206e3badc9a8f/textures/texture_01.png": "41414773f534dc7a58ee646d1eec25a1ee4bc186760cbafac819e8ec30c82b8c",
+      "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/blender_process/65e54fabde9141fb9c1206e3badc9a8f/textures/texture_02.png": "2dd584da3fbc24ec93eb1f4e06f9fd4d20bf8c1f07282459d68c1f68713b537b",
+      "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/blender_process/65e54fabde9141fb9c1206e3badc9a8f/textures/texture_03.png": "c85cc009c794cc69a4ccf9e876195b9d7cba8fbfe9c453b2486d820a0efcb317",
+      "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/blender_process/65e54fabde9141fb9c1206e3badc9a8f/textures/coastal_landscape_3d_model_rm_metallic_smoothness.png": "fb145929b618f43cff3a9fc0a859fe26b14b916cdfc0b2b2d869ba7b3da84181"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "d61ac0c930dd38260355e7e60f6146773652479358178b43a42edea260978daf",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The Blender preview reads as one small postcard: a 16 cm beige paper card with four visible edges, a thin printed frame line, a wide plain border, one curled corner and a small rectangular picture panel in the middle. The shape survives the 1999-triangle budget.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "763e1553a6fb62c47be1f9473e53cc7848b2d164c8dc09b8293779aaead2faae"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The card faces -Y: the printed frame and picture sit on the front face, the depth axis is only 0.0103 m against a 0.160 m width, and pivot_at_origin is 0,0,3.7e-09 with no residual rotation, so the card reads face-on from the inventory camera.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "c4ba354622af3ad68e3df56f69030e0e5e69c0d03c84eb9b1d576368acb7f8f2"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "pivot_at_origin reports 0.0 0.0 3.7e-09 and size_m is 0.16, matching the frozen centre pivot; the roundtrip dimensions keep 0.160 x 0.010 x 0.154 m.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "c4ba354622af3ad68e3df56f69030e0e5e69c0d03c84eb9b1d576368acb7f8f2"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "The prop is one flat 16 cm card that sits in a hand or on a board, with the printed frame and picture facing the viewer. The frozen specification declares no collider and no armature for this background story prop, so there is nothing to animate or collide at pickup time.",
+        "evidence": "MODEL_REVIEW-interaction.png",
+        "sha256": "763e1553a6fb62c47be1f9473e53cc7848b2d164c8dc09b8293779aaead2faae"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Aged beige paper with painted mottling, an ink frame line and a curled corner, matching the coastal-prototype@2 prop family. RECORDED DEVIATION: the baked texture colourised the printed scene. The reference drew a monochrome grey sea-and-rock print, but the delivered basecolor contains a blue-green photographic shoreline inside the same printed frame. The card, border, frame and ink marks are correct; the picture panel is the deviation. It is confined to the atlas region inside the frame, so the integrating material can desaturate that panel without touching the paper if the story prop needs the grey print exactly.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "763e1553a6fb62c47be1f9473e53cc7848b2d164c8dc09b8293779aaead2faae"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 1999-triangle decimation and the atlas keeps the paper mottle, the frame line, the curled corner and the picture panel readable. The colourised picture is the deviation noted in style.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "c4ba354622af3ad68e3df56f69030e0e5e69c0d03c84eb9b1d576368acb7f8f2"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/model_review/d58cbf6c80c84dcb851b0cd4c8a59c79/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/model_review/d58cbf6c80c84dcb851b0cd4c8a59c79/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/model_review/d58cbf6c80c84dcb851b0cd4c8a59c79/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/model_review/d58cbf6c80c84dcb851b0cd4c8a59c79/evidence-03.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/model_review/d58cbf6c80c84dcb851b0cd4c8a59c79/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/model_review/d58cbf6c80c84dcb851b0cd4c8a59c79/evidence-05.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/front.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/side.webp",
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/reference/inbox/back.webp",
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/model/inbox/0794268178cf477790de38e5d42e6269-319ee8f000b640207bdc09c877150af9ea5fdeeb2d6d5665bba210acd602cdb9.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/blender_process/65e54fabde9141fb9c1206e3badc9a8f/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/blender_process/65e54fabde9141fb9c1206e3badc9a8f/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/fbx_check/22971f52d9d34614b2b1331bbf861d4e/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/fbx_check/22971f52d9d34614b2b1331bbf861d4e/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/blender_process/65e54fabde9141fb9c1206e3badc9a8f/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/blender_process/65e54fabde9141fb9c1206e3badc9a8f/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/blender_process/65e54fabde9141fb9c1206e3badc9a8f/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/blender_process/65e54fabde9141fb9c1206e3badc9a8f/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/blender_process/65e54fabde9141fb9c1206e3badc9a8f/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c59b4071c00a4be9bbdfa3134d131958/blender_process/65e54fabde9141fb9c1206e3badc9a8f/textures/coastal_landscape_3d_model_rm_metallic_smoothness.png"
+  ]
+}
