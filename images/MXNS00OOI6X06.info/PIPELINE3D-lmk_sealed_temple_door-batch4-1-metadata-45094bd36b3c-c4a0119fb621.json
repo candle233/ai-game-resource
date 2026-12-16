@@ -1,0 +1,789 @@
+{
+  "asset_id": "lmk_sealed_temple_door",
+  "revision": "batch4-1",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "98c881ca505083d2c60b23612035f6eea9c9e923b23806903b40445dcbbe3725",
+    "references/01-side.jpeg": "a4d64009e6ce9f5c5aaa9f634810ab4383d7081606dd9745f0eb714d2130671a",
+    "references/02-back.jpeg": "8958ea1e2a994a4c8bd547abfeccd608adac4004389a228f7c67048dd5114d61",
+    "raw_model/00-2c187bb527cc48f899d357d1c16398ca-fcaa134948e3b50c0837827243ffcd1abb0f13ffa2df6f07e8a135a2fdcb2fc3.glb": "fcaa134948e3b50c0837827243ffcd1abb0f13ffa2df6f07e8a135a2fdcb2fc3",
+    "blend/00-asset.blend": "ea206a93ddc71b06375342489e0a90700710cd80e2a919e99ac1d927864f8dec",
+    "preview/00-preview.png": "357f56264e088879331b9fce945a6893d490e3511b2c267e9b8a0f0019e97661",
+    "reimport_report/00-report.json": "53e846d7dc5a2a8b8f0acef6ccd1492994980010f976b90dba1ccd11f00dc4c7",
+    "reimport_report/01-blender.log": "1c5bf13a8aaa2aa24f87411e2ad4cc4c6f7303526a55aff83a2ad8c44a828657",
+    "delivery/model.fbx": "e353b11a2485e1532fa74bf96ce5f02d2bf280167760ee79c9a8056c1a85f0ae",
+    "delivery/textures/texture_00.png": "eb0e4234e4dfba88effd004a1a03061a602180a5771bc9f5a8af7d77630e9764",
+    "delivery/textures/texture_01.png": "da9b4b953cb25f48e807e3fe05d78f42d46ac38c84d564acd6ce57f77a603e56",
+    "delivery/textures/texture_02.png": "758bf775f7174a9b9f991f204617566e37d50abcc49761620c250cc02c850872",
+    "delivery/textures/texture_03.png": "88daf0d20d88c885fa22c482989667e3926f640388dab147a3f0fb00b73fa7e4",
+    "delivery/textures/stone_door_3d_model_rm_metallic_smoothness.png": "824c836004b30151f6b16f8cdfa8e458e9ff5a470654b9a100891ac377a40ced"
+  },
+  "contract_sha256": "029fbcfb70d92f43e8693eb40451128a6d1d43ca8518897cef8985914ff597b4",
+  "specification": {
+    "asset_id": "lmk_sealed_temple_door",
+    "revision": "batch4-1",
+    "asset_type": "environment",
+    "name": "Sealed temple door",
+    "use": "story landmark door",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "sealed",
+      "temple",
+      "door"
+    ],
+    "generation": {
+      "description": "A colossal ancient stone door with no handle: two slabs meeting in a seam, carved relief lines that resolve into a faint human silhouette fused into the stone, small sockets around the frame. One closed door assembly only, frontal readable carving, no corridor, no characters, no text. Second revision: the previous reference image was an iron-banded wooden chest, not a door. The subject is exactly one colossal closed stone door assembly: two massive slabs meeting in a vertical seam, carved relief lines resolving into a faint human silhouette fused into the stone, small socket holes around the frame. No chest, no box, no lock, no corridor, no figures, no readable words.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA colossal ancient stone door with no handle: two slabs meeting in a seam, carved relief lines that resolve into a faint human silhouette fused into the stone, small sockets around the frame. One closed door assembly only, frontal readable carving, no corridor, no characters, no text. Second revision: the previous reference image was an iron-banded wooden chest, not a door. The subject is exactly one colossal closed stone door assembly: two massive slabs meeting in a vertical seam, carved relief lines resolving into a faint human silhouette fused into the stone, small socket holes around the frame. No chest, no box, no lock, no corridor, no figures, no readable words.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA colossal ancient stone door with no handle: two slabs meeting in a seam, carved relief lines that resolve into a faint human silhouette fused into the stone, small sockets around the frame. One closed door assembly only, frontal readable carving, no corridor, no characters, no text. Second revision: the previous reference image was an iron-banded wooden chest, not a door. The subject is exactly one colossal closed stone door assembly: two massive slabs meeting in a vertical seam, carved relief lines resolving into a faint human silhouette fused into the stone, small socket holes around the frame. No chest, no box, no lock, no corridor, no figures, no readable words.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA colossal ancient stone door with no handle: two slabs meeting in a seam, carved relief lines that resolve into a faint human silhouette fused into the stone, small sockets around the frame. One closed door assembly only, frontal readable carving, no corridor, no characters, no text. Second revision: the previous reference image was an iron-banded wooden chest, not a door. The subject is exactly one colossal closed stone door assembly: two massive slabs meeting in a vertical seam, carved relief lines resolving into a faint human silhouette fused into the stone, small socket holes around the frame. No chest, no box, no lock, no corridor, no figures, no readable words.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 6000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 6.0
+    },
+    "unity_use": "story landmark door",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "fcaa134948e3b50c0837827243ffcd1abb0f13ffa2df6f07e8a135a2fdcb2fc3",
+    "transport": "download",
+    "remote": "/workspace/generate/d50951e3-a928-47aa-9072-c4a0d944d96d",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA colossal ancient stone door with no handle: two slabs meeting in a seam, carved relief lines that resolve into a faint human silhouette fused into the stone, small sockets around the frame. One closed door assembly only, frontal readable carving, no corridor, no characters, no text. Second revision: the previous reference image was an iron-banded wooden chest, not a door. The subject is exactly one colossal closed stone door assembly: two massive slabs meeting in a vertical seam, carved relief lines resolving into a faint human silhouette fused into the stone, small socket holes around the frame. No chest, no box, no lock, no corridor, no figures, no readable words.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/c1a3618ef47846a89d2baa6cbc2d191a/reference-metrics.json",
+    "base": {
+      "operation_id": "03765395a30a4b6a8974bf819b14937c",
+      "remote": "feed:29364463a57e0552"
+    },
+    "multiview": {
+      "operation_id": "b45251deb25444cc81d5d1e4efbead47",
+      "remote": "multiview:feed:29364463a57e0552",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/d50951e3-a928-47aa-9072-c4a0d944d96d",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "03765395a30a4b6a8974bf819b14937c",
+      "job_id": "job_c897da847b684ccb9eff1512b45cf554",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/84adab0cdbe04f6984be489adfa25b1e/attachments-base.png",
+          "screenshot_sha256": "d93d87d36809b8dbd07f64a769803a49a3c3d9fecb7aebdf0b1979448889b715"
+        },
+        "attachment_evidence_sha256": "2ce25695dad6f4b9419ecd4d3555ee95cc403fb8f0f96d4dcc5aea10ecf1afa9",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA colossal ancient stone door with no handle: two slabs meeting in a seam, carved relief lines that resolve into a faint human silhouette fused into the stone, small sockets around the frame. One closed door assembly only, frontal readable carving, no corridor, no characters, no text. Second revision: the previous reference image was an iron-banded wooden chest, not a door. The subject is exactly one colossal closed stone door assembly: two massive slabs meeting in a vertical seam, carved relief lines resolving into a faint human silhouette fused into the stone, small socket holes around the frame. No chest, no box, no lock, no corridor, no figures, no readable words.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A colossal ancient stone door with no handle: two slabs meeting in a seam, carve",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "7c9dedf0178a019dcc91fb6f0f9ef426c1d5a8ca835593023358ed6fda0962c7",
+      "intent_utc": "2026-12-14T19:53:03.315713+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/84adab0cdbe04f6984be489adfa25b1e/before-base.json",
+      "remote": "feed:29364463a57e0552",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/0e68b9b6bb30443a8a67b625bff43358/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "b45251deb25444cc81d5d1e4efbead47",
+      "job_id": "job_c897da847b684ccb9eff1512b45cf554",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:29364463a57e0552",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 09:02": 1,
+          "2026.12.14 08:53": 1,
+          "2026.12.14 08:04": 1,
+          "2026.12.14 05:50": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/inbox/front.jpeg",
+            "sha256": "98c881ca505083d2c60b23612035f6eea9c9e923b23806903b40445dcbbe3725",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/inbox/side.jpeg",
+            "sha256": "a4d64009e6ce9f5c5aaa9f634810ab4383d7081606dd9745f0eb714d2130671a",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/inbox/back.jpeg",
+            "sha256": "8958ea1e2a994a4c8bd547abfeccd608adac4004389a228f7c67048dd5114d61",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "7c9dedf0178a019dcc91fb6f0f9ef426c1d5a8ca835593023358ed6fda0962c7",
+      "intent_utc": "2026-12-14T20:40:35.319663+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/0e68b9b6bb30443a8a67b625bff43358/before-multiview.json",
+      "remote": "multiview:feed:29364463a57e0552",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/0850ed9e3b23411fa8117058a63c42e0/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "2c187bb527cc48f899d357d1c16398ca",
+      "job_id": "job_c897da847b684ccb9eff1512b45cf554",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/inbox/front.jpeg": "98c881ca505083d2c60b23612035f6eea9c9e923b23806903b40445dcbbe3725"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0ab8ba5a-12f3-4743-91a4-d09f802a579b",
+          "/workspace/generate/17be2a56-a894-4e7b-89ac-0cfc366e44cf",
+          "/workspace/generate/31318ff4-ebef-4691-870a-602f2758c398",
+          "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+          "/workspace/generate/5520acc9-9590-43b7-b1ef-07d7b77e69fc",
+          "/workspace/generate/56c18a58-e2a2-472e-91e7-e3c469139e5d",
+          "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+          "/workspace/generate/671e8ff4-ca55-40f1-b2aa-f20b1224d8a0",
+          "/workspace/generate/6c48f647-4573-4485-a8fb-847b7819290a",
+          "/workspace/generate/72ae2a9e-116a-4c0c-88ab-e8b713dd2267",
+          "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+          "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+          "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+          "/workspace/generate/99b055a3-66a3-480e-b80f-ce8e88781103",
+          "/workspace/generate/b1ba3315-0749-45cc-94de-b348292ff27e",
+          "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+          "/workspace/generate/e058c1d0-88f5-4604-a6e1-1234e588ea52",
+          "/workspace/generate/e2818fd3-00be-4e73-aeeb-3344c9ac3dba",
+          "/workspace/generate/e5b80463-95ef-4a30-b0f0-105908958f5f",
+          "/workspace/generate/f6ebb993-08fe-4238-98f6-5f3fc5bc4ec0",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "7a57c60bb83176b363c185b11e0bfd75598157d9674fadb6d05f70737d8a6963",
+      "intent_utc": "2026-12-14T21:06:57.772461+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/model/30d2ddffd7624231bc3339ecd74c5444/before-model.json",
+      "remote": "/workspace/generate/d50951e3-a928-47aa-9072-c4a0d944d96d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/model/30d2ddffd7624231bc3339ecd74c5444/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/model/inbox/2c187bb527cc48f899d357d1c16398ca-fcaa134948e3b50c0837827243ffcd1abb0f13ffa2df6f07e8a135a2fdcb2fc3.glb",
+        "sha256": "fcaa134948e3b50c0837827243ffcd1abb0f13ffa2df6f07e8a135a2fdcb2fc3"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        0.9845669865608215,
+        5.561111927032471,
+        6.0
+      ],
+      "forward_aligned": {
+        "dims_after_m": [
+          0.9846,
+          5.5611,
+          6.0
+        ],
+        "end_widths_m": [
+          0.4923,
+          0.4923
+        ],
+        "long_axis": "x",
+        "rotation_deg": -90.0
+      },
+      "geometry_max_m": [
+        0.49228349328041077,
+        2.7805559635162354,
+        6.0
+      ],
+      "geometry_min_m": [
+        -0.49228349328041077,
+        -2.7805559635162354,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_2953f575-30f1-4b47-a9ed-9a0d90d7bc30"
+      ],
+      "texture_downscale": {
+        "stone_door_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "stone_door_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "stone_door_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "stone_door_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "stone_door_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "stone_door_3d_model_rm_metallic",
+        "stone_door_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 6000,
+      "vertices": 6048
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 6.0,
+        "value": 6.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -2.7806,
+          -0.4923,
+          0.0
+        ]
+      },
+      {
+        "name": "forward_aligned",
+        "status": "pass",
+        "threshold": "long axis onto Y, bow toward -Y",
+        "value": -90.0
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 6000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 6000,
+        "value": 6000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:stone_door_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_door_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_door_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_door_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 6.0,
+        "value": 6.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_2953f575-30f1-4b47-a9ed-9a0d90d7bc30"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_2953f575-30f1-4b47-a9ed-9a0d90d7bc30"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.9845669865608215,
+        5.561112880706787,
+        6.000000929847204
+      ],
+      "geometry_max_m": [
+        0.49228349328041077,
+        2.7805569171905518,
+        6.000000476837158
+      ],
+      "geometry_min_m": [
+        -0.49228349328041077,
+        -2.7805559635162354,
+        -4.5301004547582124e-07
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_2953f575-30f1-4b47-a9ed-9a0d90d7bc30"
+      ],
+      "textures": 4,
+      "triangles": 6000,
+      "vertices": 6048
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 6000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 6000,
+        "value": 6000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:stone_door_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_door_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_door_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_door_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 6.0,
+        "value": 6.000000929847204
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          4.76837158203125e-07,
+          -4.5301004547582124e-07
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_2953f575-30f1-4b47-a9ed-9a0d90d7bc30"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_2953f575-30f1-4b47-a9ed-9a0d90d7bc30"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 6000,
+        "value": 6000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.9845669865608215,
+          5.561111927032471,
+          6.0
+        ],
+        "value": [
+          0.9845669865608215,
+          5.561112880706787,
+          6.000000929847204
+        ]
+      }
+    ],
+    "fbx_sha256": "e353b11a2485e1532fa74bf96ce5f02d2bf280167760ee79c9a8056c1a85f0ae",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/blender_process/1e4e3b195b42489183ca72592e06767e/textures/texture_00.png": "eb0e4234e4dfba88effd004a1a03061a602180a5771bc9f5a8af7d77630e9764",
+      "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/blender_process/1e4e3b195b42489183ca72592e06767e/textures/texture_01.png": "da9b4b953cb25f48e807e3fe05d78f42d46ac38c84d564acd6ce57f77a603e56",
+      "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/blender_process/1e4e3b195b42489183ca72592e06767e/textures/texture_02.png": "758bf775f7174a9b9f991f204617566e37d50abcc49761620c250cc02c850872",
+      "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/blender_process/1e4e3b195b42489183ca72592e06767e/textures/texture_03.png": "88daf0d20d88c885fa22c482989667e3926f640388dab147a3f0fb00b73fa7e4",
+      "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/blender_process/1e4e3b195b42489183ca72592e06767e/textures/stone_door_3d_model_rm_metallic_smoothness.png": "824c836004b30151f6b16f8cdfa8e458e9ff5a470654b9a100891ac377a40ced"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "019ea9424e64fef01ffdaf4626b3ff7d391d80203dedc8e72c22235a92db486e",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one arched stone door: an arc of loose lintel blocks with a socket row, two heavy slabs meeting at a vertical seam, and a rusted strap band crossing both halves. The outline closes against the flat backdrop; no chest, no corridor and no second module.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "357f56264e088879331b9fce945a6893d490e3511b2c267e9b8a0f0019e97661"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline rotated the long axis onto Y by -90 degrees and reports zero residual rotation; the carved outer face looks out along -Y with the crown up and the two slabs vertical. In the preview the relief silhouette and the iron straps stay on the front face, which is the side the player approaches.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "53e846d7dc5a2a8b8f0acef6ccd1492994980010f976b90dba1ccd11f00dc4c7"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The reimport reports pivot_at_origin [0.0, 4.8e-07, -4.5e-07] with geometry_min_z at -4.5e-07 and geometry_max_z 6.0, so the door sits with its base edge on the ground plane and no vertical offset is needed when it is dropped into a doorway.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "53e846d7dc5a2a8b8f0acef6ccd1492994980010f976b90dba1ccd11f00dc4c7"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "Normalised dimensions are 0.985 x 5.561 x 6.000 m: the 6.0 m height matches the frozen size_m exactly and the 5.561 m width stays inside the same 6 m module cell with 0.44 m of clearance, so the door snaps to a 6 m grid wall segment without a scale correction.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "53e846d7dc5a2a8b8f0acef6ccd1492994980010f976b90dba1ccd11f00dc4c7"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "The central seam runs as a continuous recessed groove from the crown to the base and both slabs share it, the lintel blocks meet the jamb faces without a gap, and the strap band crosses the seam as one continuous piece. No exposed backface, no crack through the door face and no floating fragment at 6000 triangles.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "357f56264e088879331b9fce945a6893d490e3511b2c267e9b8a0f0019e97661"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The request declares a mesh collider; the 6000-triangle shell is one closed door body 0.985 m deep, so its front face, jamb edges and lintel are collidable and a player cannot pass through the closed door. The controlled_static import attaches the MeshCollider from the render mesh and the TASK-097 bounds probe covers the slab faces.",
+        "evidence": "MODEL_REVIEW-collision.json",
+        "sha256": "53e846d7dc5a2a8b8f0acef6ccd1492994980010f976b90dba1ccd11f00dc4c7"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "The asset is authored as a sealed door, so blocking the opening is the intended behaviour: both slabs stay closed and there is no gap at the seam or under the base edge. Access is meant to come from a scripted or destructible transition, not from walking through this module, and the geometry supports that because the seam is surfaced on both halves.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "357f56264e088879331b9fce945a6893d490e3511b2c267e9b8a0f0019e97661"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Bleached limestone faces with dark ink-like relief lines, green moss in the joints and dull rust-orange iron straps keep the reference's flat hand-painted coastal palette; surfaces stay matte and stylised, and the moss is confined to the edges where the reference puts it.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "357f56264e088879331b9fce945a6893d490e3511b2c267e9b8a0f0019e97661"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 maps in the recorded roles baseColor, normal, metallic and roughness, plus the combined metallic-smoothness map derived for Unity; the base-colour atlas carries the stone mottling, the moss green and the rust orange, the normal map keeps the carved relief readable under the game camera, and UVs are present after the decimation.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "eb0e4234e4dfba88effd004a1a03061a602180a5771bc9f5a8af7d77630e9764"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/model_review/f679b22050fb4219a7c0cf18321f9724/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/model_review/f679b22050fb4219a7c0cf18321f9724/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/model_review/f679b22050fb4219a7c0cf18321f9724/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/model_review/f679b22050fb4219a7c0cf18321f9724/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/model_review/f679b22050fb4219a7c0cf18321f9724/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/model_review/f679b22050fb4219a7c0cf18321f9724/evidence-05.json",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/model_review/f679b22050fb4219a7c0cf18321f9724/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/model_review/f679b22050fb4219a7c0cf18321f9724/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/model_review/f679b22050fb4219a7c0cf18321f9724/evidence-08.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/model/inbox/2c187bb527cc48f899d357d1c16398ca-fcaa134948e3b50c0837827243ffcd1abb0f13ffa2df6f07e8a135a2fdcb2fc3.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/blender_process/1e4e3b195b42489183ca72592e06767e/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/blender_process/1e4e3b195b42489183ca72592e06767e/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/fbx_check/0360285374a144e4a2ffec4dfb62f67d/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/fbx_check/0360285374a144e4a2ffec4dfb62f67d/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/blender_process/1e4e3b195b42489183ca72592e06767e/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/blender_process/1e4e3b195b42489183ca72592e06767e/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/blender_process/1e4e3b195b42489183ca72592e06767e/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/blender_process/1e4e3b195b42489183ca72592e06767e/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/blender_process/1e4e3b195b42489183ca72592e06767e/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c897da847b684ccb9eff1512b45cf554/blender_process/1e4e3b195b42489183ca72592e06767e/textures/stone_door_3d_model_rm_metallic_smoothness.png"
+  ]
+}

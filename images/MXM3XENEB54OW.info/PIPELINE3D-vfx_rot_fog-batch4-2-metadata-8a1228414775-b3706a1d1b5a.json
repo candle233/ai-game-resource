@@ -1,0 +1,670 @@
+{
+  "asset_id": "vfx_rot_fog",
+  "revision": "batch4-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "f178150d47ef4677b4da3c990d46541fa04fbf6cd96a060707bf19a946bf354d",
+    "references/01-side.jpeg": "54804b3be381dec48e8febe7802ab58fe3bd66713bb1ffffb13a1122c9a1fc3b",
+    "references/02-back.jpeg": "0d13591787287f417a8acc6da5d35843e29b268998d6634e1e0bfb9842e5307b",
+    "raw_model/00-bfed90839b56467bacdaeab5185d1525-2f1d4d89b06ab115c8702c5ae7371b3ad90af0ac9daa0076373be8c86bee150a.glb": "2f1d4d89b06ab115c8702c5ae7371b3ad90af0ac9daa0076373be8c86bee150a",
+    "blend/00-asset.blend": "ce596efb9ceeafacf341ad691e2e892773a9edf57676bb540fc6bbabe2c81d91",
+    "preview/00-preview.png": "b6bf8959fdd6e8a9ae816821d54fb26dcda8f75a43a81500eb55ec34dd370837",
+    "reimport_report/00-report.json": "fb376b5e742bf754613db4dfbadf7a909a8f69e00bade81337733e32206e52dd",
+    "reimport_report/01-blender.log": "d934dad794fa2506beab1352778c675faf7d904a0dc679de05a3f5a2892a74f9",
+    "delivery/model.fbx": "2d279418fdef743ef3b5f29f24cb1cbe02b7d28c4d56698314764d2a6e787025",
+    "delivery/textures/texture_00.png": "53bce8c9d89e4d2a8e0ab65e2ac629afa0dd9955582bcab12f8640e46715fc4f"
+  },
+  "contract_sha256": "52a7176e197aa3dfa5d42d142a84f2b734c921a3ff749c28f3efa2f96899d12b",
+  "specification": {
+    "asset_id": "vfx_rot_fog",
+    "revision": "batch4-2",
+    "asset_type": "prop",
+    "name": "Rot fog volume mesh",
+    "use": "environment fog mesh",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "rot",
+      "fog",
+      "volume",
+      "mesh"
+    ],
+    "generation": {
+      "description": "A low churning bank of semi-transparent cyan-violet fog shaped as a wide soft-edged cloud slab that sits close to the ground. One fog volume only, no landscape, no light beam, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the last images were smooth bulging 3D cloud blobs. Draw a LOW, WIDE fog bank hugging the ground, roughly four times as wide as it is tall, with a gently scalloped top edge and curling wisps along the base. The fog is flat hand-painted: stacked horizontal bands of cyan, teal and violet with hard edges and thin darker contour lines, no smooth gradients, no glossy highlights, no bulging spheres and no cumulus cloud. Exactly ONE view per image, clear margins, no shadow, no hand.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA low churning bank of semi-transparent cyan-violet fog shaped as a wide soft-edged cloud slab that sits close to the ground. One fog volume only, no landscape, no light beam, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the last images were smooth bulging 3D cloud blobs. Draw a LOW, WIDE fog bank hugging the ground, roughly four times as wide as it is tall, with a gently scalloped top edge and curling wisps along the base. The fog is flat hand-painted: stacked horizontal bands of cyan, teal and violet with hard edges and thin darker contour lines, no smooth gradients, no glossy highlights, no bulging spheres and no cumulus cloud. Exactly ONE view per image, clear margins, no shadow, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA low churning bank of semi-transparent cyan-violet fog shaped as a wide soft-edged cloud slab that sits close to the ground. One fog volume only, no landscape, no light beam, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the last images were smooth bulging 3D cloud blobs. Draw a LOW, WIDE fog bank hugging the ground, roughly four times as wide as it is tall, with a gently scalloped top edge and curling wisps along the base. The fog is flat hand-painted: stacked horizontal bands of cyan, teal and violet with hard edges and thin darker contour lines, no smooth gradients, no glossy highlights, no bulging spheres and no cumulus cloud. Exactly ONE view per image, clear margins, no shadow, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA low churning bank of semi-transparent cyan-violet fog shaped as a wide soft-edged cloud slab that sits close to the ground. One fog volume only, no landscape, no light beam, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the last images were smooth bulging 3D cloud blobs. Draw a LOW, WIDE fog bank hugging the ground, roughly four times as wide as it is tall, with a gently scalloped top edge and curling wisps along the base. The fog is flat hand-painted: stacked horizontal bands of cyan, teal and violet with hard edges and thin darker contour lines, no smooth gradients, no glossy highlights, no bulging spheres and no cumulus cloud. Exactly ONE view per image, clear margins, no shadow, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 12.0
+    },
+    "unity_use": "environment fog mesh",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "2f1d4d89b06ab115c8702c5ae7371b3ad90af0ac9daa0076373be8c86bee150a",
+    "transport": "download",
+    "remote": "/workspace/generate/aab9615e-625b-490a-8d10-c49df40e2eb1",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA low churning bank of semi-transparent cyan-violet fog shaped as a wide soft-edged cloud slab that sits close to the ground. One fog volume only, no landscape, no light beam, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the last images were smooth bulging 3D cloud blobs. Draw a LOW, WIDE fog bank hugging the ground, roughly four times as wide as it is tall, with a gently scalloped top edge and curling wisps along the base. The fog is flat hand-painted: stacked horizontal bands of cyan, teal and violet with hard edges and thin darker contour lines, no smooth gradients, no glossy highlights, no bulging spheres and no cumulus cloud. Exactly ONE view per image, clear margins, no shadow, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/4d08a3f5e7a44de39e05e0083595291f/reference-metrics.json",
+    "base": {
+      "operation_id": "c02709448dc94ed884b06641074d44bc",
+      "remote": "feed:531e52cc90def390"
+    },
+    "multiview": {
+      "operation_id": "c9253819844442ec94eeb62d0bf1d5aa",
+      "remote": "multiview:feed:531e52cc90def390",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/aab9615e-625b-490a-8d10-c49df40e2eb1",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "c02709448dc94ed884b06641074d44bc",
+      "job_id": "job_0b2f235a514d4777ace3b63a0d373b12",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/7d427337a4ac48428dbb4178762a7c90/attachments-base.png",
+          "screenshot_sha256": "b2f31111bdb4ade4677f72501b870bd54a6b06d757aab5d30d4aa123fcc78bb1"
+        },
+        "attachment_evidence_sha256": "32f051f6a5b1c4d7a2003ff3358f8948684675f304b6249b54a5fc57b6e1aa79",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA low churning bank of semi-transparent cyan-violet fog shaped as a wide soft-edged cloud slab that sits close to the ground. One fog volume only, no landscape, no light beam, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the last images were smooth bulging 3D cloud blobs. Draw a LOW, WIDE fog bank hugging the ground, roughly four times as wide as it is tall, with a gently scalloped top edge and curling wisps along the base. The fog is flat hand-painted: stacked horizontal bands of cyan, teal and violet with hard edges and thin darker contour lines, no smooth gradients, no glossy highlights, no bulging spheres and no cumulus cloud. Exactly ONE view per image, clear margins, no shadow, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A low churning bank of semi-transparent cyan-violet fog shaped as a wide soft-ed",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "30a117d96d54b3f5bf6e9d10b0c5033b73f0af8b8f98be40d1f8ec35a4331583",
+      "intent_utc": "2026-12-13T13:07:58.214067+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/7d427337a4ac48428dbb4178762a7c90/before-base.json",
+      "remote": "feed:531e52cc90def390",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/ee733718f32740d4931754cac7aaaf7e/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "c9253819844442ec94eeb62d0bf1d5aa",
+      "job_id": "job_0b2f235a514d4777ace3b63a0d373b12",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:531e52cc90def390",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.13 04:58": 1,
+          "2026.12.13 04:42": 1,
+          "2026.12.13 04:28": 1,
+          "2026.12.13 04:16": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/inbox/front.jpeg",
+            "sha256": "f178150d47ef4677b4da3c990d46541fa04fbf6cd96a060707bf19a946bf354d",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/inbox/side.jpeg",
+            "sha256": "54804b3be381dec48e8febe7802ab58fe3bd66713bb1ffffb13a1122c9a1fc3b",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/inbox/back.jpeg",
+            "sha256": "0d13591787287f417a8acc6da5d35843e29b268998d6634e1e0bfb9842e5307b",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "30a117d96d54b3f5bf6e9d10b0c5033b73f0af8b8f98be40d1f8ec35a4331583",
+      "intent_utc": "2026-12-13T13:16:33.747427+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/ee733718f32740d4931754cac7aaaf7e/before-multiview.json",
+      "remote": "multiview:feed:531e52cc90def390",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/28d0ddf2aa2945ec8d58ebbf9a3e8708/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "bfed90839b56467bacdaeab5185d1525",
+      "job_id": "job_0b2f235a514d4777ace3b63a0d373b12",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/inbox/front.jpeg": "f178150d47ef4677b4da3c990d46541fa04fbf6cd96a060707bf19a946bf354d"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/1822343b-aa6c-467a-98f2-b27754e02626",
+          "/workspace/generate/2e8df997-aad6-4d02-b697-54d475a54130",
+          "/workspace/generate/3a97db6c-3b02-4df6-a96d-8db915e6735c",
+          "/workspace/generate/62546e24-a506-4dd4-91de-498cb3ff2c63",
+          "/workspace/generate/6c428c1f-beeb-4e72-8da9-465d50afd3fa",
+          "/workspace/generate/7b4c0599-9cc2-4d9e-b0fa-969e46b16dce",
+          "/workspace/generate/7c902036-42e1-4fc8-9580-3dbcad7610d4",
+          "/workspace/generate/9029f831-db71-437f-abdf-c7b18661fd14",
+          "/workspace/generate/923ff600-817d-4fc6-8dd9-29508fb6d991",
+          "/workspace/generate/92c56f85-a205-4cfd-84cc-5d5b0858bf78",
+          "/workspace/generate/965f1497-381f-4157-adca-fe63eea6fb82",
+          "/workspace/generate/a9f277db-e8bd-4fbe-b31b-e4e217fda360",
+          "/workspace/generate/ab031dd5-d0d4-4b9f-a85c-4751fc26216d",
+          "/workspace/generate/bdf6a836-b68e-40cc-a07a-fb214963353f",
+          "/workspace/generate/bf9164a9-5df9-4986-b418-43688c29b3ff",
+          "/workspace/generate/cbe55c63-5431-4685-bb85-25ea8d67fdba",
+          "/workspace/generate/cc3a08cb-cc4f-429d-980c-241b61632471",
+          "/workspace/generate/ed5fec37-0786-4f44-afad-1cf662d7491c",
+          "/workspace/generate/f0843b13-ad69-49d2-8876-caa271f6eb33",
+          "/workspace/generate/f38f4dba-9e5d-42bd-8eee-e47ba9a60748",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "1580a85b6263a9621ae71469b08a0be7f411b95f87496af7c6347ada586bf8e4",
+      "intent_utc": "2026-12-13T16:50:20.449825+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/model/8ba3c1c6498a4268ade9b7a659a749be/before-model.json",
+      "remote": "/workspace/generate/aab9615e-625b-490a-8d10-c49df40e2eb1",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/model/8ba3c1c6498a4268ade9b7a659a749be/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/model/inbox/bfed90839b56467bacdaeab5185d1525-2f1d4d89b06ab115c8702c5ae7371b3ad90af0ac9daa0076373be8c86bee150a.glb",
+        "sha256": "2f1d4d89b06ab115c8702c5ae7371b3ad90af0ac9daa0076373be8c86bee150a"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 2700,
+        "before": 10957,
+        "ratio": 0.24642
+      },
+      "dims_m": [
+        12.0,
+        0.9292275309562683,
+        5.312382221221924
+      ],
+      "geometry_max_m": [
+        6.0,
+        0.46461376547813416,
+        2.656191110610962
+      ],
+      "geometry_min_m": [
+        -6.0,
+        -0.46461376547813416,
+        -2.656191110610962
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "e1ac5ef0_2629_43b6_a307_60fb680fe667"
+      ],
+      "texture_downscale": {
+        "stylized_cloud_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 3854
+    },
+    "checks": [
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 12.0,
+        "value": 12.0
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -6.0,
+          -0.4646,
+          -2.6562
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:stylized_cloud_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 12.0,
+        "value": 12.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "e1ac5ef0_2629_43b6_a307_60fb680fe667"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "e1ac5ef0_2629_43b6_a307_60fb680fe667"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        12.0,
+        0.9292284250259399,
+        5.312382221221924
+      ],
+      "geometry_max_m": [
+        6.0,
+        0.46461421251296997,
+        2.656191110610962
+      ],
+      "geometry_min_m": [
+        -6.0,
+        -0.46461421251296997,
+        -2.656191110610962
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "e1ac5ef0_2629_43b6_a307_60fb680fe667"
+      ],
+      "textures": 1,
+      "triangles": 2700,
+      "vertices": 3854
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2700
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 2700
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:stylized_cloud_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 12.0,
+        "value": 12.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "e1ac5ef0_2629_43b6_a307_60fb680fe667"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "e1ac5ef0_2629_43b6_a307_60fb680fe667"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2700,
+        "value": 2700
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          12.0,
+          0.9292275309562683,
+          5.312382221221924
+        ],
+        "value": [
+          12.0,
+          0.9292284250259399,
+          5.312382221221924
+        ]
+      }
+    ],
+    "fbx_sha256": "2d279418fdef743ef3b5f29f24cb1cbe02b7d28c4d56698314764d2a6e787025",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/blender_process/ca1dd2e8d3ed47e29e294747fbbbde9a/textures/texture_00.png": "53bce8c9d89e4d2a8e0ab65e2ac629afa0dd9955582bcab12f8640e46715fc4f"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "c9ed39bea633812fa7fe709be1dafc2814dae7fb77069608087d2b186806b936",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one low wide fog bank: a scalloped cloudy top, layered side bands and curling wisps trailing along the base; the outline closes around the slab.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "b6bf8959fdd6e8a9ae816821d54fb26dcda8f75a43a81500eb55ec34dd370837"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The bank's long axis runs across the front with the wispy base on the ground, matching the accepted front reference. Reimport names RootNode plus one mesh.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "fb376b5e742bf754613db4dfbadf7a909a8f69e00bade81337733e32206e52dd"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports a symmetric bounding box about the origin (12.0 x 0.93 x 5.31 m), so the bank can be placed on the ground without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "fb376b5e742bf754613db4dfbadf7a909a8f69e00bade81337733e32206e52dd"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 2700 triangles inside the 3000 budget and a 12 m width, so it works as a placeable rot-fog effect slab.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "95128848cbbe483fdf5ef29422707cc41d6982c822593f59028b01298461abd9"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Cyan, teal and violet bands follow the hand-painted reference; the layered mesh reads as stylised fog and the texture keeps hard band edges rather than smooth gradients.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "b6bf8959fdd6e8a9ae816821d54fb26dcda8f75a43a81500eb55ec34dd370837"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture (1024x1024, downscaled from 8192) is present, UV-mapped and shared by the single material; the band colours read on the mesh with no white voids on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "53bce8c9d89e4d2a8e0ab65e2ac629afa0dd9955582bcab12f8640e46715fc4f"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/model_review/8610333ff7ad4ea99f0c8e71e716e90a/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/model_review/8610333ff7ad4ea99f0c8e71e716e90a/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/model_review/8610333ff7ad4ea99f0c8e71e716e90a/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/model_review/8610333ff7ad4ea99f0c8e71e716e90a/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/model_review/8610333ff7ad4ea99f0c8e71e716e90a/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/model_review/8610333ff7ad4ea99f0c8e71e716e90a/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/model/inbox/bfed90839b56467bacdaeab5185d1525-2f1d4d89b06ab115c8702c5ae7371b3ad90af0ac9daa0076373be8c86bee150a.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/blender_process/ca1dd2e8d3ed47e29e294747fbbbde9a/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/blender_process/ca1dd2e8d3ed47e29e294747fbbbde9a/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/fbx_check/4c1db2f83fd34eec92426e9771cc0e29/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/fbx_check/4c1db2f83fd34eec92426e9771cc0e29/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/blender_process/ca1dd2e8d3ed47e29e294747fbbbde9a/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_0b2f235a514d4777ace3b63a0d373b12/blender_process/ca1dd2e8d3ed47e29e294747fbbbde9a/textures/texture_00.png"
+  ]
+}

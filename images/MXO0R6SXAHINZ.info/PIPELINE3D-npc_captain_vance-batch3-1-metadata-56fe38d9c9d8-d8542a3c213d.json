@@ -1,0 +1,819 @@
+{
+  "asset_id": "npc_captain_vance",
+  "revision": "batch3-1",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "e4e1a63f2fbb3403a2f887f0276f9fe1e08564cd5f408857859d3450275a61b7",
+    "references/01-side.jpeg": "0c2535cd92e0cbe9315e41ba86c64c7f5fbaf25661c6a1678f23cc1ac5945a27",
+    "references/02-back.jpeg": "a6e54e18ed4cecbb32cdbda51dc95218740794f6bec8e678a4607a6892007aa0",
+    "raw_model/00-65f28084828f42e0a9ea7e623b07020e-c59b91db6d19fa55bb42bff6960059010b6cb445a840a750b5b4b8e6ac92819c.glb": "c59b91db6d19fa55bb42bff6960059010b6cb445a840a750b5b4b8e6ac92819c",
+    "blend/00-asset.blend": "0f4d90340f830114784e1f72885f24b208d22af2f4d5d6355339f58cae98f4d3",
+    "preview/00-preview.png": "42fecc7f2346489d33a84d2b85cb9d7f1cddd2aa36da548288ebcd3f33d626ec",
+    "reimport_report/00-report.json": "d58833b6ad89e72d8c62cb76c656a153341fc0663edc470c672fae06f8a34ae1",
+    "reimport_report/01-blender.log": "a733e20530fcd1115b83ade2411ef03f054ca83904e75bd5c407dc93a2f251be",
+    "delivery/model.fbx": "f7c2c42763cd5ebd94b74ceca6d336a0c6a4975b601f1034ba04027a2e547878",
+    "delivery/textures/tex_captain_character_3d_model_basecolor.png": "238f75f3a898db49656033d27e8e2760d15972ba09650ae34393d19ef96170ab",
+    "delivery/textures/tex_captain_character_3d_model_normal.png": "e89831add86f1d96cd3e16a4429e942efd2730006f601868251716ce40d09136",
+    "delivery/textures/tex_captain_character_3d_model_rm_metallic.png": "1fbf43f3863d74fe6736716839e93d1a462e551215309c6f45eea56c15a72c71",
+    "delivery/textures/tex_captain_character_3d_model_rm_roughness.png": "c38a9fcb49fd7205bfba547f818a8b161d55906f5bcc72393c0e8852b865cbf0"
+  },
+  "contract_sha256": "3cdd45a09f27bca0102a7f746150c10aa456eacc61a8053a957226bec5e1bcd0",
+  "specification": {
+    "asset_id": "npc_captain_vance",
+    "revision": "batch3-1",
+    "asset_type": "character",
+    "name": "Cole Vance ship captain",
+    "use": "npc standing asset",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action camera; headgear, shoulders and weapon silhouette must read from above at 45 degrees",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "cole",
+      "vance",
+      "ship",
+      "captain"
+    ],
+    "generation": {
+      "description": "A shrewd fifty-year-old ship captain: dark heavy wool naval coat, a soft captain's cap, weathered face, and three clearly different-era rings on the left hand. Stocky, confident silhouette. One figure only, neutral standing pose, A-pose arms clear of the body, no ship, no second person, no background, no text.",
+      "pose": "single figure standing in a neutral A-pose, arms clear of the body, one figure only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shrewd fifty-year-old ship captain: dark heavy wool naval coat, a soft captain's cap, weathered face, and three clearly different-era rings on the left hand. Stocky, confident silhouette. One figure only, neutral standing pose, A-pose arms clear of the body, no ship, no second person, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shrewd fifty-year-old ship captain: dark heavy wool naval coat, a soft captain's cap, weathered face, and three clearly different-era rings on the left hand. Stocky, confident silhouette. One figure only, neutral standing pose, A-pose arms clear of the body, no ship, no second person, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shrewd fifty-year-old ship captain: dark heavy wool naval coat, a soft captain's cap, weathered face, and three clearly different-era rings on the left hand. Stocky, confident silhouette. One figure only, neutral standing pose, A-pose arms clear of the body, no ship, no second person, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.76
+    },
+    "unity_use": "npc standing asset",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "c59b91db6d19fa55bb42bff6960059010b6cb445a840a750b5b4b8e6ac92819c",
+    "transport": "download",
+    "remote": "/workspace/generate/8ad830a3-88bf-45bb-a49b-debced247013",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shrewd fifty-year-old ship captain: dark heavy wool naval coat, a soft captain's cap, weathered face, and three clearly different-era rings on the left hand. Stocky, confident silhouette. One figure only, neutral standing pose, A-pose arms clear of the body, no ship, no second person, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/936ac8e6550e480895424e093a89851d/reference-metrics.json",
+    "base": {
+      "operation_id": "5992818deae242cea4f3685625f83950",
+      "remote": "feed:e91286493783a613"
+    },
+    "multiview": {
+      "operation_id": "97d295395dde49d5a8e23d8bb9aaf473",
+      "remote": "multiview:feed:e91286493783a613",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/8ad830a3-88bf-45bb-a49b-debced247013",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "5992818deae242cea4f3685625f83950",
+      "job_id": "job_82897e0bd3ae4e5eaa375305cb6a4cdb",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/aa950aa427f24b27ac3226fe00152001/attachments-base.png",
+          "screenshot_sha256": "4245152ee012d09f94bee595d797bee39b7126b937e86cd3096083d6ed8b4c4a"
+        },
+        "attachment_evidence_sha256": "8abc4f9294c49697c8fdd29cf8b973877f929dcefb81e2bbfa57e4f394d6e4ad",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA shrewd fifty-year-old ship captain: dark heavy wool naval coat, a soft captain's cap, weathered face, and three clearly different-era rings on the left hand. Stocky, confident silhouette. One figure only, neutral standing pose, A-pose arms clear of the body, no ship, no second person, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A shrewd fifty-year-old ship captain: dark heavy wool naval coat, a soft captain",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "4cb1f6f35e5090c2925c8e41e39e36f53002900b4e4b8873f3fdfc608613a606",
+      "intent_utc": "2026-12-15T01:04:45.330198+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/aa950aa427f24b27ac3226fe00152001/before-base.json",
+      "remote": "feed:e91286493783a613",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/e4e072365c7a49c6a73ff1b626ad968f/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "97d295395dde49d5a8e23d8bb9aaf473",
+      "job_id": "job_82897e0bd3ae4e5eaa375305cb6a4cdb",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:e91286493783a613",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 16:36": 1,
+          "2026.12.14 16:29": 1,
+          "2026.12.14 16:10": 1,
+          "2026.12.14 15:53": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/inbox/front.jpeg",
+            "sha256": "e4e1a63f2fbb3403a2f887f0276f9fe1e08564cd5f408857859d3450275a61b7",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/inbox/side.jpeg",
+            "sha256": "0c2535cd92e0cbe9315e41ba86c64c7f5fbaf25661c6a1678f23cc1ac5945a27",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/inbox/back.jpeg",
+            "sha256": "a6e54e18ed4cecbb32cdbda51dc95218740794f6bec8e678a4607a6892007aa0",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "4cb1f6f35e5090c2925c8e41e39e36f53002900b4e4b8873f3fdfc608613a606",
+      "intent_utc": "2026-12-15T01:06:09.442017+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/e4e072365c7a49c6a73ff1b626ad968f/before-multiview.json",
+      "remote": "multiview:feed:e91286493783a613",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/4992cc27fd324195b8d73dceb67372b9/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "65f28084828f42e0a9ea7e623b07020e",
+      "job_id": "job_82897e0bd3ae4e5eaa375305cb6a4cdb",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/inbox/front.jpeg": "e4e1a63f2fbb3403a2f887f0276f9fe1e08564cd5f408857859d3450275a61b7"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/01427f86-840e-4b9e-8a98-6096adbf4583",
+          "/workspace/generate/0ab8ba5a-12f3-4743-91a4-d09f802a579b",
+          "/workspace/generate/17be2a56-a894-4e7b-89ac-0cfc366e44cf",
+          "/workspace/generate/31318ff4-ebef-4691-870a-602f2758c398",
+          "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+          "/workspace/generate/5338e926-1721-4889-8580-25b9262918b7",
+          "/workspace/generate/5520acc9-9590-43b7-b1ef-07d7b77e69fc",
+          "/workspace/generate/56c18a58-e2a2-472e-91e7-e3c469139e5d",
+          "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+          "/workspace/generate/671e8ff4-ca55-40f1-b2aa-f20b1224d8a0",
+          "/workspace/generate/72ae2a9e-116a-4c0c-88ab-e8b713dd2267",
+          "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+          "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+          "/workspace/generate/906e03ef-7028-4d7a-b121-3d3bae490466",
+          "/workspace/generate/b1ba3315-0749-45cc-94de-b348292ff27e",
+          "/workspace/generate/cbd6e0f7-9a0e-4404-84b2-25a13645f292",
+          "/workspace/generate/d50951e3-a928-47aa-9072-c4a0d944d96d",
+          "/workspace/generate/e058c1d0-88f5-4604-a6e1-1234e588ea52",
+          "/workspace/generate/e2818fd3-00be-4e73-aeeb-3344c9ac3dba",
+          "/workspace/generate/e5b80463-95ef-4a30-b0f0-105908958f5f",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "49fdb82a9cbd65f7b80b4c7d8e54c9dad01b64dba0c89b021f8084c4cadf899c",
+      "intent_utc": "2026-12-15T01:12:34.127490+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/model/90b80c1459964f4c8a4199da367475ba/before-model.json",
+      "remote": "/workspace/generate/8ad830a3-88bf-45bb-a49b-debced247013",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/model/90b80c1459964f4c8a4199da367475ba/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/model/inbox/65f28084828f42e0a9ea7e623b07020e-c59b91db6d19fa55bb42bff6960059010b6cb445a840a750b5b4b8e6ac92819c.glb",
+        "sha256": "c59b91db6d19fa55bb42bff6960059010b6cb445a840a750b5b4b8e6ac92819c"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.1231935024261475,
+        0.5162214636802673,
+        1.7599999904632568
+      ],
+      "geometry_max_m": [
+        0.5615967512130737,
+        0.25811073184013367,
+        1.7599999904632568
+      ],
+      "geometry_min_m": [
+        -0.5615967512130737,
+        -0.25811073184013367,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_6f7c2cfd-ac94-418a-bdd5-8d403428b906"
+      ],
+      "texture_downscale": {
+        "captain_character_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "captain_character_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "captain_character_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "captain_character_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "captain_character_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "captain_character_3d_model_rm_metallic",
+        "captain_character_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 10483
+    },
+    "checks": [
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 1.76,
+        "value": 1.76
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -0.5616,
+          -0.2581,
+          0.0
+        ]
+      },
+      {
+        "name": "rig_deferred",
+        "note": "skeleton, skin weights and clips are produced by the RIG stage",
+        "status": "pass",
+        "threshold": "RIG",
+        "value": "humanoid"
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:captain_character_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:captain_character_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:captain_character_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:captain_character_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.76,
+        "value": 1.7599999904632568
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_6f7c2cfd-ac94-418a-bdd5-8d403428b906"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_6f7c2cfd-ac94-418a-bdd5-8d403428b906"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.1231938600540161,
+        0.5162219405174255,
+        1.7600001780750674
+      ],
+      "geometry_max_m": [
+        0.5615969300270081,
+        0.2581110894680023,
+        1.7600001096725464
+      ],
+      "geometry_min_m": [
+        -0.5615969300270081,
+        -0.2581108510494232,
+        -6.840252098072597e-08
+      ],
+      "materials": 1,
+      "names": [
+        "Armature",
+        "tripo_node_6f7c2cfd-ac94-418a-bdd5-8d403428b906"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 10483
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:captain_character_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:captain_character_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:captain_character_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:captain_character_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.76,
+        "value": 1.7600001780750674
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          1.1920928955078125e-07,
+          -6.840252098072597e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_6f7c2cfd-ac94-418a-bdd5-8d403428b906"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_6f7c2cfd-ac94-418a-bdd5-8d403428b906"
+        ]
+      },
+      {
+        "name": "armature",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "deform_weights:tripo_node_6f7c2cfd-ac94-418a-bdd5-8d403428b906",
+        "status": "pass",
+        "threshold": 0,
+        "value": 0
+      },
+      {
+        "name": "clip_file:idle",
+        "status": "pass",
+        "threshold": "duration 60 frames",
+        "value": [
+          [
+            2.0,
+            62.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:walk",
+        "status": "pass",
+        "threshold": "duration 32 frames",
+        "value": [
+          [
+            2.0,
+            34.0
+          ]
+        ]
+      },
+      {
+        "name": "required_animations",
+        "status": "pass",
+        "threshold": [
+          "idle",
+          "walk"
+        ],
+        "value": {
+          "idle": [
+            [
+              2.0,
+              62.0
+            ]
+          ],
+          "walk": [
+            [
+              2.0,
+              34.0
+            ]
+          ]
+        }
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.1231938600540161,
+          0.5162219405174255,
+          1.7600001780750674
+        ],
+        "value": [
+          1.1231938600540161,
+          0.5162219405174255,
+          1.7600001780750674
+        ]
+      }
+    ],
+    "fbx_sha256": "f7c2c42763cd5ebd94b74ceca6d336a0c6a4975b601f1034ba04027a2e547878",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/rig/aa5fafef6c334cda934fc2bd98876668/textures/tex_captain_character_3d_model_basecolor.png": "238f75f3a898db49656033d27e8e2760d15972ba09650ae34393d19ef96170ab",
+      "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/rig/aa5fafef6c334cda934fc2bd98876668/textures/tex_captain_character_3d_model_normal.png": "e89831add86f1d96cd3e16a4429e942efd2730006f601868251716ce40d09136",
+      "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/rig/aa5fafef6c334cda934fc2bd98876668/textures/tex_captain_character_3d_model_rm_metallic.png": "1fbf43f3863d74fe6736716839e93d1a462e551215309c6f45eea56c15a72c71",
+      "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/rig/aa5fafef6c334cda934fc2bd98876668/textures/tex_captain_character_3d_model_rm_roughness.png": "c38a9fcb49fd7205bfba547f818a8b161d55906f5bcc72393c0e8852b865cbf0"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "e976d14c906510db003b0d89981b39d8a6deceea5a8249b768959c9ca5178c4e",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The rigged preview reads as one ship captain: a soft peaked cap, a knitted scarf bunched at the collar, a heavy double-breasted coat with brass buttons and cuff braid, grey trousers and tall boots, both hands empty. The broad coat mass and the cap brim give the top-down camera a clear read.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "1bd414caaddbdc2f5702e683e3d6d0bf2d1ba88113b6b336c0d42fd0c652f19f"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The figure faces -Y with no residual rotation; the coat opening, cap brim and scarf all point the same way and the cuff braid sits on the same side as the reference.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "d58833b6ad89e72d8c62cb76c656a153341fc0663edc470c672fae06f8a34ae1"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "geometry_min_z is -6.8e-08 and pivot_at_origin is [0.0, 1.2e-07, -6.8e-08], so the boot soles sit on the ground plane. Height 1.76 m matches size_m.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "d58833b6ad89e72d8c62cb76c656a153341fc0663edc470c672fae06f8a34ae1"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "One armature on the 21-bone unity_humanoid_v1 profile, scaled to the 1.76 m body; every bone carries weight (21/21 bones and 10483/10483 vertices) and both required clips exist on that skeleton (idle 60 frames, walk 32 frames, looping). The reimport keeps 12000 triangles and identical dimensions.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "f9fdceac792c53bb672926521cb3e834b1cf7257765a536becaec447b5b8a5a0"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "The accepted bind is limb_capsule from the automatic retry (skin_retried true) and every deformation check passes: deform_check, limb_follow, hand_dominance and arm_weight_reach. With empty hands the hand bones own their geometry, which is what lets a walking or gesturing clip move the sleeves instead of tearing the coat.",
+        "evidence": "MODEL_REVIEW-deformation.json",
+        "sha256": "f9fdceac792c53bb672926521cb3e834b1cf7257765a536becaec447b5b8a5a0"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "No attachments are declared and the FBX contains only one armature and one mesh. The scarf, buttons and braid are modelled into the body, so nothing detaches when the NPC animates.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "d58833b6ad89e72d8c62cb76c656a153341fc0663edc470c672fae06f8a34ae1"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Deep navy wool, brass buttons, dull gold braid and a pale grey scarf match the reference's flat hand-painted palette; cloth stays matte and the braid is a painted stripe rather than a metallic shader.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "1bd414caaddbdc2f5702e683e3d6d0bf2d1ba88113b6b336c0d42fd0c652f19f"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 12000-triangle decimation, and the atlas carries the wool shading, button colour and braid.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "d58833b6ad89e72d8c62cb76c656a153341fc0663edc470c672fae06f8a34ae1"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/model_review/cb41b70707a8483d816c13db17afb4f8/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/model_review/cb41b70707a8483d816c13db17afb4f8/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/model_review/cb41b70707a8483d816c13db17afb4f8/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/model_review/cb41b70707a8483d816c13db17afb4f8/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/model_review/cb41b70707a8483d816c13db17afb4f8/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/model_review/cb41b70707a8483d816c13db17afb4f8/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/model_review/cb41b70707a8483d816c13db17afb4f8/evidence-06.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/model_review/cb41b70707a8483d816c13db17afb4f8/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/model/inbox/65f28084828f42e0a9ea7e623b07020e-c59b91db6d19fa55bb42bff6960059010b6cb445a840a750b5b4b8e6ac92819c.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/blender_process/b077b2033dff420ba8028da614ff2285/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/blender_process/b077b2033dff420ba8028da614ff2285/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/fbx_check/0a37ab951f2f41168072b9d1c2f5889a/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/fbx_check/0a37ab951f2f41168072b9d1c2f5889a/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/rig/aa5fafef6c334cda934fc2bd98876668/export/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/rig/aa5fafef6c334cda934fc2bd98876668/textures/tex_captain_character_3d_model_basecolor.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/rig/aa5fafef6c334cda934fc2bd98876668/textures/tex_captain_character_3d_model_normal.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/rig/aa5fafef6c334cda934fc2bd98876668/textures/tex_captain_character_3d_model_rm_metallic.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_82897e0bd3ae4e5eaa375305cb6a4cdb/rig/aa5fafef6c334cda934fc2bd98876668/textures/tex_captain_character_3d_model_rm_roughness.png"
+  ]
+}

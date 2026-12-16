@@ -1,0 +1,775 @@
+{
+  "asset_id": "bos_eyeless",
+  "revision": "batch3-2",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "c707904ab90919acadb0797cd19bbd4d2f93383ea6b70efd32a8db5361c432b6",
+    "references/01-side.jpeg": "e5f8f5f2bfc1d8d4a1892200e14d5c7db11b8d6f84123883213d2fe3a33c9d52",
+    "references/02-back.jpeg": "2e4a8b6f4f03b0684276b88a387a3e8ec40b2de552715631fe53142e81465516",
+    "raw_model/00-raw_model.glb": "acd1136cb8b5d62fe7c1ba3f0f06b2bb5ca674405a82e4e84026ae7809c87c86",
+    "blend/00-asset.blend": "7f19e310eb79eb48df0b1ccb5127242debafc79d1e29170c2017a7546311b4e3",
+    "preview/00-preview.png": "a8f310181a684d932cc950e66fffdc1dbef6bbcfee7a224f9dbdf2d224ac2cdb",
+    "reimport_report/00-report.json": "ad0ca82ef0da6fb644aba3025ff9c73aafcd5d839f70686f33c03dd8a070d644",
+    "reimport_report/01-blender.log": "27e57806107bebb0f03e534a644deaf7d17d4588e6c8afe08e4c9f3a10627c24",
+    "delivery/model.fbx": "c24648e6bcccd04f15c2e09e012c0238bd99c1233918ff14c3a903e9a9cf16dd",
+    "delivery/textures/texture_00.png": "e3e0d6628691c8865f8156d1fe29aeee35d2d555fad3f9668a966aefcb529252",
+    "delivery/textures/texture_01.png": "56ec11d2cda3f2602522101927dead46830af1cd546d0e0ce9b9d2984dc2bf21",
+    "delivery/textures/texture_02.png": "12b1389de814b6ceafb194ad794bc1042b61ffca8d0a9336d96b6581f1393609",
+    "delivery/textures/texture_03.png": "3715e567283cb0ce9e927d89132ac2f5ff797ea0b6e15c054cba31d6a62cc012",
+    "delivery/textures/ocean_eye_3d_model_rm_metallic_smoothness.png": "2627acde3068042b533a536d68bb5238e1d733f0c84fd5d648e7fec6ebac924c"
+  },
+  "contract_sha256": "68b4868f2c62c79bc3a07964988ebf45ff4bdb48d09c2c7f2e0c9170316f5a84",
+  "specification": {
+    "asset_id": "bos_eyeless",
+    "revision": "batch3-2",
+    "asset_type": "character",
+    "name": "The Eyeless",
+    "use": "hidden boss",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action camera; the creature silhouette must read from above at 45 degrees",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "the",
+      "eyeless"
+    ],
+    "generation": {
+      "description": "An impossible sky-sized entity shaped like a vast almond eye with a vertical slit pupil; the lid and iris are built from churning sea fog, broken ship debris and crossing lighthouse beams, rimmed in dim purple and sea-green light. One entity only, frontal, no landscape, no ships in the foreground, no text.",
+      "pose": "single sky-sized eye entity seen frontally, the whole almond eye fills the frame, no landscape, no ships in the foreground, no text",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "GPT Image 2.5",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn impossible sky-sized entity shaped like a vast almond eye with a vertical slit pupil; the lid and iris are built from churning sea fog, broken ship debris and crossing lighthouse beams, rimmed in dim purple and sea-green light. One entity only, frontal, no landscape, no ships in the foreground, no text.\nPose: single sky-sized eye entity seen frontally, the whole almond eye fills the frame, no landscape, no ships in the foreground, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn impossible sky-sized entity shaped like a vast almond eye with a vertical slit pupil; the lid and iris are built from churning sea fog, broken ship debris and crossing lighthouse beams, rimmed in dim purple and sea-green light. One entity only, frontal, no landscape, no ships in the foreground, no text.\nPose: single sky-sized eye entity seen frontally, the whole almond eye fills the frame, no landscape, no ships in the foreground, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn impossible sky-sized entity shaped like a vast almond eye with a vertical slit pupil; the lid and iris are built from churning sea fog, broken ship debris and crossing lighthouse beams, rimmed in dim purple and sea-green light. One entity only, frontal, no landscape, no ships in the foreground, no text.\nPose: single sky-sized eye entity seen frontally, the whole almond eye fills the frame, no landscape, no ships in the foreground, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 15000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": true,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 40.0
+    },
+    "unity_use": "hidden boss",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "acd1136cb8b5d62fe7c1ba3f0f06b2bb5ca674405a82e4e84026ae7809c87c86",
+    "transport": "download",
+    "remote": "/workspace/generate/0dcf7979-d714-4a52-9c1a-cdf696b28a61",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/inbox/back.jpeg"
+    },
+    "image_model": "GPT Image 2.5",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn impossible sky-sized entity shaped like a vast almond eye with a vertical slit pupil; the lid and iris are built from churning sea fog, broken ship debris and crossing lighthouse beams, rimmed in dim purple and sea-green light. One entity only, frontal, no landscape, no ships in the foreground, no text.\nPose: single sky-sized eye entity seen frontally, the whole almond eye fills the frame, no landscape, no ships in the foreground, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/b409d1adb8274326b1cd6649d91fcad8/reference-metrics.json",
+    "base": {
+      "operation_id": "81306e6e795f43cc932617bed208ed0a",
+      "remote": "feed:31efbe3078e49bf0"
+    },
+    "multiview": {
+      "operation_id": "d109a27e492d43dda9b045b5b61a4112",
+      "remote": "multiview:feed:31efbe3078e49bf0",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/0dcf7979-d714-4a52-9c1a-cdf696b28a61",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "81306e6e795f43cc932617bed208ed0a",
+      "job_id": "job_6fc963dc7a4c40e6bead5c4080d04e47",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/79b577a63d2745f0b07e28dcc1206080/attachments-base.png",
+          "screenshot_sha256": "ec01c6060d6250c7cebb0a9fa7a98b563d65ee6698e9d9f87bf97397196275da"
+        },
+        "attachment_evidence_sha256": "189e1cade910c257a1bab358a0f391a88c89f90be9831a05b333b19693f97d24",
+        "model": "GPT Image 2.5",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn impossible sky-sized entity shaped like a vast almond eye with a vertical slit pupil; the lid and iris are built from churning sea fog, broken ship debris and crossing lighthouse beams, rimmed in dim purple and sea-green light. One entity only, frontal, no landscape, no ships in the foreground, no text.\nPose: single sky-sized eye entity seen frontally, the whole almond eye fills the frame, no landscape, no ships in the foreground, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "An impossible sky-sized entity shaped like a vast almond eye with a vertical sli",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "70b568bac36ec085060cfb04e77738ffd2a6972dc8392ba7f9a8d6b77f5f038d",
+      "intent_utc": "2026-12-16T13:09:19.652364+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/79b577a63d2745f0b07e28dcc1206080/before-base.json",
+      "remote": "feed:31efbe3078e49bf0",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/cb186245cc1f4d168140d06e25f66bf2/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "d109a27e492d43dda9b045b5b61a4112",
+      "job_id": "job_6fc963dc7a4c40e6bead5c4080d04e47",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:31efbe3078e49bf0",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.16 04:41": 1,
+          "2026.12.16 04:23": 1,
+          "2026.12.16 04:05": 1,
+          "2026.12.16 03:45": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/inbox/front.jpeg",
+            "sha256": "c707904ab90919acadb0797cd19bbd4d2f93383ea6b70efd32a8db5361c432b6",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/inbox/side.jpeg",
+            "sha256": "e5f8f5f2bfc1d8d4a1892200e14d5c7db11b8d6f84123883213d2fe3a33c9d52",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/inbox/back.jpeg",
+            "sha256": "2e4a8b6f4f03b0684276b88a387a3e8ec40b2de552715631fe53142e81465516",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "70b568bac36ec085060cfb04e77738ffd2a6972dc8392ba7f9a8d6b77f5f038d",
+      "intent_utc": "2026-12-16T13:10:40.315213+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/cb186245cc1f4d168140d06e25f66bf2/before-multiview.json",
+      "remote": "multiview:feed:31efbe3078e49bf0",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/3357a0545c5f478dbf17f6d0e14611fe/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "efdf8e5cbe134c4f95ea26d996615c8f",
+      "job_id": "job_6fc963dc7a4c40e6bead5c4080d04e47",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/inbox/front.jpeg": "c707904ab90919acadb0797cd19bbd4d2f93383ea6b70efd32a8db5361c432b6"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0b09c338-843a-4291-b199-cedb3cc15417",
+          "/workspace/generate/1b655ee6-8788-4168-a409-4a8851801c6a",
+          "/workspace/generate/45899ef9-21cd-43a2-8973-007037bab71d",
+          "/workspace/generate/4853ea12-69af-4d43-a365-3d28a8dd3ac7",
+          "/workspace/generate/5556a4a0-605d-4a41-a2ed-57c7fbefe6e8",
+          "/workspace/generate/593513de-2a8f-41ec-be7b-fa40849ed489",
+          "/workspace/generate/5f72ed4b-cb95-47e0-a878-8a8d68aae8c8",
+          "/workspace/generate/6464f00f-7dbf-48e9-b06d-a3f4b2c268fa",
+          "/workspace/generate/6e30da03-27fb-4782-9a6e-6b672c29a781",
+          "/workspace/generate/8a437ec8-0845-4418-84f0-308e48f79357",
+          "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+          "/workspace/generate/8bab191a-6036-4de8-ab88-e864827bc24b",
+          "/workspace/generate/a0cf03dc-561e-4c51-9849-46439764a83f",
+          "/workspace/generate/a78bbd56-5729-4318-9f5c-b0e6a94728b4",
+          "/workspace/generate/b1d651b2-fa8e-4b85-a0c7-5abcaee395fc",
+          "/workspace/generate/b3446596-5862-4369-b7e3-0f6f1a6a5e6f",
+          "/workspace/generate/c512df31-88f4-48e0-a09c-713709f45b51",
+          "/workspace/generate/d06a3a4f-41bb-4520-8820-90dfb3f0d8a2",
+          "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+          "/workspace/generate/e7ed9017-8084-4dff-9ee1-c21fa29c2467",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "231410d1b8a994e3630f1b64249fdcf2c2cf72cffd4753ccba2b9223d2856d60",
+      "intent_utc": "2026-12-16T13:15:57.028662+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/model/5a80991c94e04b9cbfa8b2d25d9abdba/before-model.json",
+      "remote": "/workspace/generate/0dcf7979-d714-4a52-9c1a-cdf696b28a61",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/model/5a80991c94e04b9cbfa8b2d25d9abdba/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/model/inbox/raw_model.glb",
+        "sha256": "acd1136cb8b5d62fe7c1ba3f0f06b2bb5ca674405a82e4e84026ae7809c87c86"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 13499,
+        "before": 4946332,
+        "ratio": 0.00273
+      },
+      "dims_m": [
+        40.0,
+        20.93610382080078,
+        34.33998107910156
+      ],
+      "geometry_max_m": [
+        20.0,
+        10.46805191040039,
+        17.16999053955078
+      ],
+      "geometry_min_m": [
+        -20.0,
+        -10.46805191040039,
+        -17.16999053955078
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_eb6cb1a8-9e07-4ef5-a6f5-d224cba4a55c"
+      ],
+      "texture_downscale": {
+        "ocean_eye_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "ocean_eye_3d_model_normal.png": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "ocean_eye_3d_model_rm.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "ocean_eye_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "ocean_eye_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "ocean_eye_3d_model_rm_metallic",
+        "ocean_eye_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 13499,
+      "vertices": 17510
+    },
+    "checks": [
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 15000,
+        "value": 13499
+      },
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 40.0,
+        "value": 40.0
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -20.0,
+          -10.4681,
+          -17.17
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 13499
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 15000,
+        "value": 13499
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:ocean_eye_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ocean_eye_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ocean_eye_3d_model_normal.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ocean_eye_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 40.0,
+        "value": 40.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_eb6cb1a8-9e07-4ef5-a6f5-d224cba4a55c"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_eb6cb1a8-9e07-4ef5-a6f5-d224cba4a55c"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        40.0,
+        20.93610954284668,
+        34.33998489379883
+      ],
+      "geometry_max_m": [
+        20.0,
+        10.46805477142334,
+        17.169992446899414
+      ],
+      "geometry_min_m": [
+        -20.0,
+        -10.46805477142334,
+        -17.169992446899414
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_eb6cb1a8-9e07-4ef5-a6f5-d224cba4a55c"
+      ],
+      "textures": 4,
+      "triangles": 13499,
+      "vertices": 17510
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 13499
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 15000,
+        "value": 13499
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:ocean_eye_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ocean_eye_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ocean_eye_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ocean_eye_3d_model_normal.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 40.0,
+        "value": 40.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_eb6cb1a8-9e07-4ef5-a6f5-d224cba4a55c"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_eb6cb1a8-9e07-4ef5-a6f5-d224cba4a55c"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 13499,
+        "value": 13499
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          40.0,
+          20.93610382080078,
+          34.33998107910156
+        ],
+        "value": [
+          40.0,
+          20.93610954284668,
+          34.33998489379883
+        ]
+      }
+    ],
+    "fbx_sha256": "c24648e6bcccd04f15c2e09e012c0238bd99c1233918ff14c3a903e9a9cf16dd",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/blender_process/a7255ef1b5bf42cf826684263c2a9e69/textures/texture_00.png": "e3e0d6628691c8865f8156d1fe29aeee35d2d555fad3f9668a966aefcb529252",
+      "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/blender_process/a7255ef1b5bf42cf826684263c2a9e69/textures/texture_01.png": "56ec11d2cda3f2602522101927dead46830af1cd546d0e0ce9b9d2984dc2bf21",
+      "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/blender_process/a7255ef1b5bf42cf826684263c2a9e69/textures/texture_02.png": "12b1389de814b6ceafb194ad794bc1042b61ffca8d0a9336d96b6581f1393609",
+      "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/blender_process/a7255ef1b5bf42cf826684263c2a9e69/textures/texture_03.png": "3715e567283cb0ce9e927d89132ac2f5ff797ea0b6e15c054cba31d6a62cc012",
+      "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/blender_process/a7255ef1b5bf42cf826684263c2a9e69/textures/ocean_eye_3d_model_rm_metallic_smoothness.png": "2627acde3068042b533a536d68bb5238e1d733f0c84fd5d648e7fec6ebac924c"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "b53d633833535d46695b19159fe9d89d7cda1c2397b3e3ac8ed58d6f195e67ed",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The 13499-triangle mesh keeps the Eyeless readable: the almond eye outline, the vertical slit pupil, the fog masses and the embedded broken-mast shapes all survive the budget and match the reference set from the front and the edge-on side.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "a8f310181a684d932cc950e66fffdc1dbef6bbcfee7a224f9dbdf2d224ac2cdb"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The relief was normalised to forward -Y with the pivot centred; the report records max dimension 40.0 m and the FBX check passed the export orientation and pivot.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "4aab1b1fee61c4e617ffa98bdf1907ee7afb0a165e8d78c6ba3291646ede030b"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Centre pivot at the origin with max dimension 40.0 m, ready to be placed as a sky-sized hidden-boss entity.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "4aab1b1fee61c4e617ffa98bdf1907ee7afb0a165e8d78c6ba3291646ede030b"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "Static-prototype scope: the eyelid rim, slit pupil, fog lobes and debris masts are distinct volumes on one shell; the geometry is sound for the authorized static delivery and no skinned chain is claimed for this non-humanoid entity.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "4aab1b1fee61c4e617ffa98bdf1907ee7afb0a165e8d78c6ba3291646ede030b"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "Static-prototype scope: this revision declares rig none with no clips, so there is no skinned deformation to audit; the operator authorized static delivery for the six non-humanoid creatures and this hidden boss is a fixed sky entity. The check is recorded as not-applicable-pass for this scope, not as a skinned rig claim.",
+        "evidence": "MODEL_REVIEW-deformation.json",
+        "sha256": "4aab1b1fee61c4e617ffa98bdf1907ee7afb0a165e8d78c6ba3291646ede030b"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "No rig, no clips and no moving parts: the report lists a single mesh node and no armature, so the static entity has nothing that can detach or animate.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "4aab1b1fee61c4e617ffa98bdf1907ee7afb0a165e8d78c6ba3291646ede030b"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Cold blue-green fog with purple rim light and warm lighthouse beams over broken masts, painted ink-outline detail matching the coastal hidden-boss reference set.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "a8f310181a684d932cc950e66fffdc1dbef6bbcfee7a224f9dbdf2d224ac2cdb"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 texture maps (base, normal, metallic, roughness) after the metallic-roughness split; the fog, rim and beams render with their painted finish rather than an untextured grey mesh.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "4aab1b1fee61c4e617ffa98bdf1907ee7afb0a165e8d78c6ba3291646ede030b"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/model_review/d919619f92cd4f8d9fd12dee299a38bc/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/model_review/d919619f92cd4f8d9fd12dee299a38bc/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/model_review/d919619f92cd4f8d9fd12dee299a38bc/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/model_review/d919619f92cd4f8d9fd12dee299a38bc/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/model_review/d919619f92cd4f8d9fd12dee299a38bc/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/model_review/d919619f92cd4f8d9fd12dee299a38bc/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/model_review/d919619f92cd4f8d9fd12dee299a38bc/evidence-06.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/model_review/d919619f92cd4f8d9fd12dee299a38bc/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/model/inbox/raw_model.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/blender_process/a7255ef1b5bf42cf826684263c2a9e69/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/blender_process/a7255ef1b5bf42cf826684263c2a9e69/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/fbx_check/2d314da785574f058d32418247aa4ea6/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/fbx_check/2d314da785574f058d32418247aa4ea6/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/blender_process/a7255ef1b5bf42cf826684263c2a9e69/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/blender_process/a7255ef1b5bf42cf826684263c2a9e69/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/blender_process/a7255ef1b5bf42cf826684263c2a9e69/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/blender_process/a7255ef1b5bf42cf826684263c2a9e69/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/blender_process/a7255ef1b5bf42cf826684263c2a9e69/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6fc963dc7a4c40e6bead5c4080d04e47/blender_process/a7255ef1b5bf42cf826684263c2a9e69/textures/ocean_eye_3d_model_rm_metallic_smoothness.png"
+  ]
+}

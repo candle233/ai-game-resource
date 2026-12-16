@@ -1,0 +1,774 @@
+{
+  "asset_id": "env_sea_beast_lair",
+  "revision": "batch4-1",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "6fc2a01ebdf7fd156f02c5239a413c190854b944f4b3d55105d5ddb535ad3c9d",
+    "references/01-side.jpeg": "4168ee34494d447bdaa79a8972bd5e0293e7ac88f94a15adf9fab881c6835d0c",
+    "references/02-back.jpeg": "dc80885f0473b8584aa71c2d8a8ed314d6eb9e6c22b86493656361edf67ef0cb",
+    "raw_model/00-c1eeba4493a045eca87323502149f93f-413fca27d02147e11b4a204e44d8fec9f2d2bd8ea707f72e5de1fa693599760b.glb": "413fca27d02147e11b4a204e44d8fec9f2d2bd8ea707f72e5de1fa693599760b",
+    "blend/00-asset.blend": "f6255d07597af28ee8f2a04ef30e1aced6bed2c354b721c5b35bf88ba6b521e0",
+    "preview/00-preview.png": "1470fcf481cf441188f5e326e13d8af36c320f3662059b4f17be51b81004e96e",
+    "reimport_report/00-report.json": "d92f3da3093c05ebfe9304d6e37afb7e05075203db11def15e89e9a6b3f26d04",
+    "reimport_report/01-blender.log": "fafdb52d6440fef9a6a823103d11d1c542507efed98bbc6525a3baec8ecaed95",
+    "delivery/model.fbx": "745fec2b3ee966e85505f1593bf0b6e92ac60b1a8ae245c58f1f1c05ff91a0fc",
+    "delivery/textures/texture_00.png": "889b778dd8893fe10e1c8d13e80c8ba3a3e946c580584aa9c46b01ae014c8237",
+    "delivery/textures/texture_01.png": "d1458ecdc9b4210a7cd15053b583526b273732b2c50ae9d4323a206bf6f55dea",
+    "delivery/textures/texture_02.png": "d6ab19b3bf602b4dab2d8f386a5f616532e95216d4c5308677d5ad7bfc1f610f",
+    "delivery/textures/texture_03.png": "26d57ddfcc1d18a0bb3f5fd61ba23ec02244f658086a3d795a212c658a73de6e",
+    "delivery/textures/cave_entrance_3d_model_rm_metallic_smoothness.png": "84570e34c32eecc61085e65e982fcdd84e5341407a2a486d57ddce50ba67e44a"
+  },
+  "contract_sha256": "09edd0b8d6889f93a0aa7b34aaf021954688f02bb6cbcf4bd7c27150e2e5849d",
+  "specification": {
+    "asset_id": "env_sea_beast_lair",
+    "revision": "batch4-1",
+    "asset_type": "environment",
+    "name": "Sea beast lair",
+    "use": "optional exploration cave module",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "sea",
+      "beast",
+      "lair"
+    ],
+    "generation": {
+      "description": "A damp coastal cave or reef hollow piled with shells, bones and clusters of translucent sea-beast eggs and nest material, wet stone floor with shallow black water, a narrow mouth and a wide inner chamber. One cave module, no creatures, no characters, no text, no treasure chest. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA damp coastal cave or reef hollow piled with shells, bones and clusters of translucent sea-beast eggs and nest material, wet stone floor with shallow black water, a narrow mouth and a wide inner chamber. One cave module, no creatures, no characters, no text, no treasure chest. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA damp coastal cave or reef hollow piled with shells, bones and clusters of translucent sea-beast eggs and nest material, wet stone floor with shallow black water, a narrow mouth and a wide inner chamber. One cave module, no creatures, no characters, no text, no treasure chest. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA damp coastal cave or reef hollow piled with shells, bones and clusters of translucent sea-beast eggs and nest material, wet stone floor with shallow black water, a narrow mouth and a wide inner chamber. One cave module, no creatures, no characters, no text, no treasure chest. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 55.0
+    },
+    "unity_use": "optional exploration cave module",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "413fca27d02147e11b4a204e44d8fec9f2d2bd8ea707f72e5de1fa693599760b",
+    "transport": "download",
+    "remote": "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA damp coastal cave or reef hollow piled with shells, bones and clusters of translucent sea-beast eggs and nest material, wet stone floor with shallow black water, a narrow mouth and a wide inner chamber. One cave module, no creatures, no characters, no text, no treasure chest. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/f0cbb0d4493a401a871ec9773fa31a33/reference-metrics.json",
+    "base": {
+      "operation_id": "ab010f74ba56425ab85b277d6e8d5ac8",
+      "remote": "feed:6d1498d3c38bf0ed"
+    },
+    "multiview": {
+      "operation_id": "60ea75c10ebc4d61a3fef373d8063844",
+      "remote": "multiview:feed:6d1498d3c38bf0ed",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "ab010f74ba56425ab85b277d6e8d5ac8",
+      "job_id": "job_25eb5714c5b24b70b2c49500bf2c0b9a",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/a5b5bba2bd0144ab86a6cb1a19609a00/attachments-base.png",
+          "screenshot_sha256": "728a3c1aa27ed3e53dc6dcd0a00a6a82b0f4b22ab55aa5763d2797638b1ea3b7"
+        },
+        "attachment_evidence_sha256": "3e61a11baaedc5053d66d5a888aafd450409e2289819ac82bce15d1ca7bb79a5",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA damp coastal cave or reef hollow piled with shells, bones and clusters of translucent sea-beast eggs and nest material, wet stone floor with shallow black water, a narrow mouth and a wide inner chamber. One cave module, no creatures, no characters, no text, no treasure chest. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A damp coastal cave or reef hollow piled with shells, bones and clusters of tran",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "362837dc2b8135c96e7b1b54d827407ae0ebd84e675bb2ff8c715d490d895adb",
+      "intent_utc": "2026-12-14T06:08:14.892893+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/a5b5bba2bd0144ab86a6cb1a19609a00/before-base.json",
+      "remote": "feed:6d1498d3c38bf0ed",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/511f171fde554509a301afb4ab5d3600/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "60ea75c10ebc4d61a3fef373d8063844",
+      "job_id": "job_25eb5714c5b24b70b2c49500bf2c0b9a",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:6d1498d3c38bf0ed",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.13 22:02": 1,
+          "2026.12.13 21:49": 1,
+          "2026.12.13 21:29": 1,
+          "2026.12.13 21:23": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/inbox/front.jpeg",
+            "sha256": "6fc2a01ebdf7fd156f02c5239a413c190854b944f4b3d55105d5ddb535ad3c9d",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/inbox/side.jpeg",
+            "sha256": "4168ee34494d447bdaa79a8972bd5e0293e7ac88f94a15adf9fab881c6835d0c",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/inbox/back.jpeg",
+            "sha256": "dc80885f0473b8584aa71c2d8a8ed314d6eb9e6c22b86493656361edf67ef0cb",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "362837dc2b8135c96e7b1b54d827407ae0ebd84e675bb2ff8c715d490d895adb",
+      "intent_utc": "2026-12-14T06:16:51.906875+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/511f171fde554509a301afb4ab5d3600/before-multiview.json",
+      "remote": "multiview:feed:6d1498d3c38bf0ed",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/be949b69ee584c869df475106e10364a/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "c1eeba4493a045eca87323502149f93f",
+      "job_id": "job_25eb5714c5b24b70b2c49500bf2c0b9a",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/inbox/front.jpeg": "6fc2a01ebdf7fd156f02c5239a413c190854b944f4b3d55105d5ddb535ad3c9d"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0641f8d7-30a1-4c02-bfc1-6b6630e94162",
+          "/workspace/generate/1fa2df9b-4e67-4a8e-ac4f-ef1658d99fe5",
+          "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+          "/workspace/generate/2999148c-2f47-4e8e-8d4c-7a0ee59127e7",
+          "/workspace/generate/2e8df997-aad6-4d02-b697-54d475a54130",
+          "/workspace/generate/2fd7d48f-c1f7-491b-a392-1945e5772447",
+          "/workspace/generate/32b06b56-d1fa-4173-a0c2-eaefad293212",
+          "/workspace/generate/3f416b1e-d871-4d13-bd85-2d14e27dee48",
+          "/workspace/generate/5e543558-2477-4aa7-b80e-e4a9ab970389",
+          "/workspace/generate/67e95b6a-4cb3-48f4-b577-2474fd3db321",
+          "/workspace/generate/6c428c1f-beeb-4e72-8da9-465d50afd3fa",
+          "/workspace/generate/9029f831-db71-437f-abdf-c7b18661fd14",
+          "/workspace/generate/965f1497-381f-4157-adca-fe63eea6fb82",
+          "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+          "/workspace/generate/a0cc62c9-6cd4-49a4-92cb-01376ce7f1af",
+          "/workspace/generate/a9f277db-e8bd-4fbe-b31b-e4e217fda360",
+          "/workspace/generate/aab9615e-625b-490a-8d10-c49df40e2eb1",
+          "/workspace/generate/bf9164a9-5df9-4986-b418-43688c29b3ff",
+          "/workspace/generate/c4748e16-fd1c-482a-aa98-5766392860bc",
+          "/workspace/generate/ed5fec37-0786-4f44-afad-1cf662d7491c",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "7a45bc6e24d7503bed1cf55cd47e27252d1edbda96bf2d221bfd2e747fa5e3b9",
+      "intent_utc": "2026-12-14T06:26:35.062335+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/model/a719db5127164c7b98133be0adc44da5/before-model.json",
+      "remote": "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/model/a719db5127164c7b98133be0adc44da5/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/model/inbox/c1eeba4493a045eca87323502149f93f-413fca27d02147e11b4a204e44d8fec9f2d2bd8ea707f72e5de1fa693599760b.glb",
+        "sha256": "413fca27d02147e11b4a204e44d8fec9f2d2bd8ea707f72e5de1fa693599760b"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        46.277339935302734,
+        55.0,
+        28.93010902404785
+      ],
+      "forward_aligned": {
+        "long_axis": "y",
+        "rotation_deg": 0.0
+      },
+      "geometry_max_m": [
+        23.138669967651367,
+        27.5,
+        28.93010902404785
+      ],
+      "geometry_min_m": [
+        -23.138669967651367,
+        -27.5,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_9663e243-d5ae-4d72-92b9-e7f78d2c541a"
+      ],
+      "texture_downscale": {
+        "cave_entrance_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "cave_entrance_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "cave_entrance_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "cave_entrance_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "cave_entrance_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "cave_entrance_3d_model_rm_metallic",
+        "cave_entrance_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 12510
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 55.0,
+        "value": 55.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -23.1387,
+          -27.5,
+          0.0
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:cave_entrance_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cave_entrance_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cave_entrance_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cave_entrance_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 55.0,
+        "value": 55.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_9663e243-d5ae-4d72-92b9-e7f78d2c541a"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_9663e243-d5ae-4d72-92b9-e7f78d2c541a"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        46.277339935302734,
+        55.000003814697266,
+        28.930117319063356
+      ],
+      "geometry_max_m": [
+        23.138669967651367,
+        27.500003814697266,
+        28.930112838745117
+      ],
+      "geometry_min_m": [
+        -23.138669967651367,
+        -27.5,
+        -4.480318239075132e-06
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_9663e243-d5ae-4d72-92b9-e7f78d2c541a"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 12510
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:cave_entrance_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cave_entrance_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cave_entrance_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cave_entrance_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 55.0,
+        "value": 55.000003814697266
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          1.9073486328125e-06,
+          -4.480318239075132e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_9663e243-d5ae-4d72-92b9-e7f78d2c541a"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_9663e243-d5ae-4d72-92b9-e7f78d2c541a"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          46.277339935302734,
+          55.0,
+          28.93010902404785
+        ],
+        "value": [
+          46.277339935302734,
+          55.000003814697266,
+          28.930117319063356
+        ]
+      }
+    ],
+    "fbx_sha256": "745fec2b3ee966e85505f1593bf0b6e92ac60b1a8ae245c58f1f1c05ff91a0fc",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/blender_process/bf8c67ef3f974f31ac5af36e69549d31/textures/texture_00.png": "889b778dd8893fe10e1c8d13e80c8ba3a3e946c580584aa9c46b01ae014c8237",
+      "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/blender_process/bf8c67ef3f974f31ac5af36e69549d31/textures/texture_01.png": "d1458ecdc9b4210a7cd15053b583526b273732b2c50ae9d4323a206bf6f55dea",
+      "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/blender_process/bf8c67ef3f974f31ac5af36e69549d31/textures/texture_02.png": "d6ab19b3bf602b4dab2d8f386a5f616532e95216d4c5308677d5ad7bfc1f610f",
+      "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/blender_process/bf8c67ef3f974f31ac5af36e69549d31/textures/texture_03.png": "26d57ddfcc1d18a0bb3f5fd61ba23ec02244f658086a3d795a212c658a73de6e",
+      "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/blender_process/bf8c67ef3f974f31ac5af36e69549d31/textures/cave_entrance_3d_model_rm_metallic_smoothness.png": "84570e34c32eecc61085e65e982fcdd84e5341407a2a486d57ddce50ba67e44a"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "22aa7bc5f5d0d1113a23dd0cfaa84ac52d29663c8519ff5a1615d873813c0439",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one sea-beast lair: a rounded dome of stone blocks with iron bands, opening through a wide arch into a dark flooded interior where a clutch of pale eggs, a skull and shells sit. The outline closes around the rock skirt and no second structure appears.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "1470fcf481cf441188f5e326e13d8af36c320f3662059b4f17be51b81004e96e"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline kept the long axis on Y with zero residual rotation; the entrance arch and egg clutch face the -Y front and the closed dome back rises behind, matching the accepted reference when turned to the game camera.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "d92f3da3093c05ebfe9304d6e37afb7e05075203db11def15e89e9a6b3f26d04"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports base_center at the origin with the rock skirt bottom at z~0 (min z -4.5e-06) and pivot_at_origin [0.0, 0.0, 0.0], so the lair can be placed on flat ground without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "d92f3da3093c05ebfe9304d6e37afb7e05075203db11def15e89e9a6b3f26d04"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "The normalised footprint is 46.3 x 55.0 m with the 55.0 m long side matching the frozen size_m exactly and no rotation drift, so the lair occupies its 55 m module cell.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "d92f3da3093c05ebfe9304d6e37afb7e05075203db11def15e89e9a6b3f26d04"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "The rock skirt ends in a continuous rounded rim against the ground and the interior pool has its own closed edge; no ragged tear or exposed underside shows at the module boundary.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "1470fcf481cf441188f5e326e13d8af36c320f3662059b4f17be51b81004e96e"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The request declares a mesh collider; the dome and interior form one 12000-triangle shell whose outer rock, entrance ring and pool floor are collidable. The controlled_static import attaches the MeshCollider from the render mesh and the TASK-097 bounds probe covers the hollow dome, so collision is verified rather than assumed.",
+        "evidence": "MODEL_REVIEW-collision.json",
+        "sha256": "d92f3da3093c05ebfe9304d6e37afb7e05075203db11def15e89e9a6b3f26d04"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "The wide front arch opens directly into the lair interior with no blocking geometry, and the floor slopes gently into the shallow pool, so a player or creature can enter and cross the module.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "1470fcf481cf441188f5e326e13d8af36c320f3662059b4f17be51b81004e96e"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Grey-green stone, heavy green moss, iron bands, a black pool and pale egg shells follow the reference's flat hand-painted palette; the surfaces stay matte and stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "1470fcf481cf441188f5e326e13d8af36c320f3662059b4f17be51b81004e96e"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the stone, moss, eggs and water tones read on the mesh, and no white voids appear on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "889b778dd8893fe10e1c8d13e80c8ba3a3e946c580584aa9c46b01ae014c8237"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/model_review/db1650c5c64249ba825aa446bdd09d3d/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/model_review/db1650c5c64249ba825aa446bdd09d3d/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/model_review/db1650c5c64249ba825aa446bdd09d3d/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/model_review/db1650c5c64249ba825aa446bdd09d3d/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/model_review/db1650c5c64249ba825aa446bdd09d3d/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/model_review/db1650c5c64249ba825aa446bdd09d3d/evidence-05.json",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/model_review/db1650c5c64249ba825aa446bdd09d3d/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/model_review/db1650c5c64249ba825aa446bdd09d3d/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/model_review/db1650c5c64249ba825aa446bdd09d3d/evidence-08.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/model/inbox/c1eeba4493a045eca87323502149f93f-413fca27d02147e11b4a204e44d8fec9f2d2bd8ea707f72e5de1fa693599760b.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/blender_process/bf8c67ef3f974f31ac5af36e69549d31/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/blender_process/bf8c67ef3f974f31ac5af36e69549d31/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/fbx_check/f614630af12e461e9b50b0b88807dec0/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/fbx_check/f614630af12e461e9b50b0b88807dec0/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/blender_process/bf8c67ef3f974f31ac5af36e69549d31/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/blender_process/bf8c67ef3f974f31ac5af36e69549d31/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/blender_process/bf8c67ef3f974f31ac5af36e69549d31/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/blender_process/bf8c67ef3f974f31ac5af36e69549d31/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/blender_process/bf8c67ef3f974f31ac5af36e69549d31/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_25eb5714c5b24b70b2c49500bf2c0b9a/blender_process/bf8c67ef3f974f31ac5af36e69549d31/textures/cave_entrance_3d_model_rm_metallic_smoothness.png"
+  ]
+}

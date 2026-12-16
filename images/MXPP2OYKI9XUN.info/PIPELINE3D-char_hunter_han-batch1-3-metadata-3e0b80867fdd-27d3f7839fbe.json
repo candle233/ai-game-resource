@@ -1,0 +1,967 @@
+{
+  "asset_id": "char_hunter_han",
+  "revision": "batch1-3",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.webp": "c2eeb7ae463a997a4109cd7391f4881f18a03ca5190ca83f32f51a066397e527",
+    "references/01-side.webp": "40b941cce7f2d7abf1d38c925d87db600f226942797e58b7b6c8eb96ec47d0b5",
+    "references/02-back.webp": "96bdab39c03410a6e225dd95278b90253628ef599299ac889ecc4b2e933522a4",
+    "raw_model/00-552be24a52e94053ac088adef4f19791-3ed48b50f93ab5b3d2985d895b7af46a73d28aeab13cad26a6d8a0c144e2fe26.glb": "3ed48b50f93ab5b3d2985d895b7af46a73d28aeab13cad26a6d8a0c144e2fe26",
+    "blend/00-asset.blend": "29a2b08f5cb9adb82c4692f81070579cf8bb56a633b1843317d7ee54aadde23b",
+    "preview/00-preview.png": "b5e0560430038535a4f85521887e5ac0f138d93685d4e607db86ab2e30a776bb",
+    "reimport_report/00-report.json": "86abba1ed57b7cc20c7e77957e5f241e09804fe360e3f8ea41c404340e23cda4",
+    "reimport_report/01-blender.log": "f6583c608d881a7c734a376e311179a99f6bb0ff09ac46c168309e46c442c07e",
+    "delivery/model.fbx": "b34651cbd6070a3aeb5df50c60181aee4bcb0d571e533f4b867eea44d28e8174",
+    "delivery/textures/tex_cowboy_character_3d_model_basecolor.png": "5f72d2ce85bb0927a6c8aa30fd25ebe24b43f53a4abba4f2a4cf95ac84e91028",
+    "delivery/textures/tex_cowboy_character_3d_model_normal.png": "63cb61a88168fe3016966fcb2f0e76e2100d83f5b628c282eee577c6ff58ca5d",
+    "delivery/textures/tex_cowboy_character_3d_model_rm_metallic.png": "72d47d1980b6cba1cd7a2852065a7444906fe5b7c172e0bc074e41c0db95ea36",
+    "delivery/textures/tex_cowboy_character_3d_model_rm_roughness.png": "b366d6d6134b182a705e80442c10e834e0629167c269eefc82be859f30b19735"
+  },
+  "contract_sha256": "e0b2c753d0df631f0d4c92b1be6065e19a04ed50e6ac244f983c46fe1771b4af",
+  "specification": {
+    "asset_id": "char_hunter_han",
+    "revision": "batch1-3",
+    "asset_type": "character",
+    "name": "Han Ya, bounty hunter",
+    "use": "Playable investigator 3 of 6; third-person gameplay character for the island survival prototype",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; silhouette and profession must read at gameplay distance",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch-01",
+    "synonyms": [
+      "bounty hunter",
+      "shotgun",
+      "wide brim hat",
+      "leather",
+      "1930s"
+    ],
+    "generation": {
+      "description": "1930s Chinese bounty hunter: worn wide-brim leather hat with a drooping left brim, scarred brown leather duster over a dark shirt, double-barrel shotgun Door Bolt slung across the back, bandolier of shells across the chest, trapping snare coil at the hip, tall worn boots, lean hard face with a thin scar, cautious forward-leaning stance Regenerated reference set for the same approved 1930s island-investigator cast: keep the exact same character design, palette and props.",
+      "pose": "standing in a neutral A-pose facing forward, arms slightly away from the body, feet apart",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\n1930s Chinese bounty hunter: worn wide-brim leather hat with a drooping left brim, scarred brown leather duster over a dark shirt, double-barrel shotgun Door Bolt slung across the back, bandolier of shells across the chest, trapping snare coil at the hip, tall worn boots, lean hard face with a thin scar, cautious forward-leaning stance Regenerated reference set for the same approved 1930s island-investigator cast: keep the exact same character design, palette and props.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, feet apart\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\n1930s Chinese bounty hunter: worn wide-brim leather hat with a drooping left brim, scarred brown leather duster over a dark shirt, double-barrel shotgun Door Bolt slung across the back, bandolier of shells across the chest, trapping snare coil at the hip, tall worn boots, lean hard face with a thin scar, cautious forward-leaning stance Regenerated reference set for the same approved 1930s island-investigator cast: keep the exact same character design, palette and props.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, feet apart\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\n1930s Chinese bounty hunter: worn wide-brim leather hat with a drooping left brim, scarred brown leather duster over a dark shirt, double-barrel shotgun Door Bolt slung across the back, bandolier of shells across the chest, trapping snare coil at the hip, tall worn boots, lean hard face with a thin scar, cautious forward-leaning stance Regenerated reference set for the same approved 1930s island-investigator cast: keep the exact same character design, palette and props.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, feet apart\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 15000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "walk",
+        "attack",
+        "death"
+      ],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.8
+    },
+    "unity_use": "player character prefab",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "3ed48b50f93ab5b3d2985d895b7af46a73d28aeab13cad26a6d8a0c144e2fe26",
+    "transport": "download",
+    "remote": "/workspace/generate/b1d651b2-fa8e-4b85-a0c7-5abcaee395fc",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/front.webp"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/front.webp",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/side.webp",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/back.webp"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\n1930s Chinese bounty hunter: worn wide-brim leather hat with a drooping left brim, scarred brown leather duster over a dark shirt, double-barrel shotgun Door Bolt slung across the back, bandolier of shells across the chest, trapping snare coil at the hip, tall worn boots, lean hard face with a thin scar, cautious forward-leaning stance Regenerated reference set for the same approved 1930s island-investigator cast: keep the exact same character design, palette and props.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, feet apart\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\n1930s Chinese bounty hunter: worn wide-brim leather hat with a drooping left brim, scarred brown leather duster over a dark shirt, double-barrel shotgun Door Bolt slung across the back, bandolier of shells across the chest, trapping snare coil at the hip, tall worn boots, lean hard face with a thin scar, cautious forward-leaning stance Regenerated reference set for the same approved 1930s island-investigator cast: keep the exact same character design, palette and props.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, feet apart\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\n1930s Chinese bounty hunter: worn wide-brim leather hat with a drooping left brim, scarred brown leather duster over a dark shirt, double-barrel shotgun Door Bolt slung across the back, bandolier of shells across the chest, trapping snare coil at the hip, tall worn boots, lean hard face with a thin scar, cautious forward-leaning stance Regenerated reference set for the same approved 1930s island-investigator cast: keep the exact same character design, palette and props.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, feet apart\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/89285dbb803e4e9499f4810d94f52cd0/attachments-front.png",
+          "screenshot_sha256": "7f258e17d05b81272980f40c969e27a667bc9e8f76fa118a5e9497bf742fdfd7"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1",
+          "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/front.webp": "c2eeb7ae463a997a4109cd7391f4881f18a03ca5190ca83f32f51a066397e527"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg",
+            "front.webp"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1",
+            "c2eeb7ae463a997a4109cd7391f4881f18a03ca5190ca83f32f51a066397e527"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/5fda40902cfa4a83acb516973d2bc642/attachments-side.png",
+          "screenshot_sha256": "a3e408abbc01b28dcbbec54b7513ef5c26b420f34695c5719a37daa72830b83e"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1",
+          "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/front.webp": "c2eeb7ae463a997a4109cd7391f4881f18a03ca5190ca83f32f51a066397e527"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg",
+            "front.webp"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1",
+            "c2eeb7ae463a997a4109cd7391f4881f18a03ca5190ca83f32f51a066397e527"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/5fda40902cfa4a83acb516973d2bc642/attachments-back.png",
+          "screenshot_sha256": "fa7c60dab7b651f73483678cb856a74e1791f50f3df8b592399fe24d0b8501cd"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/b1d651b2-fa8e-4b85-a0c7-5abcaee395fc",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/front.webp"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "5d599e055b5849478a54be9ea0446f18",
+      "job_id": "job_f3254b33731546939628f4ba336cadaf",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/89285dbb803e4e9499f4810d94f52cd0/attachments-front.png",
+          "screenshot_sha256": "7f258e17d05b81272980f40c969e27a667bc9e8f76fa118a5e9497bf742fdfd7"
+        },
+        "attachment_evidence_sha256": "bdf39044450ed1f9cab4156c8875e4305fc1aa697acdbc036122a6683d7cd53f",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\n1930s Chinese bounty hunter: worn wide-brim leather hat with a drooping left brim, scarred brown leather duster over a dark shirt, double-barrel shotgun Door Bolt slung across the back, bandolier of shells across the chest, trapping snare coil at the hip, tall worn boots, lean hard face with a thin scar, cautious forward-leaning stance Regenerated reference set for the same approved 1930s island-investigator cast: keep the exact same character design, palette and props.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, feet apart\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One riggable figure in a neutral pose Readable silhouettes, large rounded primar",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "151f5ef223cecd007ce704c21ad56cb929923422bd515f7359ab739e426660b6",
+      "intent_utc": "2026-11-22T16:10:33.656619+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/89285dbb803e4e9499f4810d94f52cd0/before-front.json",
+      "remote": "feed:13ec5e75ecfd315f",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/fc63c755e91c47839ff06a449164c83f/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/front.webp",
+        "sha256": "c2eeb7ae463a997a4109cd7391f4881f18a03ca5190ca83f32f51a066397e527"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "49ef4165d2a140aba1eb5d48e5c56227",
+      "job_id": "job_f3254b33731546939628f4ba336cadaf",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1",
+          "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/front.webp": "c2eeb7ae463a997a4109cd7391f4881f18a03ca5190ca83f32f51a066397e527"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg",
+            "front.webp"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1",
+            "c2eeb7ae463a997a4109cd7391f4881f18a03ca5190ca83f32f51a066397e527"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/5fda40902cfa4a83acb516973d2bc642/attachments-side.png",
+          "screenshot_sha256": "a3e408abbc01b28dcbbec54b7513ef5c26b420f34695c5719a37daa72830b83e"
+        },
+        "attachment_evidence_sha256": "8c23ee8c7f4f794e24524d6c329921ec7e5209497b31f50d79140a7e4cd18fd3",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\n1930s Chinese bounty hunter: worn wide-brim leather hat with a drooping left brim, scarred brown leather duster over a dark shirt, double-barrel shotgun Door Bolt slung across the back, bandolier of shells across the chest, trapping snare coil at the hip, tall worn boots, lean hard face with a thin scar, cautious forward-leaning stance Regenerated reference set for the same approved 1930s island-investigator cast: keep the exact same character design, palette and props.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, feet apart\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "One riggable figure in a neutral pose Readable silhouettes, large rounded primar",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "151f5ef223cecd007ce704c21ad56cb929923422bd515f7359ab739e426660b6",
+      "intent_utc": "2026-11-22T16:35:01.467067+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/5fda40902cfa4a83acb516973d2bc642/before-side.json",
+      "remote": "feed:142685a57384b38d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/9241a62c6c35457aa9d6e6ce3be512a4/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/side.webp",
+        "sha256": "40b941cce7f2d7abf1d38c925d87db600f226942797e58b7b6c8eb96ec47d0b5"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "46858290d5334d74a0c1e4b0d677731f",
+      "job_id": "job_f3254b33731546939628f4ba336cadaf",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1",
+          "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/front.webp": "c2eeb7ae463a997a4109cd7391f4881f18a03ca5190ca83f32f51a066397e527"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg",
+            "front.webp"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1",
+            "c2eeb7ae463a997a4109cd7391f4881f18a03ca5190ca83f32f51a066397e527"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/5fda40902cfa4a83acb516973d2bc642/attachments-back.png",
+          "screenshot_sha256": "fa7c60dab7b651f73483678cb856a74e1791f50f3df8b592399fe24d0b8501cd"
+        },
+        "attachment_evidence_sha256": "821ca89d9d7736657b331cd2b314d122b91b7760697f5e9aecefd9e2eaa9c7b5",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\n1930s Chinese bounty hunter: worn wide-brim leather hat with a drooping left brim, scarred brown leather duster over a dark shirt, double-barrel shotgun Door Bolt slung across the back, bandolier of shells across the chest, trapping snare coil at the hip, tall worn boots, lean hard face with a thin scar, cautious forward-leaning stance Regenerated reference set for the same approved 1930s island-investigator cast: keep the exact same character design, palette and props.\nPose: standing in a neutral A-pose facing forward, arms slightly away from the body, feet apart\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "One riggable figure in a neutral pose Readable silhouettes, large rounded primar",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "151f5ef223cecd007ce704c21ad56cb929923422bd515f7359ab739e426660b6",
+      "intent_utc": "2026-11-22T16:35:27.392535+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/5fda40902cfa4a83acb516973d2bc642/before-back.json",
+      "remote": "feed:d56de7c12c1f0af0",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/9241a62c6c35457aa9d6e6ce3be512a4/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/back.webp",
+        "sha256": "96bdab39c03410a6e225dd95278b90253628ef599299ac889ecc4b2e933522a4"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "552be24a52e94053ac088adef4f19791",
+      "job_id": "job_f3254b33731546939628f4ba336cadaf",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/front.webp": "c2eeb7ae463a997a4109cd7391f4881f18a03ca5190ca83f32f51a066397e527"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0b09c338-843a-4291-b199-cedb3cc15417",
+          "/workspace/generate/2cd1f596-6858-4933-93a0-7b2390f48a1a",
+          "/workspace/generate/30d075bf-6583-49bf-b208-e70425fe3d6e",
+          "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+          "/workspace/generate/4853ea12-69af-4d43-a365-3d28a8dd3ac7",
+          "/workspace/generate/4b2060c4-d18c-4c78-827f-b2deffc71c87",
+          "/workspace/generate/5f72ed4b-cb95-47e0-a878-8a8d68aae8c8",
+          "/workspace/generate/80d8944b-c369-48ea-b55e-5d4650967e99",
+          "/workspace/generate/877a2dc3-f6a4-43db-a132-438e63a97365",
+          "/workspace/generate/89f36866-6e86-4cf8-8e2c-8bd4711ece82",
+          "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+          "/workspace/generate/8bab191a-6036-4de8-ab88-e864827bc24b",
+          "/workspace/generate/a78bbd56-5729-4318-9f5c-b0e6a94728b4",
+          "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+          "/workspace/generate/c512df31-88f4-48e0-a09c-713709f45b51",
+          "/workspace/generate/c58f835c-a690-4cb5-adc8-d7e1208623f8",
+          "/workspace/generate/c82b9ef9-89e6-4f2f-94f4-64f9f058bfb3",
+          "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+          "/workspace/generate/e74b2d7d-45ae-4738-a9dc-15ac3ad66e2b",
+          "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "343606d8b158e58792b4a1ec9cfb5e25d41bb84572b06e52dcec914dab57808b",
+      "intent_utc": "2026-12-16T05:22:38.978225+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/model/5a4993171ce649a89bc8a60a291b6ce4/before-model.json",
+      "remote": "/workspace/generate/b1d651b2-fa8e-4b85-a0c7-5abcaee395fc",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/model/5a4993171ce649a89bc8a60a291b6ce4/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/model/inbox/552be24a52e94053ac088adef4f19791-3ed48b50f93ab5b3d2985d895b7af46a73d28aeab13cad26a6d8a0c144e2fe26.glb",
+        "sha256": "3ed48b50f93ab5b3d2985d895b7af46a73d28aeab13cad26a6d8a0c144e2fe26"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.0257035493850708,
+        0.6186681389808655,
+        1.7999999523162842
+      ],
+      "geometry_max_m": [
+        0.5128517746925354,
+        0.30933406949043274,
+        1.7999999523162842
+      ],
+      "geometry_min_m": [
+        -0.5128517746925354,
+        -0.30933406949043274,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_3e63c42c-2bed-4237-8d33-9c6ba85fe2ef"
+      ],
+      "texture_downscale": {
+        "cowboy_character_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "cowboy_character_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "cowboy_character_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "cowboy_character_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "cowboy_character_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "cowboy_character_3d_model_rm_metallic",
+        "cowboy_character_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 15000,
+      "vertices": 13541
+    },
+    "checks": [
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 1.8,
+        "value": 1.8
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -0.5129,
+          -0.3093,
+          0.0
+        ]
+      },
+      {
+        "name": "rig_deferred",
+        "note": "skeleton, skin weights and clips are produced by the RIG stage",
+        "status": "pass",
+        "threshold": "RIG",
+        "value": "humanoid"
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 15000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 15000,
+        "value": 15000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:cowboy_character_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cowboy_character_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cowboy_character_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cowboy_character_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.8,
+        "value": 1.7999999523162842
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_3e63c42c-2bed-4237-8d33-9c6ba85fe2ef"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_3e63c42c-2bed-4237-8d33-9c6ba85fe2ef"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.025702714920044,
+        0.6186683177947998,
+        1.8000000358656365
+      ],
+      "geometry_max_m": [
+        0.512851357460022,
+        0.30933430790901184,
+        1.7999999523162842
+      ],
+      "geometry_min_m": [
+        -0.512851357460022,
+        -0.30933400988578796,
+        -8.354935232546268e-08
+      ],
+      "materials": 1,
+      "names": [
+        "Armature",
+        "tripo_node_3e63c42c-2bed-4237-8d33-9c6ba85fe2ef"
+      ],
+      "textures": 4,
+      "triangles": 15000,
+      "vertices": 13541
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 15000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 15000,
+        "value": 15000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:cowboy_character_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cowboy_character_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cowboy_character_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cowboy_character_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.8,
+        "value": 1.8000000358656365
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          1.4901161193847656e-07,
+          -8.354935232546268e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_3e63c42c-2bed-4237-8d33-9c6ba85fe2ef"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_3e63c42c-2bed-4237-8d33-9c6ba85fe2ef"
+        ]
+      },
+      {
+        "name": "armature",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "deform_weights:tripo_node_3e63c42c-2bed-4237-8d33-9c6ba85fe2ef",
+        "status": "pass",
+        "threshold": 0,
+        "value": 0
+      },
+      {
+        "name": "clip_file:idle",
+        "status": "pass",
+        "threshold": "duration 60 frames",
+        "value": [
+          [
+            2.0,
+            62.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:walk",
+        "status": "pass",
+        "threshold": "duration 32 frames",
+        "value": [
+          [
+            2.0,
+            34.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:attack",
+        "status": "pass",
+        "threshold": "duration 24 frames",
+        "value": [
+          [
+            2.0,
+            26.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:death",
+        "status": "pass",
+        "threshold": "duration 48 frames",
+        "value": [
+          [
+            2.0,
+            50.0
+          ]
+        ]
+      },
+      {
+        "name": "required_animations",
+        "status": "pass",
+        "threshold": [
+          "idle",
+          "walk",
+          "attack",
+          "death"
+        ],
+        "value": {
+          "attack": [
+            [
+              2.0,
+              26.0
+            ]
+          ],
+          "death": [
+            [
+              2.0,
+              50.0
+            ]
+          ],
+          "idle": [
+            [
+              2.0,
+              62.0
+            ]
+          ],
+          "walk": [
+            [
+              2.0,
+              34.0
+            ]
+          ]
+        }
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 15000,
+        "value": 15000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.025702714920044,
+          0.6186683177947998,
+          1.8000000358656365
+        ],
+        "value": [
+          1.025702714920044,
+          0.6186683177947998,
+          1.8000000358656365
+        ]
+      }
+    ],
+    "fbx_sha256": "b34651cbd6070a3aeb5df50c60181aee4bcb0d571e533f4b867eea44d28e8174",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/rig/bebdd02a8fa54e598e6c5786ca0c1fd3/textures/tex_cowboy_character_3d_model_basecolor.png": "5f72d2ce85bb0927a6c8aa30fd25ebe24b43f53a4abba4f2a4cf95ac84e91028",
+      "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/rig/bebdd02a8fa54e598e6c5786ca0c1fd3/textures/tex_cowboy_character_3d_model_normal.png": "63cb61a88168fe3016966fcb2f0e76e2100d83f5b628c282eee577c6ff58ca5d",
+      "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/rig/bebdd02a8fa54e598e6c5786ca0c1fd3/textures/tex_cowboy_character_3d_model_rm_metallic.png": "72d47d1980b6cba1cd7a2852065a7444906fe5b7c172e0bc074e41c0db95ea36",
+      "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/rig/bebdd02a8fa54e598e6c5786ca0c1fd3/textures/tex_cowboy_character_3d_model_rm_roughness.png": "b366d6d6134b182a705e80442c10e834e0629167c269eefc82be859f30b19735"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "e1e8f398783693d5a4f8146cd70daf93504029da205213d7ac7a82fb4280ccb4",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The rigged preview reads as Han Ya the bounty hunter: worn wide-brim leather hat with the drooping brim, long scarred duster over a dark shirt, shell bandolier across the chest, the double-barrel shotgun slung on its strap across the back with the barrels rising over the right shoulder, the rope snare coil at the hip, tall boots and both hands open at his sides. The silhouette survives the 15000-triangle decimation.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "2beb9606078af8b95643400ec1631e7a3ca23fc135fd17c5e63cb1c22d4255ac"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The figure faces -Y with no residual rotation: the hat brim, face, duster opening and bandolier all face one way, and the depth axis is 0.619 m against a 1.026 m width, so no 90-degree offset is baked in. The rig preview renders that same face-on direction.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "86abba1ed57b7cc20c7e77957e5f241e09804fe360e3f8ea41c404340e23cda4"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "geometry_min_z is -8.4e-08 and pivot_at_origin sits at the origin, so the boot soles rest on the ground plane. Height 1.8 m matches size_m and the roundtrip dimensions keep it.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "86abba1ed57b7cc20c7e77957e5f241e09804fe360e3f8ea41c404340e23cda4"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "One armature on the 21-bone unity_humanoid_v1 profile scaled x1.0465; every bone carries weight (21/21 bones, 13541/13541 vertices) and all four requested clips exist on it (idle, walk, attack and death, 87 fcurves each, looping). The reimport keeps 15000 triangles and identical dimensions of 1.026 x 0.619 x 1.800 m.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "737abcdab4c29ad22987d070385a3bddf3e0d8e234c549fbed2f6a94b31405a7"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "The bind is distance_fallback in the declared legacy mode; the acceptance gate is deform_check, which passes at 1.1025 against the 1.125 threshold in the extreme pose, and all 13541 vertices carry weights across all 21 bones. The hands are empty in the reference and the hand bones own their finger geometry, so the slung shotgun on the back does not compete with the hand bind.",
+        "evidence": "MODEL_REVIEW-deformation.json",
+        "sha256": "737abcdab4c29ad22987d070385a3bddf3e0d8e234c549fbed2f6a94b31405a7"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "The FBX contains one armature and one mesh with no separate rigid part; the shotgun, its sling, the bandolier, the rope coil and the hat are welded into the body mesh, so nothing detaches when the four clips play. The shotgun is carried on the back, not in a hand, which keeps both hands empty as the brief requires.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "86abba1ed57b7cc20c7e77957e5f241e09804fe360e3f8ea41c404340e23cda4"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Warm brown leather duster and hat against a dark shirt, brass shell rims and blue-grey steel on the shotgun, painted with soft edges and no cast shadow, matching the coastal-prototype@2 investigator cast palette.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "2beb9606078af8b95643400ec1631e7a3ca23fc135fd17c5e63cb1c22d4255ac"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 15000-triangle decimation and the atlas keeps the duster grain, shell bandolier, rope knot and hat crease readable.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "86abba1ed57b7cc20c7e77957e5f241e09804fe360e3f8ea41c404340e23cda4"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/model_review/8306eb66273e4c83bc50810fa970d0f3/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/model_review/8306eb66273e4c83bc50810fa970d0f3/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/model_review/8306eb66273e4c83bc50810fa970d0f3/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/model_review/8306eb66273e4c83bc50810fa970d0f3/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/model_review/8306eb66273e4c83bc50810fa970d0f3/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/model_review/8306eb66273e4c83bc50810fa970d0f3/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/model_review/8306eb66273e4c83bc50810fa970d0f3/evidence-06.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/model_review/8306eb66273e4c83bc50810fa970d0f3/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/front.webp",
+    "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/side.webp",
+    "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/reference/inbox/back.webp",
+    "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/model/inbox/552be24a52e94053ac088adef4f19791-3ed48b50f93ab5b3d2985d895b7af46a73d28aeab13cad26a6d8a0c144e2fe26.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/blender_process/8f87ed59827240eebb6061e284bd3717/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/blender_process/8f87ed59827240eebb6061e284bd3717/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/fbx_check/8c91c6931f1e4b0baad4bddb0c8dbebf/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/fbx_check/8c91c6931f1e4b0baad4bddb0c8dbebf/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/rig/bebdd02a8fa54e598e6c5786ca0c1fd3/export/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/rig/bebdd02a8fa54e598e6c5786ca0c1fd3/textures/tex_cowboy_character_3d_model_basecolor.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/rig/bebdd02a8fa54e598e6c5786ca0c1fd3/textures/tex_cowboy_character_3d_model_normal.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/rig/bebdd02a8fa54e598e6c5786ca0c1fd3/textures/tex_cowboy_character_3d_model_rm_metallic.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f3254b33731546939628f4ba336cadaf/rig/bebdd02a8fa54e598e6c5786ca0c1fd3/textures/tex_cowboy_character_3d_model_rm_roughness.png"
+  ]
+}

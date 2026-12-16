@@ -1,0 +1,747 @@
+{
+  "asset_id": "prp_brood_egg_cluster",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "a1d4802d9c902e5e7005767e7924fde9fddf03b0f5d49f2c3a09965febf4c2b2",
+    "references/01-side.jpeg": "2fde22547b0833a481837065d57bdd2995b80854855506c2e80058914fd66199",
+    "references/02-back.jpeg": "0eadb417298783130eaa2a26227fdafdc39b5629eb406b8acd434adc253c8f5f",
+    "raw_model/00-b132245e8fea49fc8600632d9ac0fae2-2139d6b4e829571628e2a0b700dfd8a66f860f33c4f8c3a27d75faeba3c7be0a.glb": "2139d6b4e829571628e2a0b700dfd8a66f860f33c4f8c3a27d75faeba3c7be0a",
+    "blend/00-asset.blend": "7375a894393f80b879c66713f72710fda85a8fb90d05a10aedda5c069600504c",
+    "preview/00-preview.png": "9eba17122013fba2fb31f1f78e905d440411c7ef1d800c3a876a52ad45eff524",
+    "reimport_report/00-report.json": "b829c69792ff4eb089661709d6ef117808070afb33ad2f72f19c9d7a152d6f46",
+    "reimport_report/01-blender.log": "f31cb4f2f277328d2b4f76037f3c8cba3f9ad9ae49b4313d561210b8793bfa06",
+    "delivery/model.fbx": "79385defb86cecafcab299b423076d9a8e3350a0f698cfae96da7e3c2142fa4c",
+    "delivery/textures/texture_00.png": "1bc6628741271b4929b771da7300e91101c502891c70b97552c3060fd63ca4df",
+    "delivery/textures/texture_01.png": "485496543d18e8366c234982a1a8265d7d30e458c41844a92d36c0287feec1fd",
+    "delivery/textures/texture_02.png": "21db39330a8692fa121a97265b210e1ec9181ad8b42e8ba24f8faf903338b192",
+    "delivery/textures/texture_03.png": "c6792754df3e07a3be66e1ae1be78a20886d682d12c5ee9443440dd5fe860e1b",
+    "delivery/textures/bubble_cluster_3d_model_rm_metallic_smoothness.png": "b012879ebf28661d8606a60209d273244ee26e6c0b4d10d0f96d26e31a38cf8b"
+  },
+  "contract_sha256": "f075c80d4e13d6d9e84bad9445cfe9a70753db23fa7afa8ee02e0aedbdccbab6",
+  "specification": {
+    "asset_id": "prp_brood_egg_cluster",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Brood egg cluster",
+    "use": "boss interaction prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "brood",
+      "egg",
+      "cluster"
+    ],
+    "generation": {
+      "description": "A cluster of translucent blue-green gelatinous egg sacs attached to a rough rock base, each sac with a faint inner mass and a taut skin, joined by thin strands. Intact cluster only, no broken sacs, no glow sprite, no creature, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA cluster of translucent blue-green gelatinous egg sacs attached to a rough rock base, each sac with a faint inner mass and a taut skin, joined by thin strands. Intact cluster only, no broken sacs, no glow sprite, no creature, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA cluster of translucent blue-green gelatinous egg sacs attached to a rough rock base, each sac with a faint inner mass and a taut skin, joined by thin strands. Intact cluster only, no broken sacs, no glow sprite, no creature, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA cluster of translucent blue-green gelatinous egg sacs attached to a rough rock base, each sac with a faint inner mass and a taut skin, joined by thin strands. Intact cluster only, no broken sacs, no glow sprite, no creature, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 4000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.2
+    },
+    "unity_use": "boss interaction prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "2139d6b4e829571628e2a0b700dfd8a66f860f33c4f8c3a27d75faeba3c7be0a",
+    "transport": "download",
+    "remote": "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA cluster of translucent blue-green gelatinous egg sacs attached to a rough rock base, each sac with a faint inner mass and a taut skin, joined by thin strands. Intact cluster only, no broken sacs, no glow sprite, no creature, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/b1800e4113fc495daa3f8b0f4855e8ec/reference-metrics.json",
+    "base": {
+      "operation_id": "eec1f6f51351430ab3478292538f0355",
+      "remote": "feed:7a643ba5aedcbf63"
+    },
+    "multiview": {
+      "operation_id": "b42f1703dbb44ea0833206699d6275eb",
+      "remote": "multiview:feed:7a643ba5aedcbf63",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "eec1f6f51351430ab3478292538f0355",
+      "job_id": "job_fb72684902444b129f6858105d275165",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/17ca6f3d49c347f2aa10b539dec569b1/attachments-base.png",
+          "screenshot_sha256": "cd43dd9f23214ae4bd21354a204306ed80cc514a8b6df001a4ab2af208271965"
+        },
+        "attachment_evidence_sha256": "234031af06a5c463abb952f568750d75c5f0806565f0ee7d42d09a63c77ca3a7",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA cluster of translucent blue-green gelatinous egg sacs attached to a rough rock base, each sac with a faint inner mass and a taut skin, joined by thin strands. Intact cluster only, no broken sacs, no glow sprite, no creature, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A cluster of translucent blue-green gelatinous egg sacs attached to a rough rock",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "7119ff0f1b87625d8696adfe7a611443398a2b7007d71ac9708f092daef573d9",
+      "intent_utc": "2026-12-14T10:11:23.289825+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/17ca6f3d49c347f2aa10b539dec569b1/before-base.json",
+      "remote": "feed:7a643ba5aedcbf63",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/6b29422581af4c43a5376297fd8874cc/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "b42f1703dbb44ea0833206699d6275eb",
+      "job_id": "job_fb72684902444b129f6858105d275165",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:7a643ba5aedcbf63",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 01:58": 1,
+          "2026.12.14 01:45": 2
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/inbox/front.jpeg",
+            "sha256": "a1d4802d9c902e5e7005767e7924fde9fddf03b0f5d49f2c3a09965febf4c2b2",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/inbox/side.jpeg",
+            "sha256": "2fde22547b0833a481837065d57bdd2995b80854855506c2e80058914fd66199",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/inbox/back.jpeg",
+            "sha256": "0eadb417298783130eaa2a26227fdafdc39b5629eb406b8acd434adc253c8f5f",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "7119ff0f1b87625d8696adfe7a611443398a2b7007d71ac9708f092daef573d9",
+      "intent_utc": "2026-12-14T10:19:53.766283+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/6b29422581af4c43a5376297fd8874cc/before-multiview.json",
+      "remote": "multiview:feed:7a643ba5aedcbf63",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/6b29422581af4c43a5376297fd8874cc/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "b132245e8fea49fc8600632d9ac0fae2",
+      "job_id": "job_fb72684902444b129f6858105d275165",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/inbox/front.jpeg": "a1d4802d9c902e5e7005767e7924fde9fddf03b0f5d49f2c3a09965febf4c2b2"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0641f8d7-30a1-4c02-bfc1-6b6630e94162",
+          "/workspace/generate/1fa2df9b-4e67-4a8e-ac4f-ef1658d99fe5",
+          "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+          "/workspace/generate/2fd7d48f-c1f7-491b-a392-1945e5772447",
+          "/workspace/generate/3f416b1e-d871-4d13-bd85-2d14e27dee48",
+          "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+          "/workspace/generate/5e543558-2477-4aa7-b80e-e4a9ab970389",
+          "/workspace/generate/63cb49fb-b6dc-41dd-b151-3d4869611bbc",
+          "/workspace/generate/67e95b6a-4cb3-48f4-b577-2474fd3db321",
+          "/workspace/generate/6c48f647-4573-4485-a8fb-847b7819290a",
+          "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+          "/workspace/generate/814583f9-5ee7-4656-b7eb-e8df9bb1ddc0",
+          "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+          "/workspace/generate/99b055a3-66a3-480e-b80f-ce8e88781103",
+          "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+          "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+          "/workspace/generate/c4748e16-fd1c-482a-aa98-5766392860bc",
+          "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+          "/workspace/generate/e8a14aba-7672-41eb-b09e-798c5f5ead94",
+          "/workspace/generate/f6ebb993-08fe-4238-98f6-5f3fc5bc4ec0",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "02439bd9d9ec7ce68ca1c391a08952fd946925ac43f9bb69e9581716380d8cee",
+      "intent_utc": "2026-12-14T10:23:00.317881+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/model/504487f6d12944848398cca7b5a4c360/before-model.json",
+      "remote": "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/model/504487f6d12944848398cca7b5a4c360/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/model/inbox/b132245e8fea49fc8600632d9ac0fae2-2139d6b4e829571628e2a0b700dfd8a66f860f33c4f8c3a27d75faeba3c7be0a.glb",
+        "sha256": "2139d6b4e829571628e2a0b700dfd8a66f860f33c4f8c3a27d75faeba3c7be0a"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.1910486221313477,
+        1.2000000476837158,
+        1.0402023792266846
+      ],
+      "geometry_max_m": [
+        0.5955243110656738,
+        0.6000000238418579,
+        0.5201011896133423
+      ],
+      "geometry_min_m": [
+        -0.5955243110656738,
+        -0.6000000238418579,
+        -0.5201011896133423
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_62e4500f-38d9-4ac4-aa82-a6650f65b401"
+      ],
+      "texture_downscale": {
+        "bubble_cluster_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "bubble_cluster_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "bubble_cluster_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "bubble_cluster_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "bubble_cluster_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "bubble_cluster_3d_model_rm_metallic",
+        "bubble_cluster_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 4000,
+      "vertices": 4132
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.2
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.5955,
+          -0.6,
+          -0.5201
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 4000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:bubble_cluster_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:bubble_cluster_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:bubble_cluster_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:bubble_cluster_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.2000000476837158
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_62e4500f-38d9-4ac4-aa82-a6650f65b401"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_62e4500f-38d9-4ac4-aa82-a6650f65b401"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.1910486221313477,
+        1.2000001668930054,
+        1.0402026176452637
+      ],
+      "geometry_max_m": [
+        0.5955243110656738,
+        0.6000000834465027,
+        0.5201013088226318
+      ],
+      "geometry_min_m": [
+        -0.5955243110656738,
+        -0.6000000834465027,
+        -0.5201013088226318
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_62e4500f-38d9-4ac4-aa82-a6650f65b401"
+      ],
+      "textures": 4,
+      "triangles": 4000,
+      "vertices": 4132
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 4000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 4000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:bubble_cluster_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:bubble_cluster_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:bubble_cluster_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:bubble_cluster_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.2000001668930054
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_62e4500f-38d9-4ac4-aa82-a6650f65b401"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_62e4500f-38d9-4ac4-aa82-a6650f65b401"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 4000,
+        "value": 4000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.1910486221313477,
+          1.2000000476837158,
+          1.0402023792266846
+        ],
+        "value": [
+          1.1910486221313477,
+          1.2000001668930054,
+          1.0402026176452637
+        ]
+      }
+    ],
+    "fbx_sha256": "79385defb86cecafcab299b423076d9a8e3350a0f698cfae96da7e3c2142fa4c",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/blender_process/9b000e7dc8ca4c6494eafde80336a213/textures/texture_00.png": "1bc6628741271b4929b771da7300e91101c502891c70b97552c3060fd63ca4df",
+      "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/blender_process/9b000e7dc8ca4c6494eafde80336a213/textures/texture_01.png": "485496543d18e8366c234982a1a8265d7d30e458c41844a92d36c0287feec1fd",
+      "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/blender_process/9b000e7dc8ca4c6494eafde80336a213/textures/texture_02.png": "21db39330a8692fa121a97265b210e1ec9181ad8b42e8ba24f8faf903338b192",
+      "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/blender_process/9b000e7dc8ca4c6494eafde80336a213/textures/texture_03.png": "c6792754df3e07a3be66e1ae1be78a20886d682d12c5ee9443440dd5fe860e1b",
+      "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/blender_process/9b000e7dc8ca4c6494eafde80336a213/textures/bubble_cluster_3d_model_rm_metallic_smoothness.png": "b012879ebf28661d8606a60209d273244ee26e6c0b4d10d0f96d26e31a38cf8b"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "b27142ae71ff3daaa988ab4e1cf8f1a9d01e5316f861bfc7a6068ffb488fc82c",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one brood-egg cluster: a dome of nine pale blue-green translucent-looking sacs, each with a faint inner mass, sitting on a rough mossy rock base. The outline closes around the cluster and no creature or second prop appears.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "9eba17122013fba2fb31f1f78e905d440411c7ef1d800c3a876a52ad45eff524"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline kept the long axis on Y with zero residual rotation; the sac cluster rises above the rock base and reads correctly from the game camera.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "b829c69792ff4eb089661709d6ef117808070afb33ad2f72f19c9d7a152d6f46"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The frozen pivot for this prop is center: reimport reports the mesh centred at the origin (z -0.52..0.52, X/Y symmetric), so the prop pivots on its interaction point and a ground placement raises it by half its 1.04 m height.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "b829c69792ff4eb089661709d6ef117808070afb33ad2f72f19c9d7a152d6f46"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "One static 4000-triangle mesh with a single material and no armature or moving parts, sized 1.2 m across, so it works as a single brood-egg prop that can be spawned, destroyed or harvested as one object.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "eb9a2f7e27b1571d5ab4f9aba50ea2c7b0c9024fc94ece33cee8152da22f5841"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Pale blue-green sacs with soft inner shading and a grey-green mossy rock follow the reference's flat hand-painted palette; the surfaces stay matte and stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "9eba17122013fba2fb31f1f78e905d440411c7ef1d800c3a876a52ad45eff524"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the sac and rock tones read on the mesh, and no white voids appear on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "1bc6628741271b4929b771da7300e91101c502891c70b97552c3060fd63ca4df"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/model_review/a389a3051a594ca683f6e67f1701da8d/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/model_review/a389a3051a594ca683f6e67f1701da8d/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/model_review/a389a3051a594ca683f6e67f1701da8d/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/model_review/a389a3051a594ca683f6e67f1701da8d/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/model_review/a389a3051a594ca683f6e67f1701da8d/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/model_review/a389a3051a594ca683f6e67f1701da8d/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/model/inbox/b132245e8fea49fc8600632d9ac0fae2-2139d6b4e829571628e2a0b700dfd8a66f860f33c4f8c3a27d75faeba3c7be0a.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/blender_process/9b000e7dc8ca4c6494eafde80336a213/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/blender_process/9b000e7dc8ca4c6494eafde80336a213/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/fbx_check/9be509f302ee45d3a46a5e451ecc1e42/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/fbx_check/9be509f302ee45d3a46a5e451ecc1e42/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/blender_process/9b000e7dc8ca4c6494eafde80336a213/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/blender_process/9b000e7dc8ca4c6494eafde80336a213/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/blender_process/9b000e7dc8ca4c6494eafde80336a213/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/blender_process/9b000e7dc8ca4c6494eafde80336a213/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/blender_process/9b000e7dc8ca4c6494eafde80336a213/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb72684902444b129f6858105d275165/blender_process/9b000e7dc8ca4c6494eafde80336a213/textures/bubble_cluster_3d_model_rm_metallic_smoothness.png"
+  ]
+}

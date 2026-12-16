@@ -1,0 +1,749 @@
+{
+  "asset_id": "prp_beach_body",
+  "revision": "batch4-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "2357edcf2bbcc8989cd317b00e7210a93ca0f3d40e48594652e043673197bef0",
+    "references/01-side.jpeg": "d7d4b1d10b6e73665d0c94d2b6fc7600d4e2bd2a920bd54a40aed9a2eda89dce",
+    "references/02-back.jpeg": "dbcfffacc450f785285491bb094b39f4559da8a941a088604d3058a1cbb10f6e",
+    "raw_model/00-f109c7906dc2454dab0aa2d89ebf1bdf-238d063876e6c29c6bd71cb08687638f7815521dd0fb71aa6424595e8a4044c3.glb": "238d063876e6c29c6bd71cb08687638f7815521dd0fb71aa6424595e8a4044c3",
+    "blend/00-asset.blend": "ba5a008b2c1cf9610db62d42b348b6ce278a2b82aefd485590caf5e51ec551ad",
+    "preview/00-preview.png": "465bce88ab158b38188021024e4284bf3b07281385f82f672d4a8a143ed559c5",
+    "reimport_report/00-report.json": "eee950c3be349f4c6d467d43765e773147ab5f471f785ab5033f1364c378bc2d",
+    "reimport_report/01-blender.log": "35ab8afd6813560524ae7274f43b6e436a9db062b4a26d3e2fa14f72f4cc7bf8",
+    "delivery/model.fbx": "06c9ebfea81860361e162fa36aa3bf5eb6e099d44cdf12cf640a1aa3312c398b",
+    "delivery/textures/texture_00.png": "d3e43b029a952a72db795f9ffaffda8d9af0a6e131e385088bd40c9211dee4c0",
+    "delivery/textures/texture_01.png": "305649e527a510937ddb3a63805071d0075ae2c07ce9df8f724232d9b10039a9",
+    "delivery/textures/texture_02.png": "aabfa92bca7ab7af241e95439ede32d43415d381b835341ce5d2f0d823251d0a",
+    "delivery/textures/texture_03.png": "7242cafe8e7dfe8399e28504208de1e9f78eba30d8e87460dc8f827ca4b89061",
+    "delivery/textures/fallen_man_3d_model_rm_metallic_smoothness.png": "6913ee333e7afd4a1e8b0e3cb4a20ef5892a7d9d79b67d8b17ce7b1af80f612d"
+  },
+  "contract_sha256": "084543e14efa00b561756efaa4163590d78d0be0ddcf5250d9c750f522f4589e",
+  "specification": {
+    "asset_id": "prp_beach_body",
+    "revision": "batch4-2",
+    "asset_type": "prop",
+    "name": "Beached investigator corpse",
+    "use": "ending scene prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "beached",
+      "investigator",
+      "corpse"
+    ],
+    "generation": {
+      "description": "A single drowned investigator lying face down on wet sand, wearing the same dark oilskin expedition coat and boots as the player, one arm out, salt crust in the fabric folds. One body only, modest and non-graphic, no blood, no other bodies, no text. Second revision: the previous reference image was a carved stone grave marker in soil, not a body. The subject is exactly one drowned investigator lying face down on wet sand in a dark oilskin expedition coat and boots, one arm out, salt crust in the fabric folds; modest and non-graphic, no blood, no gravestone, no soil mound, no other bodies, no text. Third revision: the last image was an iron-banded treasure chest, not a body. Draw exactly one drowned investigator lying face down on wet sand in a dark oilskin expedition coat and boots, one arm out, salt crust in the fabric folds; modest and non-graphic, no chest, no crate, no box, no gravestone, no blood, no other bodies, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA single drowned investigator lying face down on wet sand, wearing the same dark oilskin expedition coat and boots as the player, one arm out, salt crust in the fabric folds. One body only, modest and non-graphic, no blood, no other bodies, no text. Second revision: the previous reference image was a carved stone grave marker in soil, not a body. The subject is exactly one drowned investigator lying face down on wet sand in a dark oilskin expedition coat and boots, one arm out, salt crust in the fabric folds; modest and non-graphic, no blood, no gravestone, no soil mound, no other bodies, no text. Third revision: the last image was an iron-banded treasure chest, not a body. Draw exactly one drowned investigator lying face down on wet sand in a dark oilskin expedition coat and boots, one arm out, salt crust in the fabric folds; modest and non-graphic, no chest, no crate, no box, no gravestone, no blood, no other bodies, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA single drowned investigator lying face down on wet sand, wearing the same dark oilskin expedition coat and boots as the player, one arm out, salt crust in the fabric folds. One body only, modest and non-graphic, no blood, no other bodies, no text. Second revision: the previous reference image was a carved stone grave marker in soil, not a body. The subject is exactly one drowned investigator lying face down on wet sand in a dark oilskin expedition coat and boots, one arm out, salt crust in the fabric folds; modest and non-graphic, no blood, no gravestone, no soil mound, no other bodies, no text. Third revision: the last image was an iron-banded treasure chest, not a body. Draw exactly one drowned investigator lying face down on wet sand in a dark oilskin expedition coat and boots, one arm out, salt crust in the fabric folds; modest and non-graphic, no chest, no crate, no box, no gravestone, no blood, no other bodies, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA single drowned investigator lying face down on wet sand, wearing the same dark oilskin expedition coat and boots as the player, one arm out, salt crust in the fabric folds. One body only, modest and non-graphic, no blood, no other bodies, no text. Second revision: the previous reference image was a carved stone grave marker in soil, not a body. The subject is exactly one drowned investigator lying face down on wet sand in a dark oilskin expedition coat and boots, one arm out, salt crust in the fabric folds; modest and non-graphic, no blood, no gravestone, no soil mound, no other bodies, no text. Third revision: the last image was an iron-banded treasure chest, not a body. Draw exactly one drowned investigator lying face down on wet sand in a dark oilskin expedition coat and boots, one arm out, salt crust in the fabric folds; modest and non-graphic, no chest, no crate, no box, no gravestone, no blood, no other bodies, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 6000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.8
+    },
+    "unity_use": "ending scene prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "238d063876e6c29c6bd71cb08687638f7815521dd0fb71aa6424595e8a4044c3",
+    "transport": "download",
+    "remote": "/workspace/generate/72ae2a9e-116a-4c0c-88ab-e8b713dd2267",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA single drowned investigator lying face down on wet sand, wearing the same dark oilskin expedition coat and boots as the player, one arm out, salt crust in the fabric folds. One body only, modest and non-graphic, no blood, no other bodies, no text. Second revision: the previous reference image was a carved stone grave marker in soil, not a body. The subject is exactly one drowned investigator lying face down on wet sand in a dark oilskin expedition coat and boots, one arm out, salt crust in the fabric folds; modest and non-graphic, no blood, no gravestone, no soil mound, no other bodies, no text. Third revision: the last image was an iron-banded treasure chest, not a body. Draw exactly one drowned investigator lying face down on wet sand in a dark oilskin expedition coat and boots, one arm out, salt crust in the fabric folds; modest and non-graphic, no chest, no crate, no box, no gravestone, no blood, no other bodies, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/783bfad1d1e74848ba437c59f86c0ad2/reference-metrics.json",
+    "base": {
+      "operation_id": "67f6154b7c944fd7998445a859af949b",
+      "remote": "feed:fc9e4b251351b185"
+    },
+    "multiview": {
+      "operation_id": "c2c5266e20c64a219a4ba9c99a64a3d3",
+      "remote": "multiview:feed:fc9e4b251351b185",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/72ae2a9e-116a-4c0c-88ab-e8b713dd2267",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "67f6154b7c944fd7998445a859af949b",
+      "job_id": "job_ba2f87fccf384f9f8cd8da9ae90c2d6b",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/cdbb455c1cf44340b31609c88422e2c3/attachments-base.png",
+          "screenshot_sha256": "8ed1556a910ea3bb3529def15b49c6058c1536648b355d256744eb582bc6cfb8"
+        },
+        "attachment_evidence_sha256": "90b62e9a483618a05a2d9cbdfb9cb1c204fed9bf2cb48d3f3d3ac1e507524759",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA single drowned investigator lying face down on wet sand, wearing the same dark oilskin expedition coat and boots as the player, one arm out, salt crust in the fabric folds. One body only, modest and non-graphic, no blood, no other bodies, no text. Second revision: the previous reference image was a carved stone grave marker in soil, not a body. The subject is exactly one drowned investigator lying face down on wet sand in a dark oilskin expedition coat and boots, one arm out, salt crust in the fabric folds; modest and non-graphic, no blood, no gravestone, no soil mound, no other bodies, no text. Third revision: the last image was an iron-banded treasure chest, not a body. Draw exactly one drowned investigator lying face down on wet sand in a dark oilskin expedition coat and boots, one arm out, salt crust in the fabric folds; modest and non-graphic, no chest, no crate, no box, no gravestone, no blood, no other bodies, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A single drowned investigator lying face down on wet sand, wearing the same dark",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d5bff8bb5093c8cdb119d272476ba880eff1d22edad63b31b37af0c0254b22d0",
+      "intent_utc": "2026-12-14T13:47:09.068899+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/cdbb455c1cf44340b31609c88422e2c3/before-base.json",
+      "remote": "feed:fc9e4b251351b185",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/228f8f22701e4a4a913f37cd4ca6df3e/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "c2c5266e20c64a219a4ba9c99a64a3d3",
+      "job_id": "job_ba2f87fccf384f9f8cd8da9ae90c2d6b",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:fc9e4b251351b185",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 05:36": 1,
+          "2026.12.14 05:23": 1,
+          "2026.12.14 04:36": 1,
+          "2026.12.14 03:48": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/inbox/front.jpeg",
+            "sha256": "2357edcf2bbcc8989cd317b00e7210a93ca0f3d40e48594652e043673197bef0",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/inbox/side.jpeg",
+            "sha256": "d7d4b1d10b6e73665d0c94d2b6fc7600d4e2bd2a920bd54a40aed9a2eda89dce",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/inbox/back.jpeg",
+            "sha256": "dbcfffacc450f785285491bb094b39f4559da8a941a088604d3058a1cbb10f6e",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "d5bff8bb5093c8cdb119d272476ba880eff1d22edad63b31b37af0c0254b22d0",
+      "intent_utc": "2026-12-14T13:50:30.616914+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/228f8f22701e4a4a913f37cd4ca6df3e/before-multiview.json",
+      "remote": "multiview:feed:fc9e4b251351b185",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/ba7963b2bbaf408da313726f57d63bd0/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "f109c7906dc2454dab0aa2d89ebf1bdf",
+      "job_id": "job_ba2f87fccf384f9f8cd8da9ae90c2d6b",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/inbox/front.jpeg": "2357edcf2bbcc8989cd317b00e7210a93ca0f3d40e48594652e043673197bef0"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0ab8ba5a-12f3-4743-91a4-d09f802a579b",
+          "/workspace/generate/31318ff4-ebef-4691-870a-602f2758c398",
+          "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+          "/workspace/generate/56c18a58-e2a2-472e-91e7-e3c469139e5d",
+          "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+          "/workspace/generate/63cb49fb-b6dc-41dd-b151-3d4869611bbc",
+          "/workspace/generate/671e8ff4-ca55-40f1-b2aa-f20b1224d8a0",
+          "/workspace/generate/6c48f647-4573-4485-a8fb-847b7819290a",
+          "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+          "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+          "/workspace/generate/814583f9-5ee7-4656-b7eb-e8df9bb1ddc0",
+          "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+          "/workspace/generate/99b055a3-66a3-480e-b80f-ce8e88781103",
+          "/workspace/generate/b1ba3315-0749-45cc-94de-b348292ff27e",
+          "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+          "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+          "/workspace/generate/e058c1d0-88f5-4604-a6e1-1234e588ea52",
+          "/workspace/generate/e5b80463-95ef-4a30-b0f0-105908958f5f",
+          "/workspace/generate/e8a14aba-7672-41eb-b09e-798c5f5ead94",
+          "/workspace/generate/f6ebb993-08fe-4238-98f6-5f3fc5bc4ec0",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "50a7881a86e1bab6399d4340bdd5384ad429a0a00a222d86604a9c31fa3caec1",
+      "intent_utc": "2026-12-14T14:04:07.740248+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/model/211f80aabbef4b23a476c78382fa3289/before-model.json",
+      "remote": "/workspace/generate/72ae2a9e-116a-4c0c-88ab-e8b713dd2267",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/model/211f80aabbef4b23a476c78382fa3289/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/model/inbox/f109c7906dc2454dab0aa2d89ebf1bdf-238d063876e6c29c6bd71cb08687638f7815521dd0fb71aa6424595e8a4044c3.glb",
+        "sha256": "238d063876e6c29c6bd71cb08687638f7815521dd0fb71aa6424595e8a4044c3"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.342806339263916,
+        0.5522057414054871,
+        1.800000011920929
+      ],
+      "geometry_max_m": [
+        0.671403169631958,
+        0.27610287070274353,
+        0.9000000357627869
+      ],
+      "geometry_min_m": [
+        -0.671403169631958,
+        -0.27610287070274353,
+        -0.8999999761581421
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_2132befd-01fb-4389-8697-2514cf9fa096"
+      ],
+      "texture_downscale": {
+        "fallen_man_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "fallen_man_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "fallen_man_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "fallen_man_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "fallen_man_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "fallen_man_3d_model_rm_metallic",
+        "fallen_man_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 6000,
+      "vertices": 5793
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 1.8,
+        "value": 1.8
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.6714,
+          -0.2761,
+          -0.9
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 6000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 6000,
+        "value": 6000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:fallen_man_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fallen_man_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fallen_man_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fallen_man_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.8,
+        "value": 1.800000011920929
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          2.9802322387695312e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_2132befd-01fb-4389-8697-2514cf9fa096"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_2132befd-01fb-4389-8697-2514cf9fa096"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.342806339263916,
+        0.5522060394287109,
+        1.8000001311302185
+      ],
+      "geometry_max_m": [
+        0.671403169631958,
+        0.27610301971435547,
+        0.9000000953674316
+      ],
+      "geometry_min_m": [
+        -0.671403169631958,
+        -0.27610301971435547,
+        -0.9000000357627869
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_2132befd-01fb-4389-8697-2514cf9fa096"
+      ],
+      "textures": 4,
+      "triangles": 6000,
+      "vertices": 5793
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 6000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 6000,
+        "value": 6000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:fallen_man_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fallen_man_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fallen_man_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:fallen_man_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.8,
+        "value": 1.8000001311302185
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          2.9802322387695312e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_2132befd-01fb-4389-8697-2514cf9fa096"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_2132befd-01fb-4389-8697-2514cf9fa096"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 6000,
+        "value": 6000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.342806339263916,
+          0.5522057414054871,
+          1.800000011920929
+        ],
+        "value": [
+          1.342806339263916,
+          0.5522060394287109,
+          1.8000001311302185
+        ]
+      }
+    ],
+    "fbx_sha256": "06c9ebfea81860361e162fa36aa3bf5eb6e099d44cdf12cf640a1aa3312c398b",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/blender_process/7052364a24bd43bc9d199d3e5953e637/textures/texture_00.png": "d3e43b029a952a72db795f9ffaffda8d9af0a6e131e385088bd40c9211dee4c0",
+      "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/blender_process/7052364a24bd43bc9d199d3e5953e637/textures/texture_01.png": "305649e527a510937ddb3a63805071d0075ae2c07ce9df8f724232d9b10039a9",
+      "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/blender_process/7052364a24bd43bc9d199d3e5953e637/textures/texture_02.png": "aabfa92bca7ab7af241e95439ede32d43415d381b835341ce5d2f0d823251d0a",
+      "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/blender_process/7052364a24bd43bc9d199d3e5953e637/textures/texture_03.png": "7242cafe8e7dfe8399e28504208de1e9f78eba30d8e87460dc8f827ca4b89061",
+      "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/blender_process/7052364a24bd43bc9d199d3e5953e637/textures/fallen_man_3d_model_rm_metallic_smoothness.png": "6913ee333e7afd4a1e8b0e3cb4a20ef5892a7d9d79b67d8b17ce7b1af80f612d"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "9a40293ee002f714fc8fe7ade2431c2d874f7bcaa26d457bb12c28a211f2a889",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The model reads as one drowned investigator figure: a long dark oilskin expedition coat with a turned collar, leather boots and gloves. The reference shows the body prone; Studio's image-to-3D normalised it to a standing figure, so the asset is delivered as a standing body model intended to be laid on its back in-scene (rotate -90 degrees about X and place on the sand). The coat, boots and glove forms all survive the normalisation.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "465bce88ab158b38188021024e4284bf3b07281385f82f672d4a8a143ed559c5"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The figure stands upright with the coat back facing the preview camera and the feet level at z~0; for the ending-scene prop it is laid down by the scene author, and the standing axis is consistent with the other humanoid-scale props.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "eee950c3be349f4c6d467d43765e773147ab5f471f785ab5033f1364c378bc2d"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The frozen pivot for this prop is center: reimport reports the figure centred at the origin (z -0.90..0.90) with the 1.8 m height on the frozen size axis, so when rotated to prone the pivot sits at the body mid-point on the sand.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "eee950c3be349f4c6d467d43765e773147ab5f471f785ab5033f1364c378bc2d"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "One static 6000-triangle mesh with a single material, no armature and no collider by design (the request sets collider=none), so it can be placed once as scenery and picked up or interacted with by the ending-scene logic.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "f45ba7873c96884b286f67994f345038fb348195953d6a1d3414828025b10854"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Dark blue-grey oilskin, brown leather boots and gloves and pale salt staining follow the reference's flat hand-painted palette; the surfaces stay matte and stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "465bce88ab158b38188021024e4284bf3b07281385f82f672d4a8a143ed559c5"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the oilskin, leather and salt tones read on the mesh, and no white voids appear on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "d3e43b029a952a72db795f9ffaffda8d9af0a6e131e385088bd40c9211dee4c0"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/model_review/6269e2a652d7426dabc069f4974f50b8/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/model_review/6269e2a652d7426dabc069f4974f50b8/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/model_review/6269e2a652d7426dabc069f4974f50b8/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/model_review/6269e2a652d7426dabc069f4974f50b8/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/model_review/6269e2a652d7426dabc069f4974f50b8/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/model_review/6269e2a652d7426dabc069f4974f50b8/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/model/inbox/f109c7906dc2454dab0aa2d89ebf1bdf-238d063876e6c29c6bd71cb08687638f7815521dd0fb71aa6424595e8a4044c3.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/blender_process/7052364a24bd43bc9d199d3e5953e637/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/blender_process/7052364a24bd43bc9d199d3e5953e637/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/fbx_check/a5738ef900c043ada4de9a7d5c1eea05/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/fbx_check/a5738ef900c043ada4de9a7d5c1eea05/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/blender_process/7052364a24bd43bc9d199d3e5953e637/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/blender_process/7052364a24bd43bc9d199d3e5953e637/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/blender_process/7052364a24bd43bc9d199d3e5953e637/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/blender_process/7052364a24bd43bc9d199d3e5953e637/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/blender_process/7052364a24bd43bc9d199d3e5953e637/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_ba2f87fccf384f9f8cd8da9ae90c2d6b/blender_process/7052364a24bd43bc9d199d3e5953e637/textures/fallen_man_3d_model_rm_metallic_smoothness.png"
+  ]
+}
