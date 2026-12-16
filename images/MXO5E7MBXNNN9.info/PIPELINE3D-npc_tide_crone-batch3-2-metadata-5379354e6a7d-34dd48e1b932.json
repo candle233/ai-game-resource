@@ -1,0 +1,821 @@
+{
+  "asset_id": "npc_tide_crone",
+  "revision": "batch3-2",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "e0fdd102ead6be4fdafd9c74199465bd2aa5b81c46e36c0f3b92270fd1e1494c",
+    "references/01-side.jpeg": "c666baa718774f70b39a1731a3c7131afec088b88bad64e5b57caf1998c1ccb2",
+    "references/02-back.jpeg": "a197f9cd6810708a91a445820e0271b5a484d841ce0868883bc33d16980b8702",
+    "raw_model/00-b86e6ccdf5664d09a5a0a80631df4c55-6274241605b106e5a7f0d05962cc019da4d0318572bbfb1c71346623970dbffd.glb": "6274241605b106e5a7f0d05962cc019da4d0318572bbfb1c71346623970dbffd",
+    "blend/00-asset.blend": "bbc89c672d496cc56f7a925f37608b88ea421f1fb51479dc58169a3d725e28c9",
+    "preview/00-preview.png": "976ede4d9abd2d896fa3cf4c9cdcf89ef8dc87d03e5cda9c5d5e1cd631a9dfc5",
+    "reimport_report/00-report.json": "7293109d10e7317a5b037c897a28845fcbb68a9bc8dfdd8c906cbee57bcc8269",
+    "reimport_report/01-blender.log": "c466389e62c007931bd76e765dd86c687af83230e4554e5720b09512eba636dd",
+    "delivery/model.fbx": "b9fb60ab985b2709b591c3bd734ea340524596d6ac9984dde7a0308d7e23d750",
+    "delivery/textures/tex_old_witch_3d_model_basecolor.png": "e4811871e0f73e26d6d4e15105fde1645e189c95e9fd156085f0b2316bcb446e",
+    "delivery/textures/tex_old_witch_3d_model_normal.png": "8384cf47aff38aa8d6b8058968bcc56f356e9d0355441c10620a0f2f59a79a50",
+    "delivery/textures/tex_old_witch_3d_model_rm_metallic.png": "c6794b1847f8d36b27a3f785513fe7e05043b52b92caa08789327e8aa11bff17",
+    "delivery/textures/tex_old_witch_3d_model_rm_roughness.png": "42f0446ef6ee369a1edfcfc0b61566f0be4f5eba2a674e9ac979453b3fcc4799"
+  },
+  "contract_sha256": "dd00d95b1d49c4ef8af4c88ff8bb180bb19c19c0e14020de17e0e00dc77ed5ff",
+  "specification": {
+    "asset_id": "npc_tide_crone",
+    "revision": "batch3-2",
+    "asset_type": "character",
+    "name": "Tide crone last islander",
+    "use": "npc standing asset",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action camera; headgear, shoulders and weapon silhouette must read from above at 45 degrees",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "tide",
+      "crone",
+      "last",
+      "islander"
+    ],
+    "generation": {
+      "description": "An extremely old hunched island woman: layered salt-stained dark cloth shawls, shell and small bone ornaments on cords, a crooked driftwood walking staff in one hand, white hair under a head wrap. Crooked, layered silhouette. One figure only, neutral standing pose, arms clear of the body, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the extremely old hunched woman, the layered salt-stained dark shawls, the shell and bone ornaments on cords and the white hair under the head wrap, but draw both hands EMPTY and open in a neutral A-pose with arms slightly forward and apart, palms open, fingers separated. No staff, no walking stick, no cane, no held object. The staff is a gameplay prop attached at runtime, and a held stick prevents the hand bones from owning their geometry.",
+      "pose": "single figure standing in a neutral A-pose, arms clear of the body, one figure only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn extremely old hunched island woman: layered salt-stained dark cloth shawls, shell and small bone ornaments on cords, a crooked driftwood walking staff in one hand, white hair under a head wrap. Crooked, layered silhouette. One figure only, neutral standing pose, arms clear of the body, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the extremely old hunched woman, the layered salt-stained dark shawls, the shell and bone ornaments on cords and the white hair under the head wrap, but draw both hands EMPTY and open in a neutral A-pose with arms slightly forward and apart, palms open, fingers separated. No staff, no walking stick, no cane, no held object. The staff is a gameplay prop attached at runtime, and a held stick prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn extremely old hunched island woman: layered salt-stained dark cloth shawls, shell and small bone ornaments on cords, a crooked driftwood walking staff in one hand, white hair under a head wrap. Crooked, layered silhouette. One figure only, neutral standing pose, arms clear of the body, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the extremely old hunched woman, the layered salt-stained dark shawls, the shell and bone ornaments on cords and the white hair under the head wrap, but draw both hands EMPTY and open in a neutral A-pose with arms slightly forward and apart, palms open, fingers separated. No staff, no walking stick, no cane, no held object. The staff is a gameplay prop attached at runtime, and a held stick prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn extremely old hunched island woman: layered salt-stained dark cloth shawls, shell and small bone ornaments on cords, a crooked driftwood walking staff in one hand, white hair under a head wrap. Crooked, layered silhouette. One figure only, neutral standing pose, arms clear of the body, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the extremely old hunched woman, the layered salt-stained dark shawls, the shell and bone ornaments on cords and the white hair under the head wrap, but draw both hands EMPTY and open in a neutral A-pose with arms slightly forward and apart, palms open, fingers separated. No staff, no walking stick, no cane, no held object. The staff is a gameplay prop attached at runtime, and a held stick prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 1.5
+    },
+    "unity_use": "npc standing asset",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "6274241605b106e5a7f0d05962cc019da4d0318572bbfb1c71346623970dbffd",
+    "transport": "download",
+    "remote": "/workspace/generate/94c906af-62ef-4fc0-9949-41f4dee2c166",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn extremely old hunched island woman: layered salt-stained dark cloth shawls, shell and small bone ornaments on cords, a crooked driftwood walking staff in one hand, white hair under a head wrap. Crooked, layered silhouette. One figure only, neutral standing pose, arms clear of the body, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the extremely old hunched woman, the layered salt-stained dark shawls, the shell and bone ornaments on cords and the white hair under the head wrap, but draw both hands EMPTY and open in a neutral A-pose with arms slightly forward and apart, palms open, fingers separated. No staff, no walking stick, no cane, no held object. The staff is a gameplay prop attached at runtime, and a held stick prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/752f90b46465421baf7346a10327e33b/reference-metrics.json",
+    "base": {
+      "operation_id": "cb7d05de4ff34440926a3f0543d580bb",
+      "remote": "feed:841696ef1c9ded28"
+    },
+    "multiview": {
+      "operation_id": "1148a791ac6748d58b2fc01488552948",
+      "remote": "multiview:feed:841696ef1c9ded28",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/94c906af-62ef-4fc0-9949-41f4dee2c166",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "cb7d05de4ff34440926a3f0543d580bb",
+      "job_id": "job_d85f4c2de4a34cc28c6860393929280f",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/53a42c4156364963be9c89f1d5f3d4ac/attachments-base.png",
+          "screenshot_sha256": "6bfa3051526a5dfaee60d9796405d02260f8f556415de6101229eccfc2441f8a"
+        },
+        "attachment_evidence_sha256": "48722763640cd0ae140c1d5882fe17287c8fe9cabe814257a728af89fad887bd",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn extremely old hunched island woman: layered salt-stained dark cloth shawls, shell and small bone ornaments on cords, a crooked driftwood walking staff in one hand, white hair under a head wrap. Crooked, layered silhouette. One figure only, neutral standing pose, arms clear of the body, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the extremely old hunched woman, the layered salt-stained dark shawls, the shell and bone ornaments on cords and the white hair under the head wrap, but draw both hands EMPTY and open in a neutral A-pose with arms slightly forward and apart, palms open, fingers separated. No staff, no walking stick, no cane, no held object. The staff is a gameplay prop attached at runtime, and a held stick prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "An extremely old hunched island woman: layered salt-stained dark cloth shawls, s",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "5f6b6a56f482c6f9a65db2350e586a57f30a48521f6315d5b69de76557effc33",
+      "intent_utc": "2026-12-15T03:18:21.692712+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/53a42c4156364963be9c89f1d5f3d4ac/before-base.json",
+      "remote": "feed:841696ef1c9ded28",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/b0cb015dcb374a93887b35904b3517b7/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "1148a791ac6748d58b2fc01488552948",
+      "job_id": "job_d85f4c2de4a34cc28c6860393929280f",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:841696ef1c9ded28",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 18:55": 1,
+          "2026.12.14 18:24": 1,
+          "2026.12.14 17:36": 1,
+          "2026.12.14 17:06": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/inbox/front.jpeg",
+            "sha256": "e0fdd102ead6be4fdafd9c74199465bd2aa5b81c46e36c0f3b92270fd1e1494c",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/inbox/side.jpeg",
+            "sha256": "c666baa718774f70b39a1731a3c7131afec088b88bad64e5b57caf1998c1ccb2",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/inbox/back.jpeg",
+            "sha256": "a197f9cd6810708a91a445820e0271b5a484d841ce0868883bc33d16980b8702",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "5f6b6a56f482c6f9a65db2350e586a57f30a48521f6315d5b69de76557effc33",
+      "intent_utc": "2026-12-15T03:19:02.577173+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/b0cb015dcb374a93887b35904b3517b7/before-multiview.json",
+      "remote": "multiview:feed:841696ef1c9ded28",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/7af8e18c4d244558b559d1aa654f63c9/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "b86e6ccdf5664d09a5a0a80631df4c55",
+      "job_id": "job_d85f4c2de4a34cc28c6860393929280f",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/inbox/front.jpeg": "e0fdd102ead6be4fdafd9c74199465bd2aa5b81c46e36c0f3b92270fd1e1494c"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/01427f86-840e-4b9e-8a98-6096adbf4583",
+          "/workspace/generate/0ab8ba5a-12f3-4743-91a4-d09f802a579b",
+          "/workspace/generate/17be2a56-a894-4e7b-89ac-0cfc366e44cf",
+          "/workspace/generate/31318ff4-ebef-4691-870a-602f2758c398",
+          "/workspace/generate/4784ce9d-7f35-4dcf-bc8a-d3d31702e1dc",
+          "/workspace/generate/4e04a400-4c5e-43b0-acb9-fd642b7acca4",
+          "/workspace/generate/5338e926-1721-4889-8580-25b9262918b7",
+          "/workspace/generate/5520acc9-9590-43b7-b1ef-07d7b77e69fc",
+          "/workspace/generate/56c18a58-e2a2-472e-91e7-e3c469139e5d",
+          "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+          "/workspace/generate/72ae2a9e-116a-4c0c-88ab-e8b713dd2267",
+          "/workspace/generate/8ad830a3-88bf-45bb-a49b-debced247013",
+          "/workspace/generate/906e03ef-7028-4d7a-b121-3d3bae490466",
+          "/workspace/generate/b1ba3315-0749-45cc-94de-b348292ff27e",
+          "/workspace/generate/cbd6e0f7-9a0e-4404-84b2-25a13645f292",
+          "/workspace/generate/d2f014e6-3257-4a4e-8834-9b203c8c2336",
+          "/workspace/generate/d50951e3-a928-47aa-9072-c4a0d944d96d",
+          "/workspace/generate/e058c1d0-88f5-4604-a6e1-1234e588ea52",
+          "/workspace/generate/e2818fd3-00be-4e73-aeeb-3344c9ac3dba",
+          "/workspace/generate/e5b80463-95ef-4a30-b0f0-105908958f5f",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "74c7f2e204cbd5fe746ed67746f37bcf4ff54c38ff0e49790d3faa6731a23371",
+      "intent_utc": "2026-12-15T03:24:02.530369+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/model/d29946f7ef2c4c56b0c7196421c8afb6/before-model.json",
+      "remote": "/workspace/generate/94c906af-62ef-4fc0-9949-41f4dee2c166",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/model/d29946f7ef2c4c56b0c7196421c8afb6/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/model/inbox/b86e6ccdf5664d09a5a0a80631df4c55-6274241605b106e5a7f0d05962cc019da4d0318572bbfb1c71346623970dbffd.glb",
+        "sha256": "6274241605b106e5a7f0d05962cc019da4d0318572bbfb1c71346623970dbffd"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.255190372467041,
+        0.6959681510925293,
+        1.5
+      ],
+      "geometry_max_m": [
+        0.6275951862335205,
+        0.34798407554626465,
+        1.5
+      ],
+      "geometry_min_m": [
+        -0.6275951862335205,
+        -0.34798407554626465,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_4bbba49c-7f79-406a-88cf-8d3efb2f7fcb"
+      ],
+      "texture_downscale": {
+        "old_witch_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "old_witch_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "old_witch_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "old_witch_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "old_witch_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "old_witch_3d_model_rm_metallic",
+        "old_witch_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 10728
+    },
+    "checks": [
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 1.5,
+        "value": 1.5
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -0.6276,
+          -0.348,
+          0.0
+        ]
+      },
+      {
+        "name": "rig_deferred",
+        "note": "skeleton, skin weights and clips are produced by the RIG stage",
+        "status": "pass",
+        "threshold": "RIG",
+        "value": "humanoid"
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:old_witch_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:old_witch_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:old_witch_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:old_witch_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.5,
+        "value": 1.5
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4bbba49c-7f79-406a-88cf-8d3efb2f7fcb"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4bbba49c-7f79-406a-88cf-8d3efb2f7fcb"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.2551904916763306,
+        0.6959685981273651,
+        1.4999999315815487
+      ],
+      "geometry_max_m": [
+        0.6275952458381653,
+        0.3479844629764557,
+        1.4999998807907104
+      ],
+      "geometry_min_m": [
+        -0.6275952458381653,
+        -0.3479841351509094,
+        -5.079083820191954e-08
+      ],
+      "materials": 1,
+      "names": [
+        "Armature",
+        "tripo_node_4bbba49c-7f79-406a-88cf-8d3efb2f7fcb"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 10728
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:old_witch_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:old_witch_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:old_witch_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:old_witch_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.5,
+        "value": 1.4999999315815487
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          1.6391277313232422e-07,
+          -5.079083820191954e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_4bbba49c-7f79-406a-88cf-8d3efb2f7fcb"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_4bbba49c-7f79-406a-88cf-8d3efb2f7fcb"
+        ]
+      },
+      {
+        "name": "armature",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "deform_weights:tripo_node_4bbba49c-7f79-406a-88cf-8d3efb2f7fcb",
+        "status": "pass",
+        "threshold": 0,
+        "value": 0
+      },
+      {
+        "name": "clip_file:idle",
+        "status": "pass",
+        "threshold": "duration 60 frames",
+        "value": [
+          [
+            2.0,
+            62.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:walk",
+        "status": "pass",
+        "threshold": "duration 32 frames",
+        "value": [
+          [
+            2.0,
+            34.0
+          ]
+        ]
+      },
+      {
+        "name": "required_animations",
+        "status": "pass",
+        "threshold": [
+          "idle",
+          "walk"
+        ],
+        "value": {
+          "idle": [
+            [
+              2.0,
+              62.0
+            ]
+          ],
+          "walk": [
+            [
+              2.0,
+              34.0
+            ]
+          ]
+        }
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.2551904916763306,
+          0.6959685981273651,
+          1.4999999315815487
+        ],
+        "value": [
+          1.2551904916763306,
+          0.6959685981273651,
+          1.4999999315815487
+        ]
+      }
+    ],
+    "fbx_sha256": "b9fb60ab985b2709b591c3bd734ea340524596d6ac9984dde7a0308d7e23d750",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/rig/f472faa6a2dd480d92cdb121287fc15b/textures/tex_old_witch_3d_model_basecolor.png": "e4811871e0f73e26d6d4e15105fde1645e189c95e9fd156085f0b2316bcb446e",
+      "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/rig/f472faa6a2dd480d92cdb121287fc15b/textures/tex_old_witch_3d_model_normal.png": "8384cf47aff38aa8d6b8058968bcc56f356e9d0355441c10620a0f2f59a79a50",
+      "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/rig/f472faa6a2dd480d92cdb121287fc15b/textures/tex_old_witch_3d_model_rm_metallic.png": "c6794b1847f8d36b27a3f785513fe7e05043b52b92caa08789327e8aa11bff17",
+      "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/rig/f472faa6a2dd480d92cdb121287fc15b/textures/tex_old_witch_3d_model_rm_roughness.png": "42f0446ef6ee369a1edfcfc0b61566f0be4f5eba2a674e9ac979453b3fcc4799"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "a4c5bf4d8c206eaa38f1d604a09914102e7d57d04942dcc1fbde2cf7542a22ab",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The rigged preview reads as one hunched old woman: a wrapped head over a deeply wrinkled face, a heavy layered shawl with a hood, bone and shell cords across the chest, wrapped forearms and ragged skirt hems over sandals, both hands empty. The layered cloth mass gives the top-down camera a clear read.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "bb6476137362621db2083b52967e7fb2934ebd48cd228626e5c00f763bd9bd62"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The figure faces -Y with no residual rotation; the hood opening, face and ornament cords all face the same way, and the wrapped forearm stays on the side the reference shows.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "7293109d10e7317a5b037c897a28845fcbb68a9bc8dfdd8c906cbee57bcc8269"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "geometry_min_z is -5.1e-08 and pivot_at_origin is at the origin, so both sandals rest on the ground plane. Height 1.50 m matches size_m.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "7293109d10e7317a5b037c897a28845fcbb68a9bc8dfdd8c906cbee57bcc8269"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "One armature on the 21-bone unity_humanoid_v1 profile; every bone carries weight (21/21 bones, 10728/10728 vertices) and both clips exist on it (idle 60 frames, walk 32 frames, looping). The reimport keeps 12000 triangles and identical dimensions.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "b6e7950729aee147b01fa4a10ee9340a3ccee13ee9316e0360fa0eeb23e3e393"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "The accepted bind is limb_capsule from the automatic retry, and deformation checks pass: deform_check, limb_follow, hand_dominance and arm_weight_reach. cloth_edge_stretch reports a warning on the layered shawl in the extreme test pose, which is expected for stacked loose cloth; the idle and walk keys keep the robe intact.",
+        "evidence": "MODEL_REVIEW-deformation.json",
+        "sha256": "b6e7950729aee147b01fa4a10ee9340a3ccee13ee9316e0360fa0eeb23e3e393"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "No attachments are declared and the FBX has one armature and one mesh. The ornaments are strung onto the modelled shawl and the staff the original brief mentioned is a runtime prop, so nothing detaches.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "7293109d10e7317a5b037c897a28845fcbb68a9bc8dfdd8c906cbee57bcc8269"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Deep blue-grey cloth, pale bone and shell ornaments, tan forearm wraps and brown leather sandals match the reference's flat hand-painted palette; surfaces stay matte.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "bb6476137362621db2083b52967e7fb2934ebd48cd228626e5c00f763bd9bd62"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 12000-triangle decimation and the atlas keeps the shawl folds, ornament colours and skin creases readable.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "7293109d10e7317a5b037c897a28845fcbb68a9bc8dfdd8c906cbee57bcc8269"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/model_review/6277e3716beb495b9f3458055ff9f4d7/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/model_review/6277e3716beb495b9f3458055ff9f4d7/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/model_review/6277e3716beb495b9f3458055ff9f4d7/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/model_review/6277e3716beb495b9f3458055ff9f4d7/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/model_review/6277e3716beb495b9f3458055ff9f4d7/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/model_review/6277e3716beb495b9f3458055ff9f4d7/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/model_review/6277e3716beb495b9f3458055ff9f4d7/evidence-06.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/model_review/6277e3716beb495b9f3458055ff9f4d7/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/model/inbox/b86e6ccdf5664d09a5a0a80631df4c55-6274241605b106e5a7f0d05962cc019da4d0318572bbfb1c71346623970dbffd.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/blender_process/9b5413c3d6924cfd91435b98c339ff45/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/blender_process/9b5413c3d6924cfd91435b98c339ff45/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/fbx_check/17c85a0dd6bd4fde8536a2ab531db551/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/fbx_check/17c85a0dd6bd4fde8536a2ab531db551/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/rig/f472faa6a2dd480d92cdb121287fc15b/export/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/rig/f472faa6a2dd480d92cdb121287fc15b/textures/tex_old_witch_3d_model_basecolor.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/rig/f472faa6a2dd480d92cdb121287fc15b/textures/tex_old_witch_3d_model_normal.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/rig/f472faa6a2dd480d92cdb121287fc15b/textures/tex_old_witch_3d_model_rm_metallic.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_d85f4c2de4a34cc28c6860393929280f/rig/f472faa6a2dd480d92cdb121287fc15b/textures/tex_old_witch_3d_model_rm_roughness.png"
+  ]
+}

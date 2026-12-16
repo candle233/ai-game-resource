@@ -1,0 +1,817 @@
+{
+  "asset_id": "enm_lantern_fishman",
+  "revision": "batch3-1",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "0fac58087381b16450453c2faab483cb7afcb5e959181c3babf97801c31610dc",
+    "references/01-side.jpeg": "6e54526b9d5d1af93c55219f745fe4d6597874288c17938073d7e410c4aeebff",
+    "references/02-back.jpeg": "5221edb7d3de4a489828e7bef0417f237da89307c2dfe2bd23a8d5f7cbf1534c",
+    "raw_model/00-af56a13cc91440e0abca9753be41e532-f76388ad6a0f8061b89d5d3d73a6463ec085d8eb7238247195b31a6aa61c232a.glb": "f76388ad6a0f8061b89d5d3d73a6463ec085d8eb7238247195b31a6aa61c232a",
+    "blend/00-asset.blend": "c5470df429cbc9bcab789a2d809e04d5bcdb31b2e56499a67b4d1b6c53217861",
+    "preview/00-preview.png": "aac17381977eea5eec35aaf56d30b0f06f13876ab28312671d8060523bee5d82",
+    "reimport_report/00-report.json": "2744c0eb733e08f93a472edfc3cf439c3a8c660fa38382efa9b9e1a0757fad27",
+    "reimport_report/01-blender.log": "9e51f06f0e3d7a730773e25f3e1d0b84193bc48b4e21bd67dcc64c158e97e6bc",
+    "delivery/model.fbx": "7a0c23600ae9f3ed6e0f355fef87f2350b643c5f1fd8d14b1215a81cdf51a1ef",
+    "delivery/textures/tex_anglerfish_humanoid_3d_model_basecolor.png": "44aa6c503b0eaff2f34ae5d9e51cdaf2a9da3093f38b2db9e12fefd2360f92c4",
+    "delivery/textures/tex_anglerfish_humanoid_3d_model_normal.png": "eb17b0b593ae77fedf70930402fb5040c50b203749daa8a87b6c67a217e2439c",
+    "delivery/textures/tex_anglerfish_humanoid_3d_model_rm_metallic.png": "7542aa05eb6eff58cf02beead9d6e6a189b47ef8671c77f16c6c257adc807c19",
+    "delivery/textures/tex_anglerfish_humanoid_3d_model_rm_roughness.png": "102f92558754da063a7a58355ff03042c90b7eb3828f314635c81825205e886b"
+  },
+  "contract_sha256": "38cbc458808fb50f40d2a49748deda930f661556ea954cfc30276aeb02d6260f",
+  "specification": {
+    "asset_id": "enm_lantern_fishman",
+    "revision": "batch3-1",
+    "asset_type": "character",
+    "name": "Lantern fishman",
+    "use": "lure control enemy",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action camera; headgear, shoulders and weapon silhouette must read from above at 45 degrees",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "lantern",
+      "fishman"
+    ],
+    "generation": {
+      "description": "A hunched humanoid deep-sea anglerfish: wide toothy jaw, pale grey-green skin, and a long fleshy lure stalk curving from the forehead ending in a round glowing bulb. Hunched forward silhouette with the lure clearly separate from the head. One creature only, no second creature, no background, no text.",
+      "pose": "single figure standing in a neutral A-pose, arms clear of the body, one figure only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hunched humanoid deep-sea anglerfish: wide toothy jaw, pale grey-green skin, and a long fleshy lure stalk curving from the forehead ending in a round glowing bulb. Hunched forward silhouette with the lure clearly separate from the head. One creature only, no second creature, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hunched humanoid deep-sea anglerfish: wide toothy jaw, pale grey-green skin, and a long fleshy lure stalk curving from the forehead ending in a round glowing bulb. Hunched forward silhouette with the lure clearly separate from the head. One creature only, no second creature, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hunched humanoid deep-sea anglerfish: wide toothy jaw, pale grey-green skin, and a long fleshy lure stalk curving from the forehead ending in a round glowing bulb. Hunched forward silhouette with the lure clearly separate from the head. One creature only, no second creature, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.7
+    },
+    "unity_use": "lure control enemy",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "f76388ad6a0f8061b89d5d3d73a6463ec085d8eb7238247195b31a6aa61c232a",
+    "transport": "download",
+    "remote": "/workspace/generate/f016d81b-4dbd-4377-b97c-706db07ba901",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hunched humanoid deep-sea anglerfish: wide toothy jaw, pale grey-green skin, and a long fleshy lure stalk curving from the forehead ending in a round glowing bulb. Hunched forward silhouette with the lure clearly separate from the head. One creature only, no second creature, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/e41b862a3a4347da8765317b51d06a0c/reference-metrics.json",
+    "base": {
+      "operation_id": "0a1ccee2c0714a78a6d1b9a582a622ef",
+      "remote": "feed:e48c4ef49f235f78"
+    },
+    "multiview": {
+      "operation_id": "30879138679e4a8da1cffaddf8fb52e6",
+      "remote": "multiview:feed:e48c4ef49f235f78",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/f016d81b-4dbd-4377-b97c-706db07ba901",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "0a1ccee2c0714a78a6d1b9a582a622ef",
+      "job_id": "job_c65c7147527541cab3dd76a637dbe36e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/3d3fa48b1b9c4d6f81762d809bcddb11/attachments-base.png",
+          "screenshot_sha256": "2e7d5cd7575d53e124f8372aea7f2774bf05b9c220277afbb7ea3b27966e0bbe"
+        },
+        "attachment_evidence_sha256": "9e6b8423d3c14ab4a5d41a6bf3859e1f8d616b1a9ad624b52442f69d95672cea",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA hunched humanoid deep-sea anglerfish: wide toothy jaw, pale grey-green skin, and a long fleshy lure stalk curving from the forehead ending in a round glowing bulb. Hunched forward silhouette with the lure clearly separate from the head. One creature only, no second creature, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A hunched humanoid deep-sea anglerfish: wide toothy jaw, pale grey-green skin, a",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "422f4cda783599a61da2c4e542dc1ae0879fc5fd4b61ecaf4ded3c73c1219668",
+      "intent_utc": "2026-12-15T05:05:26.239246+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/3d3fa48b1b9c4d6f81762d809bcddb11/before-base.json",
+      "remote": "feed:e48c4ef49f235f78",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/24baa2aac8954ecb83071ace81a924f6/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "30879138679e4a8da1cffaddf8fb52e6",
+      "job_id": "job_c65c7147527541cab3dd76a637dbe36e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:e48c4ef49f235f78",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 20:39": 1,
+          "2026.12.14 20:32": 1,
+          "2026.12.14 20:05": 1,
+          "2026.12.14 19:41": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/inbox/front.jpeg",
+            "sha256": "0fac58087381b16450453c2faab483cb7afcb5e959181c3babf97801c31610dc",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/inbox/side.jpeg",
+            "sha256": "6e54526b9d5d1af93c55219f745fe4d6597874288c17938073d7e410c4aeebff",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/inbox/back.jpeg",
+            "sha256": "5221edb7d3de4a489828e7bef0417f237da89307c2dfe2bd23a8d5f7cbf1534c",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "422f4cda783599a61da2c4e542dc1ae0879fc5fd4b61ecaf4ded3c73c1219668",
+      "intent_utc": "2026-12-15T05:06:10.428423+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/24baa2aac8954ecb83071ace81a924f6/before-multiview.json",
+      "remote": "multiview:feed:e48c4ef49f235f78",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/02c70e4180f74318ac6751c4c53db14c/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "af56a13cc91440e0abca9753be41e532",
+      "job_id": "job_c65c7147527541cab3dd76a637dbe36e",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/inbox/front.jpeg": "0fac58087381b16450453c2faab483cb7afcb5e959181c3babf97801c31610dc"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/01427f86-840e-4b9e-8a98-6096adbf4583",
+          "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+          "/workspace/generate/17be2a56-a894-4e7b-89ac-0cfc366e44cf",
+          "/workspace/generate/38d6464a-22e5-446a-81b8-c1f5385c1e49",
+          "/workspace/generate/4784ce9d-7f35-4dcf-bc8a-d3d31702e1dc",
+          "/workspace/generate/4e04a400-4c5e-43b0-acb9-fd642b7acca4",
+          "/workspace/generate/5338e926-1721-4889-8580-25b9262918b7",
+          "/workspace/generate/5520acc9-9590-43b7-b1ef-07d7b77e69fc",
+          "/workspace/generate/56c18a58-e2a2-472e-91e7-e3c469139e5d",
+          "/workspace/generate/72ae2a9e-116a-4c0c-88ab-e8b713dd2267",
+          "/workspace/generate/8ad830a3-88bf-45bb-a49b-debced247013",
+          "/workspace/generate/906e03ef-7028-4d7a-b121-3d3bae490466",
+          "/workspace/generate/94c906af-62ef-4fc0-9949-41f4dee2c166",
+          "/workspace/generate/b1ba3315-0749-45cc-94de-b348292ff27e",
+          "/workspace/generate/cbd6e0f7-9a0e-4404-84b2-25a13645f292",
+          "/workspace/generate/d2f014e6-3257-4a4e-8834-9b203c8c2336",
+          "/workspace/generate/d50951e3-a928-47aa-9072-c4a0d944d96d",
+          "/workspace/generate/e2818fd3-00be-4e73-aeeb-3344c9ac3dba",
+          "/workspace/generate/e5b80463-95ef-4a30-b0f0-105908958f5f",
+          "/workspace/generate/ece738e6-d235-48b6-a0e4-b60113eb10b5",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "5383aee578b7ceb56ecf737ea4681399e104907851313ae00078a30d2efbb0b0",
+      "intent_utc": "2026-12-15T05:11:02.662195+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/model/6a00498bc1c549bd9088c75ff7803c04/before-model.json",
+      "remote": "/workspace/generate/f016d81b-4dbd-4377-b97c-706db07ba901",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/model/6a00498bc1c549bd9088c75ff7803c04/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/model/inbox/af56a13cc91440e0abca9753be41e532-f76388ad6a0f8061b89d5d3d73a6463ec085d8eb7238247195b31a6aa61c232a.glb",
+        "sha256": "f76388ad6a0f8061b89d5d3d73a6463ec085d8eb7238247195b31a6aa61c232a"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.5889445543289185,
+        1.0941836833953857,
+        1.7000000476837158
+      ],
+      "geometry_max_m": [
+        0.7944722771644592,
+        0.5470918416976929,
+        1.7000000476837158
+      ],
+      "geometry_min_m": [
+        -0.7944722771644592,
+        -0.5470918416976929,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_cdee59c9-de28-40a4-8e59-9fdbf3603ee3"
+      ],
+      "texture_downscale": {
+        "anglerfish_humanoid_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "anglerfish_humanoid_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "anglerfish_humanoid_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "anglerfish_humanoid_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "anglerfish_humanoid_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "anglerfish_humanoid_3d_model_rm_metallic",
+        "anglerfish_humanoid_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 10686
+    },
+    "checks": [
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 1.7,
+        "value": 1.7
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -0.7945,
+          -0.5471,
+          0.0
+        ]
+      },
+      {
+        "name": "rig_deferred",
+        "note": "skeleton, skin weights and clips are produced by the RIG stage",
+        "status": "pass",
+        "threshold": "RIG",
+        "value": "humanoid"
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:anglerfish_humanoid_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:anglerfish_humanoid_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:anglerfish_humanoid_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:anglerfish_humanoid_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.7,
+        "value": 1.7000000476837158
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_cdee59c9-de28-40a4-8e59-9fdbf3603ee3"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_cdee59c9-de28-40a4-8e59-9fdbf3603ee3"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.5889445543289185,
+        1.0941839814186096,
+        1.7000002492999187
+      ],
+      "geometry_max_m": [
+        0.7944722771644592,
+        0.547092080116272,
+        1.7000000476837158
+      ],
+      "geometry_min_m": [
+        -0.7944722771644592,
+        -0.5470919013023376,
+        -2.016162028439794e-07
+      ],
+      "materials": 1,
+      "names": [
+        "Armature",
+        "tripo_node_cdee59c9-de28-40a4-8e59-9fdbf3603ee3"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 10686
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:anglerfish_humanoid_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:anglerfish_humanoid_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:anglerfish_humanoid_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:anglerfish_humanoid_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.7,
+        "value": 1.7000002492999187
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          8.940696716308594e-08,
+          -2.016162028439794e-07
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_cdee59c9-de28-40a4-8e59-9fdbf3603ee3"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_cdee59c9-de28-40a4-8e59-9fdbf3603ee3"
+        ]
+      },
+      {
+        "name": "armature",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "deform_weights:tripo_node_cdee59c9-de28-40a4-8e59-9fdbf3603ee3",
+        "status": "pass",
+        "threshold": 0,
+        "value": 0
+      },
+      {
+        "name": "clip_file:idle",
+        "status": "pass",
+        "threshold": "duration 60 frames",
+        "value": [
+          [
+            2.0,
+            62.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:walk",
+        "status": "pass",
+        "threshold": "duration 32 frames",
+        "value": [
+          [
+            2.0,
+            34.0
+          ]
+        ]
+      },
+      {
+        "name": "required_animations",
+        "status": "pass",
+        "threshold": [
+          "idle",
+          "walk"
+        ],
+        "value": {
+          "idle": [
+            [
+              2.0,
+              62.0
+            ]
+          ],
+          "walk": [
+            [
+              2.0,
+              34.0
+            ]
+          ]
+        }
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.5889445543289185,
+          1.0941839814186096,
+          1.7000002492999187
+        ],
+        "value": [
+          1.5889445543289185,
+          1.0941839814186096,
+          1.7000002492999187
+        ]
+      }
+    ],
+    "fbx_sha256": "7a0c23600ae9f3ed6e0f355fef87f2350b643c5f1fd8d14b1215a81cdf51a1ef",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/rig/0ed3d6a5fb1640dea4000930a936e141/textures/tex_anglerfish_humanoid_3d_model_basecolor.png": "44aa6c503b0eaff2f34ae5d9e51cdaf2a9da3093f38b2db9e12fefd2360f92c4",
+      "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/rig/0ed3d6a5fb1640dea4000930a936e141/textures/tex_anglerfish_humanoid_3d_model_normal.png": "eb17b0b593ae77fedf70930402fb5040c50b203749daa8a87b6c67a217e2439c",
+      "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/rig/0ed3d6a5fb1640dea4000930a936e141/textures/tex_anglerfish_humanoid_3d_model_rm_metallic.png": "7542aa05eb6eff58cf02beead9d6e6a189b47ef8671c77f16c6c257adc807c19",
+      "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/rig/0ed3d6a5fb1640dea4000930a936e141/textures/tex_anglerfish_humanoid_3d_model_rm_roughness.png": "102f92558754da063a7a58355ff03042c90b7eb3828f314635c81825205e886b"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "89dc2c1aa424194d20fe3e4921d8bb14e005ed8a52e4e17c472034340298dde5",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The rigged preview reads as one hunched lantern fishman: a wide toothy jaw on a flat fish head, a long lure stalk curving up from the skull with a glowing bulb, a riveted armour harness, heavy bracers and clawed feet. The lure is the signature silhouette element and it survives the bind intact.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "9409b86c6d9b6fc85b8f28f266d4a6453a8c5cb380ab5bede11c1e4a5737ef32"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The creature faces -Y with no residual rotation; the jaw, chest harness and the lure's forward curve all point the same way, and the back seams of the harness are at the rear as in the reference.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "2744c0eb733e08f93a472edfc3cf439c3a8c660fa38382efa9b9e1a0757fad27"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "geometry_min_z is -2.0e-07 and pivot_at_origin is at the origin, so the clawed feet rest on the ground plane. Height 1.70 m matches size_m.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "2744c0eb733e08f93a472edfc3cf439c3a8c660fa38382efa9b9e1a0757fad27"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "One armature on the 21-bone unity_humanoid_v1 profile; every bone carries weight (21/21 bones, 10686/10686 vertices) and both clips exist on it (idle 60 frames, walk 32 frames, looping). The reimport keeps 12000 triangles and identical dims of 1.589 x 1.094 x 1.700 m.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "71990644c1d8b629363b91c57d3a56a00f7b17e19c6a8d695b4d3820d1e7b459"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "The accepted bind is limb_capsule from the automatic retry and every deformation check passes: deform_check, limb_follow, hand_dominance and arm_weight_reach. clawed hands follow their bones. cloth_edge_stretch warns on the patched trousers in the extreme test pose, which is expected for the ragged hem.",
+        "evidence": "MODEL_REVIEW-deformation.json",
+        "sha256": "71990644c1d8b629363b91c57d3a56a00f7b17e19c6a8d695b4d3820d1e7b459"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "No attachments are declared and the FBX contains one armature and one mesh. The lure, harness, back valve box and bracers are part of the body mesh, so nothing detaches; the lure rides the head bone with the rest of the skull.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "2744c0eb733e08f93a472edfc3cf439c3a8c660fa38382efa9b9e1a0757fad27"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Pale grey-green hide, dull rust-brown riveted iron, muted blue-grey mantle and a warm painted lure bulb match the reference's flat hand-painted palette; no glossy metal shader.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "9409b86c6d9b6fc85b8f28f266d4a6453a8c5cb380ab5bede11c1e4a5737ef32"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 12000-triangle decimation and the atlas keeps the teeth, rivets, barnacle crust and lure colour readable.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "2744c0eb733e08f93a472edfc3cf439c3a8c660fa38382efa9b9e1a0757fad27"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/model_review/562fcdc84b624c81bcb05274334c79fc/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/model_review/562fcdc84b624c81bcb05274334c79fc/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/model_review/562fcdc84b624c81bcb05274334c79fc/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/model_review/562fcdc84b624c81bcb05274334c79fc/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/model_review/562fcdc84b624c81bcb05274334c79fc/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/model_review/562fcdc84b624c81bcb05274334c79fc/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/model_review/562fcdc84b624c81bcb05274334c79fc/evidence-06.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/model_review/562fcdc84b624c81bcb05274334c79fc/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/model/inbox/af56a13cc91440e0abca9753be41e532-f76388ad6a0f8061b89d5d3d73a6463ec085d8eb7238247195b31a6aa61c232a.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/blender_process/ac3be34680f34fecb360b69a84e8135a/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/blender_process/ac3be34680f34fecb360b69a84e8135a/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/fbx_check/b160eae1f1a84354bd7dfc9c2d8a4efb/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/fbx_check/b160eae1f1a84354bd7dfc9c2d8a4efb/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/rig/0ed3d6a5fb1640dea4000930a936e141/export/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/rig/0ed3d6a5fb1640dea4000930a936e141/textures/tex_anglerfish_humanoid_3d_model_basecolor.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/rig/0ed3d6a5fb1640dea4000930a936e141/textures/tex_anglerfish_humanoid_3d_model_normal.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/rig/0ed3d6a5fb1640dea4000930a936e141/textures/tex_anglerfish_humanoid_3d_model_rm_metallic.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c65c7147527541cab3dd76a637dbe36e/rig/0ed3d6a5fb1640dea4000930a936e141/textures/tex_anglerfish_humanoid_3d_model_rm_roughness.png"
+  ]
+}

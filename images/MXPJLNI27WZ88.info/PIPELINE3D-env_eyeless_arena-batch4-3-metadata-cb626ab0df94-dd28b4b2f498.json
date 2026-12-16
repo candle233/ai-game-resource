@@ -1,0 +1,882 @@
+{
+  "asset_id": "env_eyeless_arena",
+  "revision": "batch4-3",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.png": "f31f3a0545a3db71fea190f179a75a97850c72c830efaeff7ff7da034338c2dc",
+    "references/01-side.png": "9e880bf6b4ed1634f9714b8b6c7c7b633a43658ac8bd3b1f01d22188b0e410d0",
+    "references/02-back.png": "5432d711641de71470f33e739021b9172868f2e4967decdf650a37e798e2309c",
+    "raw_model/00-3940b8ee02c74f1bbac724e2a914d150-f26df23ed8cf893c67f70a98a7814fefe0b233220c542c21b15a7e2b78af3d8c.glb": "f26df23ed8cf893c67f70a98a7814fefe0b233220c542c21b15a7e2b78af3d8c",
+    "blend/00-asset.blend": "30e3d676495928df05c455628248671afe789366e0d42ac142abafbe66b1bca5",
+    "preview/00-preview.png": "31a69906a7aa90f15f390dd1bc17b37963f40d821bddfe4a6da6e503b72ee827",
+    "reimport_report/00-report.json": "0e99acf80764764394b4794141db8d30de9b064591761425c1e4a535ee0f7a5d",
+    "reimport_report/01-blender.log": "2c37d96f89959d5cc863f40387147cdb88a527f7fb629ec1bc6a06b49e539bfe",
+    "delivery/model.fbx": "fa24be041437fd80d05917764d370a8163d2518b503c02a369ef5a8b378c4b47",
+    "delivery/textures/texture_00.png": "f028bdd84f96694e7da5c6be853b9a29b9416ae65efcd42b221d58e230909565",
+    "delivery/textures/texture_01.png": "e676a2017b7e0247223af997645102828ca4ca008c5fab01df81425e1db15fd7",
+    "delivery/textures/texture_02.png": "af7a6681966020725bde131652017149c2a0ac2907904cc9e9bd44513392384e",
+    "delivery/textures/texture_03.png": "a488e0c64f9a187453e5145f4b18ce15976106e6fe22637658f175d1ee3a5e99",
+    "delivery/textures/shipwreck_wreckage_3d_model_rm_metallic_smoothness.png": "cefb64087ebd2a642985ca3477b961e30dcdbf01c420c10176669f80ba62cb85"
+  },
+  "contract_sha256": "4d88119baef36a10be6f3b881a35b8b1ad529c78fe5e83ef54463f3086e20744",
+  "specification": {
+    "asset_id": "env_eyeless_arena",
+    "revision": "batch4-3",
+    "asset_type": "environment",
+    "name": "Eyeless hidden arena",
+    "use": "hidden boss arena module",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "eyeless",
+      "hidden",
+      "arena"
+    ],
+    "generation": {
+      "description": "A surreal memory-sea arena: several drifting wreck fragments forming separate stepping platforms on dark water, crossed lighthouse beams sweeping above, and a vast fog-and-debris eye shape looming on the horizon as background geometry. One arena module plus background mass, no characters, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous batch was lost before any reference image existed. Keep the composition a single isolated module: no extra buildings, no characters, no text and no background scenery beyond the described water or horizon. Composition note: the dark water plane fills the lower half as the base of one isolated arena, four wreck-fragment stepping platforms sit in that water in front, crossed lighthouse beams sweep above them, and the vast fog-and-debris eye mass sits on the horizon line in the upper half. This is a whole arena diorama, not the eye alone.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "separate",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "image_model": "Nano Banana 2",
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA surreal memory-sea arena: several drifting wreck fragments forming separate stepping platforms on dark water, crossed lighthouse beams sweeping above, and a vast fog-and-debris eye shape looming on the horizon as background geometry. One arena module plus background mass, no characters, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous batch was lost before any reference image existed. Keep the composition a single isolated module: no extra buildings, no characters, no text and no background scenery beyond the described water or horizon. Composition note: the dark water plane fills the lower half as the base of one isolated arena, four wreck-fragment stepping platforms sit in that water in front, crossed lighthouse beams sweep above them, and the vast fog-and-debris eye mass sits on the horizon line in the upper half. This is a whole arena diorama, not the eye alone.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA surreal memory-sea arena: several drifting wreck fragments forming separate stepping platforms on dark water, crossed lighthouse beams sweeping above, and a vast fog-and-debris eye shape looming on the horizon as background geometry. One arena module plus background mass, no characters, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous batch was lost before any reference image existed. Keep the composition a single isolated module: no extra buildings, no characters, no text and no background scenery beyond the described water or horizon. Composition note: the dark water plane fills the lower half as the base of one isolated arena, four wreck-fragment stepping platforms sit in that water in front, crossed lighthouse beams sweep above them, and the vast fog-and-debris eye mass sits on the horizon line in the upper half. This is a whole arena diorama, not the eye alone.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA surreal memory-sea arena: several drifting wreck fragments forming separate stepping platforms on dark water, crossed lighthouse beams sweeping above, and a vast fog-and-debris eye shape looming on the horizon as background geometry. One arena module plus background mass, no characters, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous batch was lost before any reference image existed. Keep the composition a single isolated module: no extra buildings, no characters, no text and no background scenery beyond the described water or horizon. Composition note: the dark water plane fills the lower half as the base of one isolated arena, four wreck-fragment stepping platforms sit in that water in front, crossed lighthouse beams sweep above them, and the vast fog-and-debris eye mass sits on the horizon line in the upper half. This is a whole arena diorama, not the eye alone.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 70.0
+    },
+    "unity_use": "hidden boss arena module",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "f26df23ed8cf893c67f70a98a7814fefe0b233220c542c21b15a7e2b78af3d8c",
+    "transport": "download",
+    "remote": "/workspace/generate/8bab191a-6036-4de8-ab88-e864827bc24b",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/front.png",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/side.png",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/back.png"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA surreal memory-sea arena: several drifting wreck fragments forming separate stepping platforms on dark water, crossed lighthouse beams sweeping above, and a vast fog-and-debris eye shape looming on the horizon as background geometry. One arena module plus background mass, no characters, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous batch was lost before any reference image existed. Keep the composition a single isolated module: no extra buildings, no characters, no text and no background scenery beyond the described water or horizon. Composition note: the dark water plane fills the lower half as the base of one isolated arena, four wreck-fragment stepping platforms sit in that water in front, crossed lighthouse beams sweep above them, and the vast fog-and-debris eye mass sits on the horizon line in the upper half. This is a whole arena diorama, not the eye alone.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA surreal memory-sea arena: several drifting wreck fragments forming separate stepping platforms on dark water, crossed lighthouse beams sweeping above, and a vast fog-and-debris eye shape looming on the horizon as background geometry. One arena module plus background mass, no characters, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous batch was lost before any reference image existed. Keep the composition a single isolated module: no extra buildings, no characters, no text and no background scenery beyond the described water or horizon. Composition note: the dark water plane fills the lower half as the base of one isolated arena, four wreck-fragment stepping platforms sit in that water in front, crossed lighthouse beams sweep above them, and the vast fog-and-debris eye mass sits on the horizon line in the upper half. This is a whole arena diorama, not the eye alone.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA surreal memory-sea arena: several drifting wreck fragments forming separate stepping platforms on dark water, crossed lighthouse beams sweeping above, and a vast fog-and-debris eye shape looming on the horizon as background geometry. One arena module plus background mass, no characters, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous batch was lost before any reference image existed. Keep the composition a single isolated module: no extra buildings, no characters, no text and no background scenery beyond the described water or horizon. Composition note: the dark water plane fills the lower half as the base of one isolated arena, four wreck-fragment stepping platforms sit in that water in front, crossed lighthouse beams sweep above them, and the vast fog-and-debris eye mass sits on the horizon line in the upper half. This is a whole arena diorama, not the eye alone.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/c680d19720f3402f83cc33b39997342e/reference-metrics.json",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/0cfa30a5be164ea9b0c310c50dbb168c/attachments-front.png",
+          "screenshot_sha256": "68ceabf033f0652916bc867cb6dbadc5f792700aa6bccc69efb08d88b9444732"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/front.png": "f31f3a0545a3db71fea190f179a75a97850c72c830efaeff7ff7da034338c2dc"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "f31f3a0545a3db71fea190f179a75a97850c72c830efaeff7ff7da034338c2dc"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/5df60d7439f8465c86059f19921129ef/attachments-side.png",
+          "screenshot_sha256": "9a999f5d75e2acf9766bf7aac41f7cafbdb55eaa407cec4795e4797d9479a22b"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/front.png": "f31f3a0545a3db71fea190f179a75a97850c72c830efaeff7ff7da034338c2dc"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "f31f3a0545a3db71fea190f179a75a97850c72c830efaeff7ff7da034338c2dc"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/5df60d7439f8465c86059f19921129ef/attachments-back.png",
+          "screenshot_sha256": "1acd988c4182d74899de19621e7a5f917eafa3c2bc7a232d7bf1202bebfb266b"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/8bab191a-6036-4de8-ab88-e864827bc24b",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "29d9874d467e485790ea0a6011ba26df",
+      "job_id": "job_f220a905a3e4490987697481ddd7d22e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/0cfa30a5be164ea9b0c310c50dbb168c/attachments-front.png",
+          "screenshot_sha256": "68ceabf033f0652916bc867cb6dbadc5f792700aa6bccc69efb08d88b9444732"
+        },
+        "attachment_evidence_sha256": "6720cd62d396f40b534baf802a8f1b83c3a4e8c469aab350e4d1376eae421de1",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA surreal memory-sea arena: several drifting wreck fragments forming separate stepping platforms on dark water, crossed lighthouse beams sweeping above, and a vast fog-and-debris eye shape looming on the horizon as background geometry. One arena module plus background mass, no characters, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous batch was lost before any reference image existed. Keep the composition a single isolated module: no extra buildings, no characters, no text and no background scenery beyond the described water or horizon. Composition note: the dark water plane fills the lower half as the base of one isolated arena, four wreck-fragment stepping platforms sit in that water in front, crossed lighthouse beams sweep above them, and the vast fog-and-debris eye mass sits on the horizon line in the upper half. This is a whole arena diorama, not the eye alone.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A surreal memory-sea arena: several drifting wreck fragments forming separate st",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "1bcec8a7a39ad8a3bd9d1cb6b1283568bc762c968263b92d9070094a2e97c2e7",
+      "intent_utc": "2026-12-16T00:50:12.121623+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/0cfa30a5be164ea9b0c310c50dbb168c/before-front.json",
+      "remote": "feed:1992bc4873b65db7",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/7e6112a620fa4180a1099a36f4fff84c/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/front.png",
+        "sha256": "f31f3a0545a3db71fea190f179a75a97850c72c830efaeff7ff7da034338c2dc"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "a0e51e4c32f34aad8ae5722bfed47131",
+      "job_id": "job_f220a905a3e4490987697481ddd7d22e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/front.png": "f31f3a0545a3db71fea190f179a75a97850c72c830efaeff7ff7da034338c2dc"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "f31f3a0545a3db71fea190f179a75a97850c72c830efaeff7ff7da034338c2dc"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/5df60d7439f8465c86059f19921129ef/attachments-side.png",
+          "screenshot_sha256": "9a999f5d75e2acf9766bf7aac41f7cafbdb55eaa407cec4795e4797d9479a22b"
+        },
+        "attachment_evidence_sha256": "ad8e267c304fba86d79e1248aebff9599a7007aaf5d19f82ff4df8c7a3760f4a",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA surreal memory-sea arena: several drifting wreck fragments forming separate stepping platforms on dark water, crossed lighthouse beams sweeping above, and a vast fog-and-debris eye shape looming on the horizon as background geometry. One arena module plus background mass, no characters, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous batch was lost before any reference image existed. Keep the composition a single isolated module: no extra buildings, no characters, no text and no background scenery beyond the described water or horizon. Composition note: the dark water plane fills the lower half as the base of one isolated arena, four wreck-fragment stepping platforms sit in that water in front, crossed lighthouse beams sweep above them, and the vast fog-and-debris eye mass sits on the horizon line in the upper half. This is a whole arena diorama, not the eye alone.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "A surreal memory-sea arena: several drifting wreck fragments forming separate st",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "1bcec8a7a39ad8a3bd9d1cb6b1283568bc762c968263b92d9070094a2e97c2e7",
+      "intent_utc": "2026-12-16T01:00:14.248764+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/5df60d7439f8465c86059f19921129ef/before-side.json",
+      "remote": "feed:876fc3c0ed635425",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/5df60d7439f8465c86059f19921129ef/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/side.png",
+        "sha256": "9e880bf6b4ed1634f9714b8b6c7c7b633a43658ac8bd3b1f01d22188b0e410d0"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "57d1b3cb5fd645c8888c1cf6fd8b66c3",
+      "job_id": "job_f220a905a3e4490987697481ddd7d22e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/front.png": "f31f3a0545a3db71fea190f179a75a97850c72c830efaeff7ff7da034338c2dc"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "f31f3a0545a3db71fea190f179a75a97850c72c830efaeff7ff7da034338c2dc"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/5df60d7439f8465c86059f19921129ef/attachments-back.png",
+          "screenshot_sha256": "1acd988c4182d74899de19621e7a5f917eafa3c2bc7a232d7bf1202bebfb266b"
+        },
+        "attachment_evidence_sha256": "493082757ef6e00e6a5a0d7109970ada3a2e50bccf6ffd89756b471d24385d9f",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA surreal memory-sea arena: several drifting wreck fragments forming separate stepping platforms on dark water, crossed lighthouse beams sweeping above, and a vast fog-and-debris eye shape looming on the horizon as background geometry. One arena module plus background mass, no characters, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous batch was lost before any reference image existed. Keep the composition a single isolated module: no extra buildings, no characters, no text and no background scenery beyond the described water or horizon. Composition note: the dark water plane fills the lower half as the base of one isolated arena, four wreck-fragment stepping platforms sit in that water in front, crossed lighthouse beams sweep above them, and the vast fog-and-debris eye mass sits on the horizon line in the upper half. This is a whole arena diorama, not the eye alone.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "A surreal memory-sea arena: several drifting wreck fragments forming separate st",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "1bcec8a7a39ad8a3bd9d1cb6b1283568bc762c968263b92d9070094a2e97c2e7",
+      "intent_utc": "2026-12-16T01:00:51.596846+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/5df60d7439f8465c86059f19921129ef/before-back.json",
+      "remote": "feed:9b03be59f04e8bf8",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/c680d19720f3402f83cc33b39997342e/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/back.png",
+        "sha256": "5432d711641de71470f33e739021b9172868f2e4967decdf650a37e798e2309c"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "3940b8ee02c74f1bbac724e2a914d150",
+      "job_id": "job_f220a905a3e4490987697481ddd7d22e",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/front.png": "f31f3a0545a3db71fea190f179a75a97850c72c830efaeff7ff7da034338c2dc"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0b09c338-843a-4291-b199-cedb3cc15417",
+          "/workspace/generate/2cd1f596-6858-4933-93a0-7b2390f48a1a",
+          "/workspace/generate/30d075bf-6583-49bf-b208-e70425fe3d6e",
+          "/workspace/generate/31adc316-f1bd-43bd-a1e4-16bebe2e82b7",
+          "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+          "/workspace/generate/4853ea12-69af-4d43-a365-3d28a8dd3ac7",
+          "/workspace/generate/4b2060c4-d18c-4c78-827f-b2deffc71c87",
+          "/workspace/generate/5cde0739-0cb7-4ec4-a630-c0dd84ebfbba",
+          "/workspace/generate/80d8944b-c369-48ea-b55e-5d4650967e99",
+          "/workspace/generate/877a2dc3-f6a4-43db-a132-438e63a97365",
+          "/workspace/generate/89f36866-6e86-4cf8-8e2c-8bd4711ece82",
+          "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+          "/workspace/generate/a78bbd56-5729-4318-9f5c-b0e6a94728b4",
+          "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+          "/workspace/generate/c512df31-88f4-48e0-a09c-713709f45b51",
+          "/workspace/generate/c58f835c-a690-4cb5-adc8-d7e1208623f8",
+          "/workspace/generate/c82b9ef9-89e6-4f2f-94f4-64f9f058bfb3",
+          "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+          "/workspace/generate/e74b2d7d-45ae-4738-a9dc-15ac3ad66e2b",
+          "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "bbdd9141e27171d3e04e39920e71b9f7acf09dfc0fcff70b7cd923ffa3b19848",
+      "intent_utc": "2026-12-16T02:34:35.661737+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/model/d116a90d7b304d14a1eddd00a4482354/before-model.json",
+      "remote": "/workspace/generate/8bab191a-6036-4de8-ab88-e864827bc24b",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/model/d116a90d7b304d14a1eddd00a4482354/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/model/inbox/3940b8ee02c74f1bbac724e2a914d150-f26df23ed8cf893c67f70a98a7814fefe0b233220c542c21b15a7e2b78af3d8c.glb",
+        "sha256": "f26df23ed8cf893c67f70a98a7814fefe0b233220c542c21b15a7e2b78af3d8c"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        51.69123840332031,
+        70.0,
+        52.27040100097656
+      ],
+      "forward_aligned": {
+        "dims_after_m": [
+          51.6912,
+          70.0,
+          52.2704
+        ],
+        "end_widths_m": [
+          25.6434,
+          25.529
+        ],
+        "long_axis": "x",
+        "rotation_deg": -90.0
+      },
+      "geometry_max_m": [
+        25.845619201660156,
+        35.0,
+        52.27040100097656
+      ],
+      "geometry_min_m": [
+        -25.845619201660156,
+        -35.0,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_656d4271-70ac-4abc-aba7-75ea162a629d"
+      ],
+      "roughness_floor": {
+        "min": 0.25,
+        "texels": 140
+      },
+      "texture_downscale": {
+        "shipwreck_wreckage_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "shipwreck_wreckage_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "shipwreck_wreckage_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "shipwreck_wreckage_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "shipwreck_wreckage_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "shipwreck_wreckage_3d_model_rm_metallic",
+        "shipwreck_wreckage_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 14599
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 70.0,
+        "value": 70.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -35.0,
+          -25.8456,
+          0.0
+        ]
+      },
+      {
+        "name": "forward_aligned",
+        "status": "pass",
+        "threshold": "long axis onto Y, bow toward -Y",
+        "value": -90.0
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:shipwreck_wreckage_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:shipwreck_wreckage_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:shipwreck_wreckage_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:shipwreck_wreckage_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 70.0,
+        "value": 70.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_656d4271-70ac-4abc-aba7-75ea162a629d"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_656d4271-70ac-4abc-aba7-75ea162a629d"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        51.69123840332031,
+        70.00000762939453,
+        52.27041051789729
+      ],
+      "geometry_max_m": [
+        25.845619201660156,
+        35.00000762939453,
+        52.27040481567383
+      ],
+      "geometry_min_m": [
+        -25.845619201660156,
+        -35.0,
+        -5.702223461412359e-06
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_656d4271-70ac-4abc-aba7-75ea162a629d"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 14599
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:shipwreck_wreckage_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:shipwreck_wreckage_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:shipwreck_wreckage_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:shipwreck_wreckage_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 70.0,
+        "value": 70.00000762939453
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          3.814697265625e-06,
+          -5.702223461412359e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_656d4271-70ac-4abc-aba7-75ea162a629d"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_656d4271-70ac-4abc-aba7-75ea162a629d"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          51.69123840332031,
+          70.0,
+          52.27040100097656
+        ],
+        "value": [
+          51.69123840332031,
+          70.00000762939453,
+          52.27041051789729
+        ]
+      }
+    ],
+    "fbx_sha256": "fa24be041437fd80d05917764d370a8163d2518b503c02a369ef5a8b378c4b47",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/blender_process/52842d06eb0d49138cac5a86ae16f973/textures/texture_00.png": "f028bdd84f96694e7da5c6be853b9a29b9416ae65efcd42b221d58e230909565",
+      "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/blender_process/52842d06eb0d49138cac5a86ae16f973/textures/texture_01.png": "e676a2017b7e0247223af997645102828ca4ca008c5fab01df81425e1db15fd7",
+      "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/blender_process/52842d06eb0d49138cac5a86ae16f973/textures/texture_02.png": "af7a6681966020725bde131652017149c2a0ac2907904cc9e9bd44513392384e",
+      "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/blender_process/52842d06eb0d49138cac5a86ae16f973/textures/texture_03.png": "a488e0c64f9a187453e5145f4b18ce15976106e6fe22637658f175d1ee3a5e99",
+      "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/blender_process/52842d06eb0d49138cac5a86ae16f973/textures/shipwreck_wreckage_3d_model_rm_metallic_smoothness.png": "cefb64087ebd2a642985ca3477b961e30dcdbf01c420c10176669f80ba62cb85"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "8dfd75f3d107cd4c0fee31142c48b878ac5443ec676be7659d7bf80e7c9ee02b",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The Blender preview shows the whole arena module: a raised dark-water block carrying four wreck-timber and stone stepping platforms joined by rope bridges and ladders, with the fog-and-debris eye mass standing behind them and the crossed lighthouse beams cutting through it. The set survives the 12000-triangle budget at the frozen 70 m size.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "31a69906a7aa90f15f390dd1bc17b37963f40d821bddfe4a6da6e503b72ee827"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The module faces -Y: the eye backdrop and the open side of the platform ring face the camera, and pivot_at_origin is (0, 3.8e-06, -5.7e-06) with no residual rotation. RECORDED NOTE: the generator stands the eye mass vertically behind the platforms, like a carved backdrop wall on the module, instead of laying it on the horizon line of the artwork; the arena itself faces the intended direction.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "0e99acf80764764394b4794141db8d30de9b064591761425c1e4a535ee0f7a5d"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "pivot_at_origin is (0, 3.8e-06, -5.7e-06) and the water block's base sits at the origin, so the module drops onto the ground plane. The 70 m height matches the frozen environment size and the roundtrip dims are 51.69 x 70.00 x 52.27 m.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "0e99acf80764764394b4794141db8d30de9b064591761425c1e4a535ee0f7a5d"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "The block is centred on the origin with a 51.7 x 52.3 m footprint and its base at zero, so the module sits on the 1 m grid without rotation; the four platforms and their rope bridges keep whole-metre spacing that reads at arena scale.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "0e99acf80764764394b4794141db8d30de9b064591761425c1e4a535ee0f7a5d"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "One welded mesh contains the block, platforms, ladders, rope bridges and the eye backdrop; the bridges meet the platform edges and the ladders root into the block without open gaps, and no part floats free of the set except the intended beam planes crossing the eye.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "31a69906a7aa90f15f390dd1bc17b37963f40d821bddfe4a6da6e503b72ee827"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The arena provides solid collision surfaces: the block floor around the water, the four platform decks and the rope bridges between them, plus the eye backdrop wall behind the ring. The frozen specification declares a mesh collider for this environment.",
+        "evidence": "MODEL_REVIEW-collision.png",
+        "sha256": "31a69906a7aa90f15f390dd1bc17b37963f40d821bddfe4a6da6e503b72ee827"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "The four platforms sit on one ring with rope bridges and ladders linking each to the block and to its neighbours, so a player can cross from the outer ring to the centre water edge. The layout matches the artwork's stepping-platform arena and leaves a walkable perimeter.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "31a69906a7aa90f15f390dd1bc17b37963f40d821bddfe4a6da6e503b72ee827"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Flat painted wreck treatment: weathered green-brown timber, blue-grey stone platforms, rope bridges with ink contours and a pale ghostly eye backdrop; the palette matches the coastal-prototype@2 memory-sea family. No photographic highlight.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "31a69906a7aa90f15f390dd1bc17b37963f40d821bddfe4a6da6e503b72ee827"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 12000-triangle decimation and the plank grain, stone blocks, rope texture and eye fog stay readable.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "0e99acf80764764394b4794141db8d30de9b064591761425c1e4a535ee0f7a5d"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/model_review/3bcc7627bf3d4a499a57137d74d46d47/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/model_review/3bcc7627bf3d4a499a57137d74d46d47/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/model_review/3bcc7627bf3d4a499a57137d74d46d47/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/model_review/3bcc7627bf3d4a499a57137d74d46d47/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/model_review/3bcc7627bf3d4a499a57137d74d46d47/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/model_review/3bcc7627bf3d4a499a57137d74d46d47/evidence-05.png",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/model_review/3bcc7627bf3d4a499a57137d74d46d47/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/model_review/3bcc7627bf3d4a499a57137d74d46d47/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/model_review/3bcc7627bf3d4a499a57137d74d46d47/evidence-08.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/front.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/side.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/reference/inbox/back.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/model/inbox/3940b8ee02c74f1bbac724e2a914d150-f26df23ed8cf893c67f70a98a7814fefe0b233220c542c21b15a7e2b78af3d8c.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/blender_process/52842d06eb0d49138cac5a86ae16f973/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/blender_process/52842d06eb0d49138cac5a86ae16f973/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/fbx_check/6c80c702b7a2483f93f9b4eee905fa5e/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/fbx_check/6c80c702b7a2483f93f9b4eee905fa5e/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/blender_process/52842d06eb0d49138cac5a86ae16f973/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/blender_process/52842d06eb0d49138cac5a86ae16f973/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/blender_process/52842d06eb0d49138cac5a86ae16f973/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/blender_process/52842d06eb0d49138cac5a86ae16f973/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/blender_process/52842d06eb0d49138cac5a86ae16f973/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_f220a905a3e4490987697481ddd7d22e/blender_process/52842d06eb0d49138cac5a86ae16f973/textures/shipwreck_wreckage_3d_model_rm_metallic_smoothness.png"
+  ]
+}

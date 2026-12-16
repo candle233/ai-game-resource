@@ -1,0 +1,788 @@
+{
+  "asset_id": "lmk_whalebone_palisade",
+  "revision": "batch3-1",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "10cbe90dc3e6eedd2f22d8f6f9a260857aaebeab1218062654a86b9f01bbce57",
+    "references/01-side.jpeg": "fe4d7fa0cc1d6aa33fab1f8890baa3b0c1a85f85478b04d332c5f2bf2f11f0ec",
+    "references/02-back.jpeg": "b5640b32ccbe970af865e9a034f6756d34ef52e5f0412e861340c877ea76c373",
+    "raw_model/00-87cbdcdcc1464099a400b8adf67ecf3d-175b7b51880538a2fc5c1d1c738a4740d8ec1f6abf7f4d1e19dee3ef9a664296.glb": "175b7b51880538a2fc5c1d1c738a4740d8ec1f6abf7f4d1e19dee3ef9a664296",
+    "blend/00-asset.blend": "3828f2c36472ccd73949618df1a9e28a3086ef5ddb907b9b93813a5313703e11",
+    "preview/00-preview.png": "f07c38de366c7e8e18a2872aaab2f0373de11e6f1c520371f921665ffc4977fe",
+    "reimport_report/00-report.json": "148dc16b286b8d74669f6a1c7aa99c7cf2c61078580c844e6b7ad58e59e33ad4",
+    "reimport_report/01-blender.log": "afb87a42cf8f779ecc8236942a33303fca9aa770c621c55fa6134656dd19f518",
+    "delivery/model.fbx": "a24592b8c9c4c6e9f3b2f514d43fa71d33f99f7415b0d2bcafe073970ae2e074",
+    "delivery/textures/texture_00.png": "89948af742915806255cd0df91d730d393d8bd27427a657074ecac5801dcd153",
+    "delivery/textures/texture_01.png": "d84898b7682fc09147ddfae17d576069348d9cd775620eb178b24c873c6092f6",
+    "delivery/textures/texture_02.png": "28f845dbb48602a2d577ac6c525c9917efead10380c16f48df107d04b48fd659",
+    "delivery/textures/texture_03.png": "c4b1197b552206bee413656bd26445abd7f8941fc53332f813bb1d21a4b24243",
+    "delivery/textures/bone_cage_vehicle_3d_model_rm_metallic_smoothness.png": "0c3139a25dc100e3384717b73b5b8db4ced8b6703b673604c6f90767f8f2d0ce"
+  },
+  "contract_sha256": "00cfc10bbb70c935855b0a5aaa392f6e3ebd4fbe4a1ddcd315f630002293c16f",
+  "specification": {
+    "asset_id": "lmk_whalebone_palisade",
+    "revision": "batch3-1",
+    "asset_type": "environment",
+    "name": "Whalebone palisade and figurehead",
+    "use": "camp defensive wall module",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "whalebone",
+      "palisade",
+      "and",
+      "figurehead"
+    ],
+    "generation": {
+      "description": "A defensive wall built from drift planks, rusted iron hoops and huge bleached whale ribs lashed upright, with a weathered carved wooden figurehead half-buried outside it. One straight wall segment about twelve metres long with the figurehead, no gate, no characters, no text.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA defensive wall built from drift planks, rusted iron hoops and huge bleached whale ribs lashed upright, with a weathered carved wooden figurehead half-buried outside it. One straight wall segment about twelve metres long with the figurehead, no gate, no characters, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA defensive wall built from drift planks, rusted iron hoops and huge bleached whale ribs lashed upright, with a weathered carved wooden figurehead half-buried outside it. One straight wall segment about twelve metres long with the figurehead, no gate, no characters, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA defensive wall built from drift planks, rusted iron hoops and huge bleached whale ribs lashed upright, with a weathered carved wooden figurehead half-buried outside it. One straight wall segment about twelve metres long with the figurehead, no gate, no characters, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 8000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 12.0
+    },
+    "unity_use": "camp defensive wall module",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "175b7b51880538a2fc5c1d1c738a4740d8ec1f6abf7f4d1e19dee3ef9a664296",
+    "transport": "download",
+    "remote": "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA defensive wall built from drift planks, rusted iron hoops and huge bleached whale ribs lashed upright, with a weathered carved wooden figurehead half-buried outside it. One straight wall segment about twelve metres long with the figurehead, no gate, no characters, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/511dedd680d54296b9761914950094f4/reference-metrics.json",
+    "base": {
+      "operation_id": "780ff5abe9974990b4f7a5eaf1987446",
+      "remote": "feed:3aacf7856a652e56"
+    },
+    "multiview": {
+      "operation_id": "a20be0e8f67244bdb823d8a9a783f611",
+      "remote": "multiview:feed:3aacf7856a652e56",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "780ff5abe9974990b4f7a5eaf1987446",
+      "job_id": "job_1511ac921a4940d29c4cd8fb61e09c53",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/e0e3511ed8f04f51aaba215dac6930e1/attachments-base.png",
+          "screenshot_sha256": "eaeca7bc373859b0bf84c0058802b9451e7767accc256296bc810bb50c5ba28e"
+        },
+        "attachment_evidence_sha256": "7677afbcb5142d6d0f8225df5dce9d0cb821962b4ff0687ebc38dc8a46dc4b01",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA defensive wall built from drift planks, rusted iron hoops and huge bleached whale ribs lashed upright, with a weathered carved wooden figurehead half-buried outside it. One straight wall segment about twelve metres long with the figurehead, no gate, no characters, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A defensive wall built from drift planks, rusted iron hoops and huge bleached wh",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "b4d49d3417ebb21da900b1a720211579627f553ef709da75bd275aaba2b75525",
+      "intent_utc": "2026-12-14T10:52:19.300485+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/e0e3511ed8f04f51aaba215dac6930e1/before-base.json",
+      "remote": "feed:3aacf7856a652e56",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/5e9071a99c0f458eb1b262d29384a314/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "a20be0e8f67244bdb823d8a9a783f611",
+      "job_id": "job_1511ac921a4940d29c4cd8fb61e09c53",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:3aacf7856a652e56",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 02:28": 1,
+          "2026.12.14 02:19": 2
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/inbox/front.jpeg",
+            "sha256": "10cbe90dc3e6eedd2f22d8f6f9a260857aaebeab1218062654a86b9f01bbce57",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/inbox/side.jpeg",
+            "sha256": "fe4d7fa0cc1d6aa33fab1f8890baa3b0c1a85f85478b04d332c5f2bf2f11f0ec",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/inbox/back.jpeg",
+            "sha256": "b5640b32ccbe970af865e9a034f6756d34ef52e5f0412e861340c877ea76c373",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "b4d49d3417ebb21da900b1a720211579627f553ef709da75bd275aaba2b75525",
+      "intent_utc": "2026-12-14T11:04:48.427415+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/5e9071a99c0f458eb1b262d29384a314/before-multiview.json",
+      "remote": "multiview:feed:3aacf7856a652e56",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/a284e468fb3d44b79a31b39cccce3b39/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "87cbdcdcc1464099a400b8adf67ecf3d",
+      "job_id": "job_1511ac921a4940d29c4cd8fb61e09c53",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/inbox/front.jpeg": "10cbe90dc3e6eedd2f22d8f6f9a260857aaebeab1218062654a86b9f01bbce57"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0641f8d7-30a1-4c02-bfc1-6b6630e94162",
+          "/workspace/generate/1fa2df9b-4e67-4a8e-ac4f-ef1658d99fe5",
+          "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+          "/workspace/generate/3f416b1e-d871-4d13-bd85-2d14e27dee48",
+          "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+          "/workspace/generate/5e543558-2477-4aa7-b80e-e4a9ab970389",
+          "/workspace/generate/63cb49fb-b6dc-41dd-b151-3d4869611bbc",
+          "/workspace/generate/671e8ff4-ca55-40f1-b2aa-f20b1224d8a0",
+          "/workspace/generate/6c48f647-4573-4485-a8fb-847b7819290a",
+          "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+          "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+          "/workspace/generate/814583f9-5ee7-4656-b7eb-e8df9bb1ddc0",
+          "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+          "/workspace/generate/99b055a3-66a3-480e-b80f-ce8e88781103",
+          "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+          "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+          "/workspace/generate/c4748e16-fd1c-482a-aa98-5766392860bc",
+          "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+          "/workspace/generate/e8a14aba-7672-41eb-b09e-798c5f5ead94",
+          "/workspace/generate/f6ebb993-08fe-4238-98f6-5f3fc5bc4ec0",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "dafd722f7b2395de6c37ff712530a33d903a791d5b168662a654c0b23d741878",
+      "intent_utc": "2026-12-14T11:13:38.366544+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/model/b5015a4e30c942ec88bd377e55a9d22b/before-model.json",
+      "remote": "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/model/b5015a4e30c942ec88bd377e55a9d22b/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/model/inbox/87cbdcdcc1464099a400b8adf67ecf3d-175b7b51880538a2fc5c1d1c738a4740d8ec1f6abf7f4d1e19dee3ef9a664296.glb",
+        "sha256": "175b7b51880538a2fc5c1d1c738a4740d8ec1f6abf7f4d1e19dee3ef9a664296"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        3.9883689880371094,
+        12.0,
+        5.169071674346924
+      ],
+      "forward_aligned": {
+        "dims_after_m": [
+          3.9884,
+          12.0,
+          5.1691
+        ],
+        "end_widths_m": [
+          1.9537,
+          1.7019
+        ],
+        "long_axis": "x",
+        "rotation_deg": -90.0
+      },
+      "geometry_max_m": [
+        1.9941844940185547,
+        6.0,
+        5.169071674346924
+      ],
+      "geometry_min_m": [
+        -1.9941844940185547,
+        -6.0,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_802c8d3d-b163-44a3-bbbd-d8bfaeb845f1"
+      ],
+      "texture_downscale": {
+        "bone_cage_vehicle_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "bone_cage_vehicle_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "bone_cage_vehicle_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "bone_cage_vehicle_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "bone_cage_vehicle_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "bone_cage_vehicle_3d_model_rm_metallic",
+        "bone_cage_vehicle_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 8000,
+      "vertices": 8435
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 12.0,
+        "value": 12.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -6.0,
+          -1.9942,
+          0.0
+        ]
+      },
+      {
+        "name": "forward_aligned",
+        "status": "pass",
+        "threshold": "long axis onto Y, bow toward -Y",
+        "value": -90.0
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 8000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 8000,
+        "value": 8000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:bone_cage_vehicle_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:bone_cage_vehicle_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:bone_cage_vehicle_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:bone_cage_vehicle_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 12.0,
+        "value": 12.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_802c8d3d-b163-44a3-bbbd-d8bfaeb845f1"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_802c8d3d-b163-44a3-bbbd-d8bfaeb845f1"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        3.9883689880371094,
+        12.000000953674316,
+        5.169073605545236
+      ],
+      "geometry_max_m": [
+        1.9941844940185547,
+        6.000000953674316,
+        5.16907262802124
+      ],
+      "geometry_min_m": [
+        -1.9941844940185547,
+        -6.0,
+        -9.775239959708415e-07
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_802c8d3d-b163-44a3-bbbd-d8bfaeb845f1"
+      ],
+      "textures": 4,
+      "triangles": 8000,
+      "vertices": 8435
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 8000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 8000,
+        "value": 8000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:bone_cage_vehicle_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:bone_cage_vehicle_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:bone_cage_vehicle_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:bone_cage_vehicle_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 12.0,
+        "value": 12.000000953674316
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          4.76837158203125e-07,
+          -9.775239959708415e-07
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_802c8d3d-b163-44a3-bbbd-d8bfaeb845f1"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_802c8d3d-b163-44a3-bbbd-d8bfaeb845f1"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 8000,
+        "value": 8000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          3.9883689880371094,
+          12.0,
+          5.169071674346924
+        ],
+        "value": [
+          3.9883689880371094,
+          12.000000953674316,
+          5.169073605545236
+        ]
+      }
+    ],
+    "fbx_sha256": "a24592b8c9c4c6e9f3b2f514d43fa71d33f99f7415b0d2bcafe073970ae2e074",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/blender_process/2a57fe69c1d64ee992591d0ea1e845ed/textures/texture_00.png": "89948af742915806255cd0df91d730d393d8bd27427a657074ecac5801dcd153",
+      "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/blender_process/2a57fe69c1d64ee992591d0ea1e845ed/textures/texture_01.png": "d84898b7682fc09147ddfae17d576069348d9cd775620eb178b24c873c6092f6",
+      "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/blender_process/2a57fe69c1d64ee992591d0ea1e845ed/textures/texture_02.png": "28f845dbb48602a2d577ac6c525c9917efead10380c16f48df107d04b48fd659",
+      "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/blender_process/2a57fe69c1d64ee992591d0ea1e845ed/textures/texture_03.png": "c4b1197b552206bee413656bd26445abd7f8941fc53332f813bb1d21a4b24243",
+      "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/blender_process/2a57fe69c1d64ee992591d0ea1e845ed/textures/bone_cage_vehicle_3d_model_rm_metallic_smoothness.png": "0c3139a25dc100e3384717b73b5b8db4ced8b6703b673604c6f90767f8f2d0ce"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "8dc108e89ced1d762171dedbace50214bd9fe0f7f4aa209fbf646e004b43bccf",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one whalebone palisade segment: a straight stack of drift planks bound by iron hoops with tall bleached ribs standing along it, and the carved wolf figurehead half-buried at the left end. The outline closes around the wall and no second segment appears.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "f07c38de366c7e8e18a2872aaab2f0373de11e6f1c520371f921665ffc4977fe"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline rotated the long axis into Y (-90 degrees, zero residual); the 12 m wall runs front-to-back with the figurehead at the -Y end, matching the accepted reference when turned to the game camera.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "148dc16b286b8d74669f6a1c7aa99c7cf2c61078580c844e6b7ad58e59e33ad4"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports base_center at the origin with the lowest plank at z~0 (min z -9.8e-07) and pivot_at_origin [0.0, 0.0, 0.0], so the wall can be set on the ground without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "148dc16b286b8d74669f6a1c7aa99c7cf2c61078580c844e6b7ad58e59e33ad4"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "The normalised footprint is 4.0 x 12.0 m with the 12.0 m length matching the frozen size_m exactly and no rotation drift, so the wall occupies its 12 m boundary cell.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "148dc16b286b8d74669f6a1c7aa99c7cf2c61078580c844e6b7ad58e59e33ad4"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "The plank stack and the ribs close cleanly at both wall ends, and the base sits on the ground; the authored broken rib tips are not tears, and no exposed underside shows along the wall line.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "f07c38de366c7e8e18a2872aaab2f0373de11e6f1c520371f921665ffc4977fe"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The request declares a mesh collider; the wall and ribs form one 8000-triangle shell whose planks and ribs are solid. The controlled_static import attaches the MeshCollider from the render mesh and the TASK-097 bounds probe covers the open face, so collision is verified rather than assumed.",
+        "evidence": "MODEL_REVIEW-collision.json",
+        "sha256": "148dc16b286b8d74669f6a1c7aa99c7cf2c61078580c844e6b7ad58e59e33ad4"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "As a 12 m wall segment it blocks movement across its own line but leaves open routes around both ends; no gate or sealed room is implied, and the figurehead sits outside the wall line.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "f07c38de366c7e8e18a2872aaab2f0373de11e6f1c520371f921665ffc4977fe"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Bleached bone ribs, weathered grey-brown planks, rust-orange hoops and pale rope follow the reference's flat hand-painted palette; the surfaces stay matte and stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "f07c38de366c7e8e18a2872aaab2f0373de11e6f1c520371f921665ffc4977fe"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the bone, timber and rust tones read on the mesh, and no white voids appear on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "89948af742915806255cd0df91d730d393d8bd27427a657074ecac5801dcd153"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/model_review/3f70b8e02d2b43499a0e7cfdbce1ca75/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/model_review/3f70b8e02d2b43499a0e7cfdbce1ca75/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/model_review/3f70b8e02d2b43499a0e7cfdbce1ca75/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/model_review/3f70b8e02d2b43499a0e7cfdbce1ca75/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/model_review/3f70b8e02d2b43499a0e7cfdbce1ca75/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/model_review/3f70b8e02d2b43499a0e7cfdbce1ca75/evidence-05.json",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/model_review/3f70b8e02d2b43499a0e7cfdbce1ca75/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/model_review/3f70b8e02d2b43499a0e7cfdbce1ca75/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/model_review/3f70b8e02d2b43499a0e7cfdbce1ca75/evidence-08.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/model/inbox/87cbdcdcc1464099a400b8adf67ecf3d-175b7b51880538a2fc5c1d1c738a4740d8ec1f6abf7f4d1e19dee3ef9a664296.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/blender_process/2a57fe69c1d64ee992591d0ea1e845ed/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/blender_process/2a57fe69c1d64ee992591d0ea1e845ed/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/fbx_check/3f6980a28c8543b393bcee94754263f3/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/fbx_check/3f6980a28c8543b393bcee94754263f3/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/blender_process/2a57fe69c1d64ee992591d0ea1e845ed/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/blender_process/2a57fe69c1d64ee992591d0ea1e845ed/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/blender_process/2a57fe69c1d64ee992591d0ea1e845ed/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/blender_process/2a57fe69c1d64ee992591d0ea1e845ed/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/blender_process/2a57fe69c1d64ee992591d0ea1e845ed/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1511ac921a4940d29c4cd8fb61e09c53/blender_process/2a57fe69c1d64ee992591d0ea1e845ed/textures/bone_cage_vehicle_3d_model_rm_metallic_smoothness.png"
+  ]
+}

@@ -1,0 +1,790 @@
+{
+  "asset_id": "fac_camp_tier_modules",
+  "revision": "batch4-1",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "0645a625a245cf1ffb7940d4082427b186d060edeace1b17a9100a6037f2f1d7",
+    "references/01-side.jpeg": "042ad6d5cccc17e60fb3818043fc0df12f7116654bf7844b2fcbfb61c34b5434",
+    "references/02-back.jpeg": "f3a56031d6fc6ed765b054a582ef2d046d4e87d9639929484642a8c796d1965a",
+    "raw_model/00-55b64a2fcaef4d4abe2bef453be1e154-b65b6081f5f7cd8753ac98be01eca08b8af55e5ed7cd1dfa294350f30f8555db.glb": "b65b6081f5f7cd8753ac98be01eca08b8af55e5ed7cd1dfa294350f30f8555db",
+    "blend/00-asset.blend": "5b8fc98823414b2d3dbd912f27eb860c5a0ecd8fe1f45135ce62fbac5dcb51d4",
+    "preview/00-preview.png": "6e4f7b78ddd942aacef803f8a97bcf70da587d98141c658558217acb0991dc56",
+    "reimport_report/00-report.json": "c3240c83062e1e27136ca3638a727b1cf508782a65743cfceb3fb3765500b6ae",
+    "reimport_report/01-blender.log": "2d00212cd106aad543fdecfaaa7fbc38eb1f4f97e0ddb625392a38ffcc1fe0bd",
+    "delivery/model.fbx": "67a26fadc79bef02c376313d8659e90e0b7d24ca345dfc7aef58c7a307e50f74",
+    "delivery/textures/texture_00.png": "bb72cde47bb08b4144d27d4c3671f8021a3d54a218b6466acc976f22bb8e16d1",
+    "delivery/textures/texture_01.png": "4aaca0e94d4a0faf15ccbbedd02679203e31dbbfee21c4a237afcd18635eebee",
+    "delivery/textures/texture_02.png": "cf1de70cf4792fe6d9c5a10d284ad04db07e671537989f64ebf7d526cc23a8dc",
+    "delivery/textures/texture_03.png": "4f5a6b2ffac60d96488767faa91fca645f7c3ef4258cb05c9bf03f3e9a1d221f",
+    "delivery/textures/medieval_camp_3d_model_rm_metallic_smoothness.png": "3491f15f88476c26b5edf9d5ee46f31629dbc39017cce40ed7db19f8aa6b0e4c"
+  },
+  "contract_sha256": "f5150f4c82e5d74ddc6e48597225e452fc982e19351e3bcd9023a72754039562",
+  "specification": {
+    "asset_id": "fac_camp_tier_modules",
+    "revision": "batch4-1",
+    "asset_type": "environment",
+    "name": "Camp tier three module",
+    "use": "camp upgrade stage module",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "camp",
+      "tier",
+      "three",
+      "module"
+    ],
+    "generation": {
+      "description": "One camp upgrade stage shown as its own compact compound: a crude timber fence ring, one canvas tent, reinforced iron-sheet panels, a simple workbench and research desk, a raised lookout post and a damp-proof store shed, all arranged inside a small palisade. Present the third-tier finished camp assembly only, no characters, no campfire smoke, no text, no second compound. Second revision: the previous reference image was a cluster of shipwrecks on a reef, not the camp. The subject is exactly one third-tier camp compound inside a small palisade: timber fence ring, one canvas tent, reinforced iron-sheet panels, a workbench and research desk, a raised lookout post and a damp-proof store shed; no ships, no second compound, no characters, no smoke, no text.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nOne camp upgrade stage shown as its own compact compound: a crude timber fence ring, one canvas tent, reinforced iron-sheet panels, a simple workbench and research desk, a raised lookout post and a damp-proof store shed, all arranged inside a small palisade. Present the third-tier finished camp assembly only, no characters, no campfire smoke, no text, no second compound. Second revision: the previous reference image was a cluster of shipwrecks on a reef, not the camp. The subject is exactly one third-tier camp compound inside a small palisade: timber fence ring, one canvas tent, reinforced iron-sheet panels, a workbench and research desk, a raised lookout post and a damp-proof store shed; no ships, no second compound, no characters, no smoke, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nOne camp upgrade stage shown as its own compact compound: a crude timber fence ring, one canvas tent, reinforced iron-sheet panels, a simple workbench and research desk, a raised lookout post and a damp-proof store shed, all arranged inside a small palisade. Present the third-tier finished camp assembly only, no characters, no campfire smoke, no text, no second compound. Second revision: the previous reference image was a cluster of shipwrecks on a reef, not the camp. The subject is exactly one third-tier camp compound inside a small palisade: timber fence ring, one canvas tent, reinforced iron-sheet panels, a workbench and research desk, a raised lookout post and a damp-proof store shed; no ships, no second compound, no characters, no smoke, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nOne camp upgrade stage shown as its own compact compound: a crude timber fence ring, one canvas tent, reinforced iron-sheet panels, a simple workbench and research desk, a raised lookout post and a damp-proof store shed, all arranged inside a small palisade. Present the third-tier finished camp assembly only, no characters, no campfire smoke, no text, no second compound. Second revision: the previous reference image was a cluster of shipwrecks on a reef, not the camp. The subject is exactly one third-tier camp compound inside a small palisade: timber fence ring, one canvas tent, reinforced iron-sheet panels, a workbench and research desk, a raised lookout post and a damp-proof store shed; no ships, no second compound, no characters, no smoke, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 10000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 14.0
+    },
+    "unity_use": "camp upgrade stage module",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "b65b6081f5f7cd8753ac98be01eca08b8af55e5ed7cd1dfa294350f30f8555db",
+    "transport": "download",
+    "remote": "/workspace/generate/e5b80463-95ef-4a30-b0f0-105908958f5f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nOne camp upgrade stage shown as its own compact compound: a crude timber fence ring, one canvas tent, reinforced iron-sheet panels, a simple workbench and research desk, a raised lookout post and a damp-proof store shed, all arranged inside a small palisade. Present the third-tier finished camp assembly only, no characters, no campfire smoke, no text, no second compound. Second revision: the previous reference image was a cluster of shipwrecks on a reef, not the camp. The subject is exactly one third-tier camp compound inside a small palisade: timber fence ring, one canvas tent, reinforced iron-sheet panels, a workbench and research desk, a raised lookout post and a damp-proof store shed; no ships, no second compound, no characters, no smoke, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/a9a3b550d3ed4252b4f62a9ec0c42e80/reference-metrics.json",
+    "base": {
+      "operation_id": "bc9fd043dfda488387d077ad6a1b6627",
+      "remote": "feed:911c2366f08afc0a"
+    },
+    "multiview": {
+      "operation_id": "ab6f96bfffa84714a778dbca54e6db4f",
+      "remote": "multiview:feed:911c2366f08afc0a",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/e5b80463-95ef-4a30-b0f0-105908958f5f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "bc9fd043dfda488387d077ad6a1b6627",
+      "job_id": "job_e9dfa74ea82c4201b0120d5fd80e0923",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/c9677cee45244e85ab891ba2f7db1550/attachments-base.png",
+          "screenshot_sha256": "90cb3261927caf8f943d5a95016566ccc75f5fad66b15c53b7540ff0259b8694"
+        },
+        "attachment_evidence_sha256": "a61d74610b3b3fc38d83e1e9d1338b28c4bd723f884bf3c72c8c7f6436c57f26",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nOne camp upgrade stage shown as its own compact compound: a crude timber fence ring, one canvas tent, reinforced iron-sheet panels, a simple workbench and research desk, a raised lookout post and a damp-proof store shed, all arranged inside a small palisade. Present the third-tier finished camp assembly only, no characters, no campfire smoke, no text, no second compound. Second revision: the previous reference image was a cluster of shipwrecks on a reef, not the camp. The subject is exactly one third-tier camp compound inside a small palisade: timber fence ring, one canvas tent, reinforced iron-sheet panels, a workbench and research desk, a raised lookout post and a damp-proof store shed; no ships, no second compound, no characters, no smoke, no text.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One camp upgrade stage shown as its own compact compound: a crude timber fence r",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "4a80636dc01613f1740c00bd9754122879ae116e4f48a679668c05d08c042ca5",
+      "intent_utc": "2026-12-14T13:20:05.590309+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/c9677cee45244e85ab891ba2f7db1550/before-base.json",
+      "remote": "feed:911c2366f08afc0a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/83616c3937f44bd89355fb6a1be7d0df/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "ab6f96bfffa84714a778dbca54e6db4f",
+      "job_id": "job_e9dfa74ea82c4201b0120d5fd80e0923",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:911c2366f08afc0a",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 04:36": 1,
+          "2026.12.14 03:48": 1,
+          "2026.12.14 03:14": 1,
+          "2026.12.14 03:04": 2
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/inbox/front.jpeg",
+            "sha256": "0645a625a245cf1ffb7940d4082427b186d060edeace1b17a9100a6037f2f1d7",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/inbox/side.jpeg",
+            "sha256": "042ad6d5cccc17e60fb3818043fc0df12f7116654bf7844b2fcbfb61c34b5434",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/inbox/back.jpeg",
+            "sha256": "f3a56031d6fc6ed765b054a582ef2d046d4e87d9639929484642a8c796d1965a",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "4a80636dc01613f1740c00bd9754122879ae116e4f48a679668c05d08c042ca5",
+      "intent_utc": "2026-12-14T13:23:01.097608+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/83616c3937f44bd89355fb6a1be7d0df/before-multiview.json",
+      "remote": "multiview:feed:911c2366f08afc0a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/11e99472f9f6447a9e711d8cc16152bb/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "55b64a2fcaef4d4abe2bef453be1e154",
+      "job_id": "job_e9dfa74ea82c4201b0120d5fd80e0923",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/inbox/front.jpeg": "0645a625a245cf1ffb7940d4082427b186d060edeace1b17a9100a6037f2f1d7"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0ab8ba5a-12f3-4743-91a4-d09f802a579b",
+          "/workspace/generate/31318ff4-ebef-4691-870a-602f2758c398",
+          "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+          "/workspace/generate/56c18a58-e2a2-472e-91e7-e3c469139e5d",
+          "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+          "/workspace/generate/63cb49fb-b6dc-41dd-b151-3d4869611bbc",
+          "/workspace/generate/671e8ff4-ca55-40f1-b2aa-f20b1224d8a0",
+          "/workspace/generate/6c48f647-4573-4485-a8fb-847b7819290a",
+          "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+          "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+          "/workspace/generate/814583f9-5ee7-4656-b7eb-e8df9bb1ddc0",
+          "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+          "/workspace/generate/99b055a3-66a3-480e-b80f-ce8e88781103",
+          "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+          "/workspace/generate/b1ba3315-0749-45cc-94de-b348292ff27e",
+          "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+          "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+          "/workspace/generate/e058c1d0-88f5-4604-a6e1-1234e588ea52",
+          "/workspace/generate/e8a14aba-7672-41eb-b09e-798c5f5ead94",
+          "/workspace/generate/f6ebb993-08fe-4238-98f6-5f3fc5bc4ec0",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "ea936d039a03935a496808f9b0b361918b17bed5fcc03f3a87397147fa659cb2",
+      "intent_utc": "2026-12-14T13:36:13.354355+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/model/367f4b3e354d42909d0d4a119cb2877b/before-model.json",
+      "remote": "/workspace/generate/e5b80463-95ef-4a30-b0f0-105908958f5f",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/model/367f4b3e354d42909d0d4a119cb2877b/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/model/inbox/55b64a2fcaef4d4abe2bef453be1e154-b65b6081f5f7cd8753ac98be01eca08b8af55e5ed7cd1dfa294350f30f8555db.glb",
+        "sha256": "b65b6081f5f7cd8753ac98be01eca08b8af55e5ed7cd1dfa294350f30f8555db"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        13.795751571655273,
+        14.0,
+        6.741933822631836
+      ],
+      "forward_aligned": {
+        "dims_after_m": [
+          13.7958,
+          14.0,
+          6.7419
+        ],
+        "end_widths_m": [
+          4.7406,
+          4.8159
+        ],
+        "long_axis": "x",
+        "rotation_deg": 90.0
+      },
+      "geometry_max_m": [
+        6.897875785827637,
+        7.0,
+        6.741933822631836
+      ],
+      "geometry_min_m": [
+        -6.897875785827637,
+        -7.0,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_f0f99fe9-e5b1-45c4-9fc2-3eb014f7b94f"
+      ],
+      "texture_downscale": {
+        "medieval_camp_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "medieval_camp_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "medieval_camp_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "medieval_camp_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "medieval_camp_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "medieval_camp_3d_model_rm_metallic",
+        "medieval_camp_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 10000,
+      "vertices": 13469
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 14.0,
+        "value": 14.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -7.0,
+          -6.8979,
+          0.0
+        ]
+      },
+      {
+        "name": "forward_aligned",
+        "status": "pass",
+        "threshold": "long axis onto Y, bow toward -Y",
+        "value": 90.0
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 10000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 10000,
+        "value": 10000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:medieval_camp_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_camp_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_camp_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_camp_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 14.0,
+        "value": 14.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_f0f99fe9-e5b1-45c4-9fc2-3eb014f7b94f"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_f0f99fe9-e5b1-45c4-9fc2-3eb014f7b94f"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        13.795751571655273,
+        14.000000953674316,
+        6.74193591675089
+      ],
+      "geometry_max_m": [
+        6.897875785827637,
+        7.000000953674316,
+        6.741934776306152
+      ],
+      "geometry_min_m": [
+        -6.897875785827637,
+        -7.0,
+        -1.140444737757207e-06
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_f0f99fe9-e5b1-45c4-9fc2-3eb014f7b94f"
+      ],
+      "textures": 4,
+      "triangles": 10000,
+      "vertices": 13469
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 10000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 10000,
+        "value": 10000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:medieval_camp_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_camp_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_camp_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_camp_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 14.0,
+        "value": 14.000000953674316
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          4.76837158203125e-07,
+          -1.140444737757207e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_f0f99fe9-e5b1-45c4-9fc2-3eb014f7b94f"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_f0f99fe9-e5b1-45c4-9fc2-3eb014f7b94f"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 10000,
+        "value": 10000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          13.795751571655273,
+          14.0,
+          6.741933822631836
+        ],
+        "value": [
+          13.795751571655273,
+          14.000000953674316,
+          6.74193591675089
+        ]
+      }
+    ],
+    "fbx_sha256": "67a26fadc79bef02c376313d8659e90e0b7d24ca345dfc7aef58c7a307e50f74",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/blender_process/ab5d98437699450a9fc229295f82595c/textures/texture_00.png": "bb72cde47bb08b4144d27d4c3671f8021a3d54a218b6466acc976f22bb8e16d1",
+      "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/blender_process/ab5d98437699450a9fc229295f82595c/textures/texture_01.png": "4aaca0e94d4a0faf15ccbbedd02679203e31dbbfee21c4a237afcd18635eebee",
+      "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/blender_process/ab5d98437699450a9fc229295f82595c/textures/texture_02.png": "cf1de70cf4792fe6d9c5a10d284ad04db07e671537989f64ebf7d526cc23a8dc",
+      "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/blender_process/ab5d98437699450a9fc229295f82595c/textures/texture_03.png": "4f5a6b2ffac60d96488767faa91fca645f7c3ef4258cb05c9bf03f3e9a1d221f",
+      "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/blender_process/ab5d98437699450a9fc229295f82595c/textures/medieval_camp_3d_model_rm_metallic_smoothness.png": "3491f15f88476c26b5edf9d5ee46f31629dbc39017cce40ed7db19f8aa6b0e4c"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "feb0287fab52021c2b122b3a007f0568820b27f18c88f5d21ad68d99ea4bd29e",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one camp compound: a pointed-log palisade ring with iron-sheet panels, a canvas tent, a raised lookout tower with ladder, a small stone shed and a workbench/desk in the yard. No second compound and no characters.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "6e4f7b78ddd942aacef803f8a97bcf70da587d98141c658558217acb0991dc56"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline rotated the long axis into Y (+90 degrees, zero residual); the gate faces the -Y front and the hall/tower cluster sits toward the back, matching the accepted reference when turned to the game camera.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "c3240c83062e1e27136ca3638a727b1cf508782a65743cfceb3fb3765500b6ae"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports base_center at the origin with the palisade base at z~0 (min z -1.1e-06) and pivot_at_origin [0.0, 0.0, 0.0], so the compound sits on the ground without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "c3240c83062e1e27136ca3638a727b1cf508782a65743cfceb3fb3765500b6ae"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "The normalised footprint is 13.8 x 14.0 m with the 14.0 m long side matching the frozen size_m exactly and no rotation drift, so the compound occupies its 14 m camp cell.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "c3240c83062e1e27136ca3638a727b1cf508782a65743cfceb3fb3765500b6ae"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "The palisade ring closes continuously around the yard with a gate gap at the front, and the base meets the ground in a stable band; no ragged tear or exposed underside shows at the module boundary.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "6e4f7b78ddd942aacef803f8a97bcf70da587d98141c658558217acb0991dc56"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The request declares a mesh collider; the palisade, tower, shed, tent and desk form one 10000-triangle shell. The controlled_static import attaches a MeshCollider from the render mesh and the TASK-097 bounds probe verifies the collider answers physics queries.",
+        "evidence": "MODEL_REVIEW-collision.json",
+        "sha256": "c3240c83062e1e27136ca3638a727b1cf508782a65743cfceb3fb3765500b6ae"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "The front palisade has an open gate segment leading into the yard, and the yard itself is clear between the tent, tower and shed, so the compound can be entered and walked as one camp.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "6e4f7b78ddd942aacef803f8a97bcf70da587d98141c658558217acb0991dc56"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Weathered brown logs, rust-streaked iron panels, olive canvas and grey stone follow the reference's flat hand-painted palette; the surfaces stay matte and stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "6e4f7b78ddd942aacef803f8a97bcf70da587d98141c658558217acb0991dc56"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the timber, iron, canvas and stone tones read on the mesh, and no white voids appear on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "bb72cde47bb08b4144d27d4c3671f8021a3d54a218b6466acc976f22bb8e16d1"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/model_review/5f36f7a84754429ab61155e44c59229b/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/model_review/5f36f7a84754429ab61155e44c59229b/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/model_review/5f36f7a84754429ab61155e44c59229b/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/model_review/5f36f7a84754429ab61155e44c59229b/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/model_review/5f36f7a84754429ab61155e44c59229b/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/model_review/5f36f7a84754429ab61155e44c59229b/evidence-05.json",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/model_review/5f36f7a84754429ab61155e44c59229b/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/model_review/5f36f7a84754429ab61155e44c59229b/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/model_review/5f36f7a84754429ab61155e44c59229b/evidence-08.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/model/inbox/55b64a2fcaef4d4abe2bef453be1e154-b65b6081f5f7cd8753ac98be01eca08b8af55e5ed7cd1dfa294350f30f8555db.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/blender_process/ab5d98437699450a9fc229295f82595c/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/blender_process/ab5d98437699450a9fc229295f82595c/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/fbx_check/3dcb8261a92b40a78c03151f4b20e126/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/fbx_check/3dcb8261a92b40a78c03151f4b20e126/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/blender_process/ab5d98437699450a9fc229295f82595c/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/blender_process/ab5d98437699450a9fc229295f82595c/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/blender_process/ab5d98437699450a9fc229295f82595c/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/blender_process/ab5d98437699450a9fc229295f82595c/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/blender_process/ab5d98437699450a9fc229295f82595c/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e9dfa74ea82c4201b0120d5fd80e0923/blender_process/ab5d98437699450a9fc229295f82595c/textures/medieval_camp_3d_model_rm_metallic_smoothness.png"
+  ]
+}

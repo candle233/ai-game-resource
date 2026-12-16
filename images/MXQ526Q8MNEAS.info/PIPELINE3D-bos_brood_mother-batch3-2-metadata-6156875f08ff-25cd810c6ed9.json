@@ -1,0 +1,775 @@
+{
+  "asset_id": "bos_brood_mother",
+  "revision": "batch3-2",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "9083d587d3ab0227bce838cf3b3f383d9cc1d68172eb0b5750a832ce1de13fad",
+    "references/01-side.jpeg": "fb0dc0fe6364432f7522ce847776dd974941f120a6ddd922de5cf95df37af575",
+    "references/02-back.jpeg": "80e2f4d55d54ee81f22b86746a3bf5f4b5687724de1f8e2b922ece9eb1cf72d7",
+    "raw_model/00-raw_model.glb": "48f8ade7c4e6c3b0b601535c6a9110050b789019daaa3949ae1fac00f3b3bf4c",
+    "blend/00-asset.blend": "dd0827abaf65470bb6f0e4560b7fcf0cc2f06b5f65a9c4b18d380a3ddcca1ac3",
+    "preview/00-preview.png": "eb4a38e6ed180fc8c8be0263f1b4a4abcd2d64e4e2ead4346b78c6320f77f376",
+    "reimport_report/00-report.json": "4253bbf89959f1eb8a07ec2dfaaaf2e54431e9813d49dc9571f2259fb3d43a19",
+    "reimport_report/01-blender.log": "15230d0bde61c99a15a9ede72dafa1e8e94f64c423967e2cb59ad1f703b79390",
+    "delivery/model.fbx": "22bcab5e117f78b3c6c73f34b9b470cd0bc3eabfc5c132aa17a1073c98709eea",
+    "delivery/textures/texture_00.png": "9d7a269976a4741a48d0f742fcda8a3177462571b36a11bbcdb33f30a15a447f",
+    "delivery/textures/texture_01.png": "e111c319b5c22634cf7e38ac2c50b7950d97fde571bd2f4ff9e4cc1e312049c0",
+    "delivery/textures/texture_02.png": "63b9b9221c780d9611e33f6fd382c2177424d5d0b27fbd4379ed11b1f90539f0",
+    "delivery/textures/texture_03.png": "c2bc8aa66f6a6d0eabc165b6ba02f6acca9c87b2ea73d8ec5bef592aa8e2f706",
+    "delivery/textures/rock_crab_3d_model_rm_metallic_smoothness.png": "464ed44e66ab6571cfa06dea2e8de32a83b0a99e7740f369d0f9b3ecdafd97af"
+  },
+  "contract_sha256": "5c604e0a903c3481bcbf2dc831f923c7a5526ff2ce0b3b33b4473ba8ff0a578d",
+  "specification": {
+    "asset_id": "bos_brood_mother",
+    "revision": "batch3-2",
+    "asset_type": "character",
+    "name": "Brood mother",
+    "use": "boss night 10",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action camera; the creature silhouette must read from above at 45 degrees",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "brood",
+      "mother"
+    ],
+    "generation": {
+      "description": "A building-sized armoured sea beast with a hill-like ridged dark rock shell on its back, two warm amber glowing eyes, a pair of huge serrated pincers and many spiked walking legs, a pale glowing soft belly under the shell. Four to five times human height, monumental silhouette. One creature only, no eggs, no background, no text.",
+      "pose": "single monumental armoured sea beast standing on its many spiked legs, both pincers and glowing eyes visible, full body in frame, no human, no background, no text",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "GPT Image 2.5",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA building-sized armoured sea beast with a hill-like ridged dark rock shell on its back, two warm amber glowing eyes, a pair of huge serrated pincers and many spiked walking legs, a pale glowing soft belly under the shell. Four to five times human height, monumental silhouette. One creature only, no eggs, no background, no text.\nPose: single monumental armoured sea beast standing on its many spiked legs, both pincers and glowing eyes visible, full body in frame, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA building-sized armoured sea beast with a hill-like ridged dark rock shell on its back, two warm amber glowing eyes, a pair of huge serrated pincers and many spiked walking legs, a pale glowing soft belly under the shell. Four to five times human height, monumental silhouette. One creature only, no eggs, no background, no text.\nPose: single monumental armoured sea beast standing on its many spiked legs, both pincers and glowing eyes visible, full body in frame, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA building-sized armoured sea beast with a hill-like ridged dark rock shell on its back, two warm amber glowing eyes, a pair of huge serrated pincers and many spiked walking legs, a pale glowing soft belly under the shell. Four to five times human height, monumental silhouette. One creature only, no eggs, no background, no text.\nPose: single monumental armoured sea beast standing on its many spiked legs, both pincers and glowing eyes visible, full body in frame, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 15000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": true,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 7.0
+    },
+    "unity_use": "boss night 10",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "48f8ade7c4e6c3b0b601535c6a9110050b789019daaa3949ae1fac00f3b3bf4c",
+    "transport": "download",
+    "remote": "/workspace/generate/e7ed9017-8084-4dff-9ee1-c21fa29c2467",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/inbox/back.jpeg"
+    },
+    "image_model": "GPT Image 2.5",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA building-sized armoured sea beast with a hill-like ridged dark rock shell on its back, two warm amber glowing eyes, a pair of huge serrated pincers and many spiked walking legs, a pale glowing soft belly under the shell. Four to five times human height, monumental silhouette. One creature only, no eggs, no background, no text.\nPose: single monumental armoured sea beast standing on its many spiked legs, both pincers and glowing eyes visible, full body in frame, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/7ddb9bebd12048c08ae8b664c4a7c25c/reference-metrics.json",
+    "base": {
+      "operation_id": "e9102a9f06014228936558303abf64d2",
+      "remote": "feed:7d699f4d6518a4a2"
+    },
+    "multiview": {
+      "operation_id": "ab306da660ba4d41b6f9b4820c4b1c7f",
+      "remote": "multiview:feed:7d699f4d6518a4a2",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/e7ed9017-8084-4dff-9ee1-c21fa29c2467",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "e9102a9f06014228936558303abf64d2",
+      "job_id": "job_e7d78b2da2bd44b9a05ea394db681883",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/39c243e7dfdb4fc5b389ded27fe4888f/attachments-base.png",
+          "screenshot_sha256": "d9f6f97a035891793a80e2316fd9bd58c4755a0f16c00f9b7f8fc9aa2746099f"
+        },
+        "attachment_evidence_sha256": "064bf8852255f45558c411655115bb402265a56d9899309ebd65d6e5c3828ec1",
+        "model": "GPT Image 2.5",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA building-sized armoured sea beast with a hill-like ridged dark rock shell on its back, two warm amber glowing eyes, a pair of huge serrated pincers and many spiked walking legs, a pale glowing soft belly under the shell. Four to five times human height, monumental silhouette. One creature only, no eggs, no background, no text.\nPose: single monumental armoured sea beast standing on its many spiked legs, both pincers and glowing eyes visible, full body in frame, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A building-sized armoured sea beast with a hill-like ridged dark rock shell on i",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "e4b5240b7fb354c11c643876ae7f5ed6b40a86c3d4ad873fde98e011a4735a44",
+      "intent_utc": "2026-12-16T12:40:05.009002+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/39c243e7dfdb4fc5b389ded27fe4888f/before-base.json",
+      "remote": "feed:7d699f4d6518a4a2",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/c52b2c7158fe4773ad221f023fc00114/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "ab306da660ba4d41b6f9b4820c4b1c7f",
+      "job_id": "job_e7d78b2da2bd44b9a05ea394db681883",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:7d699f4d6518a4a2",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.16 04:23": 1,
+          "2026.12.16 04:05": 1,
+          "2026.12.16 03:45": 1,
+          "2026.12.16 03:27": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/inbox/front.jpeg",
+            "sha256": "9083d587d3ab0227bce838cf3b3f383d9cc1d68172eb0b5750a832ce1de13fad",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/inbox/side.jpeg",
+            "sha256": "fb0dc0fe6364432f7522ce847776dd974941f120a6ddd922de5cf95df37af575",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/inbox/back.jpeg",
+            "sha256": "80e2f4d55d54ee81f22b86746a3bf5f4b5687724de1f8e2b922ece9eb1cf72d7",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "e4b5240b7fb354c11c643876ae7f5ed6b40a86c3d4ad873fde98e011a4735a44",
+      "intent_utc": "2026-12-16T12:41:08.828646+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/c52b2c7158fe4773ad221f023fc00114/before-multiview.json",
+      "remote": "multiview:feed:7d699f4d6518a4a2",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/ab658913c8a94d76b8194209b6c001a7/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "9ab25e8ebb0b4bfc98433a5e11a97418",
+      "job_id": "job_e7d78b2da2bd44b9a05ea394db681883",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/inbox/front.jpeg": "9083d587d3ab0227bce838cf3b3f383d9cc1d68172eb0b5750a832ce1de13fad"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0b09c338-843a-4291-b199-cedb3cc15417",
+          "/workspace/generate/1b655ee6-8788-4168-a409-4a8851801c6a",
+          "/workspace/generate/45899ef9-21cd-43a2-8973-007037bab71d",
+          "/workspace/generate/4853ea12-69af-4d43-a365-3d28a8dd3ac7",
+          "/workspace/generate/5556a4a0-605d-4a41-a2ed-57c7fbefe6e8",
+          "/workspace/generate/593513de-2a8f-41ec-be7b-fa40849ed489",
+          "/workspace/generate/5f72ed4b-cb95-47e0-a878-8a8d68aae8c8",
+          "/workspace/generate/6464f00f-7dbf-48e9-b06d-a3f4b2c268fa",
+          "/workspace/generate/6e30da03-27fb-4782-9a6e-6b672c29a781",
+          "/workspace/generate/8a437ec8-0845-4418-84f0-308e48f79357",
+          "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+          "/workspace/generate/8bab191a-6036-4de8-ab88-e864827bc24b",
+          "/workspace/generate/a0cf03dc-561e-4c51-9849-46439764a83f",
+          "/workspace/generate/a78bbd56-5729-4318-9f5c-b0e6a94728b4",
+          "/workspace/generate/b1d651b2-fa8e-4b85-a0c7-5abcaee395fc",
+          "/workspace/generate/b3446596-5862-4369-b7e3-0f6f1a6a5e6f",
+          "/workspace/generate/c512df31-88f4-48e0-a09c-713709f45b51",
+          "/workspace/generate/d06a3a4f-41bb-4520-8820-90dfb3f0d8a2",
+          "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+          "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "481c9d0bee82fa6a1de667a898efc34fedc71320f2e0e90f85698785e221cf0b",
+      "intent_utc": "2026-12-16T12:46:45.227640+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/model/e0d770b5a891436386fd6d6c05c46e31/before-model.json",
+      "remote": "/workspace/generate/e7ed9017-8084-4dff-9ee1-c21fa29c2467",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/model/e0d770b5a891436386fd6d6c05c46e31/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/model/inbox/raw_model.glb",
+        "sha256": "48f8ade7c4e6c3b0b601535c6a9110050b789019daaa3949ae1fac00f3b3bf4c"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 13500,
+        "before": 4944250,
+        "ratio": 0.00273
+      },
+      "dims_m": [
+        7.610152244567871,
+        7.701996326446533,
+        7.0
+      ],
+      "geometry_max_m": [
+        3.8050761222839355,
+        3.8509981632232666,
+        7.0
+      ],
+      "geometry_min_m": [
+        -3.8050761222839355,
+        -3.8509981632232666,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_1a2f1e17-cadb-412c-b6d6-bcef0f428979"
+      ],
+      "texture_downscale": {
+        "rock_crab_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "rock_crab_3d_model_normal.png": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "rock_crab_3d_model_rm.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "rock_crab_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "rock_crab_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "rock_crab_3d_model_rm_metallic",
+        "rock_crab_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 13500,
+      "vertices": 11727
+    },
+    "checks": [
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 15000,
+        "value": 13500
+      },
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 7.0,
+        "value": 7.0
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -3.8051,
+          -3.851,
+          0.0
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 13500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 15000,
+        "value": 13500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:rock_crab_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:rock_crab_3d_model_normal.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:rock_crab_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:rock_crab_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 7.0,
+        "value": 7.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_1a2f1e17-cadb-412c-b6d6-bcef0f428979"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_1a2f1e17-cadb-412c-b6d6-bcef0f428979"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        7.610152244567871,
+        7.701997518539429,
+        7.0000011042443475
+      ],
+      "geometry_max_m": [
+        3.8050761222839355,
+        3.850999355316162,
+        7.000000476837158
+      ],
+      "geometry_min_m": [
+        -3.8050761222839355,
+        -3.8509981632232666,
+        -6.274071893130895e-07
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_1a2f1e17-cadb-412c-b6d6-bcef0f428979"
+      ],
+      "textures": 4,
+      "triangles": 13500,
+      "vertices": 11727
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 13500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 15000,
+        "value": 13500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:rock_crab_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:rock_crab_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:rock_crab_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:rock_crab_3d_model_normal.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 7.0,
+        "value": 7.0000011042443475
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          5.960464477539062e-07,
+          -6.274071893130895e-07
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_1a2f1e17-cadb-412c-b6d6-bcef0f428979"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_1a2f1e17-cadb-412c-b6d6-bcef0f428979"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 13500,
+        "value": 13500
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          7.610152244567871,
+          7.701996326446533,
+          7.0
+        ],
+        "value": [
+          7.610152244567871,
+          7.701997518539429,
+          7.0000011042443475
+        ]
+      }
+    ],
+    "fbx_sha256": "22bcab5e117f78b3c6c73f34b9b470cd0bc3eabfc5c132aa17a1073c98709eea",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/blender_process/96bac4cf94aa46479eb8406686dbbb10/textures/texture_00.png": "9d7a269976a4741a48d0f742fcda8a3177462571b36a11bbcdb33f30a15a447f",
+      "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/blender_process/96bac4cf94aa46479eb8406686dbbb10/textures/texture_01.png": "e111c319b5c22634cf7e38ac2c50b7950d97fde571bd2f4ff9e4cc1e312049c0",
+      "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/blender_process/96bac4cf94aa46479eb8406686dbbb10/textures/texture_02.png": "63b9b9221c780d9611e33f6fd382c2177424d5d0b27fbd4379ed11b1f90539f0",
+      "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/blender_process/96bac4cf94aa46479eb8406686dbbb10/textures/texture_03.png": "c2bc8aa66f6a6d0eabc165b6ba02f6acca9c87b2ea73d8ec5bef592aa8e2f706",
+      "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/blender_process/96bac4cf94aa46479eb8406686dbbb10/textures/rock_crab_3d_model_rm_metallic_smoothness.png": "464ed44e66ab6571cfa06dea2e8de32a83b0a99e7740f369d0f9b3ecdafd97af"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "35a3034eeb6b55dc8661047f55d5a8ab905ba8b5f2935a6ae0fb48998ea54939",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The 13500-triangle mesh keeps the brood mother monumental: the hill-like ridged rock shell, both serrated pincers, amber eyes, many spiked walking legs and the pale belly all read at the frozen budget.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "eb4a38e6ed180fc8c8be0263f1b4a4abcd2d64e4e2ead4346b78c6320f77f376"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The source was normalised to forward -Y with the feet-centred pivot; the report records height 7.0 m and the FBX check passed the export orientation and pivot.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "eab8cef5cfce8fc06f98b9f400abb919fc52a3fc980496ea5de94e4efadc3e9e"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Feet-centre pivot with the measured height 7.0 m; the static boss stands on the ground plane with the pivot at origin.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "eab8cef5cfce8fc06f98b9f400abb919fc52a3fc980496ea5de94e4efadc3e9e"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "Static-prototype scope: the shell, pincers, many legs and belly remain distinct volumes with clean islands, so the geometry is sound for the authorized static delivery; no skinned chain is claimed for this non-humanoid boss.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "eab8cef5cfce8fc06f98b9f400abb919fc52a3fc980496ea5de94e4efadc3e9e"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "Static-prototype scope: this revision declares rig none with no clips, so there is no skinned deformation to audit; the operator authorized static delivery for the six non-humanoid creatures and this boss is a fixed distance-based encounter. The check is recorded as not-applicable-pass for this scope, not as a skinned rig claim.",
+        "evidence": "MODEL_REVIEW-deformation.json",
+        "sha256": "eab8cef5cfce8fc06f98b9f400abb919fc52a3fc980496ea5de94e4efadc3e9e"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "No rig, no clips and no moving parts: the report lists a single mesh node and no armature, so the static boss has nothing that can detach or animate.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "eab8cef5cfce8fc06f98b9f400abb919fc52a3fc980496ea5de94e4efadc3e9e"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Dark ridged rock shell, serrated pincers and amber eyes with a pale glowing belly, painted ink-outline detail matching the coastal boss reference set.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "eb4a38e6ed180fc8c8be0263f1b4a4abcd2d64e4e2ead4346b78c6320f77f376"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 texture maps (base, normal, metallic, roughness) after the metallic-roughness split; the rock shell and belly render with their painted finish rather than an untextured grey mesh.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "eab8cef5cfce8fc06f98b9f400abb919fc52a3fc980496ea5de94e4efadc3e9e"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/model_review/0b2594c45cf043afb0f5e53df4a3962f/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/model_review/0b2594c45cf043afb0f5e53df4a3962f/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/model_review/0b2594c45cf043afb0f5e53df4a3962f/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/model_review/0b2594c45cf043afb0f5e53df4a3962f/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/model_review/0b2594c45cf043afb0f5e53df4a3962f/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/model_review/0b2594c45cf043afb0f5e53df4a3962f/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/model_review/0b2594c45cf043afb0f5e53df4a3962f/evidence-06.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/model_review/0b2594c45cf043afb0f5e53df4a3962f/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/model/inbox/raw_model.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/blender_process/96bac4cf94aa46479eb8406686dbbb10/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/blender_process/96bac4cf94aa46479eb8406686dbbb10/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/fbx_check/7a972c8c08854214bdde0876b3e9f414/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/fbx_check/7a972c8c08854214bdde0876b3e9f414/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/blender_process/96bac4cf94aa46479eb8406686dbbb10/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/blender_process/96bac4cf94aa46479eb8406686dbbb10/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/blender_process/96bac4cf94aa46479eb8406686dbbb10/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/blender_process/96bac4cf94aa46479eb8406686dbbb10/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/blender_process/96bac4cf94aa46479eb8406686dbbb10/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e7d78b2da2bd44b9a05ea394db681883/blender_process/96bac4cf94aa46479eb8406686dbbb10/textures/rock_crab_3d_model_rm_metallic_smoothness.png"
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "asset_id": "vfx_rune_corrosion",
+  "revision": "batch4-3",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "7e0605e1a24e430abfebbcfc6b1b263737cac33fec772dfbc73617ea16e609cc",
+    "references/01-side.jpeg": "3e01955a0a8b195ae49df8e6ef5b63779da0953aca38868748d36fed0a20383c",
+    "references/02-back.jpeg": "2985302be848551483f220c07e8d7b7cfcf95a6bb5796aeb87327aaa631b6af4",
+    "raw_model/00-4439e40c82944cb1ae000d83777bfce2-62fb2f370a65f9c500b41d7f66c3dc74ff098cc80efbef299622d58cfee6dc28.glb": "62fb2f370a65f9c500b41d7f66c3dc74ff098cc80efbef299622d58cfee6dc28",
+    "blend/00-asset.blend": "72a32ad1a0dca13f429d4deede3b000904d6d6399b48f63ccc97f6c6cca3c044",
+    "preview/00-preview.png": "b16b03c0e01fe6a8d0137a3aa2ae6a4ed421f8c4b1d4eb0ebace68cb67fab10d",
+    "reimport_report/00-report.json": "80b7eb2eea9f288a778c361f99cc05a9fa701f59c8f3417478fe4af7aa844e5e",
+    "reimport_report/01-blender.log": "ff0a0fb032a4969d8185e261a2a7ed4c399d618510c6a12286b4d4e73658817c",
+    "delivery/model.fbx": "7adba3fe528cb46979be84e26abf57dba08d35f035528c8c21a69d91fe117922",
+    "delivery/textures/texture_00.png": "b9204b755bffaf807c21a0f7b0c53fb6b048be026c10ed14a705d5316219f0ee"
+  },
+  "contract_sha256": "fb08f1f5c846ef4ce1f357161965c1723c6275c2ddae7859a75509aa5cae637d",
+  "specification": {
+    "asset_id": "vfx_rune_corrosion",
+    "revision": "batch4-3",
+    "asset_type": "prop",
+    "name": "Rune corrosion patch",
+    "use": "skill ground decal",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "rune",
+      "corrosion",
+      "patch"
+    ],
+    "generation": {
+      "description": "A round ground decal of dark purple bubbling corrosion with a ragged edge, small raised blisters across the surface and a faint rune mark at the centre. One patch only, no ground texture, no character, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: draw it as 2D cartoon art, not a 3D render. Every blister is a flat ring: a dark purple circle with a lighter flat interior and one small white highlight dot, all outlined in near-black ink. The base patch is two or three flat purple tones with an ink contour, no sphere shading, no gradients, no soft shadows and no glossy highlights. Round patch, ragged edge, faint pale rune mark at the centre. One patch only, plain background, no ground texture, no character, no readable text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA round ground decal of dark purple bubbling corrosion with a ragged edge, small raised blisters across the surface and a faint rune mark at the centre. One patch only, no ground texture, no character, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: draw it as 2D cartoon art, not a 3D render. Every blister is a flat ring: a dark purple circle with a lighter flat interior and one small white highlight dot, all outlined in near-black ink. The base patch is two or three flat purple tones with an ink contour, no sphere shading, no gradients, no soft shadows and no glossy highlights. Round patch, ragged edge, faint pale rune mark at the centre. One patch only, plain background, no ground texture, no character, no readable text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA round ground decal of dark purple bubbling corrosion with a ragged edge, small raised blisters across the surface and a faint rune mark at the centre. One patch only, no ground texture, no character, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: draw it as 2D cartoon art, not a 3D render. Every blister is a flat ring: a dark purple circle with a lighter flat interior and one small white highlight dot, all outlined in near-black ink. The base patch is two or three flat purple tones with an ink contour, no sphere shading, no gradients, no soft shadows and no glossy highlights. Round patch, ragged edge, faint pale rune mark at the centre. One patch only, plain background, no ground texture, no character, no readable text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA round ground decal of dark purple bubbling corrosion with a ragged edge, small raised blisters across the surface and a faint rune mark at the centre. One patch only, no ground texture, no character, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: draw it as 2D cartoon art, not a 3D render. Every blister is a flat ring: a dark purple circle with a lighter flat interior and one small white highlight dot, all outlined in near-black ink. The base patch is two or three flat purple tones with an ink contour, no sphere shading, no gradients, no soft shadows and no glossy highlights. Round patch, ragged edge, faint pale rune mark at the centre. One patch only, plain background, no ground texture, no character, no readable text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 1500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.5
+    },
+    "unity_use": "skill ground decal",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "62fb2f370a65f9c500b41d7f66c3dc74ff098cc80efbef299622d58cfee6dc28",
+    "transport": "download",
+    "remote": "/workspace/generate/a0cc62c9-6cd4-49a4-92cb-01376ce7f1af",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA round ground decal of dark purple bubbling corrosion with a ragged edge, small raised blisters across the surface and a faint rune mark at the centre. One patch only, no ground texture, no character, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: draw it as 2D cartoon art, not a 3D render. Every blister is a flat ring: a dark purple circle with a lighter flat interior and one small white highlight dot, all outlined in near-black ink. The base patch is two or three flat purple tones with an ink contour, no sphere shading, no gradients, no soft shadows and no glossy highlights. Round patch, ragged edge, faint pale rune mark at the centre. One patch only, plain background, no ground texture, no character, no readable text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/f088529d9d83494ab95c122fa3ce7496/reference-metrics.json",
+    "base": {
+      "operation_id": "8ea0a18098d1497898049ffaae80c473",
+      "remote": "feed:1c0088a6007d4018"
+    },
+    "multiview": {
+      "operation_id": "adb4b7e9891b4d8186d45ec582c0c442",
+      "remote": "multiview:feed:1c0088a6007d4018",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/a0cc62c9-6cd4-49a4-92cb-01376ce7f1af",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "8ea0a18098d1497898049ffaae80c473",
+      "job_id": "job_8d1ea42020c74556afe3190de6853812",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/cd394a4d937f43c399f8f9501a332911/attachments-base.png",
+          "screenshot_sha256": "3cfe236506885eae2f2491acb5793d01c07d7adef69ebab6c9fa929bafe12009"
+        },
+        "attachment_evidence_sha256": "36bc3ef3af567b9cf441438ab0a05f80225ee1169facc190299ff823507c9d9d",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA round ground decal of dark purple bubbling corrosion with a ragged edge, small raised blisters across the surface and a faint rune mark at the centre. One patch only, no ground texture, no character, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Third revision: draw it as 2D cartoon art, not a 3D render. Every blister is a flat ring: a dark purple circle with a lighter flat interior and one small white highlight dot, all outlined in near-black ink. The base patch is two or three flat purple tones with an ink contour, no sphere shading, no gradients, no soft shadows and no glossy highlights. Round patch, ragged edge, faint pale rune mark at the centre. One patch only, plain background, no ground texture, no character, no readable text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A round ground decal of dark purple bubbling corrosion with a ragged edge, small",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "c4a585bb9d8762e2eb4fcf858a8f157c47b9fa4c1e9d6a630831ceb53c2809f7",
+      "intent_utc": "2026-12-13T18:39:21.937147+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/cd394a4d937f43c399f8f9501a332911/before-base.json",
+      "remote": "feed:1c0088a6007d4018",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/d01ec988cc0b41129f98507be3a22ee4/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "adb4b7e9891b4d8186d45ec582c0c442",
+      "job_id": "job_8d1ea42020c74556afe3190de6853812",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:1c0088a6007d4018",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.13 10:16": 1,
+          "2026.12.13 10:03": 1,
+          "2026.12.13 09:27": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/inbox/front.jpeg",
+            "sha256": "7e0605e1a24e430abfebbcfc6b1b263737cac33fec772dfbc73617ea16e609cc",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/inbox/side.jpeg",
+            "sha256": "3e01955a0a8b195ae49df8e6ef5b63779da0953aca38868748d36fed0a20383c",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/inbox/back.jpeg",
+            "sha256": "2985302be848551483f220c07e8d7b7cfcf95a6bb5796aeb87327aaa631b6af4",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "c4a585bb9d8762e2eb4fcf858a8f157c47b9fa4c1e9d6a630831ceb53c2809f7",
+      "intent_utc": "2026-12-14T02:20:14.937877+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/d01ec988cc0b41129f98507be3a22ee4/before-multiview.json",
+      "remote": "multiview:feed:1c0088a6007d4018",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/2a6d76bac9684604801810ad6212fb56/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "4439e40c82944cb1ae000d83777bfce2",
+      "job_id": "job_8d1ea42020c74556afe3190de6853812",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/inbox/front.jpeg": "7e0605e1a24e430abfebbcfc6b1b263737cac33fec772dfbc73617ea16e609cc"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/1822343b-aa6c-467a-98f2-b27754e02626",
+          "/workspace/generate/2999148c-2f47-4e8e-8d4c-7a0ee59127e7",
+          "/workspace/generate/2e8df997-aad6-4d02-b697-54d475a54130",
+          "/workspace/generate/32b06b56-d1fa-4173-a0c2-eaefad293212",
+          "/workspace/generate/3a97db6c-3b02-4df6-a96d-8db915e6735c",
+          "/workspace/generate/62546e24-a506-4dd4-91de-498cb3ff2c63",
+          "/workspace/generate/6c428c1f-beeb-4e72-8da9-465d50afd3fa",
+          "/workspace/generate/7b4c0599-9cc2-4d9e-b0fa-969e46b16dce",
+          "/workspace/generate/7c902036-42e1-4fc8-9580-3dbcad7610d4",
+          "/workspace/generate/9029f831-db71-437f-abdf-c7b18661fd14",
+          "/workspace/generate/923ff600-817d-4fc6-8dd9-29508fb6d991",
+          "/workspace/generate/92c56f85-a205-4cfd-84cc-5d5b0858bf78",
+          "/workspace/generate/965f1497-381f-4157-adca-fe63eea6fb82",
+          "/workspace/generate/a9f277db-e8bd-4fbe-b31b-e4e217fda360",
+          "/workspace/generate/aab9615e-625b-490a-8d10-c49df40e2eb1",
+          "/workspace/generate/bdf6a836-b68e-40cc-a07a-fb214963353f",
+          "/workspace/generate/bf9164a9-5df9-4986-b418-43688c29b3ff",
+          "/workspace/generate/cbe55c63-5431-4685-bb85-25ea8d67fdba",
+          "/workspace/generate/ed5fec37-0786-4f44-afad-1cf662d7491c",
+          "/workspace/generate/f0843b13-ad69-49d2-8876-caa271f6eb33",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "dcaaf7a53d3ab0afd6c5d2fdca508d8500b2b11c181af59b1f3f2fbff1f52d0d",
+      "intent_utc": "2026-12-14T02:25:52.602249+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/model/d796347062384809942e9ca66cec7c3d/before-model.json",
+      "remote": "/workspace/generate/a0cc62c9-6cd4-49a4-92cb-01376ce7f1af",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/model/d796347062384809942e9ca66cec7c3d/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/model/inbox/4439e40c82944cb1ae000d83777bfce2-62fb2f370a65f9c500b41d7f66c3dc74ff098cc80efbef299622d58cfee6dc28.glb",
+        "sha256": "62fb2f370a65f9c500b41d7f66c3dc74ff098cc80efbef299622d58cfee6dc28"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 1350,
+        "before": 9038,
+        "ratio": 0.14937
+      },
+      "dims_m": [
+        1.4936974048614502,
+        1.5,
+        0.2852288633584976
+      ],
+      "geometry_max_m": [
+        0.7468487024307251,
+        0.75,
+        0.1426144391298294
+      ],
+      "geometry_min_m": [
+        -0.7468487024307251,
+        -0.75,
+        -0.1426144242286682
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "a5776355_7b35_43b8_9213_4ffd4b6c3ef3"
+      ],
+      "texture_downscale": {
+        "purple_magical_puddle_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 1350,
+      "vertices": 2588
+    },
+    "checks": [
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 1500,
+        "value": 1350
+      },
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 1.5,
+        "value": 1.5
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.7468,
+          -0.75,
+          -0.1426
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1350
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 1500,
+        "value": 1350
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:purple_magical_puddle_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.5,
+        "value": 1.5
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          7.450580596923828e-09
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "a5776355_7b35_43b8_9213_4ffd4b6c3ef3"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "a5776355_7b35_43b8_9213_4ffd4b6c3ef3"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.4936974048614502,
+        1.5,
+        0.2852291017770767
+      ],
+      "geometry_max_m": [
+        0.7468487024307251,
+        0.75,
+        0.14261455833911896
+      ],
+      "geometry_min_m": [
+        -0.7468487024307251,
+        -0.75,
+        -0.14261454343795776
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "a5776355_7b35_43b8_9213_4ffd4b6c3ef3"
+      ],
+      "textures": 1,
+      "triangles": 1350,
+      "vertices": 2588
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1350
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 1500,
+        "value": 1350
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:purple_magical_puddle_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.5,
+        "value": 1.5
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          7.450580596923828e-09
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "a5776355_7b35_43b8_9213_4ffd4b6c3ef3"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "a5776355_7b35_43b8_9213_4ffd4b6c3ef3"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 1350,
+        "value": 1350
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.4936974048614502,
+          1.5,
+          0.2852288633584976
+        ],
+        "value": [
+          1.4936974048614502,
+          1.5,
+          0.2852291017770767
+        ]
+      }
+    ],
+    "fbx_sha256": "7adba3fe528cb46979be84e26abf57dba08d35f035528c8c21a69d91fe117922",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/blender_process/2807598b182f438c88a173d7b7d5e142/textures/texture_00.png": "b9204b755bffaf807c21a0f7b0c53fb6b048be026c10ed14a705d5316219f0ee"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "192d0ebf33eb3129b9d49a772ea0284a48b424a1d4daac202cb56f6698737cb3",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one round corrosion patch: a flat purple disc with a ragged edge, scattered blister rings and the pale rune mark at the centre. The outline closes around the patch.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "b16b03c0e01fe6a8d0137a3aa2ae6a4ed421f8c4b1d4eb0ebace68cb67fab10d"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The blister face points up as the decal side, matching the accepted front reference. Reimport names RootNode plus one mesh.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "80b7eb2eea9f288a778c361f99cc05a9fa701f59c8f3417478fe4af7aa844e5e"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports a symmetric bounding box about the origin (1.49 x 1.50 x 0.29 m), so the patch can be laid on the ground without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "80b7eb2eea9f288a778c361f99cc05a9fa701f59c8f3417478fe4af7aa844e5e"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 1350 triangles inside the 1500 budget and a 1.5 m footprint, so it works as a placeable corrosion decal.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "f116cc53653b209f9a69028764ed98e233679cef72b7eca5bf758376adb06190"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Flat purple facets with dark contours and outlined blisters follow the cartoon reference; the rune stays a pale painted mark and no glossy render is baked in.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "b16b03c0e01fe6a8d0137a3aa2ae6a4ed421f8c4b1d4eb0ebace68cb67fab10d"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture (1024x1024, downscaled from 8192) is present, UV-mapped and shared by the single material; the purple tones, blisters and rune mark read on the mesh with no white voids on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "b9204b755bffaf807c21a0f7b0c53fb6b048be026c10ed14a705d5316219f0ee"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/model_review/993825d6e9934d038ccee51288a86078/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/model_review/993825d6e9934d038ccee51288a86078/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/model_review/993825d6e9934d038ccee51288a86078/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/model_review/993825d6e9934d038ccee51288a86078/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/model_review/993825d6e9934d038ccee51288a86078/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/model_review/993825d6e9934d038ccee51288a86078/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/model/inbox/4439e40c82944cb1ae000d83777bfce2-62fb2f370a65f9c500b41d7f66c3dc74ff098cc80efbef299622d58cfee6dc28.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/blender_process/2807598b182f438c88a173d7b7d5e142/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/blender_process/2807598b182f438c88a173d7b7d5e142/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/fbx_check/366cfc05d6214567aa395e815072091a/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/fbx_check/366cfc05d6214567aa395e815072091a/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/blender_process/2807598b182f438c88a173d7b7d5e142/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_8d1ea42020c74556afe3190de6853812/blender_process/2807598b182f438c88a173d7b7d5e142/textures/texture_00.png"
+  ]
+}

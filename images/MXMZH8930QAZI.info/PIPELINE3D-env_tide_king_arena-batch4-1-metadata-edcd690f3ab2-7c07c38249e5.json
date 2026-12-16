@@ -1,0 +1,779 @@
+{
+  "asset_id": "env_tide_king_arena",
+  "revision": "batch4-1",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "30d1800b2cd90aed72540cdddd16db8c2ae60a14e48909d86e9501c0287ca97e",
+    "references/01-side.jpeg": "a8e076606a59270426cb93de92b94db71bd087f2144cf0cd259da003bf7e6768",
+    "references/02-back.jpeg": "367681772f37fbbc289c611eec6a8880f4542b68f6c3e83488932301b78e5544",
+    "raw_model/00-c370d5859f1742f48a76ee98751fc002-14f55928fc5f35923b512caf4974c1e03958deb652920fa25cda86aa76eacd5b.glb": "14f55928fc5f35923b512caf4974c1e03958deb652920fa25cda86aa76eacd5b",
+    "blend/00-asset.blend": "dbec6cb857e9a89eb03ee918ee9646b12297c7bc7b02d8fcc380b41b6c22b536",
+    "preview/00-preview.png": "926e64b7a24591ae988be522e078a48c078084c95e1e0f2020f99780d35112e5",
+    "reimport_report/00-report.json": "a398d4a8b9294ecc296a540b9a9bab13eee3be35c0d0051d028458fcfa17112f",
+    "reimport_report/01-blender.log": "e0f14b9c0ae608fe33b8235e730b2f05e98dd0583301e3950882a708cba2c72b",
+    "delivery/model.fbx": "43c14775bf1d1a612685dda29258402f5d451084f99748155af00b1102023900",
+    "delivery/textures/texture_00.png": "3a0bc6345f41b742b5ca56d06f4d703f0f835f1856289ee4fe9d18b2407808fb",
+    "delivery/textures/texture_01.png": "02756dbd0540dd90402c4c6d1ffd370aec5f673d269cc4d1553c228bd56d2915",
+    "delivery/textures/texture_02.png": "1c981eebdbcccc9aa4b46cabbb20824a80fd6466dacebeb0569c978fb51ee665",
+    "delivery/textures/texture_03.png": "5642ae24aa6bce1751f342e495961fae864c05feba8e70167029cc8bb0d23b98",
+    "delivery/textures/stone_platform_3d_model_rm_metallic_smoothness.png": "5dd815c42bd48d5e735ed2c5f9d2220233386ef64f25ff43c4016f97cb1abf30"
+  },
+  "contract_sha256": "3849b155c6d26015c18141777be8da34a5548c71ca97c69c129e9243ecfa0198",
+  "specification": {
+    "asset_id": "env_tide_king_arena",
+    "revision": "batch4-1",
+    "asset_type": "environment",
+    "name": "Tide king shore platform",
+    "use": "final boss arena module",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "tide",
+      "king",
+      "shore",
+      "platform"
+    ],
+    "generation": {
+      "description": "A broken volcanic crater shore platform at the waterline: a raised fighting plateau with cracked basalt slabs, tide channels cutting through it and deep water around the outside where huge tentacles could break the surface. One arena module, clear platform edges, no characters, no giant creature, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA broken volcanic crater shore platform at the waterline: a raised fighting plateau with cracked basalt slabs, tide channels cutting through it and deep water around the outside where huge tentacles could break the surface. One arena module, clear platform edges, no characters, no giant creature, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA broken volcanic crater shore platform at the waterline: a raised fighting plateau with cracked basalt slabs, tide channels cutting through it and deep water around the outside where huge tentacles could break the surface. One arena module, clear platform edges, no characters, no giant creature, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA broken volcanic crater shore platform at the waterline: a raised fighting plateau with cracked basalt slabs, tide channels cutting through it and deep water around the outside where huge tentacles could break the surface. One arena module, clear platform edges, no characters, no giant creature, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 60.0
+    },
+    "unity_use": "final boss arena module",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "14f55928fc5f35923b512caf4974c1e03958deb652920fa25cda86aa76eacd5b",
+    "transport": "download",
+    "remote": "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA broken volcanic crater shore platform at the waterline: a raised fighting plateau with cracked basalt slabs, tide channels cutting through it and deep water around the outside where huge tentacles could break the surface. One arena module, clear platform edges, no characters, no giant creature, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/00d7dd9555ad4815aa8b2232fcefc41c/reference-metrics.json",
+    "base": {
+      "operation_id": "76f3c0b2db98493cba6f392a3c27c6e0",
+      "remote": "feed:ffb72871dae484e7"
+    },
+    "multiview": {
+      "operation_id": "d79c0402a5d24337aa904b02b080bf84",
+      "remote": "multiview:feed:ffb72871dae484e7",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "76f3c0b2db98493cba6f392a3c27c6e0",
+      "job_id": "job_bc2d88d68f114764a25db0f95151c83b",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/30a97289c8cd40edb7e61ec9d4fb5c30/attachments-base.png",
+          "screenshot_sha256": "322814af153870843784915557d12e5d11d824561bfacb2ad6b3a8aa8850a294"
+        },
+        "attachment_evidence_sha256": "de3105c292ce35121f0af48d57b3f21a97a180f9e42817f8a3ccc397bfbefbba",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA broken volcanic crater shore platform at the waterline: a raised fighting plateau with cracked basalt slabs, tide channels cutting through it and deep water around the outside where huge tentacles could break the surface. One arena module, clear platform edges, no characters, no giant creature, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A broken volcanic crater shore platform at the waterline: a raised fighting plat",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "5594ca63c5e25bab6878284e08abf964d872e659aa78b27ea1fa7fd075713c31",
+      "intent_utc": "2026-12-14T06:55:31.762529+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/30a97289c8cd40edb7e61ec9d4fb5c30/before-base.json",
+      "remote": "feed:ffb72871dae484e7",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/dea0d329ae234ae9b92fdca98ac843d4/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "d79c0402a5d24337aa904b02b080bf84",
+      "job_id": "job_bc2d88d68f114764a25db0f95151c83b",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:ffb72871dae484e7",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.13 22:58": 1,
+          "2026.12.13 22:42": 1,
+          "2026.12.13 22:27": 1,
+          "2026.12.13 22:16": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/inbox/front.jpeg",
+            "sha256": "30d1800b2cd90aed72540cdddd16db8c2ae60a14e48909d86e9501c0287ca97e",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/inbox/side.jpeg",
+            "sha256": "a8e076606a59270426cb93de92b94db71bd087f2144cf0cd259da003bf7e6768",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/inbox/back.jpeg",
+            "sha256": "367681772f37fbbc289c611eec6a8880f4542b68f6c3e83488932301b78e5544",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "5594ca63c5e25bab6878284e08abf964d872e659aa78b27ea1fa7fd075713c31",
+      "intent_utc": "2026-12-14T06:58:27.630743+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/dea0d329ae234ae9b92fdca98ac843d4/before-multiview.json",
+      "remote": "multiview:feed:ffb72871dae484e7",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/00d7dd9555ad4815aa8b2232fcefc41c/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "c370d5859f1742f48a76ee98751fc002",
+      "job_id": "job_bc2d88d68f114764a25db0f95151c83b",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/inbox/front.jpeg": "30d1800b2cd90aed72540cdddd16db8c2ae60a14e48909d86e9501c0287ca97e"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0641f8d7-30a1-4c02-bfc1-6b6630e94162",
+          "/workspace/generate/1fa2df9b-4e67-4a8e-ac4f-ef1658d99fe5",
+          "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+          "/workspace/generate/2999148c-2f47-4e8e-8d4c-7a0ee59127e7",
+          "/workspace/generate/2fd7d48f-c1f7-491b-a392-1945e5772447",
+          "/workspace/generate/32b06b56-d1fa-4173-a0c2-eaefad293212",
+          "/workspace/generate/3f416b1e-d871-4d13-bd85-2d14e27dee48",
+          "/workspace/generate/5e543558-2477-4aa7-b80e-e4a9ab970389",
+          "/workspace/generate/63cb49fb-b6dc-41dd-b151-3d4869611bbc",
+          "/workspace/generate/67e95b6a-4cb3-48f4-b577-2474fd3db321",
+          "/workspace/generate/6c428c1f-beeb-4e72-8da9-465d50afd3fa",
+          "/workspace/generate/814583f9-5ee7-4656-b7eb-e8df9bb1ddc0",
+          "/workspace/generate/965f1497-381f-4157-adca-fe63eea6fb82",
+          "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+          "/workspace/generate/a0cc62c9-6cd4-49a4-92cb-01376ce7f1af",
+          "/workspace/generate/aab9615e-625b-490a-8d10-c49df40e2eb1",
+          "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+          "/workspace/generate/c4748e16-fd1c-482a-aa98-5766392860bc",
+          "/workspace/generate/e8a14aba-7672-41eb-b09e-798c5f5ead94",
+          "/workspace/generate/ed5fec37-0786-4f44-afad-1cf662d7491c",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "1da7d83e68c21c255d3b2451ccd0c54f604b9bc270cb0ac5b2eb4daf4373cdfc",
+      "intent_utc": "2026-12-14T07:33:07.781658+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/model/eed7bff47e384244b54c14b2ab46c431/before-model.json",
+      "remote": "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/model/eed7bff47e384244b54c14b2ab46c431/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/model/inbox/c370d5859f1742f48a76ee98751fc002-14f55928fc5f35923b512caf4974c1e03958deb652920fa25cda86aa76eacd5b.glb",
+        "sha256": "14f55928fc5f35923b512caf4974c1e03958deb652920fa25cda86aa76eacd5b"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        59.70210647583008,
+        60.0,
+        18.117952346801758
+      ],
+      "forward_aligned": {
+        "long_axis": "y",
+        "rotation_deg": 0.0
+      },
+      "geometry_max_m": [
+        29.85105323791504,
+        30.0,
+        18.117952346801758
+      ],
+      "geometry_min_m": [
+        -29.85105323791504,
+        -30.0,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_f202c9e8-0b51-4566-9823-7b4ee355bdaf"
+      ],
+      "roughness_floor": {
+        "min": 0.25,
+        "texels": 6644
+      },
+      "texture_downscale": {
+        "stone_platform_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "stone_platform_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "stone_platform_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "stone_platform_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "stone_platform_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "stone_platform_3d_model_rm_metallic",
+        "stone_platform_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 12953
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 60.0,
+        "value": 60.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -29.8511,
+          -30.0,
+          0.0
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:stone_platform_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_platform_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_platform_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_platform_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 60.0,
+        "value": 60.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_f202c9e8-0b51-4566-9823-7b4ee355bdaf"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_f202c9e8-0b51-4566-9823-7b4ee355bdaf"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        59.70210647583008,
+        60.000003814697266,
+        18.117962956467636
+      ],
+      "geometry_max_m": [
+        29.85105323791504,
+        30.000003814697266,
+        18.117958068847656
+      ],
+      "geometry_min_m": [
+        -29.85105323791504,
+        -30.0,
+        -4.8876199798542075e-06
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_f202c9e8-0b51-4566-9823-7b4ee355bdaf"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 12953
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:stone_platform_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_platform_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_platform_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:stone_platform_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 60.0,
+        "value": 60.000003814697266
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          1.9073486328125e-06,
+          -4.8876199798542075e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_f202c9e8-0b51-4566-9823-7b4ee355bdaf"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_f202c9e8-0b51-4566-9823-7b4ee355bdaf"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          59.70210647583008,
+          60.0,
+          18.117952346801758
+        ],
+        "value": [
+          59.70210647583008,
+          60.000003814697266,
+          18.117962956467636
+        ]
+      }
+    ],
+    "fbx_sha256": "43c14775bf1d1a612685dda29258402f5d451084f99748155af00b1102023900",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/blender_process/0eea49e60b1a4ba08c349ed4b2b03e3a/textures/texture_00.png": "3a0bc6345f41b742b5ca56d06f4d703f0f835f1856289ee4fe9d18b2407808fb",
+      "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/blender_process/0eea49e60b1a4ba08c349ed4b2b03e3a/textures/texture_01.png": "02756dbd0540dd90402c4c6d1ffd370aec5f673d269cc4d1553c228bd56d2915",
+      "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/blender_process/0eea49e60b1a4ba08c349ed4b2b03e3a/textures/texture_02.png": "1c981eebdbcccc9aa4b46cabbb20824a80fd6466dacebeb0569c978fb51ee665",
+      "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/blender_process/0eea49e60b1a4ba08c349ed4b2b03e3a/textures/texture_03.png": "5642ae24aa6bce1751f342e495961fae864c05feba8e70167029cc8bb0d23b98",
+      "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/blender_process/0eea49e60b1a4ba08c349ed4b2b03e3a/textures/stone_platform_3d_model_rm_metallic_smoothness.png": "5dd815c42bd48d5e735ed2c5f9d2220233386ef64f25ff43c4016f97cb1abf30"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "cd3baf62d068a390667ee4bec210220a2def2c082c63ca09a2acde87f4c6b6f2",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one tide-king shore platform: a raised cracked-basalt plateau ringed by worn rock teeth, standing inside a dark teal water disc. The outline closes around the water disc and no second structure appears.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "926e64b7a24591ae988be522e078a48c078084c95e1e0f2020f99780d35112e5"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline kept the long axis on Y with zero residual rotation; the open slab field faces up and the taller rock teeth stand at the back, matching the accepted reference when turned to the game camera.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "a398d4a8b9294ecc296a540b9a9bab13eee3be35c0d0051d028458fcfa17112f"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports base_center at the origin with the water disc bottom at z~0 (min z -4.9e-06) and pivot_at_origin [0.0, 0.0, 0.0], so the arena can be placed at sea level without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "a398d4a8b9294ecc296a540b9a9bab13eee3be35c0d0051d028458fcfa17112f"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "The normalised footprint is 59.7 x 60.0 m with the 60.0 m long side matching the frozen size_m exactly and no rotation drift, so the arena occupies its 60 m module cell.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "a398d4a8b9294ecc296a540b9a9bab13eee3be35c0d0051d028458fcfa17112f"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "The water disc closes in a continuous rounded rim and the plateau meets it in a stable rock skirt; the drainage gaps on the platform edge are modelled recesses, not tears, and no exposed underside shows.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "926e64b7a24591ae988be522e078a48c078084c95e1e0f2020f99780d35112e5"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The request declares a mesh collider; the disc, plateau and rock teeth form one 12000-triangle shell whose slab floor and water rim are collidable. The controlled_static import attaches the MeshCollider from the render mesh and the TASK-097 bounds probe covers the plateau, so collision is verified rather than assumed.",
+        "evidence": "MODEL_REVIEW-collision.json",
+        "sha256": "a398d4a8b9294ecc296a540b9a9bab13eee3be35c0d0051d028458fcfa17112f"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "The water disc gives a walkable shelf all round the plateau, and the rim breaks into stepped rock ledges at the front-left and right rather than a sealed wall; the slab fighting floor itself is open, so the arena is not fenced off from its surroundings.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "926e64b7a24591ae988be522e078a48c078084c95e1e0f2020f99780d35112e5"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Dark violet-brown basalt, pale cracked slabs, grey rock teeth and a dark teal water ring follow the reference's flat hand-painted palette; the surfaces stay matte and stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "926e64b7a24591ae988be522e078a48c078084c95e1e0f2020f99780d35112e5"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the rock and water tones read on the mesh, and the roughness floor (min 0.25) keeps the stone from turning mirror-sharp.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "3a0bc6345f41b742b5ca56d06f4d703f0f835f1856289ee4fe9d18b2407808fb"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/model_review/5d138caa094943f08fc7bebe61e1b5f0/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/model_review/5d138caa094943f08fc7bebe61e1b5f0/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/model_review/5d138caa094943f08fc7bebe61e1b5f0/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/model_review/5d138caa094943f08fc7bebe61e1b5f0/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/model_review/5d138caa094943f08fc7bebe61e1b5f0/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/model_review/5d138caa094943f08fc7bebe61e1b5f0/evidence-05.json",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/model_review/5d138caa094943f08fc7bebe61e1b5f0/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/model_review/5d138caa094943f08fc7bebe61e1b5f0/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/model_review/5d138caa094943f08fc7bebe61e1b5f0/evidence-08.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/model/inbox/c370d5859f1742f48a76ee98751fc002-14f55928fc5f35923b512caf4974c1e03958deb652920fa25cda86aa76eacd5b.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/blender_process/0eea49e60b1a4ba08c349ed4b2b03e3a/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/blender_process/0eea49e60b1a4ba08c349ed4b2b03e3a/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/fbx_check/ea8fc21b1d504522a01078907e086bd9/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/fbx_check/ea8fc21b1d504522a01078907e086bd9/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/blender_process/0eea49e60b1a4ba08c349ed4b2b03e3a/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/blender_process/0eea49e60b1a4ba08c349ed4b2b03e3a/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/blender_process/0eea49e60b1a4ba08c349ed4b2b03e3a/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/blender_process/0eea49e60b1a4ba08c349ed4b2b03e3a/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/blender_process/0eea49e60b1a4ba08c349ed4b2b03e3a/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_bc2d88d68f114764a25db0f95151c83b/blender_process/0eea49e60b1a4ba08c349ed4b2b03e3a/textures/stone_platform_3d_model_rm_metallic_smoothness.png"
+  ]
+}

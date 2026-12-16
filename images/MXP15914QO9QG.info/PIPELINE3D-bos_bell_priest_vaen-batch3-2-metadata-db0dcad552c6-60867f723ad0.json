@@ -1,0 +1,822 @@
+{
+  "asset_id": "bos_bell_priest_vaen",
+  "revision": "batch3-2",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "e4776c7cff7571aaea81b6c82ef9fe57761d2d13cd5c5774d80852e0a980aa7e",
+    "references/01-side.jpeg": "97bef4d6d10b1f38957e233f79f9c512879d8d1e4224ac845286020cb75e4980",
+    "references/02-back.jpeg": "7b6e5af941d5abb1558259a80da9fa3adb4fba9235148cd25727704d17baf21a",
+    "raw_model/00-3626461d92884276aa360798dac19298-fb950f49667157bd04fb8578ad1de79172f482700590a2f41e467912ecdcb92b.glb": "fb950f49667157bd04fb8578ad1de79172f482700590a2f41e467912ecdcb92b",
+    "blend/00-asset.blend": "42976e67c2de83ed60cef736e719581cc395a93f70b602a98eb4d9375d329f5c",
+    "preview/00-preview.png": "d86a6b85ecbb71669845d3d758536339b45aa6175630e50c84751703ebba8659",
+    "reimport_report/00-report.json": "2bf06802fec78a14aab85cf6b0d8619d46d4d7f1191c8d8f30f8fc75b60f5f2d",
+    "reimport_report/01-blender.log": "92a3d99117043e34f38099f6c1cdf3fae9ff40be8acb597438af6493d2ecdc89",
+    "delivery/model.fbx": "94f6cfcaeb2444d134f29fd8beed5d8827f1c19eec816d61fd03c910f38e5cc1",
+    "delivery/textures/tex_cloaked_hooded_monk_3d_model_basecolor.png": "dbd1a63e38d2ec1295898bafcf247ba55c2027a25e0d41b8cc40df282dd0e50e",
+    "delivery/textures/tex_cloaked_hooded_monk_3d_model_normal.png": "3f868bc6994d0768229a16663389315f722aafcacbe641b09ceeab92d84ca187",
+    "delivery/textures/tex_cloaked_hooded_monk_3d_model_rm_metallic.png": "69ad94fcfcfb68d165902d02b2389266c702c24d59da655bec79366a16d1db95",
+    "delivery/textures/tex_cloaked_hooded_monk_3d_model_rm_roughness.png": "b6c7e06ef4792c5a786160de0be3558969c280c350cf396e3582b452f663bd44"
+  },
+  "contract_sha256": "aa92af5d77baf586ac96d728207928d3a3894c4ecff4d88206d9223ea708fc1c",
+  "specification": {
+    "asset_id": "bos_bell_priest_vaen",
+    "revision": "batch3-2",
+    "asset_type": "character",
+    "name": "Bell priest Vaen the Silent",
+    "use": "boss night 15",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action camera; headgear, shoulders and weapon silhouette must read from above at 45 degrees",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "bell",
+      "priest",
+      "vaen",
+      "the",
+      "silent"
+    ],
+    "generation": {
+      "description": "A tall slender high priest in layered dark vestments edged with purple embroidery, a deep hood and a mask carved with a glowing cross-and-starburst sigil, holding a ritual bronze hand bell, sleeves hanging wide and heavy. Tall ceremonial silhouette. One figure only, no second person, no bell tower, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the tall slender high priest in layered dark vestments edged with purple embroidery, the deep hood and the mask carved with a glowing cross-and-starburst sigil, sleeves hanging wide and heavy. Draw BOTH hands EMPTY and open in a neutral A-pose, arms clear of the body, palms forward, fingers separated. No ritual hand bell, no held object of any kind. The bronze hand bell is a separate gameplay asset attached at runtime; a held bell prevents the hand bones from owning their geometry.",
+      "pose": "single figure standing in a neutral A-pose, arms clear of the body, one figure only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA tall slender high priest in layered dark vestments edged with purple embroidery, a deep hood and a mask carved with a glowing cross-and-starburst sigil, holding a ritual bronze hand bell, sleeves hanging wide and heavy. Tall ceremonial silhouette. One figure only, no second person, no bell tower, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the tall slender high priest in layered dark vestments edged with purple embroidery, the deep hood and the mask carved with a glowing cross-and-starburst sigil, sleeves hanging wide and heavy. Draw BOTH hands EMPTY and open in a neutral A-pose, arms clear of the body, palms forward, fingers separated. No ritual hand bell, no held object of any kind. The bronze hand bell is a separate gameplay asset attached at runtime; a held bell prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA tall slender high priest in layered dark vestments edged with purple embroidery, a deep hood and a mask carved with a glowing cross-and-starburst sigil, holding a ritual bronze hand bell, sleeves hanging wide and heavy. Tall ceremonial silhouette. One figure only, no second person, no bell tower, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the tall slender high priest in layered dark vestments edged with purple embroidery, the deep hood and the mask carved with a glowing cross-and-starburst sigil, sleeves hanging wide and heavy. Draw BOTH hands EMPTY and open in a neutral A-pose, arms clear of the body, palms forward, fingers separated. No ritual hand bell, no held object of any kind. The bronze hand bell is a separate gameplay asset attached at runtime; a held bell prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA tall slender high priest in layered dark vestments edged with purple embroidery, a deep hood and a mask carved with a glowing cross-and-starburst sigil, holding a ritual bronze hand bell, sleeves hanging wide and heavy. Tall ceremonial silhouette. One figure only, no second person, no bell tower, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the tall slender high priest in layered dark vestments edged with purple embroidery, the deep hood and the mask carved with a glowing cross-and-starburst sigil, sleeves hanging wide and heavy. Draw BOTH hands EMPTY and open in a neutral A-pose, arms clear of the body, palms forward, fingers separated. No ritual hand bell, no held object of any kind. The bronze hand bell is a separate gameplay asset attached at runtime; a held bell prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 15000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 2.2
+    },
+    "unity_use": "boss night 15",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "fb950f49667157bd04fb8578ad1de79172f482700590a2f41e467912ecdcb92b",
+    "transport": "download",
+    "remote": "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA tall slender high priest in layered dark vestments edged with purple embroidery, a deep hood and a mask carved with a glowing cross-and-starburst sigil, holding a ritual bronze hand bell, sleeves hanging wide and heavy. Tall ceremonial silhouette. One figure only, no second person, no bell tower, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the tall slender high priest in layered dark vestments edged with purple embroidery, the deep hood and the mask carved with a glowing cross-and-starburst sigil, sleeves hanging wide and heavy. Draw BOTH hands EMPTY and open in a neutral A-pose, arms clear of the body, palms forward, fingers separated. No ritual hand bell, no held object of any kind. The bronze hand bell is a separate gameplay asset attached at runtime; a held bell prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/20fa1e3a6cea4506955a7270d7145578/reference-metrics.json",
+    "base": {
+      "operation_id": "24cf23bbc85a426fb4b420854a830df4",
+      "remote": "feed:8eda962e8efb4a8c"
+    },
+    "multiview": {
+      "operation_id": "aa300f4167494038a1d96b2ae1add238",
+      "remote": "multiview:feed:8eda962e8efb4a8c",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "24cf23bbc85a426fb4b420854a830df4",
+      "job_id": "job_e316e62fd44a4002970c7db3a02ce15c",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/943b5d239d484ae7aafb2884de39ad05/attachments-base.png",
+          "screenshot_sha256": "c310fcd6777e9f9fa86cfa67083da56d4810b4d5fe589e0b072eb461bac6f57b"
+        },
+        "attachment_evidence_sha256": "4fe3d986483776a9045b1f64bd5886739c36b36595531e63dd7f2f4d29335b74",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA tall slender high priest in layered dark vestments edged with purple embroidery, a deep hood and a mask carved with a glowing cross-and-starburst sigil, holding a ritual bronze hand bell, sleeves hanging wide and heavy. Tall ceremonial silhouette. One figure only, no second person, no bell tower, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the tall slender high priest in layered dark vestments edged with purple embroidery, the deep hood and the mask carved with a glowing cross-and-starburst sigil, sleeves hanging wide and heavy. Draw BOTH hands EMPTY and open in a neutral A-pose, arms clear of the body, palms forward, fingers separated. No ritual hand bell, no held object of any kind. The bronze hand bell is a separate gameplay asset attached at runtime; a held bell prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A tall slender high priest in layered dark vestments edged with purple embroider",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "97b0bb29c4b3d4b2550717582231936cc0ced4a14c58e61001e603595383e768",
+      "intent_utc": "2026-12-15T17:44:37.465941+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/943b5d239d484ae7aafb2884de39ad05/before-base.json",
+      "remote": "feed:8eda962e8efb4a8c",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/df657bdf637d4734a4c540b9dea3d40e/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "aa300f4167494038a1d96b2ae1add238",
+      "job_id": "job_e316e62fd44a4002970c7db3a02ce15c",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:8eda962e8efb4a8c",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.15 08:48": 1,
+          "2026.12.15 04:01": 1,
+          "2026.12.15 02:21": 1,
+          "2026.12.15 01:26": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/inbox/front.jpeg",
+            "sha256": "e4776c7cff7571aaea81b6c82ef9fe57761d2d13cd5c5774d80852e0a980aa7e",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/inbox/side.jpeg",
+            "sha256": "97bef4d6d10b1f38957e233f79f9c512879d8d1e4224ac845286020cb75e4980",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/inbox/back.jpeg",
+            "sha256": "7b6e5af941d5abb1558259a80da9fa3adb4fba9235148cd25727704d17baf21a",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "97b0bb29c4b3d4b2550717582231936cc0ced4a14c58e61001e603595383e768",
+      "intent_utc": "2026-12-15T17:45:58.892194+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/df657bdf637d4734a4c540b9dea3d40e/before-multiview.json",
+      "remote": "multiview:feed:8eda962e8efb4a8c",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/9beca73ff6624af7810a19657d2970c2/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "3626461d92884276aa360798dac19298",
+      "job_id": "job_e316e62fd44a4002970c7db3a02ce15c",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/inbox/front.jpeg": "e4776c7cff7571aaea81b6c82ef9fe57761d2d13cd5c5774d80852e0a980aa7e"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/01427f86-840e-4b9e-8a98-6096adbf4583",
+          "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+          "/workspace/generate/2cd1f596-6858-4933-93a0-7b2390f48a1a",
+          "/workspace/generate/30d075bf-6583-49bf-b208-e70425fe3d6e",
+          "/workspace/generate/31adc316-f1bd-43bd-a1e4-16bebe2e82b7",
+          "/workspace/generate/38d6464a-22e5-446a-81b8-c1f5385c1e49",
+          "/workspace/generate/4784ce9d-7f35-4dcf-bc8a-d3d31702e1dc",
+          "/workspace/generate/4b2060c4-d18c-4c78-827f-b2deffc71c87",
+          "/workspace/generate/4e04a400-4c5e-43b0-acb9-fd642b7acca4",
+          "/workspace/generate/5cde0739-0cb7-4ec4-a630-c0dd84ebfbba",
+          "/workspace/generate/80d8944b-c369-48ea-b55e-5d4650967e99",
+          "/workspace/generate/877a2dc3-f6a4-43db-a132-438e63a97365",
+          "/workspace/generate/89f36866-6e86-4cf8-8e2c-8bd4711ece82",
+          "/workspace/generate/8ad830a3-88bf-45bb-a49b-debced247013",
+          "/workspace/generate/94c906af-62ef-4fc0-9949-41f4dee2c166",
+          "/workspace/generate/c82b9ef9-89e6-4f2f-94f4-64f9f058bfb3",
+          "/workspace/generate/cbd6e0f7-9a0e-4404-84b2-25a13645f292",
+          "/workspace/generate/d2f014e6-3257-4a4e-8834-9b203c8c2336",
+          "/workspace/generate/ece738e6-d235-48b6-a0e4-b60113eb10b5",
+          "/workspace/generate/f016d81b-4dbd-4377-b97c-706db07ba901",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "10477c406d3c125e970bccbf31fb6bb879d1489bf0e45942373f9d0bf33a79ee",
+      "intent_utc": "2026-12-15T17:59:29.410933+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/model/4f9f51f0670c4583a6e0821d1ed9e761/before-model.json",
+      "remote": "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/model/4f9f51f0670c4583a6e0821d1ed9e761/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/model/inbox/3626461d92884276aa360798dac19298-fb950f49667157bd04fb8578ad1de79172f482700590a2f41e467912ecdcb92b.glb",
+        "sha256": "fb950f49667157bd04fb8578ad1de79172f482700590a2f41e467912ecdcb92b"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.7695691585540771,
+        0.6284907460212708,
+        2.200000047683716
+      ],
+      "geometry_max_m": [
+        0.8847845792770386,
+        0.3142453730106354,
+        2.200000047683716
+      ],
+      "geometry_min_m": [
+        -0.8847845792770386,
+        -0.3142453730106354,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_19f3b811-5147-4d9b-a0b9-885041da0159"
+      ],
+      "texture_downscale": {
+        "cloaked_hooded_monk_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "cloaked_hooded_monk_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "cloaked_hooded_monk_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "cloaked_hooded_monk_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "cloaked_hooded_monk_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "cloaked_hooded_monk_3d_model_rm_metallic",
+        "cloaked_hooded_monk_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 14999,
+      "vertices": 12332
+    },
+    "checks": [
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 2.2,
+        "value": 2.2
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -0.8848,
+          -0.3142,
+          0.0
+        ]
+      },
+      {
+        "name": "rig_deferred",
+        "note": "skeleton, skin weights and clips are produced by the RIG stage",
+        "status": "pass",
+        "threshold": "RIG",
+        "value": "humanoid"
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 14999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 15000,
+        "value": 14999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:cloaked_hooded_monk_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cloaked_hooded_monk_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cloaked_hooded_monk_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cloaked_hooded_monk_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 2.2,
+        "value": 2.200000047683716
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_19f3b811-5147-4d9b-a0b9-885041da0159"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_19f3b811-5147-4d9b-a0b9-885041da0159"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.7695691585540771,
+        0.6284913122653961,
+        2.199999905540402
+      ],
+      "geometry_max_m": [
+        0.8847845792770386,
+        0.31424590945243835,
+        2.1999998092651367
+      ],
+      "geometry_min_m": [
+        -0.8847845792770386,
+        -0.31424540281295776,
+        -9.627526509348172e-08
+      ],
+      "materials": 1,
+      "names": [
+        "Armature",
+        "tripo_node_19f3b811-5147-4d9b-a0b9-885041da0159"
+      ],
+      "textures": 4,
+      "triangles": 14999,
+      "vertices": 12332
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 14999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 15000,
+        "value": 14999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:cloaked_hooded_monk_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cloaked_hooded_monk_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cloaked_hooded_monk_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:cloaked_hooded_monk_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 2.2,
+        "value": 2.199999905540402
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          2.5331974029541016e-07,
+          -9.627526509348172e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_19f3b811-5147-4d9b-a0b9-885041da0159"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_19f3b811-5147-4d9b-a0b9-885041da0159"
+        ]
+      },
+      {
+        "name": "armature",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "deform_weights:tripo_node_19f3b811-5147-4d9b-a0b9-885041da0159",
+        "status": "pass",
+        "threshold": 0,
+        "value": 0
+      },
+      {
+        "name": "clip_file:idle",
+        "status": "pass",
+        "threshold": "duration 60 frames",
+        "value": [
+          [
+            2.0,
+            62.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:walk",
+        "status": "pass",
+        "threshold": "duration 32 frames",
+        "value": [
+          [
+            2.0,
+            34.0
+          ]
+        ]
+      },
+      {
+        "name": "required_animations",
+        "status": "pass",
+        "threshold": [
+          "idle",
+          "walk"
+        ],
+        "value": {
+          "idle": [
+            [
+              2.0,
+              62.0
+            ]
+          ],
+          "walk": [
+            [
+              2.0,
+              34.0
+            ]
+          ]
+        }
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 14999,
+        "value": 14999
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.7695691585540771,
+          0.6284913122653961,
+          2.199999905540402
+        ],
+        "value": [
+          1.7695691585540771,
+          0.6284913122653961,
+          2.199999905540402
+        ]
+      }
+    ],
+    "fbx_sha256": "94f6cfcaeb2444d134f29fd8beed5d8827f1c19eec816d61fd03c910f38e5cc1",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/rig/71c2bb3f914b4eb49e6628bfe6741555/textures/tex_cloaked_hooded_monk_3d_model_basecolor.png": "dbd1a63e38d2ec1295898bafcf247ba55c2027a25e0d41b8cc40df282dd0e50e",
+      "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/rig/71c2bb3f914b4eb49e6628bfe6741555/textures/tex_cloaked_hooded_monk_3d_model_normal.png": "3f868bc6994d0768229a16663389315f722aafcacbe641b09ceeab92d84ca187",
+      "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/rig/71c2bb3f914b4eb49e6628bfe6741555/textures/tex_cloaked_hooded_monk_3d_model_rm_metallic.png": "69ad94fcfcfb68d165902d02b2389266c702c24d59da655bec79366a16d1db95",
+      "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/rig/71c2bb3f914b4eb49e6628bfe6741555/textures/tex_cloaked_hooded_monk_3d_model_rm_roughness.png": "b6c7e06ef4792c5a786160de0be3558969c280c350cf396e3582b452f663bd44"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "21bed1aec62f4f5982422f7ccaa487e03dd16c0e61528fa78f48bc4b7017d3cc",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The rigged preview reads as one tall slender high priest 2.2 m high: a deep hood over a pale carved mask with the cross-and-starburst sigil visible in the eye band, layered charcoal vestments edged with purple embroidery, wide heavy hanging sleeves, a rope-and-plate belt with hanging knots, and a long split overskirt with embroidered hems. Both hands are open and empty at the sleeve ends, and the tall ceremonial silhouette survives the 14999-triangle decimation.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "8def1f4d69a165f5c6849f0cad4f3aa1d40c584ef7e401a1bd72bfc32016d2a9"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The figure faces -Y with no residual rotation: the mask, the front yoke of the collar and the coat opening face the same direction, and the depth axis is only 0.63 m against a 1.77 m arm span, so no 90-degree offset is baked in. The rig preview renders that same face-on direction.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "2bf06802fec78a14aab85cf6b0d8619d46d4d7f1191c8d8f30f8fc75b60f5f2d"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "geometry_min_z is -9.6e-08 and pivot_at_origin sits at the origin, so the feet rest on the ground plane. Height 2.2 m matches size_m and the roundtrip dimensions keep it.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "2bf06802fec78a14aab85cf6b0d8619d46d4d7f1191c8d8f30f8fc75b60f5f2d"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "One armature on the 21-bone unity_humanoid_v1 profile scaled x1.2791; every bone carries weight (21/21 bones, 12332/12332 vertices, no zero-weight bone) and both clips exist on it (idle 61 frames, walk 33 frames, looping, 87 fcurves each). The reimport keeps 14999 triangles and identical dimensions of 1.770 x 0.628 x 2.200 m.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "afaa7aae7f2f59aa99eb8518941b28210ec247a273d2eaabd6520d49195fed6c"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "The accepted bind is limb_capsule with 2 smoothing passes and the geometric bound; every deformation check passes: deform_check 1.0727 under both the 1.375 factor and the 1.273 geometric bound, limb_follow LeftHand 0.67 / RightHand 0.72 / LeftFoot 0.90 / RightFoot 0.91 inside 0.55..1.6, hand_dominance 176 counts with both hands owning their geometry, and arm_weight_reach 1.12 under 1.5. cloth_edge_stretch warns at 0.552 m in the extreme test pose, expected for a loose split overskirt and judged on the idle/walk clips, where the vestments hold.",
+        "evidence": "MODEL_REVIEW-deformation.json",
+        "sha256": "afaa7aae7f2f59aa99eb8518941b28210ec247a273d2eaabd6520d49195fed6c"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "No attachments are declared and the FBX contains one armature and one mesh with no separate rigid parts; the hood, mask, collar plates, belt knots and sleeve trim are modelled into the body, so nothing detaches when the clips play. The bronze hand bell the original brief described is deliberately absent: this revision draws both hands empty so the hand bones own their geometry, and the bell is a separate runtime gameplay asset.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "2bf06802fec78a14aab85cf6b0d8619d46d4d7f1191c8d8f30f8fc75b60f5f2d"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Layered charcoal and olive cloth with purple embroidered border bands, a pale carved mask and dull belt metal, painted with soft edges, matching the coastal-prototype@2 palette of the other cult assets. The mask sigil reads as a carved emblem rather than a glowing light source, which is the correct delivery for a substance-painted asset; any emissive halo belongs to the runtime material.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "8def1f4d69a165f5c6849f0cad4f3aa1d40c584ef7e401a1bd72bfc32016d2a9"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 14999-triangle decimation and the atlas keeps the embroidery bands, the rope belt and the mask carving readable at gameplay distance.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "2bf06802fec78a14aab85cf6b0d8619d46d4d7f1191c8d8f30f8fc75b60f5f2d"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/model_review/9d1cc54d8753463ab2aa19ebcd49236e/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/model_review/9d1cc54d8753463ab2aa19ebcd49236e/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/model_review/9d1cc54d8753463ab2aa19ebcd49236e/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/model_review/9d1cc54d8753463ab2aa19ebcd49236e/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/model_review/9d1cc54d8753463ab2aa19ebcd49236e/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/model_review/9d1cc54d8753463ab2aa19ebcd49236e/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/model_review/9d1cc54d8753463ab2aa19ebcd49236e/evidence-06.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/model_review/9d1cc54d8753463ab2aa19ebcd49236e/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/model/inbox/3626461d92884276aa360798dac19298-fb950f49667157bd04fb8578ad1de79172f482700590a2f41e467912ecdcb92b.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/blender_process/8474f2d02eda4a579a218132dbfc1979/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/blender_process/8474f2d02eda4a579a218132dbfc1979/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/fbx_check/6a945aa703804c4f9ecf5fc7a224c53c/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/fbx_check/6a945aa703804c4f9ecf5fc7a224c53c/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/rig/71c2bb3f914b4eb49e6628bfe6741555/export/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/rig/71c2bb3f914b4eb49e6628bfe6741555/textures/tex_cloaked_hooded_monk_3d_model_basecolor.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/rig/71c2bb3f914b4eb49e6628bfe6741555/textures/tex_cloaked_hooded_monk_3d_model_normal.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/rig/71c2bb3f914b4eb49e6628bfe6741555/textures/tex_cloaked_hooded_monk_3d_model_rm_metallic.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_e316e62fd44a4002970c7db3a02ce15c/rig/71c2bb3f914b4eb49e6628bfe6741555/textures/tex_cloaked_hooded_monk_3d_model_rm_roughness.png"
+  ]
+}

@@ -1,0 +1,837 @@
+{
+  "asset_id": "qst_bounty_notice",
+  "revision": "batch4-6",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.png": "e082b10b50c6bdf368c92c20a92b54a58d72a6afa3f37b4b12e9d6de2cd0d3f2",
+    "references/01-side.png": "2ac97d684c11a536104daf748b92ab3d5b5cb0400fefd7ffa7554237bd018e97",
+    "references/02-back.png": "8526919ac8051c6deeedb6f04fc5e367caba7830354f7937671e6be5815d617b",
+    "raw_model/00-4bc03fbe3816445fa9d28485a313d494-007d1fa516b37e66ad64d595e1b068ea29fd6978376c637bf85e43d706917d46.glb": "007d1fa516b37e66ad64d595e1b068ea29fd6978376c637bf85e43d706917d46",
+    "blend/00-asset.blend": "2c7e7fbd8afd0e99d766d24a6a5c28d98e00584f47ac3d522cf882a9b5cd6ede",
+    "preview/00-preview.png": "6512fafc6411eadd184a766b55d31638120bb0034e11a101ca924bda868970a5",
+    "reimport_report/00-report.json": "d31e769438cfce474b99b167aa05d635e1654aae35aa53347b7b99aac4379a45",
+    "reimport_report/01-blender.log": "4993f0d32ba3695435e0cb4c64dc9049f1674b19c0f05cb4b0821e2ba53a94cf",
+    "delivery/model.fbx": "2965ae4c51f3914b6df81666f2175eeab78a74d5e0f4d906f61b840dc2ab42bf",
+    "delivery/textures/texture_00.png": "5441c5443cc1b06c65ab8d119b0f8da0f2c224a94e82203bafb97bbd86a0fbc8",
+    "delivery/textures/texture_01.png": "ebe21d9c95b4c56a7e7a9e1222c35e3867c9bf38429b2a7d10e031058c5e2b23",
+    "delivery/textures/texture_02.png": "ad9f0ee7615aa7ab554e1fecdf2d6ee01625fdba075815907f0e6d99024229bd",
+    "delivery/textures/texture_03.png": "db0a6c5da3454fb7fb0eff9056dc0dde799ff2c2b175a293dcd0a9e683e4e495",
+    "delivery/textures/pirate_portrait_3d_model_rm_metallic_smoothness.png": "01262f100e92a9a08e05439b25cafb5f6cb93b4dcd9fa49e263e53a98ab5bc05"
+  },
+  "contract_sha256": "17b2c995f519fc8dbf174d995440b7475cd63426792b578292280af892f3b392",
+  "specification": {
+    "asset_id": "qst_bounty_notice",
+    "revision": "batch4-6",
+    "asset_type": "prop",
+    "name": "Bounty notice",
+    "use": "quest document prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "bounty",
+      "notice"
+    ],
+    "generation": {
+      "description": "ONE SINGLE SHEET OF WORN PAPER fills most of the frame with a white margin all round. It is a torn-cornered bounty notice: browned, water-stained paper with a thin torn edge visible on all four sides. The sheet carries unreadable handwriting squiggles, and in its middle a rough rectangular ink frame encloses a SMALL PROFILE DRAWING of a bearded pirate in fine ink hatching ON THE PAPER itself - the portrait is part of the paper, flat, never a bust, sculpture, statue or separate object. Below the frame sits a round red wax seal with an embossed X. Everything is printed or drawn ON the sheet. No hand, no wall, no stand and no shadow. Front view: the whole notice face. Side view: the same sheet seen nearly edge-on, thin paper with the same torn edges. Back view: the same sheet from behind, blank browned paper with the same stains and no drawing. Flat hand-painted ink and flat colour blocks, visible outlines, no 3D render, no gradients, no photographic highlight. Every mark stays illegible: no letters, numbers or words anywhere, and the seal carries only abstract ink dashes.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "separate",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "image_model": "Nano Banana 2",
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE SHEET OF WORN PAPER fills most of the frame with a white margin all round. It is a torn-cornered bounty notice: browned, water-stained paper with a thin torn edge visible on all four sides. The sheet carries unreadable handwriting squiggles, and in its middle a rough rectangular ink frame encloses a SMALL PROFILE DRAWING of a bearded pirate in fine ink hatching ON THE PAPER itself - the portrait is part of the paper, flat, never a bust, sculpture, statue or separate object. Below the frame sits a round red wax seal with an embossed X. Everything is printed or drawn ON the sheet. No hand, no wall, no stand and no shadow. Front view: the whole notice face. Side view: the same sheet seen nearly edge-on, thin paper with the same torn edges. Back view: the same sheet from behind, blank browned paper with the same stains and no drawing. Flat hand-painted ink and flat colour blocks, visible outlines, no 3D render, no gradients, no photographic highlight. Every mark stays illegible: no letters, numbers or words anywhere, and the seal carries only abstract ink dashes.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE SHEET OF WORN PAPER fills most of the frame with a white margin all round. It is a torn-cornered bounty notice: browned, water-stained paper with a thin torn edge visible on all four sides. The sheet carries unreadable handwriting squiggles, and in its middle a rough rectangular ink frame encloses a SMALL PROFILE DRAWING of a bearded pirate in fine ink hatching ON THE PAPER itself - the portrait is part of the paper, flat, never a bust, sculpture, statue or separate object. Below the frame sits a round red wax seal with an embossed X. Everything is printed or drawn ON the sheet. No hand, no wall, no stand and no shadow. Front view: the whole notice face. Side view: the same sheet seen nearly edge-on, thin paper with the same torn edges. Back view: the same sheet from behind, blank browned paper with the same stains and no drawing. Flat hand-painted ink and flat colour blocks, visible outlines, no 3D render, no gradients, no photographic highlight. Every mark stays illegible: no letters, numbers or words anywhere, and the seal carries only abstract ink dashes.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE SHEET OF WORN PAPER fills most of the frame with a white margin all round. It is a torn-cornered bounty notice: browned, water-stained paper with a thin torn edge visible on all four sides. The sheet carries unreadable handwriting squiggles, and in its middle a rough rectangular ink frame encloses a SMALL PROFILE DRAWING of a bearded pirate in fine ink hatching ON THE PAPER itself - the portrait is part of the paper, flat, never a bust, sculpture, statue or separate object. Below the frame sits a round red wax seal with an embossed X. Everything is printed or drawn ON the sheet. No hand, no wall, no stand and no shadow. Front view: the whole notice face. Side view: the same sheet seen nearly edge-on, thin paper with the same torn edges. Back view: the same sheet from behind, blank browned paper with the same stains and no drawing. Flat hand-painted ink and flat colour blocks, visible outlines, no 3D render, no gradients, no photographic highlight. Every mark stays illegible: no letters, numbers or words anywhere, and the seal carries only abstract ink dashes.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 0.28
+    },
+    "unity_use": "quest document prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "007d1fa516b37e66ad64d595e1b068ea29fd6978376c637bf85e43d706917d46",
+    "transport": "download",
+    "remote": "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/front.png",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/side.png",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/back.png"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE SHEET OF WORN PAPER fills most of the frame with a white margin all round. It is a torn-cornered bounty notice: browned, water-stained paper with a thin torn edge visible on all four sides. The sheet carries unreadable handwriting squiggles, and in its middle a rough rectangular ink frame encloses a SMALL PROFILE DRAWING of a bearded pirate in fine ink hatching ON THE PAPER itself - the portrait is part of the paper, flat, never a bust, sculpture, statue or separate object. Below the frame sits a round red wax seal with an embossed X. Everything is printed or drawn ON the sheet. No hand, no wall, no stand and no shadow. Front view: the whole notice face. Side view: the same sheet seen nearly edge-on, thin paper with the same torn edges. Back view: the same sheet from behind, blank browned paper with the same stains and no drawing. Flat hand-painted ink and flat colour blocks, visible outlines, no 3D render, no gradients, no photographic highlight. Every mark stays illegible: no letters, numbers or words anywhere, and the seal carries only abstract ink dashes.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE SHEET OF WORN PAPER fills most of the frame with a white margin all round. It is a torn-cornered bounty notice: browned, water-stained paper with a thin torn edge visible on all four sides. The sheet carries unreadable handwriting squiggles, and in its middle a rough rectangular ink frame encloses a SMALL PROFILE DRAWING of a bearded pirate in fine ink hatching ON THE PAPER itself - the portrait is part of the paper, flat, never a bust, sculpture, statue or separate object. Below the frame sits a round red wax seal with an embossed X. Everything is printed or drawn ON the sheet. No hand, no wall, no stand and no shadow. Front view: the whole notice face. Side view: the same sheet seen nearly edge-on, thin paper with the same torn edges. Back view: the same sheet from behind, blank browned paper with the same stains and no drawing. Flat hand-painted ink and flat colour blocks, visible outlines, no 3D render, no gradients, no photographic highlight. Every mark stays illegible: no letters, numbers or words anywhere, and the seal carries only abstract ink dashes.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE SHEET OF WORN PAPER fills most of the frame with a white margin all round. It is a torn-cornered bounty notice: browned, water-stained paper with a thin torn edge visible on all four sides. The sheet carries unreadable handwriting squiggles, and in its middle a rough rectangular ink frame encloses a SMALL PROFILE DRAWING of a bearded pirate in fine ink hatching ON THE PAPER itself - the portrait is part of the paper, flat, never a bust, sculpture, statue or separate object. Below the frame sits a round red wax seal with an embossed X. Everything is printed or drawn ON the sheet. No hand, no wall, no stand and no shadow. Front view: the whole notice face. Side view: the same sheet seen nearly edge-on, thin paper with the same torn edges. Back view: the same sheet from behind, blank browned paper with the same stains and no drawing. Flat hand-painted ink and flat colour blocks, visible outlines, no 3D render, no gradients, no photographic highlight. Every mark stays illegible: no letters, numbers or words anywhere, and the seal carries only abstract ink dashes.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/5e54f9ae0f124c47a5cf8e07c0fc4088/reference-metrics.json",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/ad60fc5fbd424d58b0dd105fd35e4b5a/attachments-front.png",
+          "screenshot_sha256": "2714cc2d917e35ba95ed5b6047771e54af6bf9fabda270fb835fa0c87eef16ef"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/front.png": "e082b10b50c6bdf368c92c20a92b54a58d72a6afa3f37b4b12e9d6de2cd0d3f2"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "e082b10b50c6bdf368c92c20a92b54a58d72a6afa3f37b4b12e9d6de2cd0d3f2"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/7b27cd9a9043472db6ddb3dbac812548/attachments-side.png",
+          "screenshot_sha256": "8f7f87593611098d346280c600113170636f70a22db90eccfe2b3f100ca7c919"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/front.png": "e082b10b50c6bdf368c92c20a92b54a58d72a6afa3f37b4b12e9d6de2cd0d3f2"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "e082b10b50c6bdf368c92c20a92b54a58d72a6afa3f37b4b12e9d6de2cd0d3f2"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/8597551da1d447ed880fdf965ab87e70/attachments-back.png",
+          "screenshot_sha256": "9571cf1ec99dda4e79a716d29e3b255598a7589bae4cc626fa570b6606883f6d"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "85248ddd06e84638b26de50885cdc4cb",
+      "job_id": "job_28c6801bfc0c401fa73336beeac1b3ef",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/ad60fc5fbd424d58b0dd105fd35e4b5a/attachments-front.png",
+          "screenshot_sha256": "2714cc2d917e35ba95ed5b6047771e54af6bf9fabda270fb835fa0c87eef16ef"
+        },
+        "attachment_evidence_sha256": "bceef3fcd807849a85ee59bfb2040e3468a0ff64a8a8225f2ef99c0a75e01973",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE SHEET OF WORN PAPER fills most of the frame with a white margin all round. It is a torn-cornered bounty notice: browned, water-stained paper with a thin torn edge visible on all four sides. The sheet carries unreadable handwriting squiggles, and in its middle a rough rectangular ink frame encloses a SMALL PROFILE DRAWING of a bearded pirate in fine ink hatching ON THE PAPER itself - the portrait is part of the paper, flat, never a bust, sculpture, statue or separate object. Below the frame sits a round red wax seal with an embossed X. Everything is printed or drawn ON the sheet. No hand, no wall, no stand and no shadow. Front view: the whole notice face. Side view: the same sheet seen nearly edge-on, thin paper with the same torn edges. Back view: the same sheet from behind, blank browned paper with the same stains and no drawing. Flat hand-painted ink and flat colour blocks, visible outlines, no 3D render, no gradients, no photographic highlight. Every mark stays illegible: no letters, numbers or words anywhere, and the seal carries only abstract ink dashes.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "ONE SINGLE SHEET OF WORN PAPER fills most of the frame with a white margin all r",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d2257bf64e6730fc207f11878cd710eee2fa992259a4fa42ad8cafff34f89c62",
+      "intent_utc": "2026-12-15T21:47:32.366511+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/ad60fc5fbd424d58b0dd105fd35e4b5a/before-front.json",
+      "remote": "feed:46fb1e57aa6ceed1",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/ffaf5b1d584a48bcba169b8e577e07ef/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/front.png",
+        "sha256": "e082b10b50c6bdf368c92c20a92b54a58d72a6afa3f37b4b12e9d6de2cd0d3f2"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "4241d89adc3f4966b870a19f4d46e501",
+      "job_id": "job_28c6801bfc0c401fa73336beeac1b3ef",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/front.png": "e082b10b50c6bdf368c92c20a92b54a58d72a6afa3f37b4b12e9d6de2cd0d3f2"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "e082b10b50c6bdf368c92c20a92b54a58d72a6afa3f37b4b12e9d6de2cd0d3f2"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/7b27cd9a9043472db6ddb3dbac812548/attachments-side.png",
+          "screenshot_sha256": "8f7f87593611098d346280c600113170636f70a22db90eccfe2b3f100ca7c919"
+        },
+        "attachment_evidence_sha256": "b321befee7a4c2071d9d4eb59e2b2c2a1cfe9d72e393e5184ec68372efd8987c",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE SHEET OF WORN PAPER fills most of the frame with a white margin all round. It is a torn-cornered bounty notice: browned, water-stained paper with a thin torn edge visible on all four sides. The sheet carries unreadable handwriting squiggles, and in its middle a rough rectangular ink frame encloses a SMALL PROFILE DRAWING of a bearded pirate in fine ink hatching ON THE PAPER itself - the portrait is part of the paper, flat, never a bust, sculpture, statue or separate object. Below the frame sits a round red wax seal with an embossed X. Everything is printed or drawn ON the sheet. No hand, no wall, no stand and no shadow. Front view: the whole notice face. Side view: the same sheet seen nearly edge-on, thin paper with the same torn edges. Back view: the same sheet from behind, blank browned paper with the same stains and no drawing. Flat hand-painted ink and flat colour blocks, visible outlines, no 3D render, no gradients, no photographic highlight. Every mark stays illegible: no letters, numbers or words anywhere, and the seal carries only abstract ink dashes.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "ONE SINGLE SHEET OF WORN PAPER fills most of the frame with a white margin all r",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d2257bf64e6730fc207f11878cd710eee2fa992259a4fa42ad8cafff34f89c62",
+      "intent_utc": "2026-12-15T21:51:38.747795+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/7b27cd9a9043472db6ddb3dbac812548/before-side.json",
+      "remote": "feed:2df939fb195b13c7",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/8597551da1d447ed880fdf965ab87e70/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/side.png",
+        "sha256": "2ac97d684c11a536104daf748b92ab3d5b5cb0400fefd7ffa7554237bd018e97"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "63452bd2f96345f3b5811448da4bb5d4",
+      "job_id": "job_28c6801bfc0c401fa73336beeac1b3ef",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/front.png": "e082b10b50c6bdf368c92c20a92b54a58d72a6afa3f37b4b12e9d6de2cd0d3f2"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "e082b10b50c6bdf368c92c20a92b54a58d72a6afa3f37b4b12e9d6de2cd0d3f2"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/8597551da1d447ed880fdf965ab87e70/attachments-back.png",
+          "screenshot_sha256": "9571cf1ec99dda4e79a716d29e3b255598a7589bae4cc626fa570b6606883f6d"
+        },
+        "attachment_evidence_sha256": "754e5721dbb3e31228636b3569bec131eb819129b460d8a8ba30de4909309268",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE SHEET OF WORN PAPER fills most of the frame with a white margin all round. It is a torn-cornered bounty notice: browned, water-stained paper with a thin torn edge visible on all four sides. The sheet carries unreadable handwriting squiggles, and in its middle a rough rectangular ink frame encloses a SMALL PROFILE DRAWING of a bearded pirate in fine ink hatching ON THE PAPER itself - the portrait is part of the paper, flat, never a bust, sculpture, statue or separate object. Below the frame sits a round red wax seal with an embossed X. Everything is printed or drawn ON the sheet. No hand, no wall, no stand and no shadow. Front view: the whole notice face. Side view: the same sheet seen nearly edge-on, thin paper with the same torn edges. Back view: the same sheet from behind, blank browned paper with the same stains and no drawing. Flat hand-painted ink and flat colour blocks, visible outlines, no 3D render, no gradients, no photographic highlight. Every mark stays illegible: no letters, numbers or words anywhere, and the seal carries only abstract ink dashes.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "ONE SINGLE SHEET OF WORN PAPER fills most of the frame with a white margin all r",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d2257bf64e6730fc207f11878cd710eee2fa992259a4fa42ad8cafff34f89c62",
+      "intent_utc": "2026-12-15T21:52:19.240975+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/8597551da1d447ed880fdf965ab87e70/before-back.json",
+      "remote": "feed:17212f8f8b68e029",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/8597551da1d447ed880fdf965ab87e70/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/back.png",
+        "sha256": "8526919ac8051c6deeedb6f04fc5e367caba7830354f7937671e6be5815d617b"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "4bc03fbe3816445fa9d28485a313d494",
+      "job_id": "job_28c6801bfc0c401fa73336beeac1b3ef",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/front.png": "e082b10b50c6bdf368c92c20a92b54a58d72a6afa3f37b4b12e9d6de2cd0d3f2"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+          "/workspace/generate/2cd1f596-6858-4933-93a0-7b2390f48a1a",
+          "/workspace/generate/30d075bf-6583-49bf-b208-e70425fe3d6e",
+          "/workspace/generate/31adc316-f1bd-43bd-a1e4-16bebe2e82b7",
+          "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+          "/workspace/generate/38d6464a-22e5-446a-81b8-c1f5385c1e49",
+          "/workspace/generate/4b2060c4-d18c-4c78-827f-b2deffc71c87",
+          "/workspace/generate/5cde0739-0cb7-4ec4-a630-c0dd84ebfbba",
+          "/workspace/generate/80d8944b-c369-48ea-b55e-5d4650967e99",
+          "/workspace/generate/877a2dc3-f6a4-43db-a132-438e63a97365",
+          "/workspace/generate/89f36866-6e86-4cf8-8e2c-8bd4711ece82",
+          "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+          "/workspace/generate/94c906af-62ef-4fc0-9949-41f4dee2c166",
+          "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+          "/workspace/generate/c58f835c-a690-4cb5-adc8-d7e1208623f8",
+          "/workspace/generate/c82b9ef9-89e6-4f2f-94f4-64f9f058bfb3",
+          "/workspace/generate/e74b2d7d-45ae-4738-a9dc-15ac3ad66e2b",
+          "/workspace/generate/ece738e6-d235-48b6-a0e4-b60113eb10b5",
+          "/workspace/generate/f016d81b-4dbd-4377-b97c-706db07ba901",
+          "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "afcb6e1984134c38867c6995f90354568a2c70139a38cd9c50afc7c2fe29f68e",
+      "intent_utc": "2026-12-15T21:55:38.116989+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/model/a52a318939634a64932a9a28e645aa36/before-model.json",
+      "remote": "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/model/a52a318939634a64932a9a28e645aa36/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/model/inbox/4bc03fbe3816445fa9d28485a313d494-007d1fa516b37e66ad64d595e1b068ea29fd6978376c637bf85e43d706917d46.glb",
+        "sha256": "007d1fa516b37e66ad64d595e1b068ea29fd6978376c637bf85e43d706917d46"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        0.21932353079319,
+        0.0314449742436409,
+        0.2800000309944153
+      ],
+      "geometry_max_m": [
+        0.109661765396595,
+        0.01572248712182045,
+        0.14000001549720764
+      ],
+      "geometry_min_m": [
+        -0.109661765396595,
+        -0.01572248712182045,
+        -0.14000001549720764
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_e5aaf8a6-80d7-4bea-8749-5e61ecd10587"
+      ],
+      "texture_downscale": {
+        "pirate_portrait_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "pirate_portrait_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "pirate_portrait_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "pirate_portrait_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "pirate_portrait_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "pirate_portrait_3d_model_rm_metallic",
+        "pirate_portrait_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 2000,
+      "vertices": 2232
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.28,
+        "value": 0.28
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.1097,
+          -0.0157,
+          -0.14
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 2000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:pirate_portrait_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:pirate_portrait_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:pirate_portrait_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:pirate_portrait_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.28,
+        "value": 0.2800000309944153
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_e5aaf8a6-80d7-4bea-8749-5e61ecd10587"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_e5aaf8a6-80d7-4bea-8749-5e61ecd10587"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.21932353079319,
+        0.03144501894712448,
+        0.2800000309944153
+      ],
+      "geometry_max_m": [
+        0.109661765396595,
+        0.01572250947356224,
+        0.14000001549720764
+      ],
+      "geometry_min_m": [
+        -0.109661765396595,
+        -0.01572250947356224,
+        -0.14000001549720764
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_e5aaf8a6-80d7-4bea-8749-5e61ecd10587"
+      ],
+      "textures": 4,
+      "triangles": 2000,
+      "vertices": 2232
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 2000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:pirate_portrait_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:pirate_portrait_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:pirate_portrait_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:pirate_portrait_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.28,
+        "value": 0.2800000309944153
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_e5aaf8a6-80d7-4bea-8749-5e61ecd10587"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_e5aaf8a6-80d7-4bea-8749-5e61ecd10587"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 2000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.21932353079319,
+          0.0314449742436409,
+          0.2800000309944153
+        ],
+        "value": [
+          0.21932353079319,
+          0.03144501894712448,
+          0.2800000309944153
+        ]
+      }
+    ],
+    "fbx_sha256": "2965ae4c51f3914b6df81666f2175eeab78a74d5e0f4d906f61b840dc2ab42bf",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/blender_process/eaa23104add845e2bad0e4c434f16fb4/textures/texture_00.png": "5441c5443cc1b06c65ab8d119b0f8da0f2c224a94e82203bafb97bbd86a0fbc8",
+      "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/blender_process/eaa23104add845e2bad0e4c434f16fb4/textures/texture_01.png": "ebe21d9c95b4c56a7e7a9e1222c35e3867c9bf38429b2a7d10e031058c5e2b23",
+      "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/blender_process/eaa23104add845e2bad0e4c434f16fb4/textures/texture_02.png": "ad9f0ee7615aa7ab554e1fecdf2d6ee01625fdba075815907f0e6d99024229bd",
+      "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/blender_process/eaa23104add845e2bad0e4c434f16fb4/textures/texture_03.png": "db0a6c5da3454fb7fb0eff9056dc0dde799ff2c2b175a293dcd0a9e683e4e495",
+      "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/blender_process/eaa23104add845e2bad0e4c434f16fb4/textures/pirate_portrait_3d_model_rm_metallic_smoothness.png": "01262f100e92a9a08e05439b25cafb5f6cb93b4dcd9fa49e263e53a98ab5bc05"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "b47afcc29800aa5e327abd1615bc0fc95b273966a94acbe815471d9f72149d45",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The Blender preview reads as one torn paper bounty notice: a 28 cm sheet with ragged torn edges on every side, a curled top-right corner, three lines of ink script, a rough framed ink portrait of a bearded pirate and a red wax seal low on the sheet. The outline survives the 2000-triangle budget.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "6512fafc6411eadd184a766b55d31638120bb0034e11a101ca924bda868970a5"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The notice faces -Y: the script, portrait frame and seal are on the front face, the depth axis is only 0.031 m against a 0.219 m width, and pivot_at_origin is exactly 0,0,0 with no residual rotation, so it reads face-on from the inventory camera.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "d31e769438cfce474b99b167aa05d635e1654aae35aa53347b7b99aac4379a45"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "pivot_at_origin reports 0.0 0.0 0.0 and size_m is 0.28, matching the frozen centre pivot; the roundtrip dimensions keep 0.219 x 0.031 x 0.280 m.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "d31e769438cfce474b99b167aa05d635e1654aae35aa53347b7b99aac4379a45"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "A 28 cm paper sheet that can be pinned to a board or handed to the player; the ink portrait, seal and script all sit in its plane. The frozen specification declares no collider and no armature for this story prop.",
+        "evidence": "MODEL_REVIEW-interaction.png",
+        "sha256": "6512fafc6411eadd184a766b55d31638120bb0034e11a101ca924bda868970a5"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Flat hand-painted paper with ink contours and flat colour blocks: browned stained sheet, hatched pen portrait and a matte red seal, no photographic highlight. The portrait is drawn into the sheet, not sculpted, so the previous bust failure is gone.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "6512fafc6411eadd184a766b55d31638120bb0034e11a101ca924bda868970a5"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 2000-triangle decimation and the script, portrait hatching and seal emboss stay readable. RECORDED ARTEFACT: the decimated sheet shows scattered dark triangular normal seams across its surface (visible in the preview), a triangle-budget artefact of a thin double-sided sheet rather than a texture fault; the texture itself is intact. It reads at gameplay distance but is recorded so a future texture or topology pass can smooth it.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "d31e769438cfce474b99b167aa05d635e1654aae35aa53347b7b99aac4379a45"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/model_review/e6534091b6e940f2b016d52d1277068b/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/model_review/e6534091b6e940f2b016d52d1277068b/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/model_review/e6534091b6e940f2b016d52d1277068b/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/model_review/e6534091b6e940f2b016d52d1277068b/evidence-03.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/model_review/e6534091b6e940f2b016d52d1277068b/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/model_review/e6534091b6e940f2b016d52d1277068b/evidence-05.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/front.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/side.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/reference/inbox/back.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/model/inbox/4bc03fbe3816445fa9d28485a313d494-007d1fa516b37e66ad64d595e1b068ea29fd6978376c637bf85e43d706917d46.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/blender_process/eaa23104add845e2bad0e4c434f16fb4/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/blender_process/eaa23104add845e2bad0e4c434f16fb4/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/fbx_check/09664277cb4948b3bcc2765a5e7de335/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/fbx_check/09664277cb4948b3bcc2765a5e7de335/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/blender_process/eaa23104add845e2bad0e4c434f16fb4/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/blender_process/eaa23104add845e2bad0e4c434f16fb4/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/blender_process/eaa23104add845e2bad0e4c434f16fb4/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/blender_process/eaa23104add845e2bad0e4c434f16fb4/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/blender_process/eaa23104add845e2bad0e4c434f16fb4/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_28c6801bfc0c401fa73336beeac1b3ef/blender_process/eaa23104add845e2bad0e4c434f16fb4/textures/pirate_portrait_3d_model_rm_metallic_smoothness.png"
+  ]
+}

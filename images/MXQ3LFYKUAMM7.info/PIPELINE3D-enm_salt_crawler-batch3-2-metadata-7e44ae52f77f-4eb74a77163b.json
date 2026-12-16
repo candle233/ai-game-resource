@@ -1,0 +1,774 @@
+{
+  "asset_id": "enm_salt_crawler",
+  "revision": "batch3-2",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "fc14fbc6d582dd03bde23afc67d8fe24304b8873237bff4c6a0a077d06440c9f",
+    "references/01-side.jpeg": "6f5b6dc584b7bb18368f175913e5f23beae30a66b477ef0ae726e6739cfc79ad",
+    "references/02-back.jpeg": "f2825d6136c4b13694b19029f075b97a83c82c58bac0c0eb6a4cc7d93c778c20",
+    "raw_model/00-raw_model.glb": "db96a9d049f46366534a09c6880f55d3cc843832d8c2206047c6b65fa5b4de6f",
+    "blend/00-asset.blend": "04d6c0c32b0083267123a09049948ab161b52bd0b538304950b81f1bac5d967e",
+    "preview/00-preview.png": "26767583810037628f5190ece136cddf4abc7fd88037ce9f6dfd7df51dca7fb0",
+    "reimport_report/00-report.json": "def807b6d4cb3e2e36a5ac85ba92b8a50141bc471fc0c40092e3c465a1856c8d",
+    "reimport_report/01-blender.log": "9b4dcf84e45b529f772e075c3d0cea3eda8c977896bc479e898ecc1afcdfb03e",
+    "delivery/model.fbx": "8c355fcd4f9ce3ce764c9f53432115f0cf35d7069a87e9304f1543f8bd260308",
+    "delivery/textures/texture_00.png": "efa4a47c3c3c7981f3439a896d3d5e1f7824936873510a9e3a5188cf54aec79a",
+    "delivery/textures/texture_01.png": "659edfd74ae23645496795744f1ad7fc20a36a956d8ca0349842fdec94664d59",
+    "delivery/textures/texture_02.png": "9c906b2e522361212e5a84dbd738ff14ff5fdef3508b9aa9e7e720a760ba112b",
+    "delivery/textures/texture_03.png": "151619350fcae5d8dee7577d06042b0ffdc78d273cfc2ed8be8eeb9d71013f22",
+    "delivery/textures/crystal_monster_3d_model_rm_metallic_smoothness.png": "bd10e59f1bcd6f07d96e2dbeca174331a383bb8d1248afc966153d83ea0f4fc2"
+  },
+  "contract_sha256": "35143e5b4b0ab0777403e85e41b39e50a8d48d8a364ed1532933fc518cde1eb0",
+  "specification": {
+    "asset_id": "enm_salt_crawler",
+    "revision": "batch3-2",
+    "asset_type": "character",
+    "name": "Salt crawler",
+    "use": "climbing corrosive enemy",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action camera; the creature silhouette must read from above at 45 degrees",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "salt",
+      "crawler"
+    ],
+    "generation": {
+      "description": "A low multi-limbed lizard-like island mutant crawling close to the ground, its hide crusted with sharp white salt crystals, a puffed throat sac under the jaw and long climbing claws. Low sprawling silhouette with crystal spikes. One creature only, no second creature, no background, no text.",
+      "pose": "single low crawling creature close to the ground, all limbs and crystal spikes visible, no human, no background, no text",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "GPT Image 2.5",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA low multi-limbed lizard-like island mutant crawling close to the ground, its hide crusted with sharp white salt crystals, a puffed throat sac under the jaw and long climbing claws. Low sprawling silhouette with crystal spikes. One creature only, no second creature, no background, no text.\nPose: single low crawling creature close to the ground, all limbs and crystal spikes visible, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA low multi-limbed lizard-like island mutant crawling close to the ground, its hide crusted with sharp white salt crystals, a puffed throat sac under the jaw and long climbing claws. Low sprawling silhouette with crystal spikes. One creature only, no second creature, no background, no text.\nPose: single low crawling creature close to the ground, all limbs and crystal spikes visible, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA low multi-limbed lizard-like island mutant crawling close to the ground, its hide crusted with sharp white salt crystals, a puffed throat sac under the jaw and long climbing claws. Low sprawling silhouette with crystal spikes. One creature only, no second creature, no background, no text.\nPose: single low crawling creature close to the ground, all limbs and crystal spikes visible, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": true,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 1.1
+    },
+    "unity_use": "climbing corrosive enemy",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "db96a9d049f46366534a09c6880f55d3cc843832d8c2206047c6b65fa5b4de6f",
+    "transport": "download",
+    "remote": "/workspace/generate/b3446596-5862-4369-b7e3-0f6f1a6a5e6f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/inbox/back.jpeg"
+    },
+    "image_model": "GPT Image 2.5",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA low multi-limbed lizard-like island mutant crawling close to the ground, its hide crusted with sharp white salt crystals, a puffed throat sac under the jaw and long climbing claws. Low sprawling silhouette with crystal spikes. One creature only, no second creature, no background, no text.\nPose: single low crawling creature close to the ground, all limbs and crystal spikes visible, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/e2054480bdd94dc9a040a89ba0c3f373/reference-metrics.json",
+    "base": {
+      "operation_id": "7b353df169b8490195a4d1a40e8ce1b6",
+      "remote": "feed:c7b1fffd35981e2c"
+    },
+    "multiview": {
+      "operation_id": "deb29520ce7e452b8dbf6633e86e8916",
+      "remote": "multiview:feed:c7b1fffd35981e2c",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/b3446596-5862-4369-b7e3-0f6f1a6a5e6f",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "7b353df169b8490195a4d1a40e8ce1b6",
+      "job_id": "job_1768691691be4878884c1eb24dde8b7b",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/dc2ae03c6476437fb9061fe08220644b/attachments-base.png",
+          "screenshot_sha256": "81a0a733a82cd8ef65ddcd9348d0b26b36a621c8445ade3aeb19b46412de300e"
+        },
+        "attachment_evidence_sha256": "87a078ea3087a3f66a69dc4e1abc79c64209db4d321ecf01d397e532f38c81aa",
+        "model": "GPT Image 2.5",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA low multi-limbed lizard-like island mutant crawling close to the ground, its hide crusted with sharp white salt crystals, a puffed throat sac under the jaw and long climbing claws. Low sprawling silhouette with crystal spikes. One creature only, no second creature, no background, no text.\nPose: single low crawling creature close to the ground, all limbs and crystal spikes visible, no human, no background, no text\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A low multi-limbed lizard-like island mutant crawling close to the ground, its h",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "f257833a45d1a136ff28c24a8600053bb8f7260c1d3c282af31ea7d1c17d1ca4",
+      "intent_utc": "2026-12-16T12:04:44.821706+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/dc2ae03c6476437fb9061fe08220644b/before-base.json",
+      "remote": "feed:c7b1fffd35981e2c",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/93401ad8f5ed40c9b231649b8e360a7b/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "deb29520ce7e452b8dbf6633e86e8916",
+      "job_id": "job_1768691691be4878884c1eb24dde8b7b",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:c7b1fffd35981e2c",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.16 03:45": 1,
+          "2026.12.16 03:27": 1,
+          "2026.12.16 02:55": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/inbox/front.jpeg",
+            "sha256": "fc14fbc6d582dd03bde23afc67d8fe24304b8873237bff4c6a0a077d06440c9f",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/inbox/side.jpeg",
+            "sha256": "6f5b6dc584b7bb18368f175913e5f23beae30a66b477ef0ae726e6739cfc79ad",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/inbox/back.jpeg",
+            "sha256": "f2825d6136c4b13694b19029f075b97a83c82c58bac0c0eb6a4cc7d93c778c20",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "f257833a45d1a136ff28c24a8600053bb8f7260c1d3c282af31ea7d1c17d1ca4",
+      "intent_utc": "2026-12-16T12:05:53.302617+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/93401ad8f5ed40c9b231649b8e360a7b/before-multiview.json",
+      "remote": "multiview:feed:c7b1fffd35981e2c",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/8c90165a194f410c9c7bf87f734e0bb6/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "d3a09322efcf44089f23324b10dbd5a8",
+      "job_id": "job_1768691691be4878884c1eb24dde8b7b",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/inbox/front.jpeg": "fc14fbc6d582dd03bde23afc67d8fe24304b8873237bff4c6a0a077d06440c9f"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0b09c338-843a-4291-b199-cedb3cc15417",
+          "/workspace/generate/1b655ee6-8788-4168-a409-4a8851801c6a",
+          "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+          "/workspace/generate/45899ef9-21cd-43a2-8973-007037bab71d",
+          "/workspace/generate/4853ea12-69af-4d43-a365-3d28a8dd3ac7",
+          "/workspace/generate/593513de-2a8f-41ec-be7b-fa40849ed489",
+          "/workspace/generate/5f72ed4b-cb95-47e0-a878-8a8d68aae8c8",
+          "/workspace/generate/6464f00f-7dbf-48e9-b06d-a3f4b2c268fa",
+          "/workspace/generate/6e30da03-27fb-4782-9a6e-6b672c29a781",
+          "/workspace/generate/8a437ec8-0845-4418-84f0-308e48f79357",
+          "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+          "/workspace/generate/8bab191a-6036-4de8-ab88-e864827bc24b",
+          "/workspace/generate/a0cf03dc-561e-4c51-9849-46439764a83f",
+          "/workspace/generate/a78bbd56-5729-4318-9f5c-b0e6a94728b4",
+          "/workspace/generate/b1d651b2-fa8e-4b85-a0c7-5abcaee395fc",
+          "/workspace/generate/c512df31-88f4-48e0-a09c-713709f45b51",
+          "/workspace/generate/c58f835c-a690-4cb5-adc8-d7e1208623f8",
+          "/workspace/generate/d06a3a4f-41bb-4520-8820-90dfb3f0d8a2",
+          "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+          "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "e5eb15f630836fb7c35e37b52670e493649140a51c28436ded00c7a152f20cc3",
+      "intent_utc": "2026-12-16T12:09:39.110394+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/model/401824d5026f4373beaac89ad042989f/before-model.json",
+      "remote": "/workspace/generate/b3446596-5862-4369-b7e3-0f6f1a6a5e6f",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/model/401824d5026f4373beaac89ad042989f/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/model/inbox/raw_model.glb",
+        "sha256": "db96a9d049f46366534a09c6880f55d3cc843832d8c2206047c6b65fa5b4de6f"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 10800,
+        "before": 4957274,
+        "ratio": 0.00218
+      },
+      "dims_m": [
+        2.2321982383728027,
+        2.1299543380737305,
+        1.100000023841858
+      ],
+      "geometry_max_m": [
+        1.1160991191864014,
+        1.0649771690368652,
+        1.100000023841858
+      ],
+      "geometry_min_m": [
+        -1.1160991191864014,
+        -1.0649771690368652,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_f69a2f67-1988-469a-98af-b253c683e270"
+      ],
+      "texture_downscale": {
+        "crystal_monster_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "crystal_monster_3d_model_normal.png": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "crystal_monster_3d_model_rm.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "crystal_monster_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "crystal_monster_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "crystal_monster_3d_model_rm_metallic",
+        "crystal_monster_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 10800,
+      "vertices": 9726
+    },
+    "checks": [
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 10800
+      },
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 1.1,
+        "value": 1.1
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -1.1161,
+          -1.065,
+          0.0
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 10800
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 10800
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:crystal_monster_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:crystal_monster_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:crystal_monster_3d_model_normal.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:crystal_monster_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.1,
+        "value": 1.100000023841858
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_f69a2f67-1988-469a-98af-b253c683e270"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_f69a2f67-1988-469a-98af-b253c683e270"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        2.2321982383728027,
+        2.1299545764923096,
+        1.1000003165579386
+      ],
+      "geometry_max_m": [
+        1.1160991191864014,
+        1.0649774074554443,
+        1.1000001430511475
+      ],
+      "geometry_min_m": [
+        -1.1160991191864014,
+        -1.0649771690368652,
+        -1.7350679115679668e-07
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_f69a2f67-1988-469a-98af-b253c683e270"
+      ],
+      "textures": 4,
+      "triangles": 10800,
+      "vertices": 9726
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 10800
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 10800
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:crystal_monster_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:crystal_monster_3d_model_normal.png",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:crystal_monster_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:crystal_monster_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.1,
+        "value": 1.1000003165579386
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          1.1920928955078125e-07,
+          -1.7350679115679668e-07
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_f69a2f67-1988-469a-98af-b253c683e270"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_f69a2f67-1988-469a-98af-b253c683e270"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 10800,
+        "value": 10800
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          2.2321982383728027,
+          2.1299543380737305,
+          1.100000023841858
+        ],
+        "value": [
+          2.2321982383728027,
+          2.1299545764923096,
+          1.1000003165579386
+        ]
+      }
+    ],
+    "fbx_sha256": "8c355fcd4f9ce3ce764c9f53432115f0cf35d7069a87e9304f1543f8bd260308",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/blender_process/3c3432f4a76b4c05887ddcb607608ea8/textures/texture_00.png": "efa4a47c3c3c7981f3439a896d3d5e1f7824936873510a9e3a5188cf54aec79a",
+      "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/blender_process/3c3432f4a76b4c05887ddcb607608ea8/textures/texture_01.png": "659edfd74ae23645496795744f1ad7fc20a36a956d8ca0349842fdec94664d59",
+      "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/blender_process/3c3432f4a76b4c05887ddcb607608ea8/textures/texture_02.png": "9c906b2e522361212e5a84dbd738ff14ff5fdef3508b9aa9e7e720a760ba112b",
+      "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/blender_process/3c3432f4a76b4c05887ddcb607608ea8/textures/texture_03.png": "151619350fcae5d8dee7577d06042b0ffdc78d273cfc2ed8be8eeb9d71013f22",
+      "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/blender_process/3c3432f4a76b4c05887ddcb607608ea8/textures/crystal_monster_3d_model_rm_metallic_smoothness.png": "bd10e59f1bcd6f07d96e2dbeca174331a383bb8d1248afc966153d83ea0f4fc2"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "bff915fc593f8e1d2cbc96f6d6711e668ecb645de5b9a8f9e89cffbe84afe6b6",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The 10800-triangle mesh keeps the salt crawler readable: low sprawling body, salt-crystal spikes along the back and head, puffed throat sac and long climbing claws all survive the budget and match the reference set.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "26767583810037628f5190ece136cddf4abc7fd88037ce9f6dfd7df51dca7fb0"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The source was normalised to forward -Y with the feet-centred pivot; the report records height 1.1 m and the FBX check passed the export orientation and pivot.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "912f665dd0b5e16553471333abc47ac6d8a3e7acd23d7524e1ed0337bda1d284"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Feet-centre pivot with the measured height 1.1 m; the static crawler rests on the ground plane with the pivot at origin.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "912f665dd0b5e16553471333abc47ac6d8a3e7acd23d7524e1ed0337bda1d284"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "Static-prototype scope: the limbs, throat sac, jaw and crystal spikes remain distinct volumes with clean islands, so the geometry is sound for the authorized static delivery; no skinned chain is claimed for this non-humanoid beast.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "912f665dd0b5e16553471333abc47ac6d8a3e7acd23d7524e1ed0337bda1d284"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "Static-prototype scope: this revision declares rig none with no clips, so there is no skinned deformation to audit; the operator authorized static delivery for the six non-humanoid beasts and this one is used as a low distance-based enemy. The check is recorded as not-applicable-pass for this scope, not as a skinned rig claim.",
+        "evidence": "MODEL_REVIEW-deformation.json",
+        "sha256": "912f665dd0b5e16553471333abc47ac6d8a3e7acd23d7524e1ed0337bda1d284"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "No rig, no clips and no moving parts: the report lists a single mesh node and no armature, so the static crawler has nothing that can detach or animate.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "912f665dd0b5e16553471333abc47ac6d8a3e7acd23d7524e1ed0337bda1d284"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Blue-green scaled hide with white salt-crystal growth and the pink throat sac, painted ink-outline detail matching the coastal mutant reference set.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "26767583810037628f5190ece136cddf4abc7fd88037ce9f6dfd7df51dca7fb0"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 texture maps (base, normal, metallic, roughness) after the metallic-roughness split; the hide, crystals and throat sac render with their painted finish rather than an untextured grey mesh.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "912f665dd0b5e16553471333abc47ac6d8a3e7acd23d7524e1ed0337bda1d284"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/model_review/64fd4f42881544cb98cc7d3f8df4ea1a/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/model_review/64fd4f42881544cb98cc7d3f8df4ea1a/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/model_review/64fd4f42881544cb98cc7d3f8df4ea1a/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/model_review/64fd4f42881544cb98cc7d3f8df4ea1a/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/model_review/64fd4f42881544cb98cc7d3f8df4ea1a/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/model_review/64fd4f42881544cb98cc7d3f8df4ea1a/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/model_review/64fd4f42881544cb98cc7d3f8df4ea1a/evidence-06.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/model_review/64fd4f42881544cb98cc7d3f8df4ea1a/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/model/inbox/raw_model.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/blender_process/3c3432f4a76b4c05887ddcb607608ea8/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/blender_process/3c3432f4a76b4c05887ddcb607608ea8/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/fbx_check/68f6dc8ce3e74cd2b713758a10cf6dea/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/fbx_check/68f6dc8ce3e74cd2b713758a10cf6dea/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/blender_process/3c3432f4a76b4c05887ddcb607608ea8/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/blender_process/3c3432f4a76b4c05887ddcb607608ea8/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/blender_process/3c3432f4a76b4c05887ddcb607608ea8/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/blender_process/3c3432f4a76b4c05887ddcb607608ea8/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/blender_process/3c3432f4a76b4c05887ddcb607608ea8/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_1768691691be4878884c1eb24dde8b7b/blender_process/3c3432f4a76b4c05887ddcb607608ea8/textures/crystal_monster_3d_model_rm_metallic_smoothness.png"
+  ]
+}

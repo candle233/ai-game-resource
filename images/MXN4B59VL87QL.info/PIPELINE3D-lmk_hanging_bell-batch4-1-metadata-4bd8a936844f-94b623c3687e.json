@@ -1,0 +1,773 @@
+{
+  "asset_id": "lmk_hanging_bell",
+  "revision": "batch4-1",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "0c75acb75a20217d0744b8264b506c2d7a791cf87634b003bee8e7d6bf10dfce",
+    "references/01-side.jpeg": "5aa14add0ec4c665acf47e318c4527e17a7f1b4c264b69afe34e2a36ca9ef4ab",
+    "references/02-back.jpeg": "fa63240824e51f4fbc6a32440a4918c9e93cd1c34a4b6deb813a8d7f3bdf5fa6",
+    "raw_model/00-1fca6d86cecf46018695caf82169c5f2-5ecc2ca78e818cb432b745a3810d477df79e15e805309ed5573a7e82ce7e25fc.glb": "5ecc2ca78e818cb432b745a3810d477df79e15e805309ed5573a7e82ce7e25fc",
+    "blend/00-asset.blend": "0d87593eb50f573ba2e21a9c3a1525899fa196a62e7a945f0c1e447514548c79",
+    "preview/00-preview.png": "b085d6ff7413d498f20ac735d84476744faa3bd5da1c4b733cea72cb94af4a21",
+    "reimport_report/00-report.json": "08a5fc0930b5b8529a11e8f663aa1e6d018d4c12145456c7a0e4c97d8ea7804a",
+    "reimport_report/01-blender.log": "ca4b50460aae850e2cb0cd30523452a5c7714759e247f9bd82571639867572f3",
+    "delivery/model.fbx": "b0041499d9b433f21f61a8ad9c8dd5040e5294befb3aba0b18ebef407ec2c850",
+    "delivery/textures/texture_00.png": "d50f5b6da776e6d6305aa7c839931134672ac56c03b9331233e38f1b0f901b4f",
+    "delivery/textures/texture_01.png": "98e13d1c9c027eee35a806757a368a0c9dca2889392a9afd2cf4f0d3896605e9",
+    "delivery/textures/texture_02.png": "01cd4e25e5cba2616434b46eb5e453178a03fc3ea7e4bedb83544682e46239c2",
+    "delivery/textures/texture_03.png": "f56123b826d6b1a355726eeb0dee2c05b2be5688bb458ac5cb01f612d12f2160",
+    "delivery/textures/antique_bell_3d_model_rm_metallic_smoothness.png": "03f1f2a2a8d25ed6af9e1e1ba2823cf4fbf48999adc3c6dea7ea6f4e002fe2a0"
+  },
+  "contract_sha256": "ebad838e913fa8da6ac8239395ad492da4a352cbf4d30c0138a8f602d594d8a2",
+  "specification": {
+    "asset_id": "lmk_hanging_bell",
+    "revision": "batch4-1",
+    "asset_type": "environment",
+    "name": "Hanging bronze bell",
+    "use": "boss landmark prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "hanging",
+      "bronze",
+      "bell"
+    ],
+    "generation": {
+      "description": "A huge ancient bronze bell hanging from a thick rusted iron chain: verdigris patina, carved tidal script around the shoulder, a heavy clapper visible below the lip. One bell with its chain, no structure around it, no characters, no text. Second revision: the previous reference images were a spiked wooden barricade, not a bell. The subject is exactly one hanging bell: no barricade, no spikes, no wooden beams, no building, no chain beyond the one iron chain, no characters, no readable text; keep it hand-painted with ink contours on a plain backdrop.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA huge ancient bronze bell hanging from a thick rusted iron chain: verdigris patina, carved tidal script around the shoulder, a heavy clapper visible below the lip. One bell with its chain, no structure around it, no characters, no text. Second revision: the previous reference images were a spiked wooden barricade, not a bell. The subject is exactly one hanging bell: no barricade, no spikes, no wooden beams, no building, no chain beyond the one iron chain, no characters, no readable text; keep it hand-painted with ink contours on a plain backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA huge ancient bronze bell hanging from a thick rusted iron chain: verdigris patina, carved tidal script around the shoulder, a heavy clapper visible below the lip. One bell with its chain, no structure around it, no characters, no text. Second revision: the previous reference images were a spiked wooden barricade, not a bell. The subject is exactly one hanging bell: no barricade, no spikes, no wooden beams, no building, no chain beyond the one iron chain, no characters, no readable text; keep it hand-painted with ink contours on a plain backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA huge ancient bronze bell hanging from a thick rusted iron chain: verdigris patina, carved tidal script around the shoulder, a heavy clapper visible below the lip. One bell with its chain, no structure around it, no characters, no text. Second revision: the previous reference images were a spiked wooden barricade, not a bell. The subject is exactly one hanging bell: no barricade, no spikes, no wooden beams, no building, no chain beyond the one iron chain, no characters, no readable text; keep it hand-painted with ink contours on a plain backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 6000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 6.0
+    },
+    "unity_use": "boss landmark prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "5ecc2ca78e818cb432b745a3810d477df79e15e805309ed5573a7e82ce7e25fc",
+    "transport": "download",
+    "remote": "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA huge ancient bronze bell hanging from a thick rusted iron chain: verdigris patina, carved tidal script around the shoulder, a heavy clapper visible below the lip. One bell with its chain, no structure around it, no characters, no text. Second revision: the previous reference images were a spiked wooden barricade, not a bell. The subject is exactly one hanging bell: no barricade, no spikes, no wooden beams, no building, no chain beyond the one iron chain, no characters, no readable text; keep it hand-painted with ink contours on a plain backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/2c561f4d44af430b9f73473e898a110b/reference-metrics.json",
+    "base": {
+      "operation_id": "974a8d55f70b478ab7a877397ca15846",
+      "remote": "feed:519b978bb922595a"
+    },
+    "multiview": {
+      "operation_id": "ddc8fe1f0ebc4133bb0ea6d0a0db07e1",
+      "remote": "multiview:feed:519b978bb922595a",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "974a8d55f70b478ab7a877397ca15846",
+      "job_id": "job_00ec1b2f9c7543939a8a3d19ed018ac5",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/78121570009a4469906ea1ccd7187edb/attachments-base.png",
+          "screenshot_sha256": "56d2f516ca1669c5e808497eac19fff3a1c46f2060871503be5275a3a73ad802"
+        },
+        "attachment_evidence_sha256": "bff09548643aa0d31c6066680f0cec1e67a318509aaa4dd82891eb37c1dae313",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA huge ancient bronze bell hanging from a thick rusted iron chain: verdigris patina, carved tidal script around the shoulder, a heavy clapper visible below the lip. One bell with its chain, no structure around it, no characters, no text. Second revision: the previous reference images were a spiked wooden barricade, not a bell. The subject is exactly one hanging bell: no barricade, no spikes, no wooden beams, no building, no chain beyond the one iron chain, no characters, no readable text; keep it hand-painted with ink contours on a plain backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A huge ancient bronze bell hanging from a thick rusted iron chain: verdigris pat",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d0b6f0a19eb8c3bc6de29744d84ce6f98639c10a12c1ca0966ed6fdb62a67ab5",
+      "intent_utc": "2026-12-14T09:57:53.383103+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/78121570009a4469906ea1ccd7187edb/before-base.json",
+      "remote": "feed:519b978bb922595a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/9ce35f8d277a4b4db94e7ea42e8153e6/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "ddc8fe1f0ebc4133bb0ea6d0a0db07e1",
+      "job_id": "job_00ec1b2f9c7543939a8a3d19ed018ac5",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:519b978bb922595a",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 01:45": 2,
+          "2026.12.14 00:15": 3,
+          "2026.12.14 00:12": 2
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/inbox/front.jpeg",
+            "sha256": "0c75acb75a20217d0744b8264b506c2d7a791cf87634b003bee8e7d6bf10dfce",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/inbox/side.jpeg",
+            "sha256": "5aa14add0ec4c665acf47e318c4527e17a7f1b4c264b69afe34e2a36ca9ef4ab",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/inbox/back.jpeg",
+            "sha256": "fa63240824e51f4fbc6a32440a4918c9e93cd1c34a4b6deb813a8d7f3bdf5fa6",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "d0b6f0a19eb8c3bc6de29744d84ce6f98639c10a12c1ca0966ed6fdb62a67ab5",
+      "intent_utc": "2026-12-14T09:58:38.292855+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/9ce35f8d277a4b4db94e7ea42e8153e6/before-multiview.json",
+      "remote": "multiview:feed:519b978bb922595a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/3b1ee3c4737642eea95331d1f506f672/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "1fca6d86cecf46018695caf82169c5f2",
+      "job_id": "job_00ec1b2f9c7543939a8a3d19ed018ac5",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/inbox/front.jpeg": "0c75acb75a20217d0744b8264b506c2d7a791cf87634b003bee8e7d6bf10dfce"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0641f8d7-30a1-4c02-bfc1-6b6630e94162",
+          "/workspace/generate/1fa2df9b-4e67-4a8e-ac4f-ef1658d99fe5",
+          "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+          "/workspace/generate/2fd7d48f-c1f7-491b-a392-1945e5772447",
+          "/workspace/generate/3f416b1e-d871-4d13-bd85-2d14e27dee48",
+          "/workspace/generate/5e543558-2477-4aa7-b80e-e4a9ab970389",
+          "/workspace/generate/63cb49fb-b6dc-41dd-b151-3d4869611bbc",
+          "/workspace/generate/67e95b6a-4cb3-48f4-b577-2474fd3db321",
+          "/workspace/generate/6c48f647-4573-4485-a8fb-847b7819290a",
+          "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+          "/workspace/generate/814583f9-5ee7-4656-b7eb-e8df9bb1ddc0",
+          "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+          "/workspace/generate/99b055a3-66a3-480e-b80f-ce8e88781103",
+          "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+          "/workspace/generate/a0cc62c9-6cd4-49a4-92cb-01376ce7f1af",
+          "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+          "/workspace/generate/c4748e16-fd1c-482a-aa98-5766392860bc",
+          "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+          "/workspace/generate/e8a14aba-7672-41eb-b09e-798c5f5ead94",
+          "/workspace/generate/f6ebb993-08fe-4238-98f6-5f3fc5bc4ec0",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "7243ae6f6c93f3c5e32c159a6716bd433d2436ab3f8a3a834a92df24cd4c29c7",
+      "intent_utc": "2026-12-14T10:03:46.834893+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/model/5b60fc93eef1484291a3be4751963635/before-model.json",
+      "remote": "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/model/5b60fc93eef1484291a3be4751963635/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/model/inbox/1fca6d86cecf46018695caf82169c5f2-5ecc2ca78e818cb432b745a3810d477df79e15e805309ed5573a7e82ce7e25fc.glb",
+        "sha256": "5ecc2ca78e818cb432b745a3810d477df79e15e805309ed5573a7e82ce7e25fc"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        3.5765089988708496,
+        3.5802862644195557,
+        6.0
+      ],
+      "forward_aligned": {
+        "long_axis": "y",
+        "rotation_deg": 0.0
+      },
+      "geometry_max_m": [
+        1.7882544994354248,
+        1.7901431322097778,
+        6.0
+      ],
+      "geometry_min_m": [
+        -1.7882544994354248,
+        -1.7901431322097778,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_c760d19d-728e-432c-a7a1-de63b72e22c8"
+      ],
+      "texture_downscale": {
+        "antique_bell_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "antique_bell_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "antique_bell_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "antique_bell_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "antique_bell_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "antique_bell_3d_model_rm_metallic",
+        "antique_bell_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 6000,
+      "vertices": 5241
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 6.0,
+        "value": 6.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -1.7883,
+          -1.7901,
+          0.0
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 6000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 6000,
+        "value": 6000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:antique_bell_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:antique_bell_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:antique_bell_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:antique_bell_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 6.0,
+        "value": 6.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_c760d19d-728e-432c-a7a1-de63b72e22c8"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_c760d19d-728e-432c-a7a1-de63b72e22c8"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        3.5765089988708496,
+        3.580287218093872,
+        6.000000768488491
+      ],
+      "geometry_max_m": [
+        1.7882544994354248,
+        1.7901440858840942,
+        6.000000476837158
+      ],
+      "geometry_min_m": [
+        -1.7882544994354248,
+        -1.7901431322097778,
+        -2.916513324180414e-07
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_c760d19d-728e-432c-a7a1-de63b72e22c8"
+      ],
+      "textures": 4,
+      "triangles": 6000,
+      "vertices": 5241
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 6000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 6000,
+        "value": 6000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:antique_bell_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:antique_bell_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:antique_bell_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:antique_bell_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 6.0,
+        "value": 6.000000768488491
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          4.76837158203125e-07,
+          -2.916513324180414e-07
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_c760d19d-728e-432c-a7a1-de63b72e22c8"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_c760d19d-728e-432c-a7a1-de63b72e22c8"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 6000,
+        "value": 6000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          3.5765089988708496,
+          3.5802862644195557,
+          6.0
+        ],
+        "value": [
+          3.5765089988708496,
+          3.580287218093872,
+          6.000000768488491
+        ]
+      }
+    ],
+    "fbx_sha256": "b0041499d9b433f21f61a8ad9c8dd5040e5294befb3aba0b18ebef407ec2c850",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/blender_process/d5439ec2beae4ed0907900580e36c1f4/textures/texture_00.png": "d50f5b6da776e6d6305aa7c839931134672ac56c03b9331233e38f1b0f901b4f",
+      "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/blender_process/d5439ec2beae4ed0907900580e36c1f4/textures/texture_01.png": "98e13d1c9c027eee35a806757a368a0c9dca2889392a9afd2cf4f0d3896605e9",
+      "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/blender_process/d5439ec2beae4ed0907900580e36c1f4/textures/texture_02.png": "01cd4e25e5cba2616434b46eb5e453178a03fc3ea7e4bedb83544682e46239c2",
+      "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/blender_process/d5439ec2beae4ed0907900580e36c1f4/textures/texture_03.png": "f56123b826d6b1a355726eeb0dee2c05b2be5688bb458ac5cb01f612d12f2160",
+      "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/blender_process/d5439ec2beae4ed0907900580e36c1f4/textures/antique_bell_3d_model_rm_metallic_smoothness.png": "03f1f2a2a8d25ed6af9e1e1ba2823cf4fbf48999adc3c6dea7ea6f4e002fe2a0"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "07c1b9acb4136b5fd53e59e8831dfad0664d58f91829fd82b8a92e97d287013e",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one hanging bronze bell: a flared bell body with a crown loop, a wave-pattern shoulder band and a short rusted chain rising from the crown. The outline closes around the bell and chain, and no frame or structure appears.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "b085d6ff7413d498f20ac735d84476744faa3bd5da1c4b733cea72cb94af4a21"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline kept the long axis on Y with zero residual rotation; the bell mouth faces down and the chain rises straight up, matching the accepted reference when turned to the game camera.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "08a5fc0930b5b8529a11e8f663aa1e6d018d4c12145456c7a0e4c97d8ea7804a"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports base_center at the origin with the lowest point of the bell at z~0 (min z -2.9e-07): the prefab's pivot is the lip level and the chain extends 6 m upward, so a scene places it at the desired hang height minus the chain length.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "08a5fc0930b5b8529a11e8f663aa1e6d018d4c12145456c7a0e4c97d8ea7804a"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "The normalised dimensions are 3.58 x 3.58 x 6.0 m, with the 6.0 m overall height (bell plus chain) matching the frozen size_m on its longest side and no rotation drift.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "08a5fc0930b5b8529a11e8f663aa1e6d018d4c12145456c7a0e4c97d8ea7804a"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "The bell body is a closed shell, the chain links are closed loops and the crown ring joins them cleanly; no ragged tear or exposed underside shows on the mesh.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "b085d6ff7413d498f20ac735d84476744faa3bd5da1c4b733cea72cb94af4a21"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The request declares a mesh collider; the 6000-triangle shell covers the bell body and chain, and the controlled_static import attaches a MeshCollider from the render mesh. The TASK-097 bounds probe verifies the collider answers queries, so the bell can be hung and bumped.",
+        "evidence": "MODEL_REVIEW-collision.json",
+        "sha256": "08a5fc0930b5b8529a11e8f663aa1e6d018d4c12145456c7a0e4c97d8ea7804a"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "The bell is a hanging ornament: its footprint is 3.6 m of open ground under the mouth with the chain above, and nothing seals a route around it.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "b085d6ff7413d498f20ac735d84476744faa3bd5da1c4b733cea72cb94af4a21"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Mottled verdigris and bronze, a gold-brown wave band and an orange-rust chain follow the reference's flat hand-painted palette; the surfaces stay matte and stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "b085d6ff7413d498f20ac735d84476744faa3bd5da1c4b733cea72cb94af4a21"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the patina, bronze and iron tones read on the mesh, and no white voids appear on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "d50f5b6da776e6d6305aa7c839931134672ac56c03b9331233e38f1b0f901b4f"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/model_review/5100cf3372ce4635bb5f65f831532d77/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/model_review/5100cf3372ce4635bb5f65f831532d77/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/model_review/5100cf3372ce4635bb5f65f831532d77/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/model_review/5100cf3372ce4635bb5f65f831532d77/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/model_review/5100cf3372ce4635bb5f65f831532d77/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/model_review/5100cf3372ce4635bb5f65f831532d77/evidence-05.json",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/model_review/5100cf3372ce4635bb5f65f831532d77/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/model_review/5100cf3372ce4635bb5f65f831532d77/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/model_review/5100cf3372ce4635bb5f65f831532d77/evidence-08.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/model/inbox/1fca6d86cecf46018695caf82169c5f2-5ecc2ca78e818cb432b745a3810d477df79e15e805309ed5573a7e82ce7e25fc.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/blender_process/d5439ec2beae4ed0907900580e36c1f4/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/blender_process/d5439ec2beae4ed0907900580e36c1f4/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/fbx_check/5f53f4c8bf7b4ebe9d443213f7313ab4/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/fbx_check/5f53f4c8bf7b4ebe9d443213f7313ab4/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/blender_process/d5439ec2beae4ed0907900580e36c1f4/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/blender_process/d5439ec2beae4ed0907900580e36c1f4/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/blender_process/d5439ec2beae4ed0907900580e36c1f4/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/blender_process/d5439ec2beae4ed0907900580e36c1f4/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/blender_process/d5439ec2beae4ed0907900580e36c1f4/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_00ec1b2f9c7543939a8a3d19ed018ac5/blender_process/d5439ec2beae4ed0907900580e36c1f4/textures/antique_bell_3d_model_rm_metallic_smoothness.png"
+  ]
+}
