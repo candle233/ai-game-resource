@@ -1,0 +1,823 @@
+{
+  "asset_id": "elt_hook_overseer",
+  "revision": "batch3-2",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "f622182b51dd12c960cabe081ba52a7807f87e52162b07cf32f1dc8747ec0c2d",
+    "references/01-side.jpeg": "a0b4b9fe5c1eafadf7e53ebaac20622f9199388b26165f31c58609750e4ab787",
+    "references/02-back.jpeg": "529e629e6877c52568ba21b39a5bb19764d682f7613823a953259c50c0957c65",
+    "raw_model/00-c2d51eeda150449ba47c1a34fc73d684-847a603e321166e8f545d81cd5be58db504ebe1ab3d779f41fa005e4a3a4da29.glb": "847a603e321166e8f545d81cd5be58db504ebe1ab3d779f41fa005e4a3a4da29",
+    "blend/00-asset.blend": "27335fcf20d37470e8060fc8602fa4577eca970286cb366404ce1d7c6cff414a",
+    "preview/00-preview.png": "bf225e50ac633ad6cc375ac64b4b0402a0df736a56fe9cb60091109efe84d03e",
+    "reimport_report/00-report.json": "375735fae99155a01c30b09c1e67753a00d60f0aeab3f4fc1c94c4576cad98da",
+    "reimport_report/01-blender.log": "7b9b2ca0f816274ea4ea83626a108a2dfa5155cee59027b52ec87ce4c0ce6f83",
+    "delivery/model.fbx": "dd216d6ade2608bd2ecb16616a1e6c48a9bc3a9b3416a925f374a30b291ce10c",
+    "delivery/textures/tex_pirate_captain_3d_model_basecolor.png": "1fd2e8c694a2c073489ea1e7314b7bd78fd5b0bab1e20454913544297efc50a4",
+    "delivery/textures/tex_pirate_captain_3d_model_normal.png": "c1bedebedcff0062dfc3bcde199e127e449529edb4376b73c559450cb28760d4",
+    "delivery/textures/tex_pirate_captain_3d_model_rm_metallic.png": "bcc1d9e4dd5a7bcf47d2e81cad6e5660e0db957323f57127e7667bf0d59531bd",
+    "delivery/textures/tex_pirate_captain_3d_model_rm_roughness.png": "31bb91b62cf26a243d11a4e14b37dabf4502ea93ccfbeb203e0f7eb964b2532d"
+  },
+  "contract_sha256": "a9cd1b9789c4c326a803d9bc70b308c5914a55ca8be16b0b83cf7209f0b17d28",
+  "specification": {
+    "asset_id": "elt_hook_overseer",
+    "revision": "batch3-2",
+    "asset_type": "character",
+    "name": "Hook overseer",
+    "use": "elite control enemy",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action camera; headgear, shoulders and weapon silhouette must read from above at 45 degrees",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "hook",
+      "overseer"
+    ],
+    "generation": {
+      "description": "A tall broad-shouldered pirate boss in a heavy coat and shoulder plates, holding a massive iron grapple hook on a thick chain in one hand and a heavy melee weapon in the other. Big, top-heavy silhouette. One figure only, both weapons visible and separated, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the heavy coat, the shoulder plates and the top-heavy broad silhouette. Do NOT draw the grapple hook or the melee weapon and do not put a chain in either hand: draw BOTH hands EMPTY and open in a neutral A-pose, arms clear of the body, palms forward, fingers separated. The iron grapple hook on its chain is a separate gameplay asset attached at runtime; a held weapon or chain prevents the hand bones from owning their geometry.",
+      "pose": "single figure standing in a neutral A-pose, arms clear of the body, one figure only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA tall broad-shouldered pirate boss in a heavy coat and shoulder plates, holding a massive iron grapple hook on a thick chain in one hand and a heavy melee weapon in the other. Big, top-heavy silhouette. One figure only, both weapons visible and separated, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the heavy coat, the shoulder plates and the top-heavy broad silhouette. Do NOT draw the grapple hook or the melee weapon and do not put a chain in either hand: draw BOTH hands EMPTY and open in a neutral A-pose, arms clear of the body, palms forward, fingers separated. The iron grapple hook on its chain is a separate gameplay asset attached at runtime; a held weapon or chain prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA tall broad-shouldered pirate boss in a heavy coat and shoulder plates, holding a massive iron grapple hook on a thick chain in one hand and a heavy melee weapon in the other. Big, top-heavy silhouette. One figure only, both weapons visible and separated, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the heavy coat, the shoulder plates and the top-heavy broad silhouette. Do NOT draw the grapple hook or the melee weapon and do not put a chain in either hand: draw BOTH hands EMPTY and open in a neutral A-pose, arms clear of the body, palms forward, fingers separated. The iron grapple hook on its chain is a separate gameplay asset attached at runtime; a held weapon or chain prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA tall broad-shouldered pirate boss in a heavy coat and shoulder plates, holding a massive iron grapple hook on a thick chain in one hand and a heavy melee weapon in the other. Big, top-heavy silhouette. One figure only, both weapons visible and separated, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the heavy coat, the shoulder plates and the top-heavy broad silhouette. Do NOT draw the grapple hook or the melee weapon and do not put a chain in either hand: draw BOTH hands EMPTY and open in a neutral A-pose, arms clear of the body, palms forward, fingers separated. The iron grapple hook on its chain is a separate gameplay asset attached at runtime; a held weapon or chain prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 14000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 1.95
+    },
+    "unity_use": "elite control enemy",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "847a603e321166e8f545d81cd5be58db504ebe1ab3d779f41fa005e4a3a4da29",
+    "transport": "download",
+    "remote": "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA tall broad-shouldered pirate boss in a heavy coat and shoulder plates, holding a massive iron grapple hook on a thick chain in one hand and a heavy melee weapon in the other. Big, top-heavy silhouette. One figure only, both weapons visible and separated, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the heavy coat, the shoulder plates and the top-heavy broad silhouette. Do NOT draw the grapple hook or the melee weapon and do not put a chain in either hand: draw BOTH hands EMPTY and open in a neutral A-pose, arms clear of the body, palms forward, fingers separated. The iron grapple hook on its chain is a separate gameplay asset attached at runtime; a held weapon or chain prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/66c30e2acd4f4468b287497c954f5203/reference-metrics.json",
+    "base": {
+      "operation_id": "290d762a12124519ba3143ef8420fbdc",
+      "remote": "feed:6cae88a210e50390"
+    },
+    "multiview": {
+      "operation_id": "9503f8a6cb1141b5be1a4fa40f5a3b19",
+      "remote": "multiview:feed:6cae88a210e50390",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "290d762a12124519ba3143ef8420fbdc",
+      "job_id": "job_29bcd2b318674908bd12ce59686f0e04",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/1b6ef8af38f04c5db55491f8159f46ea/attachments-base.png",
+          "screenshot_sha256": "f00424fa5caecc1f6e0cf739a51701c3496a49481cac7306351534bbf0dbc6ea"
+        },
+        "attachment_evidence_sha256": "0777afc563fe9939f650f947b872f57a68ca2e65ac049792f5216171ec5f08ec",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA tall broad-shouldered pirate boss in a heavy coat and shoulder plates, holding a massive iron grapple hook on a thick chain in one hand and a heavy melee weapon in the other. Big, top-heavy silhouette. One figure only, both weapons visible and separated, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the heavy coat, the shoulder plates and the top-heavy broad silhouette. Do NOT draw the grapple hook or the melee weapon and do not put a chain in either hand: draw BOTH hands EMPTY and open in a neutral A-pose, arms clear of the body, palms forward, fingers separated. The iron grapple hook on its chain is a separate gameplay asset attached at runtime; a held weapon or chain prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A tall broad-shouldered pirate boss in a heavy coat and shoulder plates, holding",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "8b8d04081a9108e6df5024674fa273fedf4d08694ebaee3e921f599acc8fa505",
+      "intent_utc": "2026-12-15T18:50:29.708195+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/1b6ef8af38f04c5db55491f8159f46ea/before-base.json",
+      "remote": "feed:6cae88a210e50390",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/61ad239ec555478b916feea0312f1d7c/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "9503f8a6cb1141b5be1a4fa40f5a3b19",
+      "job_id": "job_29bcd2b318674908bd12ce59686f0e04",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:6cae88a210e50390",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.15 10:34": 1,
+          "2026.12.15 09:46": 1,
+          "2026.12.15 08:48": 1,
+          "2026.12.15 04:01": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/inbox/front.jpeg",
+            "sha256": "f622182b51dd12c960cabe081ba52a7807f87e52162b07cf32f1dc8747ec0c2d",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/inbox/side.jpeg",
+            "sha256": "a0b4b9fe5c1eafadf7e53ebaac20622f9199388b26165f31c58609750e4ab787",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/inbox/back.jpeg",
+            "sha256": "529e629e6877c52568ba21b39a5bb19764d682f7613823a953259c50c0957c65",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "8b8d04081a9108e6df5024674fa273fedf4d08694ebaee3e921f599acc8fa505",
+      "intent_utc": "2026-12-15T19:03:23.112677+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/f2c7f46853794b368c875ccb17c649a8/before-multiview.json",
+      "remote": "multiview:feed:6cae88a210e50390",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/66c30e2acd4f4468b287497c954f5203/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "c2d51eeda150449ba47c1a34fc73d684",
+      "job_id": "job_29bcd2b318674908bd12ce59686f0e04",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/inbox/front.jpeg": "f622182b51dd12c960cabe081ba52a7807f87e52162b07cf32f1dc8747ec0c2d"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+          "/workspace/generate/2cd1f596-6858-4933-93a0-7b2390f48a1a",
+          "/workspace/generate/30d075bf-6583-49bf-b208-e70425fe3d6e",
+          "/workspace/generate/31adc316-f1bd-43bd-a1e4-16bebe2e82b7",
+          "/workspace/generate/38d6464a-22e5-446a-81b8-c1f5385c1e49",
+          "/workspace/generate/4784ce9d-7f35-4dcf-bc8a-d3d31702e1dc",
+          "/workspace/generate/4b2060c4-d18c-4c78-827f-b2deffc71c87",
+          "/workspace/generate/4e04a400-4c5e-43b0-acb9-fd642b7acca4",
+          "/workspace/generate/5cde0739-0cb7-4ec4-a630-c0dd84ebfbba",
+          "/workspace/generate/80d8944b-c369-48ea-b55e-5d4650967e99",
+          "/workspace/generate/877a2dc3-f6a4-43db-a132-438e63a97365",
+          "/workspace/generate/89f36866-6e86-4cf8-8e2c-8bd4711ece82",
+          "/workspace/generate/8ad830a3-88bf-45bb-a49b-debced247013",
+          "/workspace/generate/94c906af-62ef-4fc0-9949-41f4dee2c166",
+          "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+          "/workspace/generate/c82b9ef9-89e6-4f2f-94f4-64f9f058bfb3",
+          "/workspace/generate/d2f014e6-3257-4a4e-8834-9b203c8c2336",
+          "/workspace/generate/e74b2d7d-45ae-4738-a9dc-15ac3ad66e2b",
+          "/workspace/generate/ece738e6-d235-48b6-a0e4-b60113eb10b5",
+          "/workspace/generate/f016d81b-4dbd-4377-b97c-706db07ba901",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "a73eea6d9c70eefb43fc60dbf348fe14475e451c90b1e79aa0f122f7c8dea3ad",
+      "intent_utc": "2026-12-15T19:08:05.236690+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/model/b15c7abd89094d6680a6a6012366a748/before-model.json",
+      "remote": "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/model/b15c7abd89094d6680a6a6012366a748/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/model/inbox/c2d51eeda150449ba47c1a34fc73d684-847a603e321166e8f545d81cd5be58db504ebe1ab3d779f41fa005e4a3a4da29.glb",
+        "sha256": "847a603e321166e8f545d81cd5be58db504ebe1ab3d779f41fa005e4a3a4da29"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.6375527381896973,
+        0.6816998720169067,
+        1.9500000476837158
+      ],
+      "geometry_max_m": [
+        0.8187763690948486,
+        0.34084993600845337,
+        1.9500000476837158
+      ],
+      "geometry_min_m": [
+        -0.8187763690948486,
+        -0.34084993600845337,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_ff18621d-8ca9-49dc-bdd6-c5917f8c901a"
+      ],
+      "roughness_floor": {
+        "min": 0.25,
+        "texels": 16
+      },
+      "texture_downscale": {
+        "pirate_captain_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "pirate_captain_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "pirate_captain_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "pirate_captain_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "pirate_captain_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "pirate_captain_3d_model_rm_metallic",
+        "pirate_captain_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 13999,
+      "vertices": 12699
+    },
+    "checks": [
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 1.95,
+        "value": 1.95
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -0.8188,
+          -0.3408,
+          0.0
+        ]
+      },
+      {
+        "name": "rig_deferred",
+        "note": "skeleton, skin weights and clips are produced by the RIG stage",
+        "status": "pass",
+        "threshold": "RIG",
+        "value": "humanoid"
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 13999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 14000,
+        "value": 13999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:pirate_captain_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:pirate_captain_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:pirate_captain_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:pirate_captain_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.95,
+        "value": 1.9500000476837158
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_ff18621d-8ca9-49dc-bdd6-c5917f8c901a"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_ff18621d-8ca9-49dc-bdd6-c5917f8c901a"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.6375526189804077,
+        0.6817003190517426,
+        1.9499998980711695
+      ],
+      "geometry_max_m": [
+        0.8187762498855591,
+        0.3408504128456116,
+        1.9499999284744263
+      ],
+      "geometry_min_m": [
+        -0.8187763690948486,
+        -0.340849906206131,
+        3.040325680103706e-08
+      ],
+      "materials": 1,
+      "names": [
+        "Armature",
+        "tripo_node_ff18621d-8ca9-49dc-bdd6-c5917f8c901a"
+      ],
+      "textures": 4,
+      "triangles": 13999,
+      "vertices": 12699
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 13999
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 14000,
+        "value": 13999
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:pirate_captain_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:pirate_captain_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:pirate_captain_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:pirate_captain_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.95,
+        "value": 1.9499998980711695
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -5.960464477539063e-08,
+          2.5331974029541016e-07,
+          3.040325680103706e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_ff18621d-8ca9-49dc-bdd6-c5917f8c901a"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_ff18621d-8ca9-49dc-bdd6-c5917f8c901a"
+        ]
+      },
+      {
+        "name": "armature",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "deform_weights:tripo_node_ff18621d-8ca9-49dc-bdd6-c5917f8c901a",
+        "status": "pass",
+        "threshold": 0,
+        "value": 0
+      },
+      {
+        "name": "clip_file:idle",
+        "status": "pass",
+        "threshold": "duration 60 frames",
+        "value": [
+          [
+            2.0,
+            62.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:walk",
+        "status": "pass",
+        "threshold": "duration 32 frames",
+        "value": [
+          [
+            2.0,
+            34.0
+          ]
+        ]
+      },
+      {
+        "name": "required_animations",
+        "status": "pass",
+        "threshold": [
+          "idle",
+          "walk"
+        ],
+        "value": {
+          "idle": [
+            [
+              2.0,
+              62.0
+            ]
+          ],
+          "walk": [
+            [
+              2.0,
+              34.0
+            ]
+          ]
+        }
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 13999,
+        "value": 13999
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.6375526189804077,
+          0.6817003190517426,
+          1.9499998980711695
+        ],
+        "value": [
+          1.6375526189804077,
+          0.6817003190517426,
+          1.9499998980711695
+        ]
+      }
+    ],
+    "fbx_sha256": "dd216d6ade2608bd2ecb16616a1e6c48a9bc3a9b3416a925f374a30b291ce10c",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/rig/456e9e790ff8434ebd2a4fa8c95ba79b/textures/tex_pirate_captain_3d_model_basecolor.png": "1fd2e8c694a2c073489ea1e7314b7bd78fd5b0bab1e20454913544297efc50a4",
+      "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/rig/456e9e790ff8434ebd2a4fa8c95ba79b/textures/tex_pirate_captain_3d_model_normal.png": "c1bedebedcff0062dfc3bcde199e127e449529edb4376b73c559450cb28760d4",
+      "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/rig/456e9e790ff8434ebd2a4fa8c95ba79b/textures/tex_pirate_captain_3d_model_rm_metallic.png": "bcc1d9e4dd5a7bcf47d2e81cad6e5660e0db957323f57127e7667bf0d59531bd",
+      "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/rig/456e9e790ff8434ebd2a4fa8c95ba79b/textures/tex_pirate_captain_3d_model_rm_roughness.png": "31bb91b62cf26a243d11a4e14b37dabf4502ea93ccfbeb203e0f7eb964b2532d"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "2b288afc5c7a2e0b0dcf55a4dcfac32797eca1616e6e8ff6a78331cc55ac5951",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The rigged preview reads as the hook overseer: a tall broad-shouldered pirate in a heavy teal captain's coat with a big anchor medallion on the back, ornate bronze-gold shoulder plates carrying anchor and skull emblems, a wide-brim tricorn hat, a full dark beard, a belt crowded with straps and pouches, and a cutlass sheathed at the left hip. Both hands hang open and empty at the coat cuffs. The top-heavy wide silhouette survives the 13999-triangle decimation.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "0f14d9afd6a60754a9fa7293dc576f9bc2925583177bb8c4245095322e0cdea7"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The figure faces -Y with no residual rotation: the face, beard, coat opening and belt buckle all face one way, and the depth axis is 0.68 m against a 1.64 m arm span, so no 90-degree offset is baked in. The rig preview renders that same face-on direction.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "375735fae99155a01c30b09c1e67753a00d60f0aeab3f4fc1c94c4576cad98da"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "geometry_min_z is 3.0e-08 and pivot_at_origin sits at the origin, so the boots rest on the ground plane. Height 1.95 m matches size_m and the roundtrip dimensions keep it.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "375735fae99155a01c30b09c1e67753a00d60f0aeab3f4fc1c94c4576cad98da"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "One armature on the 21-bone unity_humanoid_v1 profile scaled x1.1337; every bone carries weight (21/21 bones, 12699/12699 vertices, no zero-weight bone and no shoulder fixup needed on this body) and both clips exist on it (idle 61 frames, walk 33 frames, looping, 87 fcurves each). The reimport keeps 13999 triangles and identical dimensions of 1.638 x 0.682 x 1.950 m.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "ddb136f7288ed3be20355fcbdfc7b674f7a475040c8cb458d9a0745b25126cbe"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "The accepted bind is limb_capsule with the geometric bound; every deformation check passes: deform_check 1.4861 inside the 1.5976 bound, limb_follow LeftHand 0.85 / RightHand 0.84 / LeftFoot 0.96 / RightFoot 0.96 inside 0.55..1.6, hand_dominance 984 with both hands owning their geometry, and arm_weight_reach 1.28 under 1.5. cloth_edge_stretch warns at 0.2416 m in the extreme test pose, expected for a heavy coat with wide hem panels and judged on the idle/walk clips, where the coat holds.",
+        "evidence": "MODEL_REVIEW-deformation.json",
+        "sha256": "ddb136f7288ed3be20355fcbdfc7b674f7a475040c8cb458d9a0745b25126cbe"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "The FBX contains one armature and one mesh with no separate rigid part, so the shoulder plates, hat, beard, belt pouches and the sheathed cutlass at the left hip are all welded into the body mesh and nothing detaches when the clips play. RECORDED DEVIATION carried over from REFERENCE_REVIEW: the cutlass is modelled sheathed at the belt instead of held, so it is part of the mesh rather than a runtime weapon. Neither hand grips it and both hand bones own their geometry, which was the reason the held grapple hook and melee weapon were removed from this revision.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "375735fae99155a01c30b09c1e67753a00d60f0aeab3f4fc1c94c4576cad98da"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Deep teal coat cloth against weathered bronze-gold plates, brass buckles and dark leather, painted with soft edges and no cast shadow. The teal-and-brass palette matches the coastal-prototype@2 pirate elite family and the anchor and skull emblems read at gameplay distance.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "0f14d9afd6a60754a9fa7293dc576f9bc2925583177bb8c4245095322e0cdea7"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 13999-triangle decimation and the atlas keeps the plate engraving, coat weave, belt leather and the sheathed cutlass hilt readable.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "375735fae99155a01c30b09c1e67753a00d60f0aeab3f4fc1c94c4576cad98da"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/model_review/01e17440c95b4a0ab7713c84682cece2/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/model_review/01e17440c95b4a0ab7713c84682cece2/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/model_review/01e17440c95b4a0ab7713c84682cece2/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/model_review/01e17440c95b4a0ab7713c84682cece2/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/model_review/01e17440c95b4a0ab7713c84682cece2/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/model_review/01e17440c95b4a0ab7713c84682cece2/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/model_review/01e17440c95b4a0ab7713c84682cece2/evidence-06.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/model_review/01e17440c95b4a0ab7713c84682cece2/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/model/inbox/c2d51eeda150449ba47c1a34fc73d684-847a603e321166e8f545d81cd5be58db504ebe1ab3d779f41fa005e4a3a4da29.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/blender_process/8b733e83c087485fad0a3cfaa4ddf14c/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/blender_process/8b733e83c087485fad0a3cfaa4ddf14c/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/fbx_check/5a5ba509e9774c33b2d5ec4dd0ee7a5b/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/fbx_check/5a5ba509e9774c33b2d5ec4dd0ee7a5b/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/rig/456e9e790ff8434ebd2a4fa8c95ba79b/export/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/rig/456e9e790ff8434ebd2a4fa8c95ba79b/textures/tex_pirate_captain_3d_model_basecolor.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/rig/456e9e790ff8434ebd2a4fa8c95ba79b/textures/tex_pirate_captain_3d_model_normal.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/rig/456e9e790ff8434ebd2a4fa8c95ba79b/textures/tex_pirate_captain_3d_model_rm_metallic.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_29bcd2b318674908bd12ce59686f0e04/rig/456e9e790ff8434ebd2a4fa8c95ba79b/textures/tex_pirate_captain_3d_model_rm_roughness.png"
+  ]
+}

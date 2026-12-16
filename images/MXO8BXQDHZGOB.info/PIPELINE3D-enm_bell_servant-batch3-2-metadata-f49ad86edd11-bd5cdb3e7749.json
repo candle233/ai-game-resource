@@ -1,0 +1,819 @@
+{
+  "asset_id": "enm_bell_servant",
+  "revision": "batch3-2",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "19690563a2f5451015605e9a735591ea7a193bcc5e4a5bf8d7d405e59b7caf33",
+    "references/01-side.jpeg": "475fb2750a43ac7ca3eafc11a98358e021dfe346c70e5d1446a8e1b4dcd93502",
+    "references/02-back.jpeg": "b017b6baedf9da35a529d6f115ec68dd669e150414bac249396dd58293237c53",
+    "raw_model/00-156782e69aa54095b2d40f7eb7a7c5fd-3ce557c8e1911c452a9222db5fd83a4b00f8c5b307d519c1fe969308f9ba42c6.glb": "3ce557c8e1911c452a9222db5fd83a4b00f8c5b307d519c1fe969308f9ba42c6",
+    "blend/00-asset.blend": "36ab349cf43d0ed6eb1f1b7d6cd4a7edde6cf5482bb3ba9a6f00a35e249376da",
+    "preview/00-preview.png": "af7b90ce880930984223af2a9b9eee9ea72bf947faa8b20a95eca100869365d7",
+    "reimport_report/00-report.json": "ef4bb0eacb5169080c0fdeb8a6b6082c99d3d8179ec2800c0cc3e7957868ed58",
+    "reimport_report/01-blender.log": "c4bf72d20195562dc140705bb6b705dda4f343a444bb25e51b1b52fa1c08b7ef",
+    "delivery/model.fbx": "92d21d9ca77731b818b4dadb300e18ebae0d03f3fa984d7fa78b5cd0f6ab1b6e",
+    "delivery/textures/tex_monk_character_3d_model_basecolor.png": "740bbc35beb40ce65522b811ddffd1c1a3fc9957be7188e73aba0d61a6da5845",
+    "delivery/textures/tex_monk_character_3d_model_normal.png": "baffa80df37ae721820a7be59c73c91d4c90d49e274793bd254d655dfbf21036",
+    "delivery/textures/tex_monk_character_3d_model_rm_metallic.png": "a2222edaf7f21486f4afaaaf69df1b086e070bc0becd10052eb3e3320c8d953b",
+    "delivery/textures/tex_monk_character_3d_model_rm_roughness.png": "88803bc837dcc735eab7321a00a51dfced6f93c545cc4f3e4f4cc41d5a04e744"
+  },
+  "contract_sha256": "904dbfe720ba41ccf18a699b554be14e90ce133ea5265a634d7d2b8922725883",
+  "specification": {
+    "asset_id": "enm_bell_servant",
+    "revision": "batch3-2",
+    "asset_type": "character",
+    "name": "Bell servant",
+    "use": "self-destruct summon enemy",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action camera; headgear, shoulders and weapon silhouette must read from above at 45 degrees",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "bell",
+      "servant"
+    ],
+    "generation": {
+      "description": "A stumbling deformed cultist whose chest cavity is hollowed out and fitted with a small rusted bronze bell, ribs bent around it, arms hanging loose. One figure only, bell clearly embedded in the chest, no explosion, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the stumbling deformed cultist with the hollowed chest cavity and the small rusted bronze bell set inside the ribs, the hanging loose arms and the torn dark tunic. Draw both hands EMPTY and open, arms hanging loose at the sides with a finger gap. No staff, no walking stick, no cane, no pole, no held object of any kind. A held staff prevents the hand bones from owning their geometry.",
+      "pose": "single figure standing in a neutral A-pose, arms clear of the body, one figure only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA stumbling deformed cultist whose chest cavity is hollowed out and fitted with a small rusted bronze bell, ribs bent around it, arms hanging loose. One figure only, bell clearly embedded in the chest, no explosion, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the stumbling deformed cultist with the hollowed chest cavity and the small rusted bronze bell set inside the ribs, the hanging loose arms and the torn dark tunic. Draw both hands EMPTY and open, arms hanging loose at the sides with a finger gap. No staff, no walking stick, no cane, no pole, no held object of any kind. A held staff prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA stumbling deformed cultist whose chest cavity is hollowed out and fitted with a small rusted bronze bell, ribs bent around it, arms hanging loose. One figure only, bell clearly embedded in the chest, no explosion, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the stumbling deformed cultist with the hollowed chest cavity and the small rusted bronze bell set inside the ribs, the hanging loose arms and the torn dark tunic. Draw both hands EMPTY and open, arms hanging loose at the sides with a finger gap. No staff, no walking stick, no cane, no pole, no held object of any kind. A held staff prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA stumbling deformed cultist whose chest cavity is hollowed out and fitted with a small rusted bronze bell, ribs bent around it, arms hanging loose. One figure only, bell clearly embedded in the chest, no explosion, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the stumbling deformed cultist with the hollowed chest cavity and the small rusted bronze bell set inside the ribs, the hanging loose arms and the torn dark tunic. Draw both hands EMPTY and open, arms hanging loose at the sides with a finger gap. No staff, no walking stick, no cane, no pole, no held object of any kind. A held staff prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 1.65
+    },
+    "unity_use": "self-destruct summon enemy",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "3ce557c8e1911c452a9222db5fd83a4b00f8c5b307d519c1fe969308f9ba42c6",
+    "transport": "download",
+    "remote": "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA stumbling deformed cultist whose chest cavity is hollowed out and fitted with a small rusted bronze bell, ribs bent around it, arms hanging loose. One figure only, bell clearly embedded in the chest, no explosion, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the stumbling deformed cultist with the hollowed chest cavity and the small rusted bronze bell set inside the ribs, the hanging loose arms and the torn dark tunic. Draw both hands EMPTY and open, arms hanging loose at the sides with a finger gap. No staff, no walking stick, no cane, no pole, no held object of any kind. A held staff prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/14ab93d6521e4acc81b3a679fdc8f4ff/reference-metrics.json",
+    "base": {
+      "operation_id": "87c779a27d344b67b851d9c1774c3268",
+      "remote": "feed:a8e6561d90c412b0"
+    },
+    "multiview": {
+      "operation_id": "de3744cfd43f4f688d287f40b604e2cb",
+      "remote": "multiview:feed:a8e6561d90c412b0",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "87c779a27d344b67b851d9c1774c3268",
+      "job_id": "job_fb025987ca7049fc9421cd1598426cc8",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/203aedc828f14202b31fa66321412256/attachments-base.png",
+          "screenshot_sha256": "2362fa474c2f94fcf7022dd662441f891674b57a795d788a1217e571dec01771"
+        },
+        "attachment_evidence_sha256": "6506f71219d14d1df2efed07f3f23a154e4e6d02a6af0537290d00cea4726924",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA stumbling deformed cultist whose chest cavity is hollowed out and fitted with a small rusted bronze bell, ribs bent around it, arms hanging loose. One figure only, bell clearly embedded in the chest, no explosion, no second person, no background, no text. Exactly ONE figure filling the frame, not a turnaround or three-view sheet. Keep the stumbling deformed cultist with the hollowed chest cavity and the small rusted bronze bell set inside the ribs, the hanging loose arms and the torn dark tunic. Draw both hands EMPTY and open, arms hanging loose at the sides with a finger gap. No staff, no walking stick, no cane, no pole, no held object of any kind. A held staff prevents the hand bones from owning their geometry.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A stumbling deformed cultist whose chest cavity is hollowed out and fitted with ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "6f4ee0c2d03af907bfbde4b1e01bae9b19d4669a9eb1474823e72c9d8e15a44e",
+      "intent_utc": "2026-12-15T04:38:35.852985+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/203aedc828f14202b31fa66321412256/before-base.json",
+      "remote": "feed:a8e6561d90c412b0",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/420377f3eead4b9aa60720942d19d4c4/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "de3744cfd43f4f688d287f40b604e2cb",
+      "job_id": "job_fb025987ca7049fc9421cd1598426cc8",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:a8e6561d90c412b0",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 20:32": 1,
+          "2026.12.14 20:05": 1,
+          "2026.12.14 19:41": 1,
+          "2026.12.14 19:19": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/inbox/front.jpeg",
+            "sha256": "19690563a2f5451015605e9a735591ea7a193bcc5e4a5bf8d7d405e59b7caf33",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/inbox/side.jpeg",
+            "sha256": "475fb2750a43ac7ca3eafc11a98358e021dfe346c70e5d1446a8e1b4dcd93502",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/inbox/back.jpeg",
+            "sha256": "b017b6baedf9da35a529d6f115ec68dd669e150414bac249396dd58293237c53",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "6f4ee0c2d03af907bfbde4b1e01bae9b19d4669a9eb1474823e72c9d8e15a44e",
+      "intent_utc": "2026-12-15T04:39:28.028352+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/420377f3eead4b9aa60720942d19d4c4/before-multiview.json",
+      "remote": "multiview:feed:a8e6561d90c412b0",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/8bdae05730a94789a232ea71446b4a87/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "156782e69aa54095b2d40f7eb7a7c5fd",
+      "job_id": "job_fb025987ca7049fc9421cd1598426cc8",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/inbox/front.jpeg": "19690563a2f5451015605e9a735591ea7a193bcc5e4a5bf8d7d405e59b7caf33"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/01427f86-840e-4b9e-8a98-6096adbf4583",
+          "/workspace/generate/0ab8ba5a-12f3-4743-91a4-d09f802a579b",
+          "/workspace/generate/17be2a56-a894-4e7b-89ac-0cfc366e44cf",
+          "/workspace/generate/38d6464a-22e5-446a-81b8-c1f5385c1e49",
+          "/workspace/generate/4784ce9d-7f35-4dcf-bc8a-d3d31702e1dc",
+          "/workspace/generate/4e04a400-4c5e-43b0-acb9-fd642b7acca4",
+          "/workspace/generate/5338e926-1721-4889-8580-25b9262918b7",
+          "/workspace/generate/5520acc9-9590-43b7-b1ef-07d7b77e69fc",
+          "/workspace/generate/56c18a58-e2a2-472e-91e7-e3c469139e5d",
+          "/workspace/generate/72ae2a9e-116a-4c0c-88ab-e8b713dd2267",
+          "/workspace/generate/8ad830a3-88bf-45bb-a49b-debced247013",
+          "/workspace/generate/906e03ef-7028-4d7a-b121-3d3bae490466",
+          "/workspace/generate/94c906af-62ef-4fc0-9949-41f4dee2c166",
+          "/workspace/generate/b1ba3315-0749-45cc-94de-b348292ff27e",
+          "/workspace/generate/cbd6e0f7-9a0e-4404-84b2-25a13645f292",
+          "/workspace/generate/d2f014e6-3257-4a4e-8834-9b203c8c2336",
+          "/workspace/generate/d50951e3-a928-47aa-9072-c4a0d944d96d",
+          "/workspace/generate/e2818fd3-00be-4e73-aeeb-3344c9ac3dba",
+          "/workspace/generate/e5b80463-95ef-4a30-b0f0-105908958f5f",
+          "/workspace/generate/ece738e6-d235-48b6-a0e4-b60113eb10b5",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "b264d9c10c096d604f5fdf7b3e99c8ae12fd90b8f1813317d3406280a124aa8d",
+      "intent_utc": "2026-12-15T04:44:22.736892+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/model/ee0630c541d94972aaaf3ef56c74b841/before-model.json",
+      "remote": "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/model/ee0630c541d94972aaaf3ef56c74b841/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/model/inbox/156782e69aa54095b2d40f7eb7a7c5fd-3ce557c8e1911c452a9222db5fd83a4b00f8c5b307d519c1fe969308f9ba42c6.glb",
+        "sha256": "3ce557c8e1911c452a9222db5fd83a4b00f8c5b307d519c1fe969308f9ba42c6"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.0887607336044312,
+        0.40910452604293823,
+        1.649999976158142
+      ],
+      "geometry_max_m": [
+        0.5443803668022156,
+        0.20455226302146912,
+        1.649999976158142
+      ],
+      "geometry_min_m": [
+        -0.5443803668022156,
+        -0.20455226302146912,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_8d3d4693-f428-4659-bee6-2268c296a632"
+      ],
+      "texture_downscale": {
+        "monk_character_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "monk_character_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "monk_character_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "monk_character_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "monk_character_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "monk_character_3d_model_rm_metallic",
+        "monk_character_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 10810
+    },
+    "checks": [
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 1.65,
+        "value": 1.65
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -0.5444,
+          -0.2046,
+          0.0
+        ]
+      },
+      {
+        "name": "rig_deferred",
+        "note": "skeleton, skin weights and clips are produced by the RIG stage",
+        "status": "pass",
+        "threshold": "RIG",
+        "value": "humanoid"
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:monk_character_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:monk_character_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:monk_character_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:monk_character_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.65,
+        "value": 1.649999976158142
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_8d3d4693-f428-4659-bee6-2268c296a632"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_8d3d4693-f428-4659-bee6-2268c296a632"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.0887606739997864,
+        0.4091049134731293,
+        1.650000020031861
+      ],
+      "geometry_max_m": [
+        0.5443803071975708,
+        0.20455262064933777,
+        1.649999976158142
+      ],
+      "geometry_min_m": [
+        -0.5443803668022156,
+        -0.2045522928237915,
+        -4.387371888014968e-08
+      ],
+      "materials": 1,
+      "names": [
+        "Armature",
+        "tripo_node_8d3d4693-f428-4659-bee6-2268c296a632"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 10810
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:monk_character_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:monk_character_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:monk_character_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:monk_character_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.65,
+        "value": 1.650000020031861
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          -2.9802322387695312e-08,
+          1.6391277313232422e-07,
+          -4.387371888014968e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_8d3d4693-f428-4659-bee6-2268c296a632"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_8d3d4693-f428-4659-bee6-2268c296a632"
+        ]
+      },
+      {
+        "name": "armature",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "deform_weights:tripo_node_8d3d4693-f428-4659-bee6-2268c296a632",
+        "status": "pass",
+        "threshold": 0,
+        "value": 0
+      },
+      {
+        "name": "clip_file:idle",
+        "status": "pass",
+        "threshold": "duration 60 frames",
+        "value": [
+          [
+            2.0,
+            62.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:walk",
+        "status": "pass",
+        "threshold": "duration 32 frames",
+        "value": [
+          [
+            2.0,
+            34.0
+          ]
+        ]
+      },
+      {
+        "name": "required_animations",
+        "status": "pass",
+        "threshold": [
+          "idle",
+          "walk"
+        ],
+        "value": {
+          "idle": [
+            [
+              2.0,
+              62.0
+            ]
+          ],
+          "walk": [
+            [
+              2.0,
+              34.0
+            ]
+          ]
+        }
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.0887606739997864,
+          0.4091049134731293,
+          1.650000020031861
+        ],
+        "value": [
+          1.0887606739997864,
+          0.4091049134731293,
+          1.650000020031861
+        ]
+      }
+    ],
+    "fbx_sha256": "92d21d9ca77731b818b4dadb300e18ebae0d03f3fa984d7fa78b5cd0f6ab1b6e",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/rig/bb86f65419b94446adcd56c049aec61c/textures/tex_monk_character_3d_model_basecolor.png": "740bbc35beb40ce65522b811ddffd1c1a3fc9957be7188e73aba0d61a6da5845",
+      "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/rig/bb86f65419b94446adcd56c049aec61c/textures/tex_monk_character_3d_model_normal.png": "baffa80df37ae721820a7be59c73c91d4c90d49e274793bd254d655dfbf21036",
+      "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/rig/bb86f65419b94446adcd56c049aec61c/textures/tex_monk_character_3d_model_rm_metallic.png": "a2222edaf7f21486f4afaaaf69df1b086e070bc0becd10052eb3e3320c8d953b",
+      "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/rig/bb86f65419b94446adcd56c049aec61c/textures/tex_monk_character_3d_model_rm_roughness.png": "88803bc837dcc735eab7321a00a51dfced6f93c545cc4f3e4f4cc41d5a04e744"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "b70db8d502e01b52fa0cb67501ba8ea53a87408efda64303c593e63b82253f79",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The rigged preview reads as one stumbling bell servant: a hooded head, a torn tunic with a hollowed chest cavity holding a rusted bell among visible ribs, a rope belt with a cross charm and wrapped legs, both hands empty. The open chest is the silhouette's focal point from above.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "98244c7be637f671dfdb63c4b57de0553516a7f13071b6b72efceb1440ef5540"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The figure faces -Y with no residual rotation; the hood opening, chest cavity and belt charm all face the same way, and the tunic tears sit where the reference places them.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "ef4bb0eacb5169080c0fdeb8a6b6082c99d3d8179ec2800c0cc3e7957868ed58"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "geometry_min_z is -4.4e-08 and pivot_at_origin is at the origin, so the wrapped boots rest on the ground plane. Height 1.65 m matches size_m.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "ef4bb0eacb5169080c0fdeb8a6b6082c99d3d8179ec2800c0cc3e7957868ed58"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "One armature on the 21-bone unity_humanoid_v1 profile; every bone carries weight (21/21 bones, 10810/10810 vertices) and both clips exist on it (idle 60 frames, walk 32 frames, looping). The reimport keeps 12000 triangles and identical dimensions.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "16001b316055664f18b25a9d138391faa2b5d951abbd6aa27730464b3a431567"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "The accepted bind is limb_capsule from the automatic retry (skin_retried true) and every deformation check passes: deform_check, limb_follow, hand_dominance and arm_weight_reach. This is the effect of removing the staff: with empty hands the hand bones own their geometry. cloth_edge_stretch warns on the torn tunic in the extreme test pose, which is expected for ragged cloth.",
+        "evidence": "MODEL_REVIEW-deformation.json",
+        "sha256": "16001b316055664f18b25a9d138391faa2b5d951abbd6aa27730464b3a431567"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "No attachments are declared and the FBX contains one armature and one mesh. The bell, ribs and rope charm are part of the body mesh rather than separate objects, which matches the design (the bell is set inside the chest), so nothing detaches.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "ef4bb0eacb5169080c0fdeb8a6b6082c99d3d8179ec2800c0cc3e7957868ed58"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Drab olive-brown cloth, dull rust on the bell and rib edges and dark red inside the cavity match the reference's flat hand-painted palette; surfaces stay matte.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "98244c7be637f671dfdb63c4b57de0553516a7f13071b6b72efceb1440ef5540"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 12000-triangle decimation and the atlas keeps the rib shading, bell metal and cloth tears readable.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "ef4bb0eacb5169080c0fdeb8a6b6082c99d3d8179ec2800c0cc3e7957868ed58"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/model_review/eab4654ff66d4a8fbf092534f13e44c3/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/model_review/eab4654ff66d4a8fbf092534f13e44c3/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/model_review/eab4654ff66d4a8fbf092534f13e44c3/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/model_review/eab4654ff66d4a8fbf092534f13e44c3/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/model_review/eab4654ff66d4a8fbf092534f13e44c3/evidence-04.json",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/model_review/eab4654ff66d4a8fbf092534f13e44c3/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/model_review/eab4654ff66d4a8fbf092534f13e44c3/evidence-06.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/model_review/eab4654ff66d4a8fbf092534f13e44c3/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/model/inbox/156782e69aa54095b2d40f7eb7a7c5fd-3ce557c8e1911c452a9222db5fd83a4b00f8c5b307d519c1fe969308f9ba42c6.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/blender_process/6780c69fc50d4b6c8e0b3dca798f2cdc/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/blender_process/6780c69fc50d4b6c8e0b3dca798f2cdc/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/fbx_check/ee69c429812e4743a1beddefb06b5076/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/fbx_check/ee69c429812e4743a1beddefb06b5076/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/rig/bb86f65419b94446adcd56c049aec61c/export/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/rig/bb86f65419b94446adcd56c049aec61c/textures/tex_monk_character_3d_model_basecolor.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/rig/bb86f65419b94446adcd56c049aec61c/textures/tex_monk_character_3d_model_normal.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/rig/bb86f65419b94446adcd56c049aec61c/textures/tex_monk_character_3d_model_rm_metallic.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_fb025987ca7049fc9421cd1598426cc8/rig/bb86f65419b94446adcd56c049aec61c/textures/tex_monk_character_3d_model_rm_roughness.png"
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "asset_id": "prp_stolen_gravestone",
+  "revision": "batch3-3",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "9b7b229d85fb88f8c45f80e120d5ac667a67e29fd025739597668214f19b4926",
+    "references/01-side.jpeg": "6cbb8c6c3fd1c6de8e39ea04b4ad873ebf2973ee15f5d90068afd06aea61c36b",
+    "references/02-back.jpeg": "7b045e730b2f5875e69d0eefb610a1534b446542c3adb0b9b27dc05566bdfd87",
+    "raw_model/00-dccb6e60a38648db980703cb8dc0079e-b6645d617e388577c6848f7f14a8564ce387280bfad298d09df70bf2b62c1687.glb": "b6645d617e388577c6848f7f14a8564ce387280bfad298d09df70bf2b62c1687",
+    "blend/00-asset.blend": "eabe8f45fce8c4b1a9418bd7cd888a12a60833de1fa090a2d472c0c08712f1fa",
+    "preview/00-preview.png": "1f01a615d1576fb361f47298ae3934bc7ac385a39143a2048075529bb30a9b3c",
+    "reimport_report/00-report.json": "12ad496c73aa7b46b3b691fe825aa8408473b1951eec389c5d6b2a51babbc633",
+    "reimport_report/01-blender.log": "99d11130a6f02e30e9c1a0501ddb4df422c12943f44627cfaf54ab7204a8ed35",
+    "delivery/model.fbx": "6434f52a6e13441613445965b24df5eb9f320716086191c4e67c3175e5716f8c",
+    "delivery/textures/texture_00.png": "09d64656c84640fe0ce6d28b29be47a74c96791e9c9a58a2cbc0e7028fc7aba7",
+    "delivery/textures/texture_01.png": "4a68976a2967f494dacf0f16504c3a96fdd1ca7153749e5b9bc66513f98633db",
+    "delivery/textures/texture_02.png": "4bb59d64d784c73ccf913ee1c9cf2e035c695d359f4369d929360942ff7d8858",
+    "delivery/textures/texture_03.png": "76ea30a02dfbffa660d6986ff895da88a1acc5f69fa3fe0f8007fbb8909436b8",
+    "delivery/textures/runic_stone_3d_model_rm_metallic_smoothness.png": "475621a859edaa9abc4493d9d3156301ead251f5703b7d9cb971361765a975a2"
+  },
+  "contract_sha256": "85c029ac7e0d8d2bacfcb42da4496083f164a56d60c0fb6b5ff698b09e4a87c5",
+  "specification": {
+    "asset_id": "prp_stolen_gravestone",
+    "revision": "batch3-3",
+    "asset_type": "prop",
+    "name": "Stolen gravestone",
+    "use": "side quest prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "stolen",
+      "gravestone"
+    ],
+    "generation": {
+      "description": "An old weathered island gravestone leaning at an angle with crumbled edges, a shallow carved border and a pry-scarred base with clumps of soil stuck to it. One stone only, illegible carving, no grave plot, no figures, no readable text. Re-issue at the operator-approved 8000-triangle budget: the previous 2500 budget could not represent the incised inscription and the collapse shattered the lettering shells. Same subject, same reference and same texture roles; the only change is the frozen triangle budget.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old weathered island gravestone leaning at an angle with crumbled edges, a shallow carved border and a pry-scarred base with clumps of soil stuck to it. One stone only, illegible carving, no grave plot, no figures, no readable text. Re-issue at the operator-approved 8000-triangle budget: the previous 2500 budget could not represent the incised inscription and the collapse shattered the lettering shells. Same subject, same reference and same texture roles; the only change is the frozen triangle budget.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old weathered island gravestone leaning at an angle with crumbled edges, a shallow carved border and a pry-scarred base with clumps of soil stuck to it. One stone only, illegible carving, no grave plot, no figures, no readable text. Re-issue at the operator-approved 8000-triangle budget: the previous 2500 budget could not represent the incised inscription and the collapse shattered the lettering shells. Same subject, same reference and same texture roles; the only change is the frozen triangle budget.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old weathered island gravestone leaning at an angle with crumbled edges, a shallow carved border and a pry-scarred base with clumps of soil stuck to it. One stone only, illegible carving, no grave plot, no figures, no readable text. Re-issue at the operator-approved 8000-triangle budget: the previous 2500 budget could not represent the incised inscription and the collapse shattered the lettering shells. Same subject, same reference and same texture roles; the only change is the frozen triangle budget.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 8000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 1.2
+    },
+    "unity_use": "side quest prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "b6645d617e388577c6848f7f14a8564ce387280bfad298d09df70bf2b62c1687",
+    "transport": "download",
+    "remote": "/workspace/generate/31adc316-f1bd-43bd-a1e4-16bebe2e82b7",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old weathered island gravestone leaning at an angle with crumbled edges, a shallow carved border and a pry-scarred base with clumps of soil stuck to it. One stone only, illegible carving, no grave plot, no figures, no readable text. Re-issue at the operator-approved 8000-triangle budget: the previous 2500 budget could not represent the incised inscription and the collapse shattered the lettering shells. Same subject, same reference and same texture roles; the only change is the frozen triangle budget.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/7f2a98309b3249809f8faf66634726fe/reference-metrics.json",
+    "base": {
+      "operation_id": "3f10024939c44f5c8c384acb36472071",
+      "remote": "feed:3fe5cc0f148686db"
+    },
+    "multiview": {
+      "operation_id": "1c8e722fa3c3456c81e31d2b880421b2",
+      "remote": "multiview:feed:3fe5cc0f148686db",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/31adc316-f1bd-43bd-a1e4-16bebe2e82b7",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "3f10024939c44f5c8c384acb36472071",
+      "job_id": "job_93feecee70c44c02b18dcf69ae53c6b7",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/746c5a02d0e845259686e2dd6fb122bc/attachments-base.png",
+          "screenshot_sha256": "1307333e139b1bc96d8c6cb66c3b7845462a4af65dc5decb16504ea04b689281"
+        },
+        "attachment_evidence_sha256": "d5c3795b5cc52aa05c9cd3d7e3a193ec59ab2ad17697f8bc96c105a019192c21",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old weathered island gravestone leaning at an angle with crumbled edges, a shallow carved border and a pry-scarred base with clumps of soil stuck to it. One stone only, illegible carving, no grave plot, no figures, no readable text. Re-issue at the operator-approved 8000-triangle budget: the previous 2500 budget could not represent the incised inscription and the collapse shattered the lettering shells. Same subject, same reference and same texture roles; the only change is the frozen triangle budget.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "An old weathered island gravestone leaning at an angle with crumbled edges, a sh",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "94137f06e6ddd90e35c05a25c4042d55f50d05d4fa969447e79249b12d42f411",
+      "intent_utc": "2026-12-15T06:46:27.433243+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/746c5a02d0e845259686e2dd6fb122bc/before-base.json",
+      "remote": "feed:3fe5cc0f148686db",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/191b37a98bf4400fbbb52b451f528fe1/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "1c8e722fa3c3456c81e31d2b880421b2",
+      "job_id": "job_93feecee70c44c02b18dcf69ae53c6b7",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:3fe5cc0f148686db",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 21:45": 1,
+          "2026.12.14 21:06": 1,
+          "2026.12.14 20:39": 1,
+          "2026.12.14 20:32": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/inbox/front.jpeg",
+            "sha256": "9b7b229d85fb88f8c45f80e120d5ac667a67e29fd025739597668214f19b4926",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/inbox/side.jpeg",
+            "sha256": "6cbb8c6c3fd1c6de8e39ea04b4ad873ebf2973ee15f5d90068afd06aea61c36b",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/inbox/back.jpeg",
+            "sha256": "7b045e730b2f5875e69d0eefb610a1534b446542c3adb0b9b27dc05566bdfd87",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "94137f06e6ddd90e35c05a25c4042d55f50d05d4fa969447e79249b12d42f411",
+      "intent_utc": "2026-12-15T06:48:15.552477+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/191b37a98bf4400fbbb52b451f528fe1/before-multiview.json",
+      "remote": "multiview:feed:3fe5cc0f148686db",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/8b3cb4145667465d87afa33c1d724a1d/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "dccb6e60a38648db980703cb8dc0079e",
+      "job_id": "job_93feecee70c44c02b18dcf69ae53c6b7",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/inbox/front.jpeg": "9b7b229d85fb88f8c45f80e120d5ac667a67e29fd025739597668214f19b4926"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/01427f86-840e-4b9e-8a98-6096adbf4583",
+          "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+          "/workspace/generate/17be2a56-a894-4e7b-89ac-0cfc366e44cf",
+          "/workspace/generate/38d6464a-22e5-446a-81b8-c1f5385c1e49",
+          "/workspace/generate/4784ce9d-7f35-4dcf-bc8a-d3d31702e1dc",
+          "/workspace/generate/4e04a400-4c5e-43b0-acb9-fd642b7acca4",
+          "/workspace/generate/5338e926-1721-4889-8580-25b9262918b7",
+          "/workspace/generate/5520acc9-9590-43b7-b1ef-07d7b77e69fc",
+          "/workspace/generate/5cde0739-0cb7-4ec4-a630-c0dd84ebfbba",
+          "/workspace/generate/72ae2a9e-116a-4c0c-88ab-e8b713dd2267",
+          "/workspace/generate/8ad830a3-88bf-45bb-a49b-debced247013",
+          "/workspace/generate/906e03ef-7028-4d7a-b121-3d3bae490466",
+          "/workspace/generate/94c906af-62ef-4fc0-9949-41f4dee2c166",
+          "/workspace/generate/cbd6e0f7-9a0e-4404-84b2-25a13645f292",
+          "/workspace/generate/d2f014e6-3257-4a4e-8834-9b203c8c2336",
+          "/workspace/generate/d50951e3-a928-47aa-9072-c4a0d944d96d",
+          "/workspace/generate/e2818fd3-00be-4e73-aeeb-3344c9ac3dba",
+          "/workspace/generate/e5b80463-95ef-4a30-b0f0-105908958f5f",
+          "/workspace/generate/ece738e6-d235-48b6-a0e4-b60113eb10b5",
+          "/workspace/generate/f016d81b-4dbd-4377-b97c-706db07ba901",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "ec352fbd7db70af6d07d1721bf95edfa4f8d4ebe99cd42ca33320b00e6b86e00",
+      "intent_utc": "2026-12-15T06:57:01.665483+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/model/4e14582026754a939dc4c2e282665835/before-model.json",
+      "remote": "/workspace/generate/31adc316-f1bd-43bd-a1e4-16bebe2e82b7",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/model/4e14582026754a939dc4c2e282665835/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/model/inbox/dccb6e60a38648db980703cb8dc0079e-b6645d617e388577c6848f7f14a8564ce387280bfad298d09df70bf2b62c1687.glb",
+        "sha256": "b6645d617e388577c6848f7f14a8564ce387280bfad298d09df70bf2b62c1687"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        0.9131613969802856,
+        0.49655166268348694,
+        1.2000000476837158
+      ],
+      "geometry_max_m": [
+        0.4565806984901428,
+        0.24827583134174347,
+        0.6000000238418579
+      ],
+      "geometry_min_m": [
+        -0.4565806984901428,
+        -0.24827583134174347,
+        -0.6000000238418579
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_079abcdc-e32d-4751-93b8-ed1efd25e201"
+      ],
+      "texture_downscale": {
+        "runic_stone_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "runic_stone_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "runic_stone_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "runic_stone_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "runic_stone_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "runic_stone_3d_model_rm_metallic",
+        "runic_stone_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 8000,
+      "vertices": 7334
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.2
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.4566,
+          -0.2483,
+          -0.6
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 8000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 8000,
+        "value": 8000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:runic_stone_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:runic_stone_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:runic_stone_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:runic_stone_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.2000000476837158
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_079abcdc-e32d-4751-93b8-ed1efd25e201"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_079abcdc-e32d-4751-93b8-ed1efd25e201"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.9131613969802856,
+        0.49655187129974365,
+        1.2000001668930054
+      ],
+      "geometry_max_m": [
+        0.4565806984901428,
+        0.24827593564987183,
+        0.6000000834465027
+      ],
+      "geometry_min_m": [
+        -0.4565806984901428,
+        -0.24827593564987183,
+        -0.6000000834465027
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_079abcdc-e32d-4751-93b8-ed1efd25e201"
+      ],
+      "textures": 4,
+      "triangles": 8000,
+      "vertices": 7334
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 8000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 8000,
+        "value": 8000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:runic_stone_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:runic_stone_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:runic_stone_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:runic_stone_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.2,
+        "value": 1.2000001668930054
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_079abcdc-e32d-4751-93b8-ed1efd25e201"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_079abcdc-e32d-4751-93b8-ed1efd25e201"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 8000,
+        "value": 8000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.9131613969802856,
+          0.49655166268348694,
+          1.2000000476837158
+        ],
+        "value": [
+          0.9131613969802856,
+          0.49655187129974365,
+          1.2000001668930054
+        ]
+      }
+    ],
+    "fbx_sha256": "6434f52a6e13441613445965b24df5eb9f320716086191c4e67c3175e5716f8c",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/blender_process/f84caab1b6374f2fa984559a3ca4b54b/textures/texture_00.png": "09d64656c84640fe0ce6d28b29be47a74c96791e9c9a58a2cbc0e7028fc7aba7",
+      "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/blender_process/f84caab1b6374f2fa984559a3ca4b54b/textures/texture_01.png": "4a68976a2967f494dacf0f16504c3a96fdd1ca7153749e5b9bc66513f98633db",
+      "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/blender_process/f84caab1b6374f2fa984559a3ca4b54b/textures/texture_02.png": "4bb59d64d784c73ccf913ee1c9cf2e035c695d359f4369d929360942ff7d8858",
+      "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/blender_process/f84caab1b6374f2fa984559a3ca4b54b/textures/texture_03.png": "76ea30a02dfbffa660d6986ff895da88a1acc5f69fa3fe0f8007fbb8909436b8",
+      "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/blender_process/f84caab1b6374f2fa984559a3ca4b54b/textures/runic_stone_3d_model_rm_metallic_smoothness.png": "475621a859edaa9abc4493d9d3156301ead251f5703b7d9cb971361765a975a2"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "89c9984fd4062b572007f5a770dc7f05ce6805d78023fa9c68007793ea54bbcf",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one stolen headstone: a chipped arched slab of grey-brown stone with an incised band of runic lettering, two riveted iron straps crossing it and a low mound of dirt and pebbles at the base. The arch profile and the strap ends give a distinct outline from above.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "1f01a615d1576fb361f47298ae3934bc7ac385a39143a2048075529bb30a9b3c"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The runic face looks out along -Y with the arch up and the straps horizontal; the pipeline reports the long axis on Y with no residual rotation, so the carved face is the side the player approaches.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "12ad496c73aa7b46b3b691fe825aa8408473b1951eec389c5d6b2a51babbc633"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "origin_center is [-0.4566, -0.2483, -0.6000] with pivot_at_origin [0.0, 0.0, 0.0] and the reported size 1.200 m, so the stone's centre is the pivot as the request declares and the base sits symmetric about the origin.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "12ad496c73aa7b46b3b691fe825aa8408473b1951eec389c5d6b2a51babbc633"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "This is a stolen, carried prop: no collider, no moving part, no attachment and no armature are declared or present (attachments and moving parts list only the single mesh node, no_armature 0). The dirt mound is modelled into the base so the stone reads as levered out of the ground rather than standing on a plinth.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "12ad496c73aa7b46b3b691fe825aa8408473b1951eec389c5d6b2a51babbc633"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Grey-brown weathered stone, dark iron straps with rust bloom, olive moss in the cracks and ochre soil follow the reference's flat hand-painted palette; surfaces stay matte and the iron is painted, not reflective.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "1f01a615d1576fb361f47298ae3934bc7ac385a39143a2048075529bb30a9b3c"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness) plus the combined metallic-smoothness map derived for Unity. UVs survive the 8000-triangle decimation and the atlas keeps the runic grooves, strap rivets and moss readable. This is the budget that made the asset possible: at the original 2500 the incised lettering shattered into floating plates, while at 8000 the glyphs stay as continuous carved relief.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "1f01a615d1576fb361f47298ae3934bc7ac385a39143a2048075529bb30a9b3c"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/model_review/ae7d46d841e84c358880025d4ba21f77/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/model_review/ae7d46d841e84c358880025d4ba21f77/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/model_review/ae7d46d841e84c358880025d4ba21f77/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/model_review/ae7d46d841e84c358880025d4ba21f77/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/model_review/ae7d46d841e84c358880025d4ba21f77/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/model_review/ae7d46d841e84c358880025d4ba21f77/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/model/inbox/dccb6e60a38648db980703cb8dc0079e-b6645d617e388577c6848f7f14a8564ce387280bfad298d09df70bf2b62c1687.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/blender_process/f84caab1b6374f2fa984559a3ca4b54b/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/blender_process/f84caab1b6374f2fa984559a3ca4b54b/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/fbx_check/4abd771d09354f30806f86ba87813a73/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/fbx_check/4abd771d09354f30806f86ba87813a73/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/blender_process/f84caab1b6374f2fa984559a3ca4b54b/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/blender_process/f84caab1b6374f2fa984559a3ca4b54b/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/blender_process/f84caab1b6374f2fa984559a3ca4b54b/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/blender_process/f84caab1b6374f2fa984559a3ca4b54b/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/blender_process/f84caab1b6374f2fa984559a3ca4b54b/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_93feecee70c44c02b18dcf69ae53c6b7/blender_process/f84caab1b6374f2fa984559a3ca4b54b/textures/runic_stone_3d_model_rm_metallic_smoothness.png"
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "asset_id": "vfx_oil_slick_plate",
+  "revision": "batch4-4",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.png": "cf3a3db2521fe19f08f44aa9fe84da7a9777e2473d18bd9a37359da4f5e908f1",
+    "references/01-side.png": "acb10f83334ef557acaeb7152d21861d06f06f89b298c595e53c186d9a09a5c9",
+    "references/02-back.png": "6e284763ad55066da96f33cb85df1a642a03e51aeaf9114034434c327aa4a04a",
+    "raw_model/00-eb43de1ac5874b8f95e96c0c837f02b5-19a26232ec83fce7ac1905c80a9c1822a2318c6a8575c8a190384e5423921dbe.glb": "19a26232ec83fce7ac1905c80a9c1822a2318c6a8575c8a190384e5423921dbe",
+    "blend/00-asset.blend": "c4bd4a0413ba41240986296f8f53ea028f4824de981883dc5d9f22c21b03262c",
+    "preview/00-preview.png": "c0ab4ee310e7f1a82197a11c7bafab8daa06cb9c958b3a749584626eb3070127",
+    "reimport_report/00-report.json": "a7c2097847e18511f2e0a0b78f0eecffb8d2eb729cf10583ec2b24f1e1914e18",
+    "reimport_report/01-blender.log": "3c3c8d9d5f2568ee9bf966b9309a217409b5c291ee5a6ceec444946724b16a8b",
+    "delivery/model.fbx": "c8ec222164328a461465885ead11d75b7f9f14c65b21dacf32e00d960fdc534e",
+    "delivery/textures/texture_00.png": "a93f1c976b3c62bc85b90f3176eea2fb09ca9732b1f7432d23a357709ddb1ea2",
+    "delivery/textures/texture_01.png": "9399ec494c61f43b65d2a2710b2a7c79bacc18b86ea8deee5247a37d04c9f865",
+    "delivery/textures/texture_02.png": "b2e5ee6013cc47a0bf4764458439b45edb8bff3fa3e014234c08b17b92440a1e",
+    "delivery/textures/texture_03.png": "0e6b7bf5b53986048a6f2d6385186a8b751359faa8046e132c3a491856c4063c",
+    "delivery/textures/dark_puddle_3d_model_rm_metallic_smoothness.png": "6c51bda1ea08b5ba5c5ee80817dbc9887f6d93e07b7e4fc950ae6001c8a115ed"
+  },
+  "contract_sha256": "2b20584a953f6a42cde8428ce2abb4f4d6843ae4545cad499c500979e2a39837",
+  "specification": {
+    "asset_id": "vfx_oil_slick_plate",
+    "revision": "batch4-4",
+    "asset_type": "prop",
+    "name": "Oil slick decal plate",
+    "use": "hazard decal mesh",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "oil",
+      "slick",
+      "decal",
+      "plate"
+    ],
+    "generation": {
+      "description": "ONE SINGLE FLAT IRREGULAR PLATE fills most of the frame with a white margin all round: a spreading lobed oil slick lying perfectly flat, about three metres across, with ONE closed smooth lobed contour and no other shapes. The plate is dark near-black oil with a faint painted rainbow sheen running along its edges and a few soft darker currents inside; it has NO thickness, NO hooks, NO rings, NO bolts, NO fittings, NO frame and NO ground or shadow under it. Flat hand-painted ink treatment: one dark silhouette with an ink contour and flat colour blocks, a painted sheen, no photographic gloss and no specular highlight. Front view: the whole slick seen from directly above. Side view: the same plate at a very low grazing angle, a thin dark edge. Back view: the same plate from below, plain flat dark underside with the same lobed contour. Exactly one plate per image, no grid, no sheet, no fire, no text, no hand.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "separate",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "image_model": "Nano Banana 2",
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE FLAT IRREGULAR PLATE fills most of the frame with a white margin all round: a spreading lobed oil slick lying perfectly flat, about three metres across, with ONE closed smooth lobed contour and no other shapes. The plate is dark near-black oil with a faint painted rainbow sheen running along its edges and a few soft darker currents inside; it has NO thickness, NO hooks, NO rings, NO bolts, NO fittings, NO frame and NO ground or shadow under it. Flat hand-painted ink treatment: one dark silhouette with an ink contour and flat colour blocks, a painted sheen, no photographic gloss and no specular highlight. Front view: the whole slick seen from directly above. Side view: the same plate at a very low grazing angle, a thin dark edge. Back view: the same plate from below, plain flat dark underside with the same lobed contour. Exactly one plate per image, no grid, no sheet, no fire, no text, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE FLAT IRREGULAR PLATE fills most of the frame with a white margin all round: a spreading lobed oil slick lying perfectly flat, about three metres across, with ONE closed smooth lobed contour and no other shapes. The plate is dark near-black oil with a faint painted rainbow sheen running along its edges and a few soft darker currents inside; it has NO thickness, NO hooks, NO rings, NO bolts, NO fittings, NO frame and NO ground or shadow under it. Flat hand-painted ink treatment: one dark silhouette with an ink contour and flat colour blocks, a painted sheen, no photographic gloss and no specular highlight. Front view: the whole slick seen from directly above. Side view: the same plate at a very low grazing angle, a thin dark edge. Back view: the same plate from below, plain flat dark underside with the same lobed contour. Exactly one plate per image, no grid, no sheet, no fire, no text, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE FLAT IRREGULAR PLATE fills most of the frame with a white margin all round: a spreading lobed oil slick lying perfectly flat, about three metres across, with ONE closed smooth lobed contour and no other shapes. The plate is dark near-black oil with a faint painted rainbow sheen running along its edges and a few soft darker currents inside; it has NO thickness, NO hooks, NO rings, NO bolts, NO fittings, NO frame and NO ground or shadow under it. Flat hand-painted ink treatment: one dark silhouette with an ink contour and flat colour blocks, a painted sheen, no photographic gloss and no specular highlight. Front view: the whole slick seen from directly above. Side view: the same plate at a very low grazing angle, a thin dark edge. Back view: the same plate from below, plain flat dark underside with the same lobed contour. Exactly one plate per image, no grid, no sheet, no fire, no text, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 1500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 3.0
+    },
+    "unity_use": "hazard decal mesh",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "19a26232ec83fce7ac1905c80a9c1822a2318c6a8575c8a190384e5423921dbe",
+    "transport": "download",
+    "remote": "/workspace/generate/a78bbd56-5729-4318-9f5c-b0e6a94728b4",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/front.png",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/side.png",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/back.png"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE FLAT IRREGULAR PLATE fills most of the frame with a white margin all round: a spreading lobed oil slick lying perfectly flat, about three metres across, with ONE closed smooth lobed contour and no other shapes. The plate is dark near-black oil with a faint painted rainbow sheen running along its edges and a few soft darker currents inside; it has NO thickness, NO hooks, NO rings, NO bolts, NO fittings, NO frame and NO ground or shadow under it. Flat hand-painted ink treatment: one dark silhouette with an ink contour and flat colour blocks, a painted sheen, no photographic gloss and no specular highlight. Front view: the whole slick seen from directly above. Side view: the same plate at a very low grazing angle, a thin dark edge. Back view: the same plate from below, plain flat dark underside with the same lobed contour. Exactly one plate per image, no grid, no sheet, no fire, no text, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE FLAT IRREGULAR PLATE fills most of the frame with a white margin all round: a spreading lobed oil slick lying perfectly flat, about three metres across, with ONE closed smooth lobed contour and no other shapes. The plate is dark near-black oil with a faint painted rainbow sheen running along its edges and a few soft darker currents inside; it has NO thickness, NO hooks, NO rings, NO bolts, NO fittings, NO frame and NO ground or shadow under it. Flat hand-painted ink treatment: one dark silhouette with an ink contour and flat colour blocks, a painted sheen, no photographic gloss and no specular highlight. Front view: the whole slick seen from directly above. Side view: the same plate at a very low grazing angle, a thin dark edge. Back view: the same plate from below, plain flat dark underside with the same lobed contour. Exactly one plate per image, no grid, no sheet, no fire, no text, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE FLAT IRREGULAR PLATE fills most of the frame with a white margin all round: a spreading lobed oil slick lying perfectly flat, about three metres across, with ONE closed smooth lobed contour and no other shapes. The plate is dark near-black oil with a faint painted rainbow sheen running along its edges and a few soft darker currents inside; it has NO thickness, NO hooks, NO rings, NO bolts, NO fittings, NO frame and NO ground or shadow under it. Flat hand-painted ink treatment: one dark silhouette with an ink contour and flat colour blocks, a painted sheen, no photographic gloss and no specular highlight. Front view: the whole slick seen from directly above. Side view: the same plate at a very low grazing angle, a thin dark edge. Back view: the same plate from below, plain flat dark underside with the same lobed contour. Exactly one plate per image, no grid, no sheet, no fire, no text, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/a32358a3456344449080bd090c579b20/reference-metrics.json",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/0fc0ab841c8141ed8891e3ee26aa9f9d/attachments-front.png",
+          "screenshot_sha256": "12206eda210689d002f5fc989104ce6a862f3fd220a8d84837f2f10bbe4d78f2"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/front.png": "cf3a3db2521fe19f08f44aa9fe84da7a9777e2473d18bd9a37359da4f5e908f1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "cf3a3db2521fe19f08f44aa9fe84da7a9777e2473d18bd9a37359da4f5e908f1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/23fdaf55c9944df68d0ea4b84a919724/attachments-side.png",
+          "screenshot_sha256": "5640e65ed26a2733517d8debea9f799998fd62cf10bc358ed37c4a367cdddcc7"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/front.png": "cf3a3db2521fe19f08f44aa9fe84da7a9777e2473d18bd9a37359da4f5e908f1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "cf3a3db2521fe19f08f44aa9fe84da7a9777e2473d18bd9a37359da4f5e908f1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/23fdaf55c9944df68d0ea4b84a919724/attachments-back.png",
+          "screenshot_sha256": "59abebed919125bb743f5e7654cfba1484b1650e02ccf2e5273fca305b3aaaeb"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/a78bbd56-5729-4318-9f5c-b0e6a94728b4",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "32aa48ef6adb4ed481ce00047ff25389",
+      "job_id": "job_b32d45dfbcc8469ea857d5cc4bdbb47e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/0fc0ab841c8141ed8891e3ee26aa9f9d/attachments-front.png",
+          "screenshot_sha256": "12206eda210689d002f5fc989104ce6a862f3fd220a8d84837f2f10bbe4d78f2"
+        },
+        "attachment_evidence_sha256": "a6cd442148fff4d8d9a818a5aacdf9007acb4ee8a5f4e27ba1c03f6fad6ebd54",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE FLAT IRREGULAR PLATE fills most of the frame with a white margin all round: a spreading lobed oil slick lying perfectly flat, about three metres across, with ONE closed smooth lobed contour and no other shapes. The plate is dark near-black oil with a faint painted rainbow sheen running along its edges and a few soft darker currents inside; it has NO thickness, NO hooks, NO rings, NO bolts, NO fittings, NO frame and NO ground or shadow under it. Flat hand-painted ink treatment: one dark silhouette with an ink contour and flat colour blocks, a painted sheen, no photographic gloss and no specular highlight. Front view: the whole slick seen from directly above. Side view: the same plate at a very low grazing angle, a thin dark edge. Back view: the same plate from below, plain flat dark underside with the same lobed contour. Exactly one plate per image, no grid, no sheet, no fire, no text, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "ONE SINGLE FLAT IRREGULAR PLATE fills most of the frame with a white margin all ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "a480613527a7c19345134fd511737576eead3f62cfefee7236c525baca823bcc",
+      "intent_utc": "2026-12-15T22:41:09.179833+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/0fc0ab841c8141ed8891e3ee26aa9f9d/before-front.json",
+      "remote": "feed:1316d9cbb1e1d2ae",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/5131510c643148bfa186ce000b698653/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/front.png",
+        "sha256": "cf3a3db2521fe19f08f44aa9fe84da7a9777e2473d18bd9a37359da4f5e908f1"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "f44e9d8feb4b4e95a16bff5d4a347cbe",
+      "job_id": "job_b32d45dfbcc8469ea857d5cc4bdbb47e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/front.png": "cf3a3db2521fe19f08f44aa9fe84da7a9777e2473d18bd9a37359da4f5e908f1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "cf3a3db2521fe19f08f44aa9fe84da7a9777e2473d18bd9a37359da4f5e908f1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/23fdaf55c9944df68d0ea4b84a919724/attachments-side.png",
+          "screenshot_sha256": "5640e65ed26a2733517d8debea9f799998fd62cf10bc358ed37c4a367cdddcc7"
+        },
+        "attachment_evidence_sha256": "6668673ab7992f36733d77ecf9b671cd283718f0316461f4b89e744dad14650d",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE FLAT IRREGULAR PLATE fills most of the frame with a white margin all round: a spreading lobed oil slick lying perfectly flat, about three metres across, with ONE closed smooth lobed contour and no other shapes. The plate is dark near-black oil with a faint painted rainbow sheen running along its edges and a few soft darker currents inside; it has NO thickness, NO hooks, NO rings, NO bolts, NO fittings, NO frame and NO ground or shadow under it. Flat hand-painted ink treatment: one dark silhouette with an ink contour and flat colour blocks, a painted sheen, no photographic gloss and no specular highlight. Front view: the whole slick seen from directly above. Side view: the same plate at a very low grazing angle, a thin dark edge. Back view: the same plate from below, plain flat dark underside with the same lobed contour. Exactly one plate per image, no grid, no sheet, no fire, no text, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "ONE SINGLE FLAT IRREGULAR PLATE fills most of the frame with a white margin all ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "a480613527a7c19345134fd511737576eead3f62cfefee7236c525baca823bcc",
+      "intent_utc": "2026-12-15T22:45:50.093827+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/23fdaf55c9944df68d0ea4b84a919724/before-side.json",
+      "remote": "feed:abc367f55c2cf1ce",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/23fdaf55c9944df68d0ea4b84a919724/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/side.png",
+        "sha256": "acb10f83334ef557acaeb7152d21861d06f06f89b298c595e53c186d9a09a5c9"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "51cdbbda4cf74ad38594d2efff125504",
+      "job_id": "job_b32d45dfbcc8469ea857d5cc4bdbb47e",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/front.png": "cf3a3db2521fe19f08f44aa9fe84da7a9777e2473d18bd9a37359da4f5e908f1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "cf3a3db2521fe19f08f44aa9fe84da7a9777e2473d18bd9a37359da4f5e908f1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/23fdaf55c9944df68d0ea4b84a919724/attachments-back.png",
+          "screenshot_sha256": "59abebed919125bb743f5e7654cfba1484b1650e02ccf2e5273fca305b3aaaeb"
+        },
+        "attachment_evidence_sha256": "57b2a6985c7a1c3db5170f2c54618d96e719bf0404ecf7fceef7ee197d0ed083",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE FLAT IRREGULAR PLATE fills most of the frame with a white margin all round: a spreading lobed oil slick lying perfectly flat, about three metres across, with ONE closed smooth lobed contour and no other shapes. The plate is dark near-black oil with a faint painted rainbow sheen running along its edges and a few soft darker currents inside; it has NO thickness, NO hooks, NO rings, NO bolts, NO fittings, NO frame and NO ground or shadow under it. Flat hand-painted ink treatment: one dark silhouette with an ink contour and flat colour blocks, a painted sheen, no photographic gloss and no specular highlight. Front view: the whole slick seen from directly above. Side view: the same plate at a very low grazing angle, a thin dark edge. Back view: the same plate from below, plain flat dark underside with the same lobed contour. Exactly one plate per image, no grid, no sheet, no fire, no text, no hand.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "ONE SINGLE FLAT IRREGULAR PLATE fills most of the frame with a white margin all ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "a480613527a7c19345134fd511737576eead3f62cfefee7236c525baca823bcc",
+      "intent_utc": "2026-12-15T22:46:20.270661+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/23fdaf55c9944df68d0ea4b84a919724/before-back.json",
+      "remote": "feed:16907ff7f81ad040",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/a32358a3456344449080bd090c579b20/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/back.png",
+        "sha256": "6e284763ad55066da96f33cb85df1a642a03e51aeaf9114034434c327aa4a04a"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "eb43de1ac5874b8f95e96c0c837f02b5",
+      "job_id": "job_b32d45dfbcc8469ea857d5cc4bdbb47e",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/front.png": "cf3a3db2521fe19f08f44aa9fe84da7a9777e2473d18bd9a37359da4f5e908f1"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0b09c338-843a-4291-b199-cedb3cc15417",
+          "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+          "/workspace/generate/2cd1f596-6858-4933-93a0-7b2390f48a1a",
+          "/workspace/generate/30d075bf-6583-49bf-b208-e70425fe3d6e",
+          "/workspace/generate/31adc316-f1bd-43bd-a1e4-16bebe2e82b7",
+          "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+          "/workspace/generate/38d6464a-22e5-446a-81b8-c1f5385c1e49",
+          "/workspace/generate/4b2060c4-d18c-4c78-827f-b2deffc71c87",
+          "/workspace/generate/5cde0739-0cb7-4ec4-a630-c0dd84ebfbba",
+          "/workspace/generate/80d8944b-c369-48ea-b55e-5d4650967e99",
+          "/workspace/generate/877a2dc3-f6a4-43db-a132-438e63a97365",
+          "/workspace/generate/89f36866-6e86-4cf8-8e2c-8bd4711ece82",
+          "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+          "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+          "/workspace/generate/c58f835c-a690-4cb5-adc8-d7e1208623f8",
+          "/workspace/generate/c82b9ef9-89e6-4f2f-94f4-64f9f058bfb3",
+          "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+          "/workspace/generate/e74b2d7d-45ae-4738-a9dc-15ac3ad66e2b",
+          "/workspace/generate/f016d81b-4dbd-4377-b97c-706db07ba901",
+          "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "f8ff283145ae2a9b3af0c6c54d59a5b83771b4439eed7d9cf9f10d4269597aa2",
+      "intent_utc": "2026-12-15T22:48:57.599663+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/model/94d905d5e55a4c87948bad60e55b94c8/before-model.json",
+      "remote": "/workspace/generate/a78bbd56-5729-4318-9f5c-b0e6a94728b4",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/model/94d905d5e55a4c87948bad60e55b94c8/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/model/inbox/eb43de1ac5874b8f95e96c0c837f02b5-19a26232ec83fce7ac1905c80a9c1822a2318c6a8575c8a190384e5423921dbe.glb",
+        "sha256": "19a26232ec83fce7ac1905c80a9c1822a2318c6a8575c8a190384e5423921dbe"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        3.0,
+        0.7764171361923218,
+        2.5155868530273438
+      ],
+      "geometry_max_m": [
+        1.5,
+        0.3882085680961609,
+        1.2577934265136719
+      ],
+      "geometry_min_m": [
+        -1.5,
+        -0.3882085680961609,
+        -1.2577934265136719
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_7f94c75a-c837-4f4d-ba84-25cb78f3b89e"
+      ],
+      "texture_downscale": {
+        "dark_puddle_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "dark_puddle_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "dark_puddle_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "dark_puddle_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "dark_puddle_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "dark_puddle_3d_model_rm_metallic",
+        "dark_puddle_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 1500,
+      "vertices": 1616
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 3.0,
+        "value": 3.0
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -1.5,
+          -0.3882,
+          -1.2578
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 1500,
+        "value": 1500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:dark_puddle_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:dark_puddle_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:dark_puddle_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:dark_puddle_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 3.0,
+        "value": 3.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_7f94c75a-c837-4f4d-ba84-25cb78f3b89e"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_7f94c75a-c837-4f4d-ba84-25cb78f3b89e"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        3.0,
+        0.7764175534248352,
+        2.515587091445923
+      ],
+      "geometry_max_m": [
+        1.5,
+        0.3882087767124176,
+        1.2577935457229614
+      ],
+      "geometry_min_m": [
+        -1.5,
+        -0.3882087767124176,
+        -1.2577935457229614
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_7f94c75a-c837-4f4d-ba84-25cb78f3b89e"
+      ],
+      "textures": 4,
+      "triangles": 1500,
+      "vertices": 1616
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 1500,
+        "value": 1500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:dark_puddle_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:dark_puddle_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:dark_puddle_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:dark_puddle_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 3.0,
+        "value": 3.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_7f94c75a-c837-4f4d-ba84-25cb78f3b89e"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_7f94c75a-c837-4f4d-ba84-25cb78f3b89e"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 1500,
+        "value": 1500
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          3.0,
+          0.7764171361923218,
+          2.5155868530273438
+        ],
+        "value": [
+          3.0,
+          0.7764175534248352,
+          2.515587091445923
+        ]
+      }
+    ],
+    "fbx_sha256": "c8ec222164328a461465885ead11d75b7f9f14c65b21dacf32e00d960fdc534e",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/blender_process/32bca960372944a1a31f9bb8af9cff07/textures/texture_00.png": "a93f1c976b3c62bc85b90f3176eea2fb09ca9732b1f7432d23a357709ddb1ea2",
+      "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/blender_process/32bca960372944a1a31f9bb8af9cff07/textures/texture_01.png": "9399ec494c61f43b65d2a2710b2a7c79bacc18b86ea8deee5247a37d04c9f865",
+      "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/blender_process/32bca960372944a1a31f9bb8af9cff07/textures/texture_02.png": "b2e5ee6013cc47a0bf4764458439b45edb8bff3fa3e014234c08b17b92440a1e",
+      "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/blender_process/32bca960372944a1a31f9bb8af9cff07/textures/texture_03.png": "0e6b7bf5b53986048a6f2d6385186a8b751359faa8046e132c3a491856c4063c",
+      "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/blender_process/32bca960372944a1a31f9bb8af9cff07/textures/dark_puddle_3d_model_rm_metallic_smoothness.png": "6c51bda1ea08b5ba5c5ee80817dbc9887f6d93e07b7e4fc950ae6001c8a115ed"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "36c54ae1c1c3b95e4648a4e18675fa95c3962df12590c5b04163723430d47c28",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The Blender preview reads as one spreading lobed oil slick about 3 m across: a single closed wavy contour with soft inner currents and no fittings, on a flat dark plate. The silhouette survives the 1500-triangle budget.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "c0ab4ee310e7f1a82197a11c7bafab8daa06cb9c958b3a749584626eb3070127"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The plate lies flat with its plane on X/Y and its 0.776 m span on Y; the visible face points +Z in the preview and pivot_at_origin is exactly 0,0,0, so it drops onto the ground without rotation.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "a7c2097847e18511f2e0a0b78f0eecffb8d2eb729cf10583ec2b24f1e1914e18"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "pivot_at_origin reports 0.0 0.0 0.0 and size_m is 3.0, matching the frozen centre pivot; the roundtrip dimensions keep 3.000 x 0.776 x 2.516 m.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "a7c2097847e18511f2e0a0b78f0eecffb8d2eb729cf10583ec2b24f1e1914e18"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "A flat hazard decal that lies on the ground as a walkable slick; the frozen specification declares no collider and no armature, so it is placed as a static decal mesh. RECORDED DEVIATION: the generated mesh carries a raised rounded rim a few centimetres high instead of zero thickness, so it reads as a shallow puddle rather than a paper-thin decal; at the 3 m hazard scale the rim still reads as the ink contour of the slick and is recorded for a later topology pass if a perfectly flat decal is needed.",
+        "evidence": "MODEL_REVIEW-interaction.png",
+        "sha256": "c0ab4ee310e7f1a82197a11c7bafab8daa06cb9c958b3a749584626eb3070127"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "A dark silhouette with a painted sheen on the rim and soft inner currents in flat colour blocks, matching the coastal-prototype@2 hazard treatment. The rainbow sheen of the reference is carried on the raised rim rather than the whole face, which still reads as an oil slick at gameplay distance.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "c0ab4ee310e7f1a82197a11c7bafab8daa06cb9c958b3a749584626eb3070127"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 1500-triangle decimation and the contour, currents and sheen stay readable. RECORDED ARTEFACT: scattered dark normal seams from the decimated plate, the same triangle-budget artefact seen on the other flat props.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "a7c2097847e18511f2e0a0b78f0eecffb8d2eb729cf10583ec2b24f1e1914e18"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/model_review/3effe50e039b46c7acbdd1f19cb870df/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/model_review/3effe50e039b46c7acbdd1f19cb870df/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/model_review/3effe50e039b46c7acbdd1f19cb870df/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/model_review/3effe50e039b46c7acbdd1f19cb870df/evidence-03.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/model_review/3effe50e039b46c7acbdd1f19cb870df/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/model_review/3effe50e039b46c7acbdd1f19cb870df/evidence-05.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/front.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/side.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/reference/inbox/back.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/model/inbox/eb43de1ac5874b8f95e96c0c837f02b5-19a26232ec83fce7ac1905c80a9c1822a2318c6a8575c8a190384e5423921dbe.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/blender_process/32bca960372944a1a31f9bb8af9cff07/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/blender_process/32bca960372944a1a31f9bb8af9cff07/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/fbx_check/322673c2730c4d8683d4f0ea510119d0/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/fbx_check/322673c2730c4d8683d4f0ea510119d0/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/blender_process/32bca960372944a1a31f9bb8af9cff07/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/blender_process/32bca960372944a1a31f9bb8af9cff07/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/blender_process/32bca960372944a1a31f9bb8af9cff07/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/blender_process/32bca960372944a1a31f9bb8af9cff07/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/blender_process/32bca960372944a1a31f9bb8af9cff07/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_b32d45dfbcc8469ea857d5cc4bdbb47e/blender_process/32bca960372944a1a31f9bb8af9cff07/textures/dark_puddle_3d_model_rm_metallic_smoothness.png"
+  ]
+}

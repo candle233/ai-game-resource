@@ -1,0 +1,790 @@
+{
+  "asset_id": "env_black_sail_camp",
+  "revision": "batch4-1",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "c07fe9d3f5dbb128bd1415929672c06178de6bf0c063d4b0d5063e4be66e6fb3",
+    "references/01-side.jpeg": "92b25c5baf2b1838f9542e95491b5b2b7f9f6f1616316ecb39a70dc0b2b07e07",
+    "references/02-back.jpeg": "8c2b6bc0d487b454ad8cf65a487b81c859ab23a7e00a3b5fdab6104e34dd6fb4",
+    "raw_model/00-4435188d779641a596c741f23abae5a4-93bc1173c493531d54902481d722025489fc0692137f50cb3f5a6f88a23bdd14.glb": "93bc1173c493531d54902481d722025489fc0692137f50cb3f5a6f88a23bdd14",
+    "blend/00-asset.blend": "440bb63a15bff5c0e69a9f410da0214b816a8830936b894891542d0b324eb7fa",
+    "preview/00-preview.png": "d1fbb1c7be60e8a3d7edb08017c3378eac05a4b27a6c87aa647e723701173ae9",
+    "reimport_report/00-report.json": "40e004b3b68dc62dc60aa42458c269d935b183f9eea8c19255636f6b886d7963",
+    "reimport_report/01-blender.log": "ef1afa9bdcea38e42ec06067ec166adf94bfaa9e963f29bf254593b9614c1375",
+    "delivery/model.fbx": "c8c4d6f68c407d7d11b2de697d65b82ede08a60c2a601bc4fb90e461650c0800",
+    "delivery/textures/texture_00.png": "d757381f470306fe6f65ad85fbaf9db295420d14ff4f0c77eeb1ca02f8e7ba76",
+    "delivery/textures/texture_01.png": "7eef145934b534a6b84965d1582569cba9b6e51dccd05714a9fc43a9143886dc",
+    "delivery/textures/texture_02.png": "8b367983136dd1c4c5369195028d5619811fbdf0ba5855f7ebae1bd2a952278f",
+    "delivery/textures/texture_03.png": "05b20c67d689ec7f3436e458edd45b004da99b8440dea42b284182fed10a7925",
+    "delivery/textures/medieval_shack_3d_model_rm_metallic_smoothness.png": "b6c8a9aedb2e48411e68b05685e488ae643068b7afec00c92f8914ce9041f8f0"
+  },
+  "contract_sha256": "bb19c26136efd9685e7c0577cb845921e0bb39564e460239abf731755fe34f22",
+  "specification": {
+    "asset_id": "env_black_sail_camp",
+    "revision": "batch4-1",
+    "asset_type": "environment",
+    "name": "Black sail raider camp",
+    "use": "enemy outpost short arena",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "black",
+      "sail",
+      "raider",
+      "camp"
+    ],
+    "generation": {
+      "description": "A compact raider courtyard on the north shore: timber frame huts roofed with torn black sailcloth, a chain hoist frame, timber barricades, a powder stack and an alarm post, arranged in a tight ring around a central yard. One self-contained camp, walls readable from above, no characters, no ships, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA compact raider courtyard on the north shore: timber frame huts roofed with torn black sailcloth, a chain hoist frame, timber barricades, a powder stack and an alarm post, arranged in a tight ring around a central yard. One self-contained camp, walls readable from above, no characters, no ships, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA compact raider courtyard on the north shore: timber frame huts roofed with torn black sailcloth, a chain hoist frame, timber barricades, a powder stack and an alarm post, arranged in a tight ring around a central yard. One self-contained camp, walls readable from above, no characters, no ships, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA compact raider courtyard on the north shore: timber frame huts roofed with torn black sailcloth, a chain hoist frame, timber barricades, a powder stack and an alarm post, arranged in a tight ring around a central yard. One self-contained camp, walls readable from above, no characters, no ships, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 45.0
+    },
+    "unity_use": "enemy outpost short arena",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "93bc1173c493531d54902481d722025489fc0692137f50cb3f5a6f88a23bdd14",
+    "transport": "download",
+    "remote": "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA compact raider courtyard on the north shore: timber frame huts roofed with torn black sailcloth, a chain hoist frame, timber barricades, a powder stack and an alarm post, arranged in a tight ring around a central yard. One self-contained camp, walls readable from above, no characters, no ships, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/e1c50be2efda4ff190fd7be2d1f551b9/reference-metrics.json",
+    "base": {
+      "operation_id": "453c758799344fd08f227dd74603204e",
+      "remote": "feed:282f50d4f3123667"
+    },
+    "multiview": {
+      "operation_id": "f4c3b95585324598afa95b73b0c6cee7",
+      "remote": "multiview:feed:282f50d4f3123667",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "453c758799344fd08f227dd74603204e",
+      "job_id": "job_c280fc66a8f44986a91675c0359a0178",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/48e4fa954fc744a9ae73aaf8b35498f1/attachments-base.png",
+          "screenshot_sha256": "f8a02468050b75f7cf153b37d0d18cbf6993480be1c8b026da7abd02ef1cc3f4"
+        },
+        "attachment_evidence_sha256": "b769ed532d01a2c8e93eceecc28fe16597d8b9d39a6fc67cdc72016e0c81e3b8",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA compact raider courtyard on the north shore: timber frame huts roofed with torn black sailcloth, a chain hoist frame, timber barricades, a powder stack and an alarm post, arranged in a tight ring around a central yard. One self-contained camp, walls readable from above, no characters, no ships, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A compact raider courtyard on the north shore: timber frame huts roofed with tor",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "20960bbe783a16a9901c3627a65f3ec76bb0dd6eefb86547c6d167e1c7fa688c",
+      "intent_utc": "2026-12-14T05:23:21.298462+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/48e4fa954fc744a9ae73aaf8b35498f1/before-base.json",
+      "remote": "feed:282f50d4f3123667",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/073ed976908d4a03bf71f87a492612fa/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "f4c3b95585324598afa95b73b0c6cee7",
+      "job_id": "job_c280fc66a8f44986a91675c0359a0178",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:282f50d4f3123667",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.13 20:10": 1,
+          "2026.12.13 19:57": 1,
+          "2026.12.13 19:46": 1,
+          "2026.12.13 19:35": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/inbox/front.jpeg",
+            "sha256": "c07fe9d3f5dbb128bd1415929672c06178de6bf0c063d4b0d5063e4be66e6fb3",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/inbox/side.jpeg",
+            "sha256": "92b25c5baf2b1838f9542e95491b5b2b7f9f6f1616316ecb39a70dc0b2b07e07",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/inbox/back.jpeg",
+            "sha256": "8c2b6bc0d487b454ad8cf65a487b81c859ab23a7e00a3b5fdab6104e34dd6fb4",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "20960bbe783a16a9901c3627a65f3ec76bb0dd6eefb86547c6d167e1c7fa688c",
+      "intent_utc": "2026-12-14T05:23:46.023772+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/073ed976908d4a03bf71f87a492612fa/before-multiview.json",
+      "remote": "multiview:feed:282f50d4f3123667",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/7f8ecc629e70462f82b2a9e3564eea98/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "4435188d779641a596c741f23abae5a4",
+      "job_id": "job_c280fc66a8f44986a91675c0359a0178",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/inbox/front.jpeg": "c07fe9d3f5dbb128bd1415929672c06178de6bf0c063d4b0d5063e4be66e6fb3"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0641f8d7-30a1-4c02-bfc1-6b6630e94162",
+          "/workspace/generate/1822343b-aa6c-467a-98f2-b27754e02626",
+          "/workspace/generate/2999148c-2f47-4e8e-8d4c-7a0ee59127e7",
+          "/workspace/generate/2e8df997-aad6-4d02-b697-54d475a54130",
+          "/workspace/generate/2fd7d48f-c1f7-491b-a392-1945e5772447",
+          "/workspace/generate/32b06b56-d1fa-4173-a0c2-eaefad293212",
+          "/workspace/generate/5e543558-2477-4aa7-b80e-e4a9ab970389",
+          "/workspace/generate/67e95b6a-4cb3-48f4-b577-2474fd3db321",
+          "/workspace/generate/6c428c1f-beeb-4e72-8da9-465d50afd3fa",
+          "/workspace/generate/7b4c0599-9cc2-4d9e-b0fa-969e46b16dce",
+          "/workspace/generate/9029f831-db71-437f-abdf-c7b18661fd14",
+          "/workspace/generate/923ff600-817d-4fc6-8dd9-29508fb6d991",
+          "/workspace/generate/965f1497-381f-4157-adca-fe63eea6fb82",
+          "/workspace/generate/a0cc62c9-6cd4-49a4-92cb-01376ce7f1af",
+          "/workspace/generate/a9f277db-e8bd-4fbe-b31b-e4e217fda360",
+          "/workspace/generate/aab9615e-625b-490a-8d10-c49df40e2eb1",
+          "/workspace/generate/bf9164a9-5df9-4986-b418-43688c29b3ff",
+          "/workspace/generate/c4748e16-fd1c-482a-aa98-5766392860bc",
+          "/workspace/generate/cbe55c63-5431-4685-bb85-25ea8d67fdba",
+          "/workspace/generate/ed5fec37-0786-4f44-afad-1cf662d7491c",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "f233bfaa65b51e3c7d56abcd4ca4d2f321d8b4002a737ca3a31666268f158861",
+      "intent_utc": "2026-12-14T05:26:54.133212+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/model/11088ddaeca144fca9a6660df74e8860/before-model.json",
+      "remote": "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/model/11088ddaeca144fca9a6660df74e8860/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/model/inbox/4435188d779641a596c741f23abae5a4-93bc1173c493531d54902481d722025489fc0692137f50cb3f5a6f88a23bdd14.glb",
+        "sha256": "93bc1173c493531d54902481d722025489fc0692137f50cb3f5a6f88a23bdd14"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        43.44085693359375,
+        45.0,
+        22.50444221496582
+      ],
+      "forward_aligned": {
+        "dims_after_m": [
+          43.4409,
+          45.0,
+          22.5044
+        ],
+        "end_widths_m": [
+          16.6765,
+          16.5443
+        ],
+        "long_axis": "x",
+        "rotation_deg": -90.0
+      },
+      "geometry_max_m": [
+        21.720428466796875,
+        22.5,
+        22.50444221496582
+      ],
+      "geometry_min_m": [
+        -21.720428466796875,
+        -22.5,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_a55961fb-da5f-49cb-bdce-b5275dc84e09"
+      ],
+      "texture_downscale": {
+        "medieval_shack_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "medieval_shack_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "medieval_shack_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "medieval_shack_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "medieval_shack_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "medieval_shack_3d_model_rm_metallic",
+        "medieval_shack_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 14582
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 45.0,
+        "value": 45.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -22.5,
+          -21.7204,
+          0.0
+        ]
+      },
+      {
+        "name": "forward_aligned",
+        "status": "pass",
+        "threshold": "long axis onto Y, bow toward -Y",
+        "value": -90.0
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:medieval_shack_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_shack_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_shack_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_shack_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 45.0,
+        "value": 45.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_a55961fb-da5f-49cb-bdce-b5275dc84e09"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_a55961fb-da5f-49cb-bdce-b5275dc84e09"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        43.44085693359375,
+        45.000003814697266,
+        22.50444969537807
+      ],
+      "geometry_max_m": [
+        21.720428466796875,
+        22.500003814697266,
+        22.504446029663086
+      ],
+      "geometry_min_m": [
+        -21.720428466796875,
+        -22.5,
+        -3.6657149848906556e-06
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_a55961fb-da5f-49cb-bdce-b5275dc84e09"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 14582
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:medieval_shack_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_shack_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_shack_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_shack_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 45.0,
+        "value": 45.000003814697266
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          1.9073486328125e-06,
+          -3.6657149848906556e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_a55961fb-da5f-49cb-bdce-b5275dc84e09"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_a55961fb-da5f-49cb-bdce-b5275dc84e09"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          43.44085693359375,
+          45.0,
+          22.50444221496582
+        ],
+        "value": [
+          43.44085693359375,
+          45.000003814697266,
+          22.50444969537807
+        ]
+      }
+    ],
+    "fbx_sha256": "c8c4d6f68c407d7d11b2de697d65b82ede08a60c2a601bc4fb90e461650c0800",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/blender_process/b66d7c1e414943c088da214109ffb5ca/textures/texture_00.png": "d757381f470306fe6f65ad85fbaf9db295420d14ff4f0c77eeb1ca02f8e7ba76",
+      "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/blender_process/b66d7c1e414943c088da214109ffb5ca/textures/texture_01.png": "7eef145934b534a6b84965d1582569cba9b6e51dccd05714a9fc43a9143886dc",
+      "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/blender_process/b66d7c1e414943c088da214109ffb5ca/textures/texture_02.png": "8b367983136dd1c4c5369195028d5619811fbdf0ba5855f7ebae1bd2a952278f",
+      "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/blender_process/b66d7c1e414943c088da214109ffb5ca/textures/texture_03.png": "05b20c67d689ec7f3436e458edd45b004da99b8440dea42b284182fed10a7925",
+      "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/blender_process/b66d7c1e414943c088da214109ffb5ca/textures/medieval_shack_3d_model_rm_metallic_smoothness.png": "b6c8a9aedb2e48411e68b05685e488ae643068b7afec00c92f8914ce9041f8f0"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "9651d069152a18bd660114d872d6d6625c39cd696693247d7bc4072663984771",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one black-sail raider camp: a palisade of logs and cut stone blocks around a dirt yard, a timber longhouse with a dark patched sail roof, a tall bell post and a hook gallows frame. The outline closes around the sand base and no second building appears.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "d1fbb1c7be60e8a3d7edb08017c3378eac05a4b27a6c87aa647e723701173ae9"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline rotated the long axis into Y (-90 degrees, zero residual); the hall sits at the back and the open gate faces the front as in the accepted reference, so the camp faces the game camera correctly.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "40e004b3b68dc62dc60aa42458c269d935b183f9eea8c19255636f6b886d7963"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports base_center at the origin with the sand base at z~0 (min z -3.7e-06) and pivot_at_origin [0.0, 0.0, 0.0], so the camp can be placed on flat ground without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "40e004b3b68dc62dc60aa42458c269d935b183f9eea8c19255636f6b886d7963"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "The normalised footprint is 43.4 x 45.0 m with the 45.0 m long side matching the frozen size_m exactly and no rotation drift, so the camp occupies its 45 m module cell.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "40e004b3b68dc62dc60aa42458c269d935b183f9eea8c19255636f6b886d7963"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "The sand base ends in a continuous rounded rim under the palisade; the log ends and stone blocks close against it, so no ragged tear or exposed underside shows at the module boundary.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "d1fbb1c7be60e8a3d7edb08017c3378eac05a4b27a6c87aa647e723701173ae9"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The request declares a mesh collider; the delivered camp is a single 12000-triangle shell whose palisade, hall walls and yard are the collidable surfaces. The controlled_static import attaches the MeshCollider from the render mesh and the TASK-097 bounds probe covers the enclosed yard, so collision is verified rather than assumed.",
+        "evidence": "MODEL_REVIEW-collision.json",
+        "sha256": "40e004b3b68dc62dc60aa42458c269d935b183f9eea8c19255636f6b886d7963"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "The palisade leaves an open gate at the front-left with a sagging timber frame, so a player can walk from the outside into the yard; the interior around the hall stays open and the rest of the ring blocks the perimeter as intended.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "d1fbb1c7be60e8a3d7edb08017c3378eac05a4b27a6c87aa647e723701173ae9"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Weathered brown timber, grey stone blocks, dark patched canvas and pale dirt reproduce the reference's flat hand-painted palette with matte blocking; the surfaces stay stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "d1fbb1c7be60e8a3d7edb08017c3378eac05a4b27a6c87aa647e723701173ae9"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the timber, stone and canvas tones read on the mesh, and no white voids appear on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "d757381f470306fe6f65ad85fbaf9db295420d14ff4f0c77eeb1ca02f8e7ba76"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/model_review/f127d646dd6f4e479c0a94b526a5b146/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/model_review/f127d646dd6f4e479c0a94b526a5b146/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/model_review/f127d646dd6f4e479c0a94b526a5b146/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/model_review/f127d646dd6f4e479c0a94b526a5b146/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/model_review/f127d646dd6f4e479c0a94b526a5b146/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/model_review/f127d646dd6f4e479c0a94b526a5b146/evidence-05.json",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/model_review/f127d646dd6f4e479c0a94b526a5b146/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/model_review/f127d646dd6f4e479c0a94b526a5b146/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/model_review/f127d646dd6f4e479c0a94b526a5b146/evidence-08.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/model/inbox/4435188d779641a596c741f23abae5a4-93bc1173c493531d54902481d722025489fc0692137f50cb3f5a6f88a23bdd14.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/blender_process/b66d7c1e414943c088da214109ffb5ca/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/blender_process/b66d7c1e414943c088da214109ffb5ca/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/fbx_check/8bfc4d1ef8624e0fab733661369bf4e9/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/fbx_check/8bfc4d1ef8624e0fab733661369bf4e9/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/blender_process/b66d7c1e414943c088da214109ffb5ca/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/blender_process/b66d7c1e414943c088da214109ffb5ca/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/blender_process/b66d7c1e414943c088da214109ffb5ca/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/blender_process/b66d7c1e414943c088da214109ffb5ca/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/blender_process/b66d7c1e414943c088da214109ffb5ca/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c280fc66a8f44986a91675c0359a0178/blender_process/b66d7c1e414943c088da214109ffb5ca/textures/medieval_shack_3d_model_rm_metallic_smoothness.png"
+  ]
+}

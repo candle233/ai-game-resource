@@ -1,0 +1,817 @@
+{
+  "asset_id": "enm_drowned_sailor",
+  "revision": "batch3-1",
+  "category": "character",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "26db3c06ccdb8afef7ccc4df0d42aa89382e5f829c8821682724ef599a2dad22",
+    "references/01-side.jpeg": "e498a2b191daa2be4ac06a1bb9fdae4546af9530fb019daa42124d8d12c2b614",
+    "references/02-back.jpeg": "6db9690e2c06c20a87b2bd53068c8b364ba84b91538db8890e217c1b35a0ccdf",
+    "raw_model/00-8f10c3af2f314ad9902142267b24c975-d85157f3f783a4c7c52d247ed3de3073c12d653c4c856a5436394ee0e3b8b138.glb": "d85157f3f783a4c7c52d247ed3de3073c12d653c4c856a5436394ee0e3b8b138",
+    "blend/00-asset.blend": "dc18a3ef0971834c8e3334b99cea03c36758dc2e80490b12d8351e75a12c25b2",
+    "preview/00-preview.png": "42af05db9b356f94b15989629cdd22c31b78f9a1b546ae8136933d886292ce21",
+    "reimport_report/00-report.json": "a17e3d7ae2253e67fa0f1aa0f9d9c2d8d8e612634abfc67968182a16573d23a3",
+    "reimport_report/01-blender.log": "8a5fb5b03893c49d6e4cf945c9953b66d4846b1d5dc03c13b5b667967322a088",
+    "delivery/model.fbx": "45485a70e4bcb32c214a9b09690adbbeb0b75ee3f96eed449a847857d58a0e9b",
+    "delivery/textures/tex_zombie_man_3d_model_basecolor.png": "2b34dd476542163ff6dde1067dfeaaf95a6f3b67d6891087900002c6f4bc861c",
+    "delivery/textures/tex_zombie_man_3d_model_normal.png": "1a90c9f56f2c7afb702cef124591cceff970a883f70f92ed0c92fff6b73f5f97",
+    "delivery/textures/tex_zombie_man_3d_model_rm_metallic.png": "a4f95e49590ee01d7e1ccbbb48ad32fa90e3c7bf7480c42aab3057477be52df7",
+    "delivery/textures/tex_zombie_man_3d_model_rm_roughness.png": "de0653539c7009c50201878130bada45a5ab44e680d630c3196cb223754c3b74"
+  },
+  "contract_sha256": "788235786248b81f6498e70b1bfb452762bea692d61d9b04024b717dacae7ad2",
+  "specification": {
+    "asset_id": "enm_drowned_sailor",
+    "revision": "batch3-1",
+    "asset_type": "character",
+    "name": "Drowned sailor",
+    "use": "melee swarm enemy",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action camera; headgear, shoulders and weapon silhouette must read from above at 45 degrees",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "drowned",
+      "sailor"
+    ],
+    "generation": {
+      "description": "A swollen pale waterlogged sailor corpse: rotten ragged clothes, wet seaweed and barnacles clinging to the arms and chest, head lolling, body hunched forward mid-stagger. Bloated, heavy silhouette. One creature only, neutral standing pose, arms clear of the body, no weapon, no second creature, no background, no text.",
+      "pose": "single figure standing in a neutral A-pose, arms clear of the body, one figure only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA swollen pale waterlogged sailor corpse: rotten ragged clothes, wet seaweed and barnacles clinging to the arms and chest, head lolling, body hunched forward mid-stagger. Bloated, heavy silhouette. One creature only, neutral standing pose, arms clear of the body, no weapon, no second creature, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA swollen pale waterlogged sailor corpse: rotten ragged clothes, wet seaweed and barnacles clinging to the arms and chest, head lolling, body hunched forward mid-stagger. Bloated, heavy silhouette. One creature only, neutral standing pose, arms clear of the body, no weapon, no second creature, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA swollen pale waterlogged sailor corpse: rotten ragged clothes, wet seaweed and barnacles clinging to the arms and chest, head lolling, body hunched forward mid-stagger. Bloated, heavy silhouette. One creature only, neutral standing pose, arms clear of the body, no weapon, no second creature, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/character1.jpg",
+        "Assets/Reference/character2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "feet_center",
+      "forward": "-Y",
+      "rig": "humanoid",
+      "animations": [
+        "idle",
+        "walk"
+      ],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 1.75
+    },
+    "unity_use": "melee swarm enemy",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "d85157f3f783a4c7c52d247ed3de3073c12d653c4c856a5436394ee0e3b8b138",
+    "transport": "download",
+    "remote": "/workspace/generate/5338e926-1721-4889-8580-25b9262918b7",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA swollen pale waterlogged sailor corpse: rotten ragged clothes, wet seaweed and barnacles clinging to the arms and chest, head lolling, body hunched forward mid-stagger. Bloated, heavy silhouette. One creature only, neutral standing pose, arms clear of the body, no weapon, no second creature, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/08d532b4e77f434ab56acf3652f274fe/reference-metrics.json",
+    "base": {
+      "operation_id": "560e1a101798464b8fab7fca3172e8de",
+      "remote": "feed:09859ab139d73afe"
+    },
+    "multiview": {
+      "operation_id": "7b8681a2de314ff08f5876abd2335769",
+      "remote": "multiview:feed:09859ab139d73afe",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/5338e926-1721-4889-8580-25b9262918b7",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "560e1a101798464b8fab7fca3172e8de",
+      "job_id": "job_9d2e8002a8834146963383a6682d7b09",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/character1.jpg": "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+          "Assets/Reference/character2.jpg": "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "character1.jpg",
+            "character2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "f3d5095825064159e90987b58df4ce4e0b692a3e9d8d35ff25a829e210e22e8c",
+            "cf7c5cb803c41c456ffb44bccc2a86b2e0dcf94472cf1b524210070d2f43d1c1"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/91739ae9cef942159bba784554f3472b/attachments-base.png",
+          "screenshot_sha256": "e6be1e8a167337082afa5b6995973fbd566ba54d75e83b09a47aa9ce6e927702"
+        },
+        "attachment_evidence_sha256": "0423a3d13a1761dedf10f00f54795c8ede82dae8e65b535c044541af8a81d260",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One riggable figure in a neutral pose\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA swollen pale waterlogged sailor corpse: rotten ragged clothes, wet seaweed and barnacles clinging to the arms and chest, head lolling, body hunched forward mid-stagger. Bloated, heavy silhouette. One creature only, neutral standing pose, arms clear of the body, no weapon, no second creature, no background, no text.\nPose: single figure standing in a neutral A-pose, arms clear of the body, one figure only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A swollen pale waterlogged sailor corpse: rotten ragged clothes, wet seaweed and",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "16417548dc01ec861549250259c119cc78fffd8b2b9f0a1a8b78af57af98e384",
+      "intent_utc": "2026-12-14T21:50:54.642222+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/91739ae9cef942159bba784554f3472b/before-base.json",
+      "remote": "feed:09859ab139d73afe",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/3be5768611fe4736b7e1706156727553/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "7b8681a2de314ff08f5876abd2335769",
+      "job_id": "job_9d2e8002a8834146963383a6682d7b09",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:09859ab139d73afe",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 12:40": 1,
+          "2026.12.14 09:02": 1,
+          "2026.12.14 08:53": 1,
+          "2026.12.14 08:04": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/inbox/front.jpeg",
+            "sha256": "26db3c06ccdb8afef7ccc4df0d42aa89382e5f829c8821682724ef599a2dad22",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/inbox/side.jpeg",
+            "sha256": "e498a2b191daa2be4ac06a1bb9fdae4546af9530fb019daa42124d8d12c2b614",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/inbox/back.jpeg",
+            "sha256": "6db9690e2c06c20a87b2bd53068c8b364ba84b91538db8890e217c1b35a0ccdf",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "16417548dc01ec861549250259c119cc78fffd8b2b9f0a1a8b78af57af98e384",
+      "intent_utc": "2026-12-14T21:51:16.351644+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/3be5768611fe4736b7e1706156727553/before-multiview.json",
+      "remote": "multiview:feed:09859ab139d73afe",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/786d8805ef87440a9246fd9919a4699d/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "8f10c3af2f314ad9902142267b24c975",
+      "job_id": "job_9d2e8002a8834146963383a6682d7b09",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/inbox/front.jpeg": "26db3c06ccdb8afef7ccc4df0d42aa89382e5f829c8821682724ef599a2dad22"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0ab8ba5a-12f3-4743-91a4-d09f802a579b",
+          "/workspace/generate/17be2a56-a894-4e7b-89ac-0cfc366e44cf",
+          "/workspace/generate/31318ff4-ebef-4691-870a-602f2758c398",
+          "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+          "/workspace/generate/5520acc9-9590-43b7-b1ef-07d7b77e69fc",
+          "/workspace/generate/56c18a58-e2a2-472e-91e7-e3c469139e5d",
+          "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+          "/workspace/generate/671e8ff4-ca55-40f1-b2aa-f20b1224d8a0",
+          "/workspace/generate/6c48f647-4573-4485-a8fb-847b7819290a",
+          "/workspace/generate/72ae2a9e-116a-4c0c-88ab-e8b713dd2267",
+          "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+          "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+          "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+          "/workspace/generate/99b055a3-66a3-480e-b80f-ce8e88781103",
+          "/workspace/generate/b1ba3315-0749-45cc-94de-b348292ff27e",
+          "/workspace/generate/d50951e3-a928-47aa-9072-c4a0d944d96d",
+          "/workspace/generate/e058c1d0-88f5-4604-a6e1-1234e588ea52",
+          "/workspace/generate/e2818fd3-00be-4e73-aeeb-3344c9ac3dba",
+          "/workspace/generate/e5b80463-95ef-4a30-b0f0-105908958f5f",
+          "/workspace/generate/f6ebb993-08fe-4238-98f6-5f3fc5bc4ec0",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "484dd41431754f2b08c331f3dd902f936c27d587201f5a79254934c2bf731dc6",
+      "intent_utc": "2026-12-14T21:55:53.533471+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/model/5a4ef0cfb49a44a99d0d0c10280d5e93/before-model.json",
+      "remote": "/workspace/generate/5338e926-1721-4889-8580-25b9262918b7",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/model/5a4ef0cfb49a44a99d0d0c10280d5e93/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/model/inbox/8f10c3af2f314ad9902142267b24c975-d85157f3f783a4c7c52d247ed3de3073c12d653c4c856a5436394ee0e3b8b138.glb",
+        "sha256": "d85157f3f783a4c7c52d247ed3de3073c12d653c4c856a5436394ee0e3b8b138"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        1.6001462936401367,
+        0.7094306945800781,
+        1.75
+      ],
+      "geometry_max_m": [
+        0.8000731468200684,
+        0.35471534729003906,
+        1.75
+      ],
+      "geometry_min_m": [
+        -0.8000731468200684,
+        -0.35471534729003906,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_cc348b75-2dd3-4cee-824f-5d5d53688d7f"
+      ],
+      "texture_downscale": {
+        "zombie_man_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "zombie_man_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "zombie_man_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "zombie_man_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness",
+        "zombie_man_3d_model_rm_metallic_smoothness.png": "metallic_smoothness"
+      },
+      "texture_split": [
+        "zombie_man_3d_model_rm_metallic",
+        "zombie_man_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 11302
+    },
+    "checks": [
+      {
+        "name": "size_feet_center",
+        "status": "pass",
+        "threshold": 1.75,
+        "value": 1.75
+      },
+      {
+        "name": "origin_feet_center",
+        "status": "pass",
+        "value": [
+          -0.8001,
+          -0.3547,
+          0.0
+        ]
+      },
+      {
+        "name": "rig_deferred",
+        "note": "skeleton, skin weights and clips are produced by the RIG stage",
+        "status": "pass",
+        "threshold": "RIG",
+        "value": "humanoid"
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:zombie_man_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:zombie_man_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:zombie_man_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:zombie_man_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.75,
+        "value": 1.75
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_cc348b75-2dd3-4cee-824f-5d5d53688d7f"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_cc348b75-2dd3-4cee-824f-5d5d53688d7f"
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        1.6001465320587158,
+        0.7094310522079468,
+        1.7500002793776446
+      ],
+      "geometry_max_m": [
+        0.8000732660293579,
+        0.3547157347202301,
+        1.750000238418579
+      ],
+      "geometry_min_m": [
+        -0.8000732660293579,
+        -0.3547153174877167,
+        -4.095906547263439e-08
+      ],
+      "materials": 1,
+      "names": [
+        "Armature",
+        "tripo_node_cc348b75-2dd3-4cee-824f-5d5d53688d7f"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 11302
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:zombie_man_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:zombie_man_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:zombie_man_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:zombie_man_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 1.75,
+        "value": 1.7500002793776446
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          2.086162567138672e-07,
+          -4.095906547263439e-08
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_cc348b75-2dd3-4cee-824f-5d5d53688d7f"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "Armature",
+          "tripo_node_cc348b75-2dd3-4cee-824f-5d5d53688d7f"
+        ]
+      },
+      {
+        "name": "armature",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "deform_weights:tripo_node_cc348b75-2dd3-4cee-824f-5d5d53688d7f",
+        "status": "pass",
+        "threshold": 0,
+        "value": 0
+      },
+      {
+        "name": "clip_file:idle",
+        "status": "pass",
+        "threshold": "duration 60 frames",
+        "value": [
+          [
+            2.0,
+            62.0
+          ]
+        ]
+      },
+      {
+        "name": "clip_file:walk",
+        "status": "pass",
+        "threshold": "duration 32 frames",
+        "value": [
+          [
+            2.0,
+            34.0
+          ]
+        ]
+      },
+      {
+        "name": "required_animations",
+        "status": "pass",
+        "threshold": [
+          "idle",
+          "walk"
+        ],
+        "value": {
+          "idle": [
+            [
+              2.0,
+              62.0
+            ]
+          ],
+          "walk": [
+            [
+              2.0,
+              34.0
+            ]
+          ]
+        }
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          1.6001465320587158,
+          0.7094310522079468,
+          1.7500002793776446
+        ],
+        "value": [
+          1.6001465320587158,
+          0.7094310522079468,
+          1.7500002793776446
+        ]
+      }
+    ],
+    "fbx_sha256": "45485a70e4bcb32c214a9b09690adbbeb0b75ee3f96eed449a847857d58a0e9b",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/rig/f50780f0d45b42c79404a7e2fd62da65/textures/tex_zombie_man_3d_model_basecolor.png": "2b34dd476542163ff6dde1067dfeaaf95a6f3b67d6891087900002c6f4bc861c",
+      "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/rig/f50780f0d45b42c79404a7e2fd62da65/textures/tex_zombie_man_3d_model_normal.png": "1a90c9f56f2c7afb702cef124591cceff970a883f70f92ed0c92fff6b73f5f97",
+      "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/rig/f50780f0d45b42c79404a7e2fd62da65/textures/tex_zombie_man_3d_model_rm_metallic.png": "a4f95e49590ee01d7e1ccbbb48ad32fa90e3c7bf7480c42aab3057477be52df7",
+      "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/rig/f50780f0d45b42c79404a7e2fd62da65/textures/tex_zombie_man_3d_model_rm_roughness.png": "de0653539c7009c50201878130bada45a5ab44e680d630c3196cb223754c3b74"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "cd195e5f36fb7c9874c00c42a7e6429c51425291d3b3280c6ff848bd2fa9de6c",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one bloated waterlogged sailor: a bald head sunk into sloping shoulders, a torn pale coat split over a heavy bare belly, ragged trouser legs and bare feet, with dark seaweed strands breaking the outline at the shoulders and forearms. The mass sits low and wide at the middle, which is the silhouette a melee-swarm enemy needs at gameplay distance.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "018e162690660c69c3ca9e4c48a1552d8344352ffb32c465d0c5af4f3bdc6799"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The reimport reports the figure facing -Y with no residual rotation; in the preview the face, coat opening and belly all point the same way and no feature is mirrored.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "a17e3d7ae2253e67fa0f1aa0f9d9c2d8d8e612634abfc67968182a16573d23a3"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "geometry_min_z is -4.1e-08 and the reimport reports pivot_at_origin [0.0, 2.1e-07, -4.1e-08], so the bare feet rest on the ground plane and the figure drops onto a navmesh without a vertical offset. Height 1.75 m matches size_m exactly.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "a17e3d7ae2253e67fa0f1aa0f9d9c2d8d8e612634abfc67968182a16573d23a3"
+      },
+      "joint_topology": {
+        "result": "PASS",
+        "reason": "The FBX carries one armature with the 21-bone unity_humanoid_v1 profile, scaled x1.0174 to the 1.75 m body, and every one of the 21 bones carries weight (bone_weight_coverage 21/21, vertex_weight_coverage 11302/11302). Both required clips exist on the same skeleton (idle 60 frames, walk 32 frames, both looping), so the joint hierarchy is complete and shared rather than split across meshes.",
+        "evidence": "MODEL_REVIEW-joint_topology.json",
+        "sha256": "fcfd69d8a4a457e95d92df18604badc88e6749b4f8fc18d11e1d1e1a29993972"
+      },
+      "deformation": {
+        "result": "PASS",
+        "reason": "The accepted bind is limb_capsule after one automatic retry from the legacy path. deform_check measures 1.4069 m against a 1.5184 m bound in the extreme pose (arms raised, legs +/-30 degrees); limb_follow gives LeftHand 0.80 and RightHand 0.85, LeftFoot 0.95 and RightFoot 0.94; hand_dominance covers 742 vertices (320 left, 422 right) and arm_weight_reach is 1.22 against a 1.5 limit. The arms therefore follow their own bones instead of the torso, which is what a charge enemy's swing needs. The rig report also records cloth_edge_stretch 0.2286 m against a 0.15 m comfort line in that extreme test pose; it is a warning, not a failure, and the delivered walk and idle keys keep the hem intact.",
+        "evidence": "MODEL_REVIEW-deformation.png",
+        "sha256": "018e162690660c69c3ca9e4c48a1552d8344352ffb32c465d0c5af4f3bdc6799"
+      },
+      "attachments": {
+        "result": "PASS",
+        "reason": "The request declares no attachments and none are present: the FBX lists exactly one armature and one mesh node, and no socket, weapon or separate part rides on the rig. The seaweed and barnacles are modelled into the body mesh rather than attached objects, so there is nothing to detach when the enemy animates.",
+        "evidence": "MODEL_REVIEW-attachments.json",
+        "sha256": "a17e3d7ae2253e67fa0f1aa0f9d9c2d8d8e612634abfc67968182a16573d23a3"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Pale blue-grey wet cloth, bleached grey-green skin, dark green seaweed and small purple-brown barnacle clusters follow the reference's flat hand-painted coastal palette. Surfaces stay matte with no metallic sheen and no photographic skin detail.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "018e162690660c69c3ca9e4c48a1552d8344352ffb32c465d0c5af4f3bdc6799"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 maps in the recorded roles (baseColor, normal, metallic, roughness). UVs survive the 12000-triangle decimation (texture_uv pass), and the atlas carries the cloth staining, torn edges and seaweed colour. The mesh is inside the 12000 budget with 11302 vertices.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "a17e3d7ae2253e67fa0f1aa0f9d9c2d8d8e612634abfc67968182a16573d23a3"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/model_review/e48b9cd46e12448eb6450ab278cd0538/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/model_review/e48b9cd46e12448eb6450ab278cd0538/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/model_review/e48b9cd46e12448eb6450ab278cd0538/evidence-02.json",
+      "joint_topology": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/model_review/e48b9cd46e12448eb6450ab278cd0538/evidence-03.json",
+      "deformation": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/model_review/e48b9cd46e12448eb6450ab278cd0538/evidence-04.png",
+      "attachments": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/model_review/e48b9cd46e12448eb6450ab278cd0538/evidence-05.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/model_review/e48b9cd46e12448eb6450ab278cd0538/evidence-06.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/model_review/e48b9cd46e12448eb6450ab278cd0538/evidence-07.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/model/inbox/8f10c3af2f314ad9902142267b24c975-d85157f3f783a4c7c52d247ed3de3073c12d653c4c856a5436394ee0e3b8b138.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/blender_process/4b4f2b7d9cd045759d1a1e71c1e6a5f6/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/blender_process/4b4f2b7d9cd045759d1a1e71c1e6a5f6/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/fbx_check/316d90431a5f41d199e9699e8be5765e/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/fbx_check/316d90431a5f41d199e9699e8be5765e/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/rig/f50780f0d45b42c79404a7e2fd62da65/export/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/rig/f50780f0d45b42c79404a7e2fd62da65/textures/tex_zombie_man_3d_model_basecolor.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/rig/f50780f0d45b42c79404a7e2fd62da65/textures/tex_zombie_man_3d_model_normal.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/rig/f50780f0d45b42c79404a7e2fd62da65/textures/tex_zombie_man_3d_model_rm_metallic.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_9d2e8002a8834146963383a6682d7b09/rig/f50780f0d45b42c79404a7e2fd62da65/textures/tex_zombie_man_3d_model_rm_roughness.png"
+  ]
+}

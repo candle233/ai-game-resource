@@ -1,0 +1,755 @@
+{
+  "asset_id": "con_suppression_talisman",
+  "revision": "batch3-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "8c02cb8c57a93cbd240c607a843beb1ed1601869674d3d021e16d6955e876c74",
+    "references/01-side.jpeg": "53d03504b2ca91fb0d035dae5c1365d8180d6f1e836414a8f82037431188d447",
+    "references/02-back.jpeg": "4c36220d243b7c3e4e1cd904f4a1ede286c919ef9ac9a7409757d2d186479fd9",
+    "raw_model/00-b22ceb86622d4f53b34bd84ab6577d1e-87646fe686fa9f9c0ade70162b416b03f4612c4abe704b954300f77b7bf2befc.glb": "87646fe686fa9f9c0ade70162b416b03f4612c4abe704b954300f77b7bf2befc",
+    "blend/00-asset.blend": "cb7e15fd38e67d62ba8e443bbab6cd21f9fb12a489581ae9f9d0a77c88496c4e",
+    "preview/00-preview.png": "e082bead0388f1b428dccd69251e3e3dcd61e566ce1840c0f7192c3ee698281e",
+    "reimport_report/00-report.json": "8df0318100063f58bc90a113ea0156c0792e2499cc2e252d3856f5db4db94505",
+    "reimport_report/01-blender.log": "4f773ad2102dde7e8a4d079ab92a73ff42e802b7b1e41b368fb07016777aab48",
+    "delivery/model.fbx": "03e32583201d4c1290eb241404934f44ea554f097eeef1d95956181d5843cf44",
+    "delivery/textures/texture_00.png": "7b27212a0204ab75600af4971002a93885770c7e04b2f04460f138bca8f1b259",
+    "delivery/textures/texture_01.png": "ad8d93d86a2db4f20617c47a9093748a7c0b811cdd26ad042f5cdb7974669896",
+    "delivery/textures/texture_02.png": "96d3558869e466ce52a3888de98fdeb37c5dae3a6cd5264ea8c1a83656fa1c92",
+    "delivery/textures/texture_03.png": "64c3c16e9f8d434aacb0e0e8c5e4333bedf40adadbe62d5bf7ec944554750ba7",
+    "delivery/textures/ancient_emblem_3d_model_rm_metallic_smoothness.png": "d3568bdd2738e89f7935ec4f0687ed6edb6e9046439238d24da379ac3357f6e0"
+  },
+  "contract_sha256": "4c8462baec75faaed512cf33d26778babf1808fb8c545fbead08bde40bf9b81c",
+  "specification": {
+    "asset_id": "con_suppression_talisman",
+    "revision": "batch3-2",
+    "asset_type": "prop",
+    "name": "Summon suppression talisman",
+    "use": "consumable talisman",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "summon",
+      "suppression",
+      "talisman"
+    ],
+    "generation": {
+      "description": "An old bronze plate stamped with a warding rune, or a rolled damp paper talisman scroll bound with thread, shown as one small object with worn edges and a drilled hole. One talisman only, face on, no hand, no text. Exactly ONE talisman filling the frame, not a turnaround or three-view sheet. All four views must show the object's SURFACES: the front view faces the camera, the side view is a near-profile, and the BACK view must show the reverse face of the same plate (the camera looking at the back surface, not an edge-on silhouette). Do not draw the back as a 90-degree edge-on profile.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old bronze plate stamped with a warding rune, or a rolled damp paper talisman scroll bound with thread, shown as one small object with worn edges and a drilled hole. One talisman only, face on, no hand, no text. Exactly ONE talisman filling the frame, not a turnaround or three-view sheet. All four views must show the object's SURFACES: the front view faces the camera, the side view is a near-profile, and the BACK view must show the reverse face of the same plate (the camera looking at the back surface, not an edge-on silhouette). Do not draw the back as a 90-degree edge-on profile.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old bronze plate stamped with a warding rune, or a rolled damp paper talisman scroll bound with thread, shown as one small object with worn edges and a drilled hole. One talisman only, face on, no hand, no text. Exactly ONE talisman filling the frame, not a turnaround or three-view sheet. All four views must show the object's SURFACES: the front view faces the camera, the side view is a near-profile, and the BACK view must show the reverse face of the same plate (the camera looking at the back surface, not an edge-on silhouette). Do not draw the back as a 90-degree edge-on profile.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old bronze plate stamped with a warding rune, or a rolled damp paper talisman scroll bound with thread, shown as one small object with worn edges and a drilled hole. One talisman only, face on, no hand, no text. Exactly ONE talisman filling the frame, not a turnaround or three-view sheet. All four views must show the object's SURFACES: the front view faces the camera, the side view is a near-profile, and the BACK view must show the reverse face of the same plate (the camera looking at the back surface, not an edge-on silhouette). Do not draw the back as a 90-degree edge-on profile.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 0.12
+    },
+    "unity_use": "consumable talisman",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "87646fe686fa9f9c0ade70162b416b03f4612c4abe704b954300f77b7bf2befc",
+    "transport": "download",
+    "remote": "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old bronze plate stamped with a warding rune, or a rolled damp paper talisman scroll bound with thread, shown as one small object with worn edges and a drilled hole. One talisman only, face on, no hand, no text. Exactly ONE talisman filling the frame, not a turnaround or three-view sheet. All four views must show the object's SURFACES: the front view faces the camera, the side view is a near-profile, and the BACK view must show the reverse face of the same plate (the camera looking at the back surface, not an edge-on silhouette). Do not draw the back as a 90-degree edge-on profile.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/b1f8422b9d9648b1b6e3024abbe64644/reference-metrics.json",
+    "base": {
+      "operation_id": "0a7cbd62d4fa4aaaaa1fc7aa86507ba8",
+      "remote": "feed:8f15214a6b67f854"
+    },
+    "multiview": {
+      "operation_id": "715bd5764ca347feba9077f2e62fd2df",
+      "remote": "multiview:feed:8f15214a6b67f854",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "0a7cbd62d4fa4aaaaa1fc7aa86507ba8",
+      "job_id": "job_abf821958fdf457dacde9e91af967aa1",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/e3d1e58ceba649bda180524f7fa7a981/attachments-base.png",
+          "screenshot_sha256": "56f3bbcf0d35b04497e9876225e99b62e5ad0c8340124a99ae304074f6a4f5b3"
+        },
+        "attachment_evidence_sha256": "304d835293c6f214a00097d3b53ca33867e1c303d8101ccd6069cd7339a60642",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nAn old bronze plate stamped with a warding rune, or a rolled damp paper talisman scroll bound with thread, shown as one small object with worn edges and a drilled hole. One talisman only, face on, no hand, no text. Exactly ONE talisman filling the frame, not a turnaround or three-view sheet. All four views must show the object's SURFACES: the front view faces the camera, the side view is a near-profile, and the BACK view must show the reverse face of the same plate (the camera looking at the back surface, not an edge-on silhouette). Do not draw the back as a 90-degree edge-on profile.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "An old bronze plate stamped with a warding rune, or a rolled damp paper talisman",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "1810c99a21b3b368ab49b30af1bd486d2ac2e46298fcd06cb413dc1225a6da54",
+      "intent_utc": "2026-12-15T20:05:05.554862+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/e3d1e58ceba649bda180524f7fa7a981/before-base.json",
+      "remote": "feed:8f15214a6b67f854",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/977f3f1abeb64ecd920f1cf9ac331c15/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "715bd5764ca347feba9077f2e62fd2df",
+      "job_id": "job_abf821958fdf457dacde9e91af967aa1",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:8f15214a6b67f854",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.15 11:29": 1,
+          "2026.12.15 11:03": 1,
+          "2026.12.15 10:34": 1,
+          "2026.12.15 09:46": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/inbox/front.jpeg",
+            "sha256": "8c02cb8c57a93cbd240c607a843beb1ed1601869674d3d021e16d6955e876c74",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/inbox/side.jpeg",
+            "sha256": "53d03504b2ca91fb0d035dae5c1365d8180d6f1e836414a8f82037431188d447",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/inbox/back.jpeg",
+            "sha256": "4c36220d243b7c3e4e1cd904f4a1ede286c919ef9ac9a7409757d2d186479fd9",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "1810c99a21b3b368ab49b30af1bd486d2ac2e46298fcd06cb413dc1225a6da54",
+      "intent_utc": "2026-12-15T20:06:44.293109+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/977f3f1abeb64ecd920f1cf9ac331c15/before-multiview.json",
+      "remote": "multiview:feed:8f15214a6b67f854",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/b1f8422b9d9648b1b6e3024abbe64644/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "b22ceb86622d4f53b34bd84ab6577d1e",
+      "job_id": "job_abf821958fdf457dacde9e91af967aa1",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/inbox/front.jpeg": "8c02cb8c57a93cbd240c607a843beb1ed1601869674d3d021e16d6955e876c74"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+          "/workspace/generate/2cd1f596-6858-4933-93a0-7b2390f48a1a",
+          "/workspace/generate/30d075bf-6583-49bf-b208-e70425fe3d6e",
+          "/workspace/generate/31adc316-f1bd-43bd-a1e4-16bebe2e82b7",
+          "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+          "/workspace/generate/38d6464a-22e5-446a-81b8-c1f5385c1e49",
+          "/workspace/generate/4784ce9d-7f35-4dcf-bc8a-d3d31702e1dc",
+          "/workspace/generate/4b2060c4-d18c-4c78-827f-b2deffc71c87",
+          "/workspace/generate/4e04a400-4c5e-43b0-acb9-fd642b7acca4",
+          "/workspace/generate/5cde0739-0cb7-4ec4-a630-c0dd84ebfbba",
+          "/workspace/generate/80d8944b-c369-48ea-b55e-5d4650967e99",
+          "/workspace/generate/877a2dc3-f6a4-43db-a132-438e63a97365",
+          "/workspace/generate/89f36866-6e86-4cf8-8e2c-8bd4711ece82",
+          "/workspace/generate/94c906af-62ef-4fc0-9949-41f4dee2c166",
+          "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+          "/workspace/generate/c58f835c-a690-4cb5-adc8-d7e1208623f8",
+          "/workspace/generate/c82b9ef9-89e6-4f2f-94f4-64f9f058bfb3",
+          "/workspace/generate/e74b2d7d-45ae-4738-a9dc-15ac3ad66e2b",
+          "/workspace/generate/ece738e6-d235-48b6-a0e4-b60113eb10b5",
+          "/workspace/generate/f016d81b-4dbd-4377-b97c-706db07ba901",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "02b7f23913e747a24145e751189ed3acfa31413a66f1d761b4f824061c30ce67",
+      "intent_utc": "2026-12-15T20:11:42.152529+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/model/11cf879c5d9f4da79375ecffbb2a90a9/before-model.json",
+      "remote": "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/model/11cf879c5d9f4da79375ecffbb2a90a9/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/model/inbox/b22ceb86622d4f53b34bd84ab6577d1e-87646fe686fa9f9c0ade70162b416b03f4612c4abe704b954300f77b7bf2befc.glb",
+        "sha256": "87646fe686fa9f9c0ade70162b416b03f4612c4abe704b954300f77b7bf2befc"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        0.11999999731779099,
+        0.019367041066288948,
+        0.11912429332733154
+      ],
+      "geometry_max_m": [
+        0.05999999865889549,
+        0.009683520533144474,
+        0.05956214666366577
+      ],
+      "geometry_min_m": [
+        -0.05999999865889549,
+        -0.009683520533144474,
+        -0.05956214666366577
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_4a0f8a61-77ff-4db3-99cb-e5938124975e"
+      ],
+      "roughness_floor": {
+        "min": 0.25,
+        "texels": 943
+      },
+      "texture_downscale": {
+        "ancient_emblem_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "ancient_emblem_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "ancient_emblem_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "ancient_emblem_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "ancient_emblem_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "ancient_emblem_3d_model_rm_metallic",
+        "ancient_emblem_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 2000,
+      "vertices": 2055
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.12,
+        "value": 0.12
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.06,
+          -0.0097,
+          -0.0596
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 2000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:ancient_emblem_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ancient_emblem_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ancient_emblem_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ancient_emblem_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.12,
+        "value": 0.11999999731779099
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4a0f8a61-77ff-4db3-99cb-e5938124975e"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4a0f8a61-77ff-4db3-99cb-e5938124975e"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.11999999731779099,
+        0.01936705969274044,
+        0.11912429332733154
+      ],
+      "geometry_max_m": [
+        0.05999999865889549,
+        0.00968352984637022,
+        0.05956214666366577
+      ],
+      "geometry_min_m": [
+        -0.05999999865889549,
+        -0.00968352984637022,
+        -0.05956214666366577
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_4a0f8a61-77ff-4db3-99cb-e5938124975e"
+      ],
+      "textures": 4,
+      "triangles": 2000,
+      "vertices": 2055
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 2000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:ancient_emblem_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ancient_emblem_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ancient_emblem_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:ancient_emblem_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.12,
+        "value": 0.11999999731779099
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4a0f8a61-77ff-4db3-99cb-e5938124975e"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4a0f8a61-77ff-4db3-99cb-e5938124975e"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 2000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.11999999731779099,
+          0.019367041066288948,
+          0.11912429332733154
+        ],
+        "value": [
+          0.11999999731779099,
+          0.01936705969274044,
+          0.11912429332733154
+        ]
+      }
+    ],
+    "fbx_sha256": "03e32583201d4c1290eb241404934f44ea554f097eeef1d95956181d5843cf44",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/blender_process/37dbdd0613b34f109390908254f56c6e/textures/texture_00.png": "7b27212a0204ab75600af4971002a93885770c7e04b2f04460f138bca8f1b259",
+      "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/blender_process/37dbdd0613b34f109390908254f56c6e/textures/texture_01.png": "ad8d93d86a2db4f20617c47a9093748a7c0b811cdd26ad042f5cdb7974669896",
+      "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/blender_process/37dbdd0613b34f109390908254f56c6e/textures/texture_02.png": "96d3558869e466ce52a3888de98fdeb37c5dae3a6cd5264ea8c1a83656fa1c92",
+      "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/blender_process/37dbdd0613b34f109390908254f56c6e/textures/texture_03.png": "64c3c16e9f8d434aacb0e0e8c5e4333bedf40adadbe62d5bf7ec944554750ba7",
+      "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/blender_process/37dbdd0613b34f109390908254f56c6e/textures/ancient_emblem_3d_model_rm_metallic_smoothness.png": "d3568bdd2738e89f7935ec4f0687ed6edb6e9046439238d24da379ac3357f6e0"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "5882dbedc98b7e22088ab3aa03b7a385a8d4355f0aeabfe25fd1ef0f211ec200",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The Blender preview reads as the suppression talisman: a rounded, slightly irregular bronze plate with a stamped angular warding rune at its centre, a drilled suspension hole at the top and two dark iron hinge clamps riveted on opposite edges, the rim worn and the surface mottled with teal verdigris. The shape survives the 2000-triangle budget requested by the brief.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "e082bead0388f1b428dccd69251e3e3dcd61e566ce1840c0f7192c3ee698281e"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The plate faces -Y: the rune and drilled hole are on the front face, the depth axis is only 0.019 m against a 0.120 m width, and pivot_at_origin is exactly (0,0,0) with no residual rotation, so the plate reads face-on from the inventory camera.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "8df0318100063f58bc90a113ea0156c0792e2499cc2e252d3856f5db4db94505"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "pivot_at_origin reports 0.0 0.0 0.0 and size_m is 0.12, matching the frozen centre pivot; the roundtrip dimensions keep 0.120 x 0.019 x 0.119 m.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "8df0318100063f58bc90a113ea0156c0792e2499cc2e252d3856f5db4db94505"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "The prop is a 12 cm hand-held consumable with a real drilled suspension hole and two clamp tabs, so it can be hung on a cord or picked up at inventory scale. The frozen specification declares no collider for this consumable, and the FBX contains no armature, so there is nothing to animate or collide at pickup time.",
+        "evidence": "MODEL_REVIEW-interaction.png",
+        "sha256": "e082bead0388f1b428dccd69251e3e3dcd61e566ce1840c0f7192c3ee698281e"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Worn bronze with painted teal verdigris and dark iron clamps, soft painted edges around the rim and the stamped rune, no cast shadow and no photographic highlight. That matches the coastal-prototype@2 relic family and reads at thumbnail size.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "e082bead0388f1b428dccd69251e3e3dcd61e566ce1840c0f7192c3ee698281e"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 2000-triangle decimation and the atlas keeps the rune relief, the verdigris mottle, the drilled hole and the clamp rivets readable.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "8df0318100063f58bc90a113ea0156c0792e2499cc2e252d3856f5db4db94505"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/model_review/ef8c1a19aca6443cac291db77ddf9245/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/model_review/ef8c1a19aca6443cac291db77ddf9245/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/model_review/ef8c1a19aca6443cac291db77ddf9245/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/model_review/ef8c1a19aca6443cac291db77ddf9245/evidence-03.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/model_review/ef8c1a19aca6443cac291db77ddf9245/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/model_review/ef8c1a19aca6443cac291db77ddf9245/evidence-05.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/model/inbox/b22ceb86622d4f53b34bd84ab6577d1e-87646fe686fa9f9c0ade70162b416b03f4612c4abe704b954300f77b7bf2befc.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/blender_process/37dbdd0613b34f109390908254f56c6e/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/blender_process/37dbdd0613b34f109390908254f56c6e/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/fbx_check/3c8f1fdd38fa4aba85644f490040cb61/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/fbx_check/3c8f1fdd38fa4aba85644f490040cb61/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/blender_process/37dbdd0613b34f109390908254f56c6e/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/blender_process/37dbdd0613b34f109390908254f56c6e/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/blender_process/37dbdd0613b34f109390908254f56c6e/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/blender_process/37dbdd0613b34f109390908254f56c6e/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/blender_process/37dbdd0613b34f109390908254f56c6e/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_abf821958fdf457dacde9e91af967aa1/blender_process/37dbdd0613b34f109390908254f56c6e/textures/ancient_emblem_3d_model_rm_metallic_smoothness.png"
+  ]
+}

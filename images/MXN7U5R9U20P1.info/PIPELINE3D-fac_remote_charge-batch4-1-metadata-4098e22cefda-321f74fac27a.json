@@ -1,0 +1,748 @@
+{
+  "asset_id": "fac_remote_charge",
+  "revision": "batch4-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "1304aa4c97c2a602a510a3289b4fee35c54585afb35956fed72b983db64b5b15",
+    "references/01-side.jpeg": "0df987496498c61849ca54ae9476e516af9838a9197af3c58bb2927bf1d66e0b",
+    "references/02-back.jpeg": "c70ea89ed9526c27cc247aa79118c32ce85f33e680f9837cec63fdd445a1c670",
+    "raw_model/00-bd10d933a7f341d5bd5d5ba4480f0c7b-3d7af5ae0bf843a3ae810627b8d0bf790b2d8b64ee14b7e9ffe7f463a7c25268.glb": "3d7af5ae0bf843a3ae810627b8d0bf790b2d8b64ee14b7e9ffe7f463a7c25268",
+    "blend/00-asset.blend": "c0f3bc407d04d9e33c931ef32e5b45566094865cc0344a8a417990cf738216c9",
+    "preview/00-preview.png": "2c10c4e5cd2f88ffbd6c46f9b1cc711012af9c4596f091f58ca0ad343186b08c",
+    "reimport_report/00-report.json": "92247d774d7d0d016c12782c1d369ef7e034b7611e35636a6319a7e99ba17634",
+    "reimport_report/01-blender.log": "fd511d920a1f54dfd5d2589861c8d9bf8e797388b446238bbe9cb3f8cafe77b8",
+    "delivery/model.fbx": "ec08b36ff2164d44b0d6f6e527f0fba6735ae56ba091ebc247f5f53bfec6d08f",
+    "delivery/textures/texture_00.png": "9dd39a1c5c1306f0684a45be59dd9ab58c434e897c92e61f126faa00aaf4b110",
+    "delivery/textures/texture_01.png": "c16cb98eb42aee790be41f7203ec7933dbe89fae95bb80cce79d3beb61b8d8c6",
+    "delivery/textures/texture_02.png": "8453294b3a62f306da70dbc1c6ec760922d8bf0a48242697e5b17d56ca20340d",
+    "delivery/textures/texture_03.png": "112baf3435c466e90cb12ced4855a0b00b9f5ef54b6b9098ea7f78d6baaca3a2",
+    "delivery/textures/dynamite_bundle_3d_model_rm_metallic_smoothness.png": "6738c6ff1fbf85d922f05f211fe2e30c355e04be7f6694cf51782b87536f921a"
+  },
+  "contract_sha256": "0b2781c142e64f178007752b153ff10a02e5967f37000549830839f5ae16f197",
+  "specification": {
+    "asset_id": "fac_remote_charge",
+    "revision": "batch4-1",
+    "asset_type": "prop",
+    "name": "Remote charge pack",
+    "use": "skill deployable prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "remote",
+      "charge",
+      "pack"
+    ],
+    "generation": {
+      "description": "A bundle of dynamite sticks lashed with twine, fitted with a small brass detonator box and two trailing wires ending in a hand plunger. One charge bundle only, compact and readable, no explosion, no hands, no text. Second revision: the previous reference image was a palisade camp, not the charge. The subject is exactly one compact bundle of dynamite sticks with a small brass detonator and two wires to a hand plunger; no camp, no fence, no explosion, no hands, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA bundle of dynamite sticks lashed with twine, fitted with a small brass detonator box and two trailing wires ending in a hand plunger. One charge bundle only, compact and readable, no explosion, no hands, no text. Second revision: the previous reference image was a palisade camp, not the charge. The subject is exactly one compact bundle of dynamite sticks with a small brass detonator and two wires to a hand plunger; no camp, no fence, no explosion, no hands, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA bundle of dynamite sticks lashed with twine, fitted with a small brass detonator box and two trailing wires ending in a hand plunger. One charge bundle only, compact and readable, no explosion, no hands, no text. Second revision: the previous reference image was a palisade camp, not the charge. The subject is exactly one compact bundle of dynamite sticks with a small brass detonator and two wires to a hand plunger; no camp, no fence, no explosion, no hands, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA bundle of dynamite sticks lashed with twine, fitted with a small brass detonator box and two trailing wires ending in a hand plunger. One charge bundle only, compact and readable, no explosion, no hands, no text. Second revision: the previous reference image was a palisade camp, not the charge. The subject is exactly one compact bundle of dynamite sticks with a small brass detonator and two wires to a hand plunger; no camp, no fence, no explosion, no hands, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.4
+    },
+    "unity_use": "skill deployable prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "3d7af5ae0bf843a3ae810627b8d0bf790b2d8b64ee14b7e9ffe7f463a7c25268",
+    "transport": "download",
+    "remote": "/workspace/generate/31318ff4-ebef-4691-870a-602f2758c398",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA bundle of dynamite sticks lashed with twine, fitted with a small brass detonator box and two trailing wires ending in a hand plunger. One charge bundle only, compact and readable, no explosion, no hands, no text. Second revision: the previous reference image was a palisade camp, not the charge. The subject is exactly one compact bundle of dynamite sticks with a small brass detonator and two wires to a hand plunger; no camp, no fence, no explosion, no hands, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/4de92ae3d85143d6a2449abb4dca4b90/reference-metrics.json",
+    "base": {
+      "operation_id": "87af221be9a6458e89c8ccac4e96e7e5",
+      "remote": "feed:ba6c492a66bae332"
+    },
+    "multiview": {
+      "operation_id": "858329206f414b9fbf98565285934755",
+      "remote": "multiview:feed:ba6c492a66bae332",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/31318ff4-ebef-4691-870a-602f2758c398",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "87af221be9a6458e89c8ccac4e96e7e5",
+      "job_id": "job_c914a69124a84bd59340624913fb4705",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/29a1cfa163f84451b94f2a4aad20f92b/attachments-base.png",
+          "screenshot_sha256": "880e0f28e0a37f2bddd9ef824e23795be427df091921770933afd7849a1bfd99"
+        },
+        "attachment_evidence_sha256": "45f8cb7f7819247b151f605708128979dc507be075d50a9f1194491154f52fdc",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA bundle of dynamite sticks lashed with twine, fitted with a small brass detonator box and two trailing wires ending in a hand plunger. One charge bundle only, compact and readable, no explosion, no hands, no text. Second revision: the previous reference image was a palisade camp, not the charge. The subject is exactly one compact bundle of dynamite sticks with a small brass detonator and two wires to a hand plunger; no camp, no fence, no explosion, no hands, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A bundle of dynamite sticks lashed with twine, fitted with a small brass detonat",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "07f954cc2d3fc61ab22689fa83b9bbfdbe29f36ff96e0921c34bd15a0c040765",
+      "intent_utc": "2026-12-14T11:07:48.462549+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/29a1cfa163f84451b94f2a4aad20f92b/before-base.json",
+      "remote": "feed:ba6c492a66bae332",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/e546e525b042491abfb2b56836faaed4/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "858329206f414b9fbf98565285934755",
+      "job_id": "job_c914a69124a84bd59340624913fb4705",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:ba6c492a66bae332",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.14 03:04": 2,
+          "2026.12.14 02:28": 1,
+          "2026.12.14 02:19": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/inbox/front.jpeg",
+            "sha256": "1304aa4c97c2a602a510a3289b4fee35c54585afb35956fed72b983db64b5b15",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/inbox/side.jpeg",
+            "sha256": "0df987496498c61849ca54ae9476e516af9838a9197af3c58bb2927bf1d66e0b",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/inbox/back.jpeg",
+            "sha256": "c70ea89ed9526c27cc247aa79118c32ce85f33e680f9837cec63fdd445a1c670",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "07f954cc2d3fc61ab22689fa83b9bbfdbe29f36ff96e0921c34bd15a0c040765",
+      "intent_utc": "2026-12-14T11:14:50.079526+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/e546e525b042491abfb2b56836faaed4/before-multiview.json",
+      "remote": "multiview:feed:ba6c492a66bae332",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/17e008d951654002a8fe07a8cf3ff8dd/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "bd10d933a7f341d5bd5d5ba4480f0c7b",
+      "job_id": "job_c914a69124a84bd59340624913fb4705",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/inbox/front.jpeg": "1304aa4c97c2a602a510a3289b4fee35c54585afb35956fed72b983db64b5b15"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/1fa2df9b-4e67-4a8e-ac4f-ef1658d99fe5",
+          "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+          "/workspace/generate/3f416b1e-d871-4d13-bd85-2d14e27dee48",
+          "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+          "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+          "/workspace/generate/63cb49fb-b6dc-41dd-b151-3d4869611bbc",
+          "/workspace/generate/671e8ff4-ca55-40f1-b2aa-f20b1224d8a0",
+          "/workspace/generate/6c48f647-4573-4485-a8fb-847b7819290a",
+          "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+          "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+          "/workspace/generate/814583f9-5ee7-4656-b7eb-e8df9bb1ddc0",
+          "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+          "/workspace/generate/99b055a3-66a3-480e-b80f-ce8e88781103",
+          "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+          "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+          "/workspace/generate/c4748e16-fd1c-482a-aa98-5766392860bc",
+          "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+          "/workspace/generate/e058c1d0-88f5-4604-a6e1-1234e588ea52",
+          "/workspace/generate/e8a14aba-7672-41eb-b09e-798c5f5ead94",
+          "/workspace/generate/f6ebb993-08fe-4238-98f6-5f3fc5bc4ec0",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "ae70b03ca41b32d507c2e2ae71a77117b37b0f9f635ed005cc81be5a724a141c",
+      "intent_utc": "2026-12-14T11:25:32.209811+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/model/36539d0b7d2c4964910c20a3134e13fb/before-model.json",
+      "remote": "/workspace/generate/31318ff4-ebef-4691-870a-602f2758c398",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/model/36539d0b7d2c4964910c20a3134e13fb/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/model/inbox/bd10d933a7f341d5bd5d5ba4480f0c7b-3d7af5ae0bf843a3ae810627b8d0bf790b2d8b64ee14b7e9ffe7f463a7c25268.glb",
+        "sha256": "3d7af5ae0bf843a3ae810627b8d0bf790b2d8b64ee14b7e9ffe7f463a7c25268"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        0.33622974157333374,
+        0.4000000059604645,
+        0.19127441197633743
+      ],
+      "geometry_max_m": [
+        0.16811487078666687,
+        0.20000000298023224,
+        0.09563720971345901
+      ],
+      "geometry_min_m": [
+        -0.16811487078666687,
+        -0.20000000298023224,
+        -0.09563720226287842
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_947300b4-ffbf-490e-bad5-fb777235d513"
+      ],
+      "texture_downscale": {
+        "dynamite_bundle_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "dynamite_bundle_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "dynamite_bundle_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "dynamite_bundle_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "dynamite_bundle_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "dynamite_bundle_3d_model_rm_metallic",
+        "dynamite_bundle_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 3000,
+      "vertices": 3681
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.4,
+        "value": 0.4
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.1681,
+          -0.2,
+          -0.0956
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 3000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:dynamite_bundle_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:dynamite_bundle_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:dynamite_bundle_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:dynamite_bundle_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.4,
+        "value": 0.4000000059604645
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          3.725290298461914e-09
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_947300b4-ffbf-490e-bad5-fb777235d513"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_947300b4-ffbf-490e-bad5-fb777235d513"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.33622974157333374,
+        0.40000003576278687,
+        0.1912744715809822
+      ],
+      "geometry_max_m": [
+        0.16811487078666687,
+        0.20000001788139343,
+        0.0956372395157814
+      ],
+      "geometry_min_m": [
+        -0.16811487078666687,
+        -0.20000001788139343,
+        -0.0956372320652008
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_947300b4-ffbf-490e-bad5-fb777235d513"
+      ],
+      "textures": 4,
+      "triangles": 3000,
+      "vertices": 3681
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 3000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:dynamite_bundle_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:dynamite_bundle_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:dynamite_bundle_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:dynamite_bundle_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.4,
+        "value": 0.40000003576278687
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          3.725290298461914e-09
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_947300b4-ffbf-490e-bad5-fb777235d513"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_947300b4-ffbf-490e-bad5-fb777235d513"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 3000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.33622974157333374,
+          0.4000000059604645,
+          0.19127441197633743
+        ],
+        "value": [
+          0.33622974157333374,
+          0.40000003576278687,
+          0.1912744715809822
+        ]
+      }
+    ],
+    "fbx_sha256": "ec08b36ff2164d44b0d6f6e527f0fba6735ae56ba091ebc247f5f53bfec6d08f",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/blender_process/68e1847678824d18aaa33c8713ae77ab/textures/texture_00.png": "9dd39a1c5c1306f0684a45be59dd9ab58c434e897c92e61f126faa00aaf4b110",
+      "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/blender_process/68e1847678824d18aaa33c8713ae77ab/textures/texture_01.png": "c16cb98eb42aee790be41f7203ec7933dbe89fae95bb80cce79d3beb61b8d8c6",
+      "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/blender_process/68e1847678824d18aaa33c8713ae77ab/textures/texture_02.png": "8453294b3a62f306da70dbc1c6ec760922d8bf0a48242697e5b17d56ca20340d",
+      "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/blender_process/68e1847678824d18aaa33c8713ae77ab/textures/texture_03.png": "112baf3435c466e90cb12ced4855a0b00b9f5ef54b6b9098ea7f78d6baaca3a2",
+      "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/blender_process/68e1847678824d18aaa33c8713ae77ab/textures/dynamite_bundle_3d_model_rm_metallic_smoothness.png": "6738c6ff1fbf85d922f05f211fe2e30c355e04be7f6694cf51782b87536f921a"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "f8e2ba8389d0b5e096d89120f97803d5093f6690b5ff07e724337240b2e2a4e4",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one remote charge: a six-stick red dynamite bundle lashed with twine, a small brass detonator box on its face, and blue/red wires running to the wooden hand plunger on the ground. No hands, no explosion and no second bundle.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "2c10c4e5cd2f88ffbd6c46f9b1cc711012af9c4596f091f58ca0ad343186b08c"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline kept the long axis on Y with zero residual rotation; the bundle faces the -Y front with the detonator box and the wires trailing to the left, matching the accepted reference.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "92247d774d7d0d016c12782c1d369ef7e034b7611e35636a6319a7e99ba17634"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The frozen pivot for this prop is center: reimport reports the bundle centred at the origin (z -0.096..0.096, 0.4 m long), so it pivots on its interaction point for pickup or placement.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "92247d774d7d0d016c12782c1d369ef7e034b7611e35636a6319a7e99ba17634"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "One static 3000-triangle mesh with a single material, no armature and no collider by design (the request sets collider=none), so it can be picked up, planted and detonated by the gameplay system as one object.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "fdd6479148a1be62f756caae596c1b9ab28c731b4b0771060fb6f32b4eab0c59"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Orange-red paper sticks, pale twine, a brass detonator and blue/red wire follow the reference's flat hand-painted palette; the surfaces stay matte and stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "2c10c4e5cd2f88ffbd6c46f9b1cc711012af9c4596f091f58ca0ad343186b08c"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the paper, brass and wire tones read on the mesh, and no white voids appear on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "9dd39a1c5c1306f0684a45be59dd9ab58c434e897c92e61f126faa00aaf4b110"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/model_review/459d3b4adbbe4acf98dee8cfe0667723/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/model_review/459d3b4adbbe4acf98dee8cfe0667723/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/model_review/459d3b4adbbe4acf98dee8cfe0667723/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/model_review/459d3b4adbbe4acf98dee8cfe0667723/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/model_review/459d3b4adbbe4acf98dee8cfe0667723/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/model_review/459d3b4adbbe4acf98dee8cfe0667723/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/model/inbox/bd10d933a7f341d5bd5d5ba4480f0c7b-3d7af5ae0bf843a3ae810627b8d0bf790b2d8b64ee14b7e9ffe7f463a7c25268.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/blender_process/68e1847678824d18aaa33c8713ae77ab/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/blender_process/68e1847678824d18aaa33c8713ae77ab/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/fbx_check/eb0e5acad53646edab7a041b5d97b062/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/fbx_check/eb0e5acad53646edab7a041b5d97b062/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/blender_process/68e1847678824d18aaa33c8713ae77ab/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/blender_process/68e1847678824d18aaa33c8713ae77ab/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/blender_process/68e1847678824d18aaa33c8713ae77ab/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/blender_process/68e1847678824d18aaa33c8713ae77ab/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/blender_process/68e1847678824d18aaa33c8713ae77ab/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_c914a69124a84bd59340624913fb4705/blender_process/68e1847678824d18aaa33c8713ae77ab/textures/dynamite_bundle_3d_model_rm_metallic_smoothness.png"
+  ]
+}

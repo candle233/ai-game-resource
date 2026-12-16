@@ -1,0 +1,658 @@
+{
+  "asset_id": "vfx_seal_rune_ring",
+  "revision": "batch4-2",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "8723bf03f1ab7d9d518dc7294f337d87f0f6f3b42d7a4fc2d8c056e6ba3dc255",
+    "references/01-side.jpeg": "08d2d58ea4c70f827b6fe2827e071c26cf0da3322b84e264dd28f1483ae7cd38",
+    "references/02-back.jpeg": "ce7455dbc497ff071c7a1dcdfeeb59fde3463a77cb25469c6532175638906262",
+    "raw_model/00-15ec05d84b4c42af8dd0ac9a54946050-c11a317973dbeb55011063aed9259f101c349119baf6bc37c768c95010f9ff7c.glb": "c11a317973dbeb55011063aed9259f101c349119baf6bc37c768c95010f9ff7c",
+    "blend/00-asset.blend": "ed2fd36016c706fd9001aeb7a2a20d1c003eb58f69e9ea06c4898b3e5db256fc",
+    "preview/00-preview.png": "51fa66f22d8a65aacdc770585fe1d8eeaea96334a43a1a46c83925db90694b01",
+    "reimport_report/00-report.json": "b3f6bde85b60f7878707c3f1889f21566f074070475045349d565c6ba15b6136",
+    "reimport_report/01-blender.log": "cb3048fa3547e336df679655e901b9405fd1d89900006c9da5150db0a00a8d1d",
+    "delivery/model.fbx": "0e4e88589e2a7cb4da24a853c66d9f3643b43611343ea3326f1bc6470e220941",
+    "delivery/textures/texture_00.png": "9a44f9ed557cdd7cb7f2c5e6ff8474b6b0becb011e5640ae3ecdbe1f5950f7e9"
+  },
+  "contract_sha256": "00155217480339b32cac0a60f773aec775f377010336b8876693750c874c1ded",
+  "specification": {
+    "asset_id": "vfx_seal_rune_ring",
+    "revision": "batch4-2",
+    "asset_type": "prop",
+    "name": "Seal rune ring",
+    "use": "skill ground decal",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "seal",
+      "rune",
+      "ring"
+    ],
+    "generation": {
+      "description": "A flat circular ground decal eight metres across showing a ring of ancient runes and an inner geometric seal pattern, drawn as a thin glowing inlay on a disc. One ring only, no ground texture, no character, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous image was a thick carved stone plate with a mossy raised rim. Draw a PERFECTLY FLAT, thin circular ground decal seen from directly above: a dark grey disc with no thickness, no raised border and no moss. Its only feature is a thin glowing teal inlay: a ring of rune glyphs around an inner geometric star-seal, the lines luminous and crisp like etched light. One ring only, plain background, no ground texture, no stone relief, no shadow, no hand, no readable text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA flat circular ground decal eight metres across showing a ring of ancient runes and an inner geometric seal pattern, drawn as a thin glowing inlay on a disc. One ring only, no ground texture, no character, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous image was a thick carved stone plate with a mossy raised rim. Draw a PERFECTLY FLAT, thin circular ground decal seen from directly above: a dark grey disc with no thickness, no raised border and no moss. Its only feature is a thin glowing teal inlay: a ring of rune glyphs around an inner geometric star-seal, the lines luminous and crisp like etched light. One ring only, plain background, no ground texture, no stone relief, no shadow, no hand, no readable text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA flat circular ground decal eight metres across showing a ring of ancient runes and an inner geometric seal pattern, drawn as a thin glowing inlay on a disc. One ring only, no ground texture, no character, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous image was a thick carved stone plate with a mossy raised rim. Draw a PERFECTLY FLAT, thin circular ground decal seen from directly above: a dark grey disc with no thickness, no raised border and no moss. Its only feature is a thin glowing teal inlay: a ring of rune glyphs around an inner geometric star-seal, the lines luminous and crisp like etched light. One ring only, plain background, no ground texture, no stone relief, no shadow, no hand, no readable text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA flat circular ground decal eight metres across showing a ring of ancient runes and an inner geometric seal pattern, drawn as a thin glowing inlay on a disc. One ring only, no ground texture, no character, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous image was a thick carved stone plate with a mossy raised rim. Draw a PERFECTLY FLAT, thin circular ground decal seen from directly above: a dark grey disc with no thickness, no raised border and no moss. Its only feature is a thin glowing teal inlay: a ring of rune glyphs around an inner geometric star-seal, the lines luminous and crisp like etched light. One ring only, plain background, no ground texture, no stone relief, no shadow, no hand, no readable text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 8.0
+    },
+    "unity_use": "skill ground decal",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "c11a317973dbeb55011063aed9259f101c349119baf6bc37c768c95010f9ff7c",
+    "transport": "download",
+    "remote": "/workspace/generate/2999148c-2f47-4e8e-8d4c-7a0ee59127e7",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA flat circular ground decal eight metres across showing a ring of ancient runes and an inner geometric seal pattern, drawn as a thin glowing inlay on a disc. One ring only, no ground texture, no character, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous image was a thick carved stone plate with a mossy raised rim. Draw a PERFECTLY FLAT, thin circular ground decal seen from directly above: a dark grey disc with no thickness, no raised border and no moss. Its only feature is a thin glowing teal inlay: a ring of rune glyphs around an inner geometric star-seal, the lines luminous and crisp like etched light. One ring only, plain background, no ground texture, no stone relief, no shadow, no hand, no readable text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/d9f1ebf6471944788fc90e944890b2e6/reference-metrics.json",
+    "base": {
+      "operation_id": "d80ad49584c54970b69a1ec31782228e",
+      "remote": "feed:a8c33b61f73836b5"
+    },
+    "multiview": {
+      "operation_id": "52a6b6eb77a64b00839ac049ff007c95",
+      "remote": "multiview:feed:a8c33b61f73836b5",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/2999148c-2f47-4e8e-8d4c-7a0ee59127e7",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "d80ad49584c54970b69a1ec31782228e",
+      "job_id": "job_37442c653b97436eb4ccfb0852c86230",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/6c254a3b0f6f449cb8187107e49fc8df/attachments-base.png",
+          "screenshot_sha256": "ffd57277be520c904a7223aa8aa0a8cd23c7de52f3bb832f9f9f2b9fafdb86ec"
+        },
+        "attachment_evidence_sha256": "4e7b6d21120e6ab390cfb6d76fcbbb9fd421ecc00f67ebb5faf6276ddf674037",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA flat circular ground decal eight metres across showing a ring of ancient runes and an inner geometric seal pattern, drawn as a thin glowing inlay on a disc. One ring only, no ground texture, no character, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop. Second revision: the previous image was a thick carved stone plate with a mossy raised rim. Draw a PERFECTLY FLAT, thin circular ground decal seen from directly above: a dark grey disc with no thickness, no raised border and no moss. Its only feature is a thin glowing teal inlay: a ring of rune glyphs around an inner geometric star-seal, the lines luminous and crisp like etched light. One ring only, plain background, no ground texture, no stone relief, no shadow, no hand, no readable text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A flat circular ground decal eight metres across showing a ring of ancient runes",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "ec338e9b6dd706488637a7443f69f094a40872238e6b50f95efef399c0c94cb4",
+      "intent_utc": "2026-12-13T17:38:16.634478+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/6c254a3b0f6f449cb8187107e49fc8df/before-base.json",
+      "remote": "feed:a8c33b61f73836b5",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/46679eef54ea459998c443d728b5663c/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "52a6b6eb77a64b00839ac049ff007c95",
+      "job_id": "job_37442c653b97436eb4ccfb0852c86230",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:a8c33b61f73836b5",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.13 09:27": 1,
+          "2026.12.13 09:02": 1,
+          "2026.12.13 05:16": 1,
+          "2026.12.13 04:58": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/inbox/front.jpeg",
+            "sha256": "8723bf03f1ab7d9d518dc7294f337d87f0f6f3b42d7a4fc2d8c056e6ba3dc255",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/inbox/side.jpeg",
+            "sha256": "08d2d58ea4c70f827b6fe2827e071c26cf0da3322b84e264dd28f1483ae7cd38",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/inbox/back.jpeg",
+            "sha256": "ce7455dbc497ff071c7a1dcdfeeb59fde3463a77cb25469c6532175638906262",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "ec338e9b6dd706488637a7443f69f094a40872238e6b50f95efef399c0c94cb4",
+      "intent_utc": "2026-12-13T17:47:51.125533+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/46679eef54ea459998c443d728b5663c/before-multiview.json",
+      "remote": "multiview:feed:a8c33b61f73836b5",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/61209ade68114a79b0ed85e6c5b4b4a1/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "15ec05d84b4c42af8dd0ac9a54946050",
+      "job_id": "job_37442c653b97436eb4ccfb0852c86230",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/inbox/front.jpeg": "8723bf03f1ab7d9d518dc7294f337d87f0f6f3b42d7a4fc2d8c056e6ba3dc255"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/1822343b-aa6c-467a-98f2-b27754e02626",
+          "/workspace/generate/2e8df997-aad6-4d02-b697-54d475a54130",
+          "/workspace/generate/32b06b56-d1fa-4173-a0c2-eaefad293212",
+          "/workspace/generate/3a97db6c-3b02-4df6-a96d-8db915e6735c",
+          "/workspace/generate/62546e24-a506-4dd4-91de-498cb3ff2c63",
+          "/workspace/generate/6c428c1f-beeb-4e72-8da9-465d50afd3fa",
+          "/workspace/generate/7b4c0599-9cc2-4d9e-b0fa-969e46b16dce",
+          "/workspace/generate/7c902036-42e1-4fc8-9580-3dbcad7610d4",
+          "/workspace/generate/9029f831-db71-437f-abdf-c7b18661fd14",
+          "/workspace/generate/923ff600-817d-4fc6-8dd9-29508fb6d991",
+          "/workspace/generate/92c56f85-a205-4cfd-84cc-5d5b0858bf78",
+          "/workspace/generate/965f1497-381f-4157-adca-fe63eea6fb82",
+          "/workspace/generate/a9f277db-e8bd-4fbe-b31b-e4e217fda360",
+          "/workspace/generate/aab9615e-625b-490a-8d10-c49df40e2eb1",
+          "/workspace/generate/bdf6a836-b68e-40cc-a07a-fb214963353f",
+          "/workspace/generate/bf9164a9-5df9-4986-b418-43688c29b3ff",
+          "/workspace/generate/cbe55c63-5431-4685-bb85-25ea8d67fdba",
+          "/workspace/generate/ed5fec37-0786-4f44-afad-1cf662d7491c",
+          "/workspace/generate/f0843b13-ad69-49d2-8876-caa271f6eb33",
+          "/workspace/generate/f38f4dba-9e5d-42bd-8eee-e47ba9a60748",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "aaf5843a016b62f44f2e22d3133736db22613f1abcbe95fa9627816cb147331c",
+      "intent_utc": "2026-12-13T17:57:55.653194+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/model/c1a2ab860fd24c70bcd1f710b8f2bc32/before-model.json",
+      "remote": "/workspace/generate/2999148c-2f47-4e8e-8d4c-7a0ee59127e7",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/model/c1a2ab860fd24c70bcd1f710b8f2bc32/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/model/inbox/15ec05d84b4c42af8dd0ac9a54946050-c11a317973dbeb55011063aed9259f101c349119baf6bc37c768c95010f9ff7c.glb",
+        "sha256": "c11a317973dbeb55011063aed9259f101c349119baf6bc37c768c95010f9ff7c"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        7.97314977645874,
+        8.0,
+        0.991082489490509
+      ],
+      "geometry_max_m": [
+        3.98657488822937,
+        4.0,
+        0.4955412447452545
+      ],
+      "geometry_min_m": [
+        -3.98657488822937,
+        -4.0,
+        -0.4955412447452545
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_2a3e3b03_3ef6_48ed_8c98_6965c62a6c2a"
+      ],
+      "texture_downscale": {
+        "magical_rune_circle_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 1799,
+      "vertices": 2694
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 8.0,
+        "value": 8.0
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -3.9866,
+          -4.0,
+          -0.4955
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1799
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1799
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:magical_rune_circle_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 8.0,
+        "value": 8.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_2a3e3b03_3ef6_48ed_8c98_6965c62a6c2a"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_2a3e3b03_3ef6_48ed_8c98_6965c62a6c2a"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        7.97314977645874,
+        8.0,
+        0.9910838007926941
+      ],
+      "geometry_max_m": [
+        3.98657488822937,
+        4.0,
+        0.49554190039634705
+      ],
+      "geometry_min_m": [
+        -3.98657488822937,
+        -4.0,
+        -0.49554190039634705
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_2a3e3b03_3ef6_48ed_8c98_6965c62a6c2a"
+      ],
+      "textures": 1,
+      "triangles": 1799,
+      "vertices": 2694
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1799
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2000,
+        "value": 1799
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:magical_rune_circle_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 8.0,
+        "value": 8.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_2a3e3b03_3ef6_48ed_8c98_6965c62a6c2a"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_2a3e3b03_3ef6_48ed_8c98_6965c62a6c2a"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 1799,
+        "value": 1799
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          7.97314977645874,
+          8.0,
+          0.991082489490509
+        ],
+        "value": [
+          7.97314977645874,
+          8.0,
+          0.9910838007926941
+        ]
+      }
+    ],
+    "fbx_sha256": "0e4e88589e2a7cb4da24a853c66d9f3643b43611343ea3326f1bc6470e220941",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/blender_process/7bbeca3258e1416a8b7af201bf6039f4/textures/texture_00.png": "9a44f9ed557cdd7cb7f2c5e6ff8474b6b0becb011e5640ae3ecdbe1f5950f7e9"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "959a06f79aef9129d460f39e81cd8ec5e47d99fa51906611e0b7f5eeeedef01a",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one flat circular decal: a thin dark disc with the rune ring and inner star-seal inlay on its face and a plain rim. The outline closes around the disc.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "51fa66f22d8a65aacdc770585fe1d8eeaea96334a43a1a46c83925db90694b01"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The inlaid face points up as the ground-facing side, matching the accepted front reference. Reimport names RootNode plus one mesh.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "b3f6bde85b60f7878707c3f1889f21566f074070475045349d565c6ba15b6136"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports a symmetric bounding box about the origin (7.97 x 8.00 x 0.99 m), so the decal sits centred on its ground point.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "b3f6bde85b60f7878707c3f1889f21566f074070475045349d565c6ba15b6136"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 1799 triangles inside the 2000 budget and an 8 m diameter, so it works as a placeable ground seal effect.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "4bb03ae64469a8053eda7bb99302253088c7a76dc989443d21033681d083b1ec"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "A dark disc with crisp teal inlay lines follows the flat painted reference; the inlay stays legible at distance and no relief or gloss is baked in.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "51fa66f22d8a65aacdc770585fe1d8eeaea96334a43a1a46c83925db90694b01"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture (1024x1024, downscaled from 8192) is present, UV-mapped and shared by the single material; the rune ring and rune glyphs read on the disc with no white voids on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "9a44f9ed557cdd7cb7f2c5e6ff8474b6b0becb011e5640ae3ecdbe1f5950f7e9"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/model_review/dddaccf2848f42f3ad8d8838e1c19e3a/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/model_review/dddaccf2848f42f3ad8d8838e1c19e3a/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/model_review/dddaccf2848f42f3ad8d8838e1c19e3a/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/model_review/dddaccf2848f42f3ad8d8838e1c19e3a/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/model_review/dddaccf2848f42f3ad8d8838e1c19e3a/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/model_review/dddaccf2848f42f3ad8d8838e1c19e3a/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/model/inbox/15ec05d84b4c42af8dd0ac9a54946050-c11a317973dbeb55011063aed9259f101c349119baf6bc37c768c95010f9ff7c.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/blender_process/7bbeca3258e1416a8b7af201bf6039f4/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/blender_process/7bbeca3258e1416a8b7af201bf6039f4/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/fbx_check/ef64988352c5490f9efdfd4dc4adfeeb/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/fbx_check/ef64988352c5490f9efdfd4dc4adfeeb/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/blender_process/7bbeca3258e1416a8b7af201bf6039f4/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_37442c653b97436eb4ccfb0852c86230/blender_process/7bbeca3258e1416a8b7af201bf6039f4/textures/texture_00.png"
+  ]
+}

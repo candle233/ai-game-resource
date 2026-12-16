@@ -1,0 +1,742 @@
+{
+  "asset_id": "fac_pressure_mine",
+  "revision": "batch3-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "49ed3d785fb3c08d37b35aa5b133d5a916ae988eea1203fb63185e0143560e18",
+    "references/01-side.jpeg": "ed5433e2e3b10411d675d2f8ddc2f8c6a6f8ce4b6b1bbe1a229591136807be75",
+    "references/02-back.jpeg": "094b0134e765ca0d9bf8e3fdae441be8a173940d3aa88ef3a4f76e346fff6984",
+    "raw_model/00-f784caa283e64e099127a6b038cc1060-3935c52209312c2dfd72e1145050ffd27039e6f4d935bb4dd810a0a2304cd075.glb": "3935c52209312c2dfd72e1145050ffd27039e6f4d935bb4dd810a0a2304cd075",
+    "blend/00-asset.blend": "2cb5220a79d8760dc1dc638f6243bddf4e9836b35ec3bbfaf13befae4a716629",
+    "preview/00-preview.png": "af2c0e6c6407cc547bb59b60d31bca5c25421c8632c0fa61e561d93e7adceba4",
+    "reimport_report/00-report.json": "2f287fe5d3a03c214e385fba1c1fe3a261936a5fadec51de8c9cf1a32130face",
+    "reimport_report/01-blender.log": "8455129d16c067ed44b0a6a8327afed29a6e18bdc05a41715137e86c17d7af9c",
+    "delivery/model.fbx": "56311be98b96b0a1dba96808a9fc5239f49821923c4a90344c212cda1bb40f2c",
+    "delivery/textures/texture_00.png": "d49b7da61f3c52f5469cdc988b455b3015ba6cbbd57d8029ab65ab750b3a33dd",
+    "delivery/textures/texture_01.png": "7f891e3e3622b219c1f0c93464bccd38f32ca0ec12f303be7d1c575d27dcf01a",
+    "delivery/textures/texture_02.png": "56f2ff324a68ccfde440d20c373cabdec76b9808b055edae27ec0ff4596c868b",
+    "delivery/textures/texture_03.png": "878660459a3b166a08a381b43e3e5cdb8f1d3193e8cde758422f39df5d71d395",
+    "delivery/textures/rusty_landmine_3d_model_rm_metallic_smoothness.png": "0adcda0c4874770095245fda6a30cb27067abf83321f7d5b7d4a57d407a32bf7"
+  },
+  "contract_sha256": "335ed3c85c8c5e09681f82d82d66210864ed4c0bee3a243f9b6f00e7fdfe9d4f",
+  "specification": {
+    "asset_id": "fac_pressure_mine",
+    "revision": "batch3-1",
+    "asset_type": "prop",
+    "name": "Pressure mine",
+    "use": "trap deployable prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch3",
+    "synonyms": [
+      "pressure",
+      "mine"
+    ],
+    "generation": {
+      "description": "A flat circular rusted iron pressure mine: a squat drum body with a raised central trigger plate, four bolt heads around the rim, a small hinged arming lever and a stub of frayed wire. One mine only, resting flat, radial symmetry clear from above, no soldiers, no ground, no text.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA flat circular rusted iron pressure mine: a squat drum body with a raised central trigger plate, four bolt heads around the rim, a small hinged arming lever and a stub of frayed wire. One mine only, resting flat, radial symmetry clear from above, no soldiers, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA flat circular rusted iron pressure mine: a squat drum body with a raised central trigger plate, four bolt heads around the rim, a small hinged arming lever and a stub of frayed wire. One mine only, resting flat, radial symmetry clear from above, no soldiers, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA flat circular rusted iron pressure mine: a squat drum body with a raised central trigger plate, four bolt heads around the rim, a small hinged arming lever and a stub of frayed wire. One mine only, resting flat, radial symmetry clear from above, no soldiers, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 3000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 0.35
+    },
+    "unity_use": "trap deployable prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "3935c52209312c2dfd72e1145050ffd27039e6f4d935bb4dd810a0a2304cd075",
+    "transport": "download",
+    "remote": "/workspace/generate/56c18a58-e2a2-472e-91e7-e3c469139e5d",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA flat circular rusted iron pressure mine: a squat drum body with a raised central trigger plate, four bolt heads around the rim, a small hinged arming lever and a stub of frayed wire. One mine only, resting flat, radial symmetry clear from above, no soldiers, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/86c9cf72b66f4d7b9c8e55395ecc292d/reference-metrics.json",
+    "base": {
+      "operation_id": "73c644180dd34af88d1672c3451a291e",
+      "remote": "feed:24270209447ce346"
+    },
+    "multiview": {
+      "operation_id": "5140cd25dcd94b1094bbe2e4a73288db",
+      "remote": "multiview:feed:24270209447ce346",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/56c18a58-e2a2-472e-91e7-e3c469139e5d",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "73c644180dd34af88d1672c3451a291e",
+      "job_id": "job_70a0b70d19cd4015a7dd6ead78809cd7",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": "present",
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/fdb59e623817445e82598962a861bad8/attachments-base.png",
+          "screenshot_sha256": "c72a67eab8e6af78bfbe13cbbb667be3e911cd6c0b96ce82968ad6f69fc54437"
+        },
+        "attachment_evidence_sha256": "5dbe4fa48e878cf88c2c64389844eaac038dfd77827e57b9fdb878ec0ae59b0b",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA flat circular rusted iron pressure mine: a squat drum body with a raised central trigger plate, four bolt heads around the rim, a small hinged arming lever and a stub of frayed wire. One mine only, resting flat, radial symmetry clear from above, no soldiers, no ground, no text.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "One distinct prop Readable silhouettes, large rounded primary forms, restrained ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "9827516e3453cdef8938773c1614079d4d8c129058e14f81272d01f33bc6538e",
+      "intent_utc": "2026-12-03T19:23:43.498426+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/fdb59e623817445e82598962a861bad8/before-base.json",
+      "remote": "feed:24270209447ce346",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/1513f06b055e431791474a227a54f280/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "5140cd25dcd94b1094bbe2e4a73288db",
+      "job_id": "job_70a0b70d19cd4015a7dd6ead78809cd7",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:24270209447ce346",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/inbox/front.jpeg",
+            "sha256": "49ed3d785fb3c08d37b35aa5b133d5a916ae988eea1203fb63185e0143560e18",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/inbox/side.jpeg",
+            "sha256": "ed5433e2e3b10411d675d2f8ddc2f8c6a6f8ce4b6b1bbe1a229591136807be75",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/inbox/back.jpeg",
+            "sha256": "094b0134e765ca0d9bf8e3fdae441be8a173940d3aa88ef3a4f76e346fff6984",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "9827516e3453cdef8938773c1614079d4d8c129058e14f81272d01f33bc6538e",
+      "intent_utc": "2026-12-03T19:24:42.404103+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/1513f06b055e431791474a227a54f280/before-multiview.json",
+      "remote": "multiview:feed:24270209447ce346",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/1513f06b055e431791474a227a54f280/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "f784caa283e64e099127a6b038cc1060",
+      "job_id": "job_70a0b70d19cd4015a7dd6ead78809cd7",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/inbox/front.jpeg": "49ed3d785fb3c08d37b35aa5b133d5a916ae988eea1203fb63185e0143560e18"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0ab8ba5a-12f3-4743-91a4-d09f802a579b",
+          "/workspace/generate/1fa2df9b-4e67-4a8e-ac4f-ef1658d99fe5",
+          "/workspace/generate/31318ff4-ebef-4691-870a-602f2758c398",
+          "/workspace/generate/4ef1880b-6885-4b60-b246-250447b6a01a",
+          "/workspace/generate/5d1d50c1-ffe7-4c4b-8514-e913ecf3c92e",
+          "/workspace/generate/63cb49fb-b6dc-41dd-b151-3d4869611bbc",
+          "/workspace/generate/671e8ff4-ca55-40f1-b2aa-f20b1224d8a0",
+          "/workspace/generate/6c48f647-4573-4485-a8fb-847b7819290a",
+          "/workspace/generate/78f41a83-25a9-4e82-a9f0-cd257c016419",
+          "/workspace/generate/7bb7d050-4a38-4274-9176-b47406cd7866",
+          "/workspace/generate/814583f9-5ee7-4656-b7eb-e8df9bb1ddc0",
+          "/workspace/generate/9503b34f-55d6-4970-ab17-f362aa61802a",
+          "/workspace/generate/99b055a3-66a3-480e-b80f-ce8e88781103",
+          "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+          "/workspace/generate/b1ba3315-0749-45cc-94de-b348292ff27e",
+          "/workspace/generate/bfa1ef76-1d79-4132-8b85-3e00a66d1bf1",
+          "/workspace/generate/d70755a8-f07d-40de-92c6-6523aa2abf2d",
+          "/workspace/generate/e058c1d0-88f5-4604-a6e1-1234e588ea52",
+          "/workspace/generate/e8a14aba-7672-41eb-b09e-798c5f5ead94",
+          "/workspace/generate/f6ebb993-08fe-4238-98f6-5f3fc5bc4ec0",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "1fbcb44facecce72ebe248d174b41ec1cdf653cd47db5f99d8ed60a5296a2cee",
+      "intent_utc": "2026-12-14T12:50:23.304968+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/model/7521e278beac451289b1ef69ba9fa898/before-model.json",
+      "remote": "/workspace/generate/56c18a58-e2a2-472e-91e7-e3c469139e5d",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/model/7521e278beac451289b1ef69ba9fa898/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/model/inbox/f784caa283e64e099127a6b038cc1060-3935c52209312c2dfd72e1145050ffd27039e6f4d935bb4dd810a0a2304cd075.glb",
+        "sha256": "3935c52209312c2dfd72e1145050ffd27039e6f4d935bb4dd810a0a2304cd075"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        0.3002721071243286,
+        0.3499999940395355,
+        0.10606411471962929
+      ],
+      "geometry_max_m": [
+        0.1501360535621643,
+        0.17499999701976776,
+        0.05303205922245979
+      ],
+      "geometry_min_m": [
+        -0.1501360535621643,
+        -0.17499999701976776,
+        -0.053032055497169495
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_48637290-7d75-4f1c-aa44-2f12c2ded4c8"
+      ],
+      "texture_downscale": {
+        "rusty_landmine_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "rusty_landmine_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "rusty_landmine_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "rusty_landmine_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "rusty_landmine_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "rusty_landmine_3d_model_rm_metallic",
+        "rusty_landmine_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 3000,
+      "vertices": 4382
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.35,
+        "value": 0.35
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.1501,
+          -0.175,
+          -0.053
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 3000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:rusty_landmine_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:rusty_landmine_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:rusty_landmine_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:rusty_landmine_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.35,
+        "value": 0.3499999940395355
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          1.862645149230957e-09
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_48637290-7d75-4f1c-aa44-2f12c2ded4c8"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_48637290-7d75-4f1c-aa44-2f12c2ded4c8"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.3002721071243286,
+        0.3500000238418579,
+        0.10606417432427406
+      ],
+      "geometry_max_m": [
+        0.1501360535621643,
+        0.17500001192092896,
+        0.05303208902478218
+      ],
+      "geometry_min_m": [
+        -0.1501360535621643,
+        -0.17500001192092896,
+        -0.05303208529949188
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_48637290-7d75-4f1c-aa44-2f12c2ded4c8"
+      ],
+      "textures": 4,
+      "triangles": 3000,
+      "vertices": 4382
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 3000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 3000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:rusty_landmine_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:rusty_landmine_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:rusty_landmine_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:rusty_landmine_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.35,
+        "value": 0.3500000238418579
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          1.862645149230957e-09
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_48637290-7d75-4f1c-aa44-2f12c2ded4c8"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_48637290-7d75-4f1c-aa44-2f12c2ded4c8"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 3000,
+        "value": 3000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.3002721071243286,
+          0.3499999940395355,
+          0.10606411471962929
+        ],
+        "value": [
+          0.3002721071243286,
+          0.3500000238418579,
+          0.10606417432427406
+        ]
+      }
+    ],
+    "fbx_sha256": "56311be98b96b0a1dba96808a9fc5239f49821923c4a90344c212cda1bb40f2c",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/blender_process/5f16bab7eadf470593c138790d0ac7a8/textures/texture_00.png": "d49b7da61f3c52f5469cdc988b455b3015ba6cbbd57d8029ab65ab750b3a33dd",
+      "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/blender_process/5f16bab7eadf470593c138790d0ac7a8/textures/texture_01.png": "7f891e3e3622b219c1f0c93464bccd38f32ca0ec12f303be7d1c575d27dcf01a",
+      "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/blender_process/5f16bab7eadf470593c138790d0ac7a8/textures/texture_02.png": "56f2ff324a68ccfde440d20c373cabdec76b9808b055edae27ec0ff4596c868b",
+      "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/blender_process/5f16bab7eadf470593c138790d0ac7a8/textures/texture_03.png": "878660459a3b166a08a381b43e3e5cdb8f1d3193e8cde758422f39df5d71d395",
+      "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/blender_process/5f16bab7eadf470593c138790d0ac7a8/textures/rusty_landmine_3d_model_rm_metallic_smoothness.png": "0adcda0c4874770095245fda6a30cb27067abf83321f7d5b7d4a57d407a32bf7"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "ff694618c731a37582aed72fa649928a2f3844e2b9c8cb7328e5d54b9f05bd6c",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one pressure mine: a squat rusted drum with a raised concentric trigger plate, four rim bolts, an arming lever and a short frayed wire on the side. No soldiers and no second mine.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "af2c0e6c6407cc547bb59b60d31bca5c25421c8632c0fa61e561d93e7adceba4"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline kept the disc flat with the trigger face up and the lever/wire on the -Y side, matching the accepted reference and preserving the radial symmetry seen from above.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "2f287fe5d3a03c214e385fba1c1fe3a261936a5fadec51de8c9cf1a32130face"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "The frozen pivot for this prop is center: reimport reports the drum centred at the origin (z -0.053..0.053, 0.35 m across) with pivot_at_origin [0.0, 0.0, 0.0], so it pivots on its trigger centre for placement.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "2f287fe5d3a03c214e385fba1c1fe3a261936a5fadec51de8c9cf1a32130face"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "One static 3000-triangle mesh with a single material, no armature and no collider by design (the request sets collider=none), so it can be placed flat and armed or triggered by the gameplay system as one object.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "b0ce22593299b33df43cc0d04eace1eef079459798e8763e4b93c0e49879a974"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Mottled rust-brown and grey iron, dark bolt heads and a pale rope wire follow the reference's flat hand-painted palette; the surfaces stay matte and stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "af2c0e6c6407cc547bb59b60d31bca5c25421c8632c0fa61e561d93e7adceba4"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the rust, steel and rope tones read on the mesh, and no white voids appear on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "d49b7da61f3c52f5469cdc988b455b3015ba6cbbd57d8029ab65ab750b3a33dd"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/model_review/47719e92c8954c56a0098daef44942cc/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/model_review/47719e92c8954c56a0098daef44942cc/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/model_review/47719e92c8954c56a0098daef44942cc/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/model_review/47719e92c8954c56a0098daef44942cc/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/model_review/47719e92c8954c56a0098daef44942cc/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/model_review/47719e92c8954c56a0098daef44942cc/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/model/inbox/f784caa283e64e099127a6b038cc1060-3935c52209312c2dfd72e1145050ffd27039e6f4d935bb4dd810a0a2304cd075.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/blender_process/5f16bab7eadf470593c138790d0ac7a8/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/blender_process/5f16bab7eadf470593c138790d0ac7a8/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/fbx_check/aa52c597681d489f9522e109fa01b3b2/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/fbx_check/aa52c597681d489f9522e109fa01b3b2/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/blender_process/5f16bab7eadf470593c138790d0ac7a8/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/blender_process/5f16bab7eadf470593c138790d0ac7a8/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/blender_process/5f16bab7eadf470593c138790d0ac7a8/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/blender_process/5f16bab7eadf470593c138790d0ac7a8/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/blender_process/5f16bab7eadf470593c138790d0ac7a8/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_70a0b70d19cd4015a7dd6ead78809cd7/blender_process/5f16bab7eadf470593c138790d0ac7a8/textures/rusty_landmine_3d_model_rm_metallic_smoothness.png"
+  ]
+}

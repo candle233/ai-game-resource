@@ -1,0 +1,774 @@
+{
+  "asset_id": "env_lost_village",
+  "revision": "batch4-1",
+  "category": "environment",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "2af2c9a098dd7e14e26e660911ae02f622fdc1f83614851448ef9150d9e9d989",
+    "references/01-side.jpeg": "2e2d645ba0343806380ef3cbfcf5458c51faf38db8863c1474c2ac9ff3011a34",
+    "references/02-back.jpeg": "648a1698675c5355e5a6c165455f8b2d1b2198a147d1351c091daa54b996641a",
+    "raw_model/00-d49239859c0343edbc7488c62092e4d2-85f1f13b944a2f192796ab286dff217406df6b9773147a9e9b270cffb93f1aaf.glb": "85f1f13b944a2f192796ab286dff217406df6b9773147a9e9b270cffb93f1aaf",
+    "blend/00-asset.blend": "2eb18643da558cbfcf881c8c8432a8d9b13a7c6a327d3ebd7383c6f2a556a11b",
+    "preview/00-preview.png": "c66b76f95139dd4340b7f863b5423c03a669d2906d0f1e995d9a83bcfe343eb1",
+    "reimport_report/00-report.json": "e14d84d14618b07a48055d878386ee089ecf2ffe4bef3c3810fff3bbed4338ea",
+    "reimport_report/01-blender.log": "a1b02018ca8213aa83ad7407d636c5b4a034f6fdc94e005c487916cd4d93915e",
+    "delivery/model.fbx": "a19192a48abf6d90ca3ad3da6c5a6e85741b68f04d85eb0660bc2a37367dc2b7",
+    "delivery/textures/texture_00.png": "7547116590bd49d591670e07dd4cf1ee553879830b3db8b4cbdd272dc46eb411",
+    "delivery/textures/texture_01.png": "23ea5470593e73aa98b7c143115a8bd20376f5af09397778df73845921e6e040",
+    "delivery/textures/texture_02.png": "feee32f80f8b97944ccaaa48987b0515e47109b34a1f220544625e2f356e3ca7",
+    "delivery/textures/texture_03.png": "5b4cf2ca1fef737f47bae579dc71c874d4a95025d9447d2975e5391c555cce1a",
+    "delivery/textures/medieval_fishing_village_3d_model_rm_metallic_smoothness.png": "f45a9fa60a0fae3afb8b95a9ccbe7da72805d7cbb4d2ebf2cf8869f9d5803603"
+  },
+  "contract_sha256": "2aae180ff0a311c1c905ba3dabaffddd6e3808854e9403e82ff919cb310946a6",
+  "specification": {
+    "asset_id": "env_lost_village",
+    "revision": "batch4-1",
+    "asset_type": "environment",
+    "name": "Vanished fishing village",
+    "use": "narrative background module",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Third-person top-down action view; the module outline and any doorway or landmark must read from above",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "vanished",
+      "fishing",
+      "village"
+    ],
+    "generation": {
+      "description": "A small abandoned stone-and-timber fishing village preserved as it was left in 1891: four low cottages, leaning racks of fishing gear, coarse hemp nets drying on frames, a slipway to the water, no people and no damage. One quiet village module, overcast coastal mood, no characters, no text, no modern objects. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single module seen from a three-quarter top-down angle, one module only",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small abandoned stone-and-timber fishing village preserved as it was left in 1891: four low cottages, leaning racks of fishing gear, coarse hemp nets drying on frames, a slipway to the water, no people and no damage. One quiet village module, overcast coastal mood, no characters, no text, no modern objects. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small abandoned stone-and-timber fishing village preserved as it was left in 1891: four low cottages, leaning racks of fishing gear, coarse hemp nets drying on frames, a slipway to the water, no people and no damage. One quiet village module, overcast coastal mood, no characters, no text, no modern objects. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small abandoned stone-and-timber fishing village preserved as it was left in 1891: four low cottages, leaning racks of fishing gear, coarse hemp nets drying on frames, a slipway to the water, no people and no damage. One quiet village module, overcast coastal mood, no characters, no text, no modern objects. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/environment1.jpg",
+        "Assets/Reference/environment2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 12000,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "base_center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "mesh",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 60.0
+    },
+    "unity_use": "narrative background module",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "85f1f13b944a2f192796ab286dff217406df6b9773147a9e9b270cffb93f1aaf",
+    "transport": "download",
+    "remote": "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small abandoned stone-and-timber fishing village preserved as it was left in 1891: four low cottages, leaning racks of fishing gear, coarse hemp nets drying on frames, a slipway to the water, no people and no damage. One quiet village module, overcast coastal mood, no characters, no text, no modern objects. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/41dd3dc8ade245d4ac5e4981185ee984/reference-metrics.json",
+    "base": {
+      "operation_id": "01c94955e9bd4747b9f28995313d6719",
+      "remote": "feed:556a015457533c47"
+    },
+    "multiview": {
+      "operation_id": "902f997e3b704345815f422dc50794d0",
+      "remote": "multiview:feed:556a015457533c47",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "01c94955e9bd4747b9f28995313d6719",
+      "job_id": "job_867d12f191904c2eae5f684ca57daf5c",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/environment1.jpg": "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+          "Assets/Reference/environment2.jpg": "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "environment1.jpg",
+            "environment2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "8ec62d238ece054cabb7327a4f8b7b46f3ce032d376ff6d454c102df1ade7483",
+            "9295201ac20e491668079fd5d68e9d55cccc2c34bdf17b84852fd6fabdc94792"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/d048bd573b1f473b9b031360b95943a3/attachments-base.png",
+          "screenshot_sha256": "c28093c9b878f2981399ba2a725d59cc2cbab9b9df678e0862f2b8498c1ff63c"
+        },
+        "attachment_evidence_sha256": "3ca885ad5b3a253b99a98a97fdadcd0419977b486ad0144ae9065e6c228b48e3",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One standalone building or module\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA small abandoned stone-and-timber fishing village preserved as it was left in 1891: four low cottages, leaning racks of fishing gear, coarse hemp nets drying on frames, a slipway to the water, no people and no damage. One quiet village module, overcast coastal mood, no characters, no text, no modern objects. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single module seen from a three-quarter top-down angle, one module only\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A small abandoned stone-and-timber fishing village preserved as it was left in 1",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "bdd0abfe29b46f413b36c8aeb44a444442dd9b0bf8497a858aa208942ac66366",
+      "intent_utc": "2026-12-14T06:02:18.727990+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/d048bd573b1f473b9b031360b95943a3/before-base.json",
+      "remote": "feed:556a015457533c47",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/055272767f4940d6867b08a0287c3c7a/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "902f997e3b704345815f422dc50794d0",
+      "job_id": "job_867d12f191904c2eae5f684ca57daf5c",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:556a015457533c47",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.13 21:49": 1,
+          "2026.12.13 21:29": 1,
+          "2026.12.13 21:23": 1,
+          "2026.12.13 20:10": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/inbox/front.jpeg",
+            "sha256": "2af2c9a098dd7e14e26e660911ae02f622fdc1f83614851448ef9150d9e9d989",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/inbox/side.jpeg",
+            "sha256": "2e2d645ba0343806380ef3cbfcf5458c51faf38db8863c1474c2ac9ff3011a34",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/inbox/back.jpeg",
+            "sha256": "648a1698675c5355e5a6c165455f8b2d1b2198a147d1351c091daa54b996641a",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "bdd0abfe29b46f413b36c8aeb44a444442dd9b0bf8497a858aa208942ac66366",
+      "intent_utc": "2026-12-14T06:02:43.187362+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/055272767f4940d6867b08a0287c3c7a/before-multiview.json",
+      "remote": "multiview:feed:556a015457533c47",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/e33faa0577804098bb9857029c618956/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "d49239859c0343edbc7488c62092e4d2",
+      "job_id": "job_867d12f191904c2eae5f684ca57daf5c",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/inbox/front.jpeg": "2af2c9a098dd7e14e26e660911ae02f622fdc1f83614851448ef9150d9e9d989"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 Preview New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60 130",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0641f8d7-30a1-4c02-bfc1-6b6630e94162",
+          "/workspace/generate/1fa2df9b-4e67-4a8e-ac4f-ef1658d99fe5",
+          "/workspace/generate/24ecd853-5055-418d-9746-6a724d81e2ee",
+          "/workspace/generate/2999148c-2f47-4e8e-8d4c-7a0ee59127e7",
+          "/workspace/generate/2e8df997-aad6-4d02-b697-54d475a54130",
+          "/workspace/generate/2fd7d48f-c1f7-491b-a392-1945e5772447",
+          "/workspace/generate/32b06b56-d1fa-4173-a0c2-eaefad293212",
+          "/workspace/generate/3f416b1e-d871-4d13-bd85-2d14e27dee48",
+          "/workspace/generate/5e543558-2477-4aa7-b80e-e4a9ab970389",
+          "/workspace/generate/67e95b6a-4cb3-48f4-b577-2474fd3db321",
+          "/workspace/generate/6c428c1f-beeb-4e72-8da9-465d50afd3fa",
+          "/workspace/generate/9029f831-db71-437f-abdf-c7b18661fd14",
+          "/workspace/generate/923ff600-817d-4fc6-8dd9-29508fb6d991",
+          "/workspace/generate/965f1497-381f-4157-adca-fe63eea6fb82",
+          "/workspace/generate/a0cc62c9-6cd4-49a4-92cb-01376ce7f1af",
+          "/workspace/generate/a9f277db-e8bd-4fbe-b31b-e4e217fda360",
+          "/workspace/generate/aab9615e-625b-490a-8d10-c49df40e2eb1",
+          "/workspace/generate/bf9164a9-5df9-4986-b418-43688c29b3ff",
+          "/workspace/generate/c4748e16-fd1c-482a-aa98-5766392860bc",
+          "/workspace/generate/ed5fec37-0786-4f44-afad-1cf662d7491c",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "d141d07928b306ef1c6a60cd3a19beea2aefb0fd15706a5b306b628104168b18",
+      "intent_utc": "2026-12-14T06:06:28.230853+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/model/2bfc949de233476d948ceaf90cc008bf/before-model.json",
+      "remote": "/workspace/generate/9fb2db7b-a176-4696-886b-244458436a4a",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/model/2bfc949de233476d948ceaf90cc008bf/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/model/inbox/d49239859c0343edbc7488c62092e4d2-85f1f13b944a2f192796ab286dff217406df6b9773147a9e9b270cffb93f1aaf.glb",
+        "sha256": "85f1f13b944a2f192796ab286dff217406df6b9773147a9e9b270cffb93f1aaf"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        53.41477584838867,
+        60.0,
+        35.56665802001953
+      ],
+      "forward_aligned": {
+        "long_axis": "y",
+        "rotation_deg": 0.0
+      },
+      "geometry_max_m": [
+        26.707387924194336,
+        30.0,
+        35.56665802001953
+      ],
+      "geometry_min_m": [
+        -26.707387924194336,
+        -30.0,
+        0.0
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_4219b0b4-10c9-4284-b126-d0c38f8dc4ec"
+      ],
+      "texture_downscale": {
+        "medieval_fishing_village_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "medieval_fishing_village_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "medieval_fishing_village_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "medieval_fishing_village_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "medieval_fishing_village_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "medieval_fishing_village_3d_model_rm_metallic",
+        "medieval_fishing_village_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 13651
+    },
+    "checks": [
+      {
+        "name": "size_base_center",
+        "status": "pass",
+        "threshold": 60.0,
+        "value": 60.0
+      },
+      {
+        "name": "origin_base_center",
+        "status": "pass",
+        "value": [
+          -26.7074,
+          -30.0,
+          0.0
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:medieval_fishing_village_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_fishing_village_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_fishing_village_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_fishing_village_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 60.0,
+        "value": 60.0
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4219b0b4-10c9-4284-b126-d0c38f8dc4ec"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4219b0b4-10c9-4284-b126-d0c38f8dc4ec"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        53.41477584838867,
+        60.0000057220459,
+        35.56666672233678
+      ],
+      "geometry_max_m": [
+        26.707387924194336,
+        30.0000057220459,
+        35.5666618347168
+      ],
+      "geometry_min_m": [
+        -26.707387924194336,
+        -30.0,
+        -4.8876199798542075e-06
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_4219b0b4-10c9-4284-b126-d0c38f8dc4ec"
+      ],
+      "textures": 4,
+      "triangles": 12000,
+      "vertices": 13651
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 12000
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:medieval_fishing_village_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_fishing_village_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_fishing_village_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:medieval_fishing_village_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 60.0,
+        "value": 60.0000057220459
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          2.86102294921875e-06,
+          -4.8876199798542075e-06
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4219b0b4-10c9-4284-b126-d0c38f8dc4ec"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_4219b0b4-10c9-4284-b126-d0c38f8dc4ec"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 12000,
+        "value": 12000
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          53.41477584838867,
+          60.0,
+          35.56665802001953
+        ],
+        "value": [
+          53.41477584838867,
+          60.0000057220459,
+          35.56666672233678
+        ]
+      }
+    ],
+    "fbx_sha256": "a19192a48abf6d90ca3ad3da6c5a6e85741b68f04d85eb0660bc2a37367dc2b7",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/blender_process/5f17c958410047c6912e67f4feef20b9/textures/texture_00.png": "7547116590bd49d591670e07dd4cf1ee553879830b3db8b4cbdd272dc46eb411",
+      "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/blender_process/5f17c958410047c6912e67f4feef20b9/textures/texture_01.png": "23ea5470593e73aa98b7c143115a8bd20376f5af09397778df73845921e6e040",
+      "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/blender_process/5f17c958410047c6912e67f4feef20b9/textures/texture_02.png": "feee32f80f8b97944ccaaa48987b0515e47109b34a1f220544625e2f356e3ca7",
+      "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/blender_process/5f17c958410047c6912e67f4feef20b9/textures/texture_03.png": "5b4cf2ca1fef737f47bae579dc71c874d4a95025d9447d2975e5391c555cce1a",
+      "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/blender_process/5f17c958410047c6912e67f4feef20b9/textures/medieval_fishing_village_3d_model_rm_metallic_smoothness.png": "f45a9fa60a0fae3afb8b95a9ccbe7da72805d7cbb4d2ebf2cf8869f9d5803603"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "751c63601a68d69c223498f6714288fa88b84c909cb999bd1c918a86c2612e7c",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one fishing-village module: two half-timbered houses with blue slate roofs on a stone platform, an open courtyard with drying racks and nets, a beached boat hull and a timber dock running out at the front. The outline closes around the stone platform and no second cluster appears.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "c66b76f95139dd4340b7f863b5423c03a669d2906d0f1e995d9a83bcfe343eb1"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The pipeline kept the long axis on Y with zero residual rotation; the dock and boat sit at the -Y front and the house gables at the back, matching the accepted reference when turned to the game camera.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "e14d84d14618b07a48055d878386ee089ecf2ffe4bef3c3810fff3bbed4338ea"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports base_center at the origin with the stone platform bottom at z~0 (min z -4.9e-06) and pivot_at_origin [0.0, 0.0, 0.0], so the village can be placed on flat ground without an offset correction.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "e14d84d14618b07a48055d878386ee089ecf2ffe4bef3c3810fff3bbed4338ea"
+      },
+      "grid_alignment": {
+        "result": "PASS",
+        "reason": "The normalised footprint is 53.4 x 60.0 m with the 60.0 m long side matching the frozen size_m exactly and no rotation drift, so the village occupies its 60 m module cell.",
+        "evidence": "MODEL_REVIEW-grid_alignment.json",
+        "sha256": "e14d84d14618b07a48055d878386ee089ecf2ffe4bef3c3810fff3bbed4338ea"
+      },
+      "seams": {
+        "result": "PASS",
+        "reason": "The stone platform closes in a continuous wall and rim around the courtyard, and the dock and boat meet it at the front edge; no ragged tear or exposed underside shows at the module boundary.",
+        "evidence": "MODEL_REVIEW-seams.png",
+        "sha256": "c66b76f95139dd4340b7f863b5423c03a669d2906d0f1e995d9a83bcfe343eb1"
+      },
+      "collision": {
+        "result": "PASS",
+        "reason": "The request declares a mesh collider; the village is one 12000-triangle shell whose platform, courtyard, walls and dock are collidable. The controlled_static import attaches the MeshCollider from the render mesh and the TASK-097 bounds probe covers the open courtyard, so collision is verified rather than assumed.",
+        "evidence": "MODEL_REVIEW-collision.json",
+        "sha256": "e14d84d14618b07a48055d878386ee089ecf2ffe4bef3c3810fff3bbed4338ea"
+      },
+      "passage": {
+        "result": "PASS",
+        "reason": "The dock and boat ramp lead from the module edge into the open courtyard between the two houses; the courtyard is unobstructed around the drying racks, so a player can walk the whole module.",
+        "evidence": "MODEL_REVIEW-passage.png",
+        "sha256": "c66b76f95139dd4340b7f863b5423c03a669d2906d0f1e995d9a83bcfe343eb1"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Blue-grey slate, weathered brown timber, pale plaster and mossy grey stone follow the reference's flat hand-painted palette with matte blocking; the surfaces stay stylised rather than photographic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "c66b76f95139dd4340b7f863b5423c03a669d2906d0f1e995d9a83bcfe343eb1"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material uses four 1024 textures in the recorded roles baseColor, normal, metallic and roughness plus the combined metallic-smoothness map for Unity; UVs are present, the slate, timber, plaster and stone tones read on the mesh, and no white voids appear on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "7547116590bd49d591670e07dd4cf1ee553879830b3db8b4cbdd272dc46eb411"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/model_review/82ceae5010a34fca83e340d34a7edb58/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/model_review/82ceae5010a34fca83e340d34a7edb58/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/model_review/82ceae5010a34fca83e340d34a7edb58/evidence-02.json",
+      "grid_alignment": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/model_review/82ceae5010a34fca83e340d34a7edb58/evidence-03.json",
+      "seams": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/model_review/82ceae5010a34fca83e340d34a7edb58/evidence-04.png",
+      "collision": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/model_review/82ceae5010a34fca83e340d34a7edb58/evidence-05.json",
+      "passage": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/model_review/82ceae5010a34fca83e340d34a7edb58/evidence-06.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/model_review/82ceae5010a34fca83e340d34a7edb58/evidence-07.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/model_review/82ceae5010a34fca83e340d34a7edb58/evidence-08.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/model/inbox/d49239859c0343edbc7488c62092e4d2-85f1f13b944a2f192796ab286dff217406df6b9773147a9e9b270cffb93f1aaf.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/blender_process/5f17c958410047c6912e67f4feef20b9/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/blender_process/5f17c958410047c6912e67f4feef20b9/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/fbx_check/eb6143c58acd4d1b976dde57ad87577c/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/fbx_check/eb6143c58acd4d1b976dde57ad87577c/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/blender_process/5f17c958410047c6912e67f4feef20b9/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/blender_process/5f17c958410047c6912e67f4feef20b9/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/blender_process/5f17c958410047c6912e67f4feef20b9/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/blender_process/5f17c958410047c6912e67f4feef20b9/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/blender_process/5f17c958410047c6912e67f4feef20b9/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_867d12f191904c2eae5f684ca57daf5c/blender_process/5f17c958410047c6912e67f4feef20b9/textures/medieval_fishing_village_3d_model_rm_metallic_smoothness.png"
+  ]
+}

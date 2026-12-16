@@ -1,0 +1,668 @@
+{
+  "asset_id": "vfx_lighthouse_beam",
+  "revision": "batch4-1",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.jpeg": "0ca8e70a9adbc3b5f26000650fb11f27c63df6377305d4adecbca4eb6916b971",
+    "references/01-side.jpeg": "c887398c4fa1084fd446c8f8169a50312dbf9cbc396be0bc0893ab5830705d9e",
+    "references/02-back.jpeg": "3875e9f4bc15d08788a3aeda50b24b4798a4fa2cac93bbd58e033de3eca68769",
+    "raw_model/00-447b93f1b9414879914da96f25df5963-b57747c9c02859303069b779563d21f148d707cbd3d2c097a12c0ff4f8b2ffcf.glb": "b57747c9c02859303069b779563d21f148d707cbd3d2c097a12c0ff4f8b2ffcf",
+    "blend/00-asset.blend": "aa8e3682a9baebe9a356f7aff283aae1d3119abc2223d440fd7c26eaca6e8792",
+    "preview/00-preview.png": "61660fbcf39f51b88d1af3a99f2210d8ce29713ca79c83f15cce819fdc67496f",
+    "reimport_report/00-report.json": "bd3c0677a7bcdf92bd678e1a7e5fb1df8b258ad662387a10c55177b8de33d1f0",
+    "reimport_report/01-blender.log": "95ee86071956e7f84c8e8c7a03b8e83002c43fcceb6228a679be7678a920c731",
+    "delivery/model.fbx": "cdbfb68350f9b2fa14e8b95f9f15e370a4a0867fbdc12288e762c72edb3e4bdb",
+    "delivery/textures/texture_00.png": "314da50c94289ccf8d6a0c632a02cdfa5d6dbad3b40ef44865920ac5a94e3144"
+  },
+  "contract_sha256": "39203b9a8dba8cfe12a936348448c1fa4e0f09574b33903327408f9d57f41fd7",
+  "specification": {
+    "asset_id": "vfx_lighthouse_beam",
+    "revision": "batch4-1",
+    "asset_type": "prop",
+    "name": "Lighthouse pale beam",
+    "use": "light beam volume mesh",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "lighthouse",
+      "pale",
+      "beam"
+    ],
+    "generation": {
+      "description": "A long narrow cone of pale volumetric light widening with distance from a point source, soft edges, subtly banded density. One beam cone only, no lighthouse, no landscape, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "multiview",
+      "image_model": "Nano Banana 2",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA long narrow cone of pale volumetric light widening with distance from a point source, soft edges, subtly banded density. One beam cone only, no lighthouse, no landscape, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA long narrow cone of pale volumetric light widening with distance from a point source, soft edges, subtly banded density. One beam cone only, no lighthouse, no landscape, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA long narrow cone of pale volumetric light widening with distance from a point source, soft edges, subtly banded density. One beam cone only, no lighthouse, no landscape, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 1200,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "size_m": 60.0
+    },
+    "unity_use": "light beam volume mesh",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "b57747c9c02859303069b779563d21f148d707cbd3d2c097a12c0ff4f8b2ffcf",
+    "transport": "download",
+    "remote": "/workspace/generate/2fd7d48f-c1f7-491b-a392-1945e5772447",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/inbox/front.jpeg",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/inbox/side.jpeg",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/inbox/back.jpeg"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA long narrow cone of pale volumetric light widening with distance from a point source, soft edges, subtly banded density. One beam cone only, no lighthouse, no landscape, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front"
+    },
+    "seed": "unknown",
+    "mode": "multiview",
+    "slot_mapping": {
+      "front": "front",
+      "side": "left",
+      "back": "back"
+    },
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/9d7549551c044fe4b6beb8ea3618a016/reference-metrics.json",
+    "base": {
+      "operation_id": "c624e3ac501648428a9dd45b2e62c83b",
+      "remote": "feed:be90667672b7c097"
+    },
+    "multiview": {
+      "operation_id": "b0df861b034d439488d7d3b83801d29f",
+      "remote": "multiview:feed:be90667672b7c097",
+      "slots": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/2fd7d48f-c1f7-491b-a392-1945e5772447",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/inbox/front.jpeg"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:base": {
+      "operation_id": "c624e3ac501648428a9dd45b2e62c83b",
+      "job_id": "job_42360710b6d647ea9f7a475ee672be45",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "base",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/4712f01c7fab43a788422155892a532e/attachments-base.png",
+          "screenshot_sha256": "1ed34b2e97e963e76e202a3de05ccc882929ffd782095aeace57ea9924559e2e"
+        },
+        "attachment_evidence_sha256": "671ae331b9908d4c8615e17cd13a78a47c17aad71204a02c84c02acd4ff962b1",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nA long narrow cone of pale volumetric light widening with distance from a point source, soft edges, subtly banded density. One beam cone only, no lighthouse, no landscape, no text. Draw it as hand-painted game concept art with visible ink outlines and flat colour blocks, like the rest of the set: no photorealism, no photographic specular highlights, no realistic fabric weave, no soft studio render and no shadows cast on a backdrop.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "A long narrow cone of pale volumetric light widening with distance from a point ",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "04b3d548097214de8ca456a58b83c7e4412f17bb76bff28d305d591e35d9012f",
+      "intent_utc": "2026-12-14T02:26:45.083882+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/4712f01c7fab43a788422155892a532e/before-base.json",
+      "remote": "feed:be90667672b7c097",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/58b2f382308a452c9cd73450fda978ff/result-base.json"
+    },
+    "REFERENCE:multiview": {
+      "operation_id": "b0df861b034d439488d7d3b83801d29f",
+      "job_id": "job_42360710b6d647ea9f7a475ee672be45",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "multiview",
+      "state": "SUBMITTED",
+      "parameters": {
+        "base_remote": "feed:be90667672b7c097",
+        "action": "Multiview Image",
+        "entry": "Generate Multi-Views",
+        "slot_labels": {
+          "front": "Front",
+          "left": "Left",
+          "right": "Right",
+          "back": "Back"
+        },
+        "prior_stamps": {
+          "2026.12.13 18:20": 1,
+          "2026.12.13 10:16": 1,
+          "2026.12.13 10:03": 1
+        },
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ],
+        "slot_deliveries": {
+          "front": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/inbox/front.jpeg",
+            "sha256": "0ca8e70a9adbc3b5f26000650fb11f27c63df6377305d4adecbca4eb6916b971",
+            "slot": "front"
+          },
+          "side": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/inbox/side.jpeg",
+            "sha256": "c887398c4fa1084fd446c8f8169a50312dbf9cbc396be0bc0893ab5830705d9e",
+            "slot": "left"
+          },
+          "back": {
+            "file": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/inbox/back.jpeg",
+            "sha256": "3875e9f4bc15d08788a3aeda50b24b4798a4fa2cac93bbd58e033de3eca68769",
+            "slot": "back"
+          }
+        }
+      },
+      "input_sha256": "04b3d548097214de8ca456a58b83c7e4412f17bb76bff28d305d591e35d9012f",
+      "intent_utc": "2026-12-14T02:29:44.270509+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/58b2f382308a452c9cd73450fda978ff/before-multiview.json",
+      "remote": "multiview:feed:be90667672b7c097",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/782a844de21a465fbee98b678a518fe7/result-multiview.json"
+    },
+    "MODEL:model": {
+      "operation_id": "447b93f1b9414879914da96f25df5963",
+      "job_id": "job_42360710b6d647ea9f7a475ee672be45",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/inbox/front.jpeg": "0ca8e70a9adbc3b5f26000650fb11f27c63df6377305d4adecbca4eb6916b971"
+        },
+        "model_mode": "Smart Mesh",
+        "model_version": "P2.0",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 100",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/1822343b-aa6c-467a-98f2-b27754e02626",
+          "/workspace/generate/2999148c-2f47-4e8e-8d4c-7a0ee59127e7",
+          "/workspace/generate/2e8df997-aad6-4d02-b697-54d475a54130",
+          "/workspace/generate/32b06b56-d1fa-4173-a0c2-eaefad293212",
+          "/workspace/generate/62546e24-a506-4dd4-91de-498cb3ff2c63",
+          "/workspace/generate/6c428c1f-beeb-4e72-8da9-465d50afd3fa",
+          "/workspace/generate/7b4c0599-9cc2-4d9e-b0fa-969e46b16dce",
+          "/workspace/generate/7c902036-42e1-4fc8-9580-3dbcad7610d4",
+          "/workspace/generate/9029f831-db71-437f-abdf-c7b18661fd14",
+          "/workspace/generate/923ff600-817d-4fc6-8dd9-29508fb6d991",
+          "/workspace/generate/92c56f85-a205-4cfd-84cc-5d5b0858bf78",
+          "/workspace/generate/965f1497-381f-4157-adca-fe63eea6fb82",
+          "/workspace/generate/a0cc62c9-6cd4-49a4-92cb-01376ce7f1af",
+          "/workspace/generate/a9f277db-e8bd-4fbe-b31b-e4e217fda360",
+          "/workspace/generate/aab9615e-625b-490a-8d10-c49df40e2eb1",
+          "/workspace/generate/bdf6a836-b68e-40cc-a07a-fb214963353f",
+          "/workspace/generate/bf9164a9-5df9-4986-b418-43688c29b3ff",
+          "/workspace/generate/cbe55c63-5431-4685-bb85-25ea8d67fdba",
+          "/workspace/generate/ed5fec37-0786-4f44-afad-1cf662d7491c",
+          "/workspace/generate/f0843b13-ad69-49d2-8876-caa271f6eb33",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "0f89ba5608b2abb6dcde7459fb1dda44a260085119242eeab6e749e1985a185f",
+      "intent_utc": "2026-12-14T02:35:12.726113+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/model/38c1aff57ae84bc3bd1ba651a57585dd/before-model.json",
+      "remote": "/workspace/generate/2fd7d48f-c1f7-491b-a392-1945e5772447",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/model/38c1aff57ae84bc3bd1ba651a57585dd/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/model/inbox/447b93f1b9414879914da96f25df5963-b57747c9c02859303069b779563d21f148d707cbd3d2c097a12c0ff4f8b2ffcf.glb",
+        "sha256": "b57747c9c02859303069b779563d21f148d707cbd3d2c097a12c0ff4f8b2ffcf"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "decimate": {
+        "after": 1080,
+        "before": 9540,
+        "ratio": 0.11321
+      },
+      "dims_m": [
+        49.175933837890625,
+        49.20207214355469,
+        59.99999809265137
+      ],
+      "geometry_max_m": [
+        24.587966918945312,
+        24.601036071777344,
+        30.0
+      ],
+      "geometry_min_m": [
+        -24.587966918945312,
+        -24.601036071777344,
+        -29.999998092651367
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_147f71e6_7920_473c_a72a_1f75e23b912f"
+      ],
+      "texture_downscale": {
+        "white_cone_3d_model_basecolor.jpg": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            8192,
+            8192
+          ]
+        }
+      },
+      "texture_roles": {
+        "texture_00.png": "base"
+      },
+      "textures": 1,
+      "triangles": 1080,
+      "vertices": 2889
+    },
+    "checks": [
+      {
+        "name": "poly_budget",
+        "status": "pass",
+        "threshold": 1200,
+        "value": 1080
+      },
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 60.0,
+        "value": 60.0
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -24.588,
+          -24.601,
+          -30.0
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1080
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 1200,
+        "value": 1080
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:white_cone_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 60.0,
+        "value": 59.99999809265137
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          9.5367431640625e-07
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_147f71e6_7920_473c_a72a_1f75e23b912f"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_147f71e6_7920_473c_a72a_1f75e23b912f"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        49.175933837890625,
+        49.202083587646484,
+        60.0000057220459
+      ],
+      "geometry_max_m": [
+        24.587966918945312,
+        24.601041793823242,
+        30.000003814697266
+      ],
+      "geometry_min_m": [
+        -24.587966918945312,
+        -24.601041793823242,
+        -30.000001907348633
+      ],
+      "materials": 1,
+      "names": [
+        "RootNode",
+        "tripo_147f71e6_7920_473c_a72a_1f75e23b912f"
+      ],
+      "textures": 1,
+      "triangles": 1080,
+      "vertices": 2889
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 1080
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 1200,
+        "value": 1080
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "image:white_cone_3d_model_basecolor.jpg",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 60.0,
+        "value": 60.0000057220459
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          9.5367431640625e-07
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_147f71e6_7920_473c_a72a_1f75e23b912f"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "RootNode",
+          "tripo_147f71e6_7920_473c_a72a_1f75e23b912f"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 1080,
+        "value": 1080
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 1,
+        "value": 1
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          49.175933837890625,
+          49.20207214355469,
+          59.99999809265137
+        ],
+        "value": [
+          49.175933837890625,
+          49.202083587646484,
+          60.0000057220459
+        ]
+      }
+    ],
+    "fbx_sha256": "cdbfb68350f9b2fa14e8b95f9f15e370a4a0867fbdc12288e762c72edb3e4bdb",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/blender_process/312e57da33d24f4b8f0707f04fd442e8/textures/texture_00.png": "314da50c94289ccf8d6a0c632a02cdfa5d6dbad3b40ef44865920ac5a94e3144"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "680643c4be7e3f88a22a6994bdc37073134b1d014e4c0b408c349d1b1d42c4ab",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The preview reads as one long light cone: a rounded point at the top widening evenly to a broad soft base, with a closed silhouette and no extra parts.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "61660fbcf39f51b88d1af3a99f2210d8ce29713ca79c83f15cce819fdc67496f"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The cone stands point-up with the base at the bottom, as in the accepted reference. Reimport names RootNode plus one mesh.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "bd3c0677a7bcdf92bd678e1a7e5fb1df8b258ad662387a10c55177b8de33d1f0"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "Reimport reports a symmetric bounding box about the origin (49.2 x 49.2 x 60 m), so the beam can be rotated from its own axis.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "bd3c0677a7bcdf92bd678e1a7e5fb1df8b258ad662387a10c55177b8de33d1f0"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "Single static mesh with one material and no armature, 1080 triangles inside the 1200 budget and a 60 m length, so it works as a lighthouse beam effect volume.",
+        "evidence": "MODEL_REVIEW-interaction.json",
+        "sha256": "09cd9015e9632da03f3b2aded7bf02f25707a142e38926f35c107a17f090848a"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "The surface is a near-white pale cone with soft edges, matching the brief's pale volumetric light; a clean surface is right because density banding belongs to the beam shader.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "61660fbcf39f51b88d1af3a99f2210d8ce29713ca79c83f15cce819fdc67496f"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One baseColor texture (1024x1024, downscaled from 8192) is present, UV-mapped and shared by the single material, keeping the cone a consistent pale tone with no white voids on visible faces.",
+        "evidence": "MODEL_REVIEW-material_appearance.png",
+        "sha256": "314da50c94289ccf8d6a0c632a02cdfa5d6dbad3b40ef44865920ac5a94e3144"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/model_review/6eff5da0cd384ac183a287899872d75b/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/model_review/6eff5da0cd384ac183a287899872d75b/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/model_review/6eff5da0cd384ac183a287899872d75b/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/model_review/6eff5da0cd384ac183a287899872d75b/evidence-03.json",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/model_review/6eff5da0cd384ac183a287899872d75b/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/model_review/6eff5da0cd384ac183a287899872d75b/evidence-05.png"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/inbox/front.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/inbox/side.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/reference/inbox/back.jpeg",
+    "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/model/inbox/447b93f1b9414879914da96f25df5963-b57747c9c02859303069b779563d21f148d707cbd3d2c097a12c0ff4f8b2ffcf.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/blender_process/312e57da33d24f4b8f0707f04fd442e8/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/blender_process/312e57da33d24f4b8f0707f04fd442e8/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/fbx_check/4678f7a7e6354d1b86e551dc568256f8/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/fbx_check/4678f7a7e6354d1b86e551dc568256f8/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/blender_process/312e57da33d24f4b8f0707f04fd442e8/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_42360710b6d647ea9f7a475ee672be45/blender_process/312e57da33d24f4b8f0707f04fd442e8/textures/texture_00.png"
+  ]
+}

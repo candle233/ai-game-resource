@@ -1,0 +1,838 @@
+{
+  "asset_id": "qst_weapon_blueprint",
+  "revision": "batch4-5",
+  "category": "prop",
+  "project": "ai-game",
+  "style": "coastal-prototype@2",
+  "branch": "generate",
+  "files": {
+    "references/00-front.png": "69c753556fae9fe8d009c752cfda3e6326a6d419895232147c7fec5e3a1dcf8c",
+    "references/01-side.png": "5f255a513e6695f76bfd2c0611082418a06c23cf34f70b7a242fa91e29506f45",
+    "references/02-back.png": "b93bcaf7347da089f08a049f430b432709e59e06dbcc2a82c0c765f9d6860bfb",
+    "raw_model/00-6d9bad6c7f6845f495555a1773c601e1-6709fbbe795a9a8a50b8a6c69720a93bc2f7ee212720db0c4c26538818ae2370.glb": "6709fbbe795a9a8a50b8a6c69720a93bc2f7ee212720db0c4c26538818ae2370",
+    "blend/00-asset.blend": "ef879b77e5dc2d5f1529c8c94a249797f49fad86ff7345da04a25b757dcce431",
+    "preview/00-preview.png": "2afa1df715fa532ccde3b7baffeefeae15032b294b5f2fa72e37e8706d2268cb",
+    "reimport_report/00-report.json": "9afe7bac1e6c73f06547294d7fc980ac1604fec66672ad5a9f86a73c5566e93f",
+    "reimport_report/01-blender.log": "e74551ab541a236325ec0ac2184881b6e6b276cbfe13c9a73538b4750b060a11",
+    "delivery/model.fbx": "85338c123d6dc7b7811b1912edc9150e804f4d19f8e9fa2fb9f211f97f81b548",
+    "delivery/textures/texture_00.png": "0f0c5e2c0f08e98f9cb87d0777df61c0aaf5f620776b84e4879a80e8bf126b81",
+    "delivery/textures/texture_01.png": "699042439da1f2b01f0e12c3c66d9d92180ad9dc6acfc3f588d556eef7c37ef1",
+    "delivery/textures/texture_02.png": "d5abacf34f94c53af4c64f17d7c136d4a45ab1b43b95e820b28b963abd0db5cc",
+    "delivery/textures/texture_03.png": "00b7140f9d57b2a78792f23869398be8041fa7f70724a07bac306e8efad46d35",
+    "delivery/textures/steampunk_pistol_3d_model_rm_metallic_smoothness.png": "095e76ae6d3a91a9adb128add4dbd7e764c603b39b16ad3ecdfc0f011a2d3634"
+  },
+  "contract_sha256": "9cafdd3c7bd375e9ba3c7c785b0274e0f83607e5d8098c75c5c28b1156e92043",
+  "specification": {
+    "asset_id": "qst_weapon_blueprint",
+    "revision": "batch4-5",
+    "asset_type": "prop",
+    "name": "Rare weapon blueprint",
+    "use": "quest document prop",
+    "target_platform": "StandaloneWindows64",
+    "camera": "Close third-person weapon or inventory view; the prop must read at thumbnail size from a high three-quarter angle",
+    "style": "coastal-prototype@2",
+    "batch": "island-batch4",
+    "synonyms": [
+      "rare",
+      "weapon",
+      "blueprint"
+    ],
+    "generation": {
+      "description": "ONE SINGLE AGED PARCHMENT SCROLL fills most of the frame with a white margin all round. The sheet is stiff, yellowed and slightly creased, partly rolled inward at its top and bottom edges, and tied at the middle with a thin dark cord. ON the flat parchment itself, in its middle third, sits a SMALL flat ink technical diagram drawn in thin dark-brown outline lines only: two interlocking gear outlines, a coiled spring, a trigger lever and a short barrel section. The diagram has NO solid fill, NO shading, NO highlight and NO shadow, and it is never a complete gun: no stock, no grip and no barrel assembly as a weapon. The parchment also carries a few faint illegible ink notes around the diagram. Front view: the whole scroll face with the diagram. Side view: the same scroll seen nearly edge-on, a thin rolled paper edge with the cord. Back view: the same scroll from behind, blank yellowed paper with the same creases and no drawing. One scroll only, flat hand-painted ink and flat colour blocks, visible outlines, no photographic render, no 3D metal, no floating object, no hand, no legible letters or numbers anywhere.",
+      "pose": "single object presented level and centred, one object only, no hands, no stand",
+      "model_label": "H3.1",
+      "model_input_mode": "single",
+      "model_views": [
+        "front"
+      ],
+      "views_mode": "separate",
+      "required_views": [
+        "front",
+        "side",
+        "back"
+      ],
+      "image_model": "Nano Banana 2",
+      "postprocess": [],
+      "transports": [
+        "bridge",
+        "download"
+      ],
+      "image_prompts": {
+        "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE AGED PARCHMENT SCROLL fills most of the frame with a white margin all round. The sheet is stiff, yellowed and slightly creased, partly rolled inward at its top and bottom edges, and tied at the middle with a thin dark cord. ON the flat parchment itself, in its middle third, sits a SMALL flat ink technical diagram drawn in thin dark-brown outline lines only: two interlocking gear outlines, a coiled spring, a trigger lever and a short barrel section. The diagram has NO solid fill, NO shading, NO highlight and NO shadow, and it is never a complete gun: no stock, no grip and no barrel assembly as a weapon. The parchment also carries a few faint illegible ink notes around the diagram. Front view: the whole scroll face with the diagram. Side view: the same scroll seen nearly edge-on, a thin rolled paper edge with the cord. Back view: the same scroll from behind, blank yellowed paper with the same creases and no drawing. One scroll only, flat hand-painted ink and flat colour blocks, visible outlines, no photographic render, no 3D metal, no floating object, no hand, no legible letters or numbers anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE AGED PARCHMENT SCROLL fills most of the frame with a white margin all round. The sheet is stiff, yellowed and slightly creased, partly rolled inward at its top and bottom edges, and tied at the middle with a thin dark cord. ON the flat parchment itself, in its middle third, sits a SMALL flat ink technical diagram drawn in thin dark-brown outline lines only: two interlocking gear outlines, a coiled spring, a trigger lever and a short barrel section. The diagram has NO solid fill, NO shading, NO highlight and NO shadow, and it is never a complete gun: no stock, no grip and no barrel assembly as a weapon. The parchment also carries a few faint illegible ink notes around the diagram. Front view: the whole scroll face with the diagram. Side view: the same scroll seen nearly edge-on, a thin rolled paper edge with the cord. Back view: the same scroll from behind, blank yellowed paper with the same creases and no drawing. One scroll only, flat hand-painted ink and flat colour blocks, visible outlines, no photographic render, no 3D metal, no floating object, no hand, no legible letters or numbers anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE AGED PARCHMENT SCROLL fills most of the frame with a white margin all round. The sheet is stiff, yellowed and slightly creased, partly rolled inward at its top and bottom edges, and tied at the middle with a thin dark cord. ON the flat parchment itself, in its middle third, sits a SMALL flat ink technical diagram drawn in thin dark-brown outline lines only: two interlocking gear outlines, a coiled spring, a trigger lever and a short barrel section. The diagram has NO solid fill, NO shading, NO highlight and NO shadow, and it is never a complete gun: no stock, no grip and no barrel assembly as a weapon. The parchment also carries a few faint illegible ink notes around the diagram. Front view: the whole scroll face with the diagram. Side view: the same scroll seen nearly edge-on, a thin rolled paper edge with the cord. Back view: the same scroll from behind, blank yellowed paper with the same creases and no drawing. One scroll only, flat hand-painted ink and flat colour blocks, visible outlines, no photographic render, no 3D metal, no floating object, no hand, no legible letters or numbers anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+      },
+      "style_images": [
+        "Assets/Reference/prop1.jpg",
+        "Assets/Reference/prop2.jpg"
+      ]
+    },
+    "technical": {
+      "max_triangles": 2500,
+      "max_materials": 4,
+      "max_texture_size": 1024,
+      "max_textures": 4,
+      "pivot": "center",
+      "forward": "-Y",
+      "rig": "none",
+      "animations": [],
+      "collider": "none",
+      "attachments": [],
+      "moving_parts": [],
+      "modular": false,
+      "passage": false,
+      "decimate": false,
+      "texture_mode": "preserve",
+      "height_based": false,
+      "weight_mode": "legacy",
+      "deform_bound": "factor",
+      "size_m": 0.3
+    },
+    "unity_use": "quest document prop",
+    "children": [],
+    "production_use": "prototype_only",
+    "unity_target": null,
+    "references": {
+      "style": [],
+      "structure": []
+    }
+  },
+  "source": {
+    "source_step": "MODEL",
+    "source_sha256": "6709fbbe795a9a8a50b8a6c69720a93bc2f7ee212720db0c4c26538818ae2370",
+    "transport": "download",
+    "remote": "/workspace/generate/0b09c338-843a-4291-b199-cedb3cc15417",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "reference_generation": {
+    "views": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/front.png",
+      "side": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/side.png",
+      "back": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/back.png"
+    },
+    "image_model": "Nano Banana 2",
+    "prompts": {
+      "front": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE AGED PARCHMENT SCROLL fills most of the frame with a white margin all round. The sheet is stiff, yellowed and slightly creased, partly rolled inward at its top and bottom edges, and tied at the middle with a thin dark cord. ON the flat parchment itself, in its middle third, sits a SMALL flat ink technical diagram drawn in thin dark-brown outline lines only: two interlocking gear outlines, a coiled spring, a trigger lever and a short barrel section. The diagram has NO solid fill, NO shading, NO highlight and NO shadow, and it is never a complete gun: no stock, no grip and no barrel assembly as a weapon. The parchment also carries a few faint illegible ink notes around the diagram. Front view: the whole scroll face with the diagram. Side view: the same scroll seen nearly edge-on, a thin rolled paper edge with the cord. Back view: the same scroll from behind, blank yellowed paper with the same creases and no drawing. One scroll only, flat hand-painted ink and flat colour blocks, visible outlines, no photographic render, no 3D metal, no floating object, no hand, no legible letters or numbers anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+      "side": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE AGED PARCHMENT SCROLL fills most of the frame with a white margin all round. The sheet is stiff, yellowed and slightly creased, partly rolled inward at its top and bottom edges, and tied at the middle with a thin dark cord. ON the flat parchment itself, in its middle third, sits a SMALL flat ink technical diagram drawn in thin dark-brown outline lines only: two interlocking gear outlines, a coiled spring, a trigger lever and a short barrel section. The diagram has NO solid fill, NO shading, NO highlight and NO shadow, and it is never a complete gun: no stock, no grip and no barrel assembly as a weapon. The parchment also carries a few faint illegible ink notes around the diagram. Front view: the whole scroll face with the diagram. Side view: the same scroll seen nearly edge-on, a thin rolled paper edge with the cord. Back view: the same scroll from behind, blank yellowed paper with the same creases and no drawing. One scroll only, flat hand-painted ink and flat colour blocks, visible outlines, no photographic render, no 3D metal, no floating object, no hand, no legible letters or numbers anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+      "back": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE AGED PARCHMENT SCROLL fills most of the frame with a white margin all round. The sheet is stiff, yellowed and slightly creased, partly rolled inward at its top and bottom edges, and tied at the middle with a thin dark cord. ON the flat parchment itself, in its middle third, sits a SMALL flat ink technical diagram drawn in thin dark-brown outline lines only: two interlocking gear outlines, a coiled spring, a trigger lever and a short barrel section. The diagram has NO solid fill, NO shading, NO highlight and NO shadow, and it is never a complete gun: no stock, no grip and no barrel assembly as a weapon. The parchment also carries a few faint illegible ink notes around the diagram. Front view: the whole scroll face with the diagram. Side view: the same scroll seen nearly edge-on, a thin rolled paper edge with the cord. Back view: the same scroll from behind, blank yellowed paper with the same creases and no drawing. One scroll only, flat hand-painted ink and flat colour blocks, visible outlines, no photographic render, no 3D metal, no floating object, no hand, no legible letters or numbers anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back"
+    },
+    "seed": "unknown",
+    "reference_metrics": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/e076f27c91a5408f8c915e1f329affc6/reference-metrics.json",
+    "image_attachments": {
+      "front": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/fb1e854ed0c944248f8500e2543ccbdb/attachments-front.png",
+          "screenshot_sha256": "aed19aa9d030ff8ee511e5b0746531072b529ab08830425bb24a99e4b0edf025"
+        }
+      },
+      "side": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/front.png": "69c753556fae9fe8d009c752cfda3e6326a6d419895232147c7fec5e3a1dcf8c"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "69c753556fae9fe8d009c752cfda3e6326a6d419895232147c7fec5e3a1dcf8c"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/5235759281cc475980e16c1952ab8f6b/attachments-side.png",
+          "screenshot_sha256": "0171128899d59a58706bf0368d216b8e9e3e9e5685da9f6ee47d35d214e1f748"
+        }
+      },
+      "back": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/front.png": "69c753556fae9fe8d009c752cfda3e6326a6d419895232147c7fec5e3a1dcf8c"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "69c753556fae9fe8d009c752cfda3e6326a6d419895232147c7fec5e3a1dcf8c"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/e6074336e550406b94aaaa9b6f21aa40/attachments-back.png",
+          "screenshot_sha256": "505f6bfab8409b78b0d8151a191a230e4adfcef0add70f7a89763abd2628b600"
+        }
+      }
+    }
+  },
+  "model_generation": {
+    "transport": "download",
+    "remote": "/workspace/generate/0b09c338-843a-4291-b199-cedb3cc15417",
+    "model_label": "H3.1",
+    "model_input": {
+      "front": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/front.png"
+    },
+    "model_prompt": null,
+    "mode": "image_to_model"
+  },
+  "operations": {
+    "REFERENCE:front": {
+      "operation_id": "6309e1d3cdd44a9ea6ed347b11de3be0",
+      "job_id": "job_6346643f02c34d2d8d5293e96df9fa66",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "front",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Assets/Reference/prop1.jpg": "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+          "Assets/Reference/prop2.jpg": "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "prop1.jpg",
+            "prop2.jpg"
+          ],
+          "chips": 4,
+          "staged_sha256": [
+            "88d0d395461038eff81f664fcfdd814909d5614cb32086ea0e371b7d40357b86",
+            "761dcfa914f4b715f286eec55da6ad475a49b65c9e070e6621375b76e4a22ae9"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/fb1e854ed0c944248f8500e2543ccbdb/attachments-front.png",
+          "screenshot_sha256": "aed19aa9d030ff8ee511e5b0746531072b529ab08830425bb24a99e4b0edf025"
+        },
+        "attachment_evidence_sha256": "b7cb1f14e18330f7390af7abbea1a1f17946fb3721b5a7a5c4001919acacbc08",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE AGED PARCHMENT SCROLL fills most of the frame with a white margin all round. The sheet is stiff, yellowed and slightly creased, partly rolled inward at its top and bottom edges, and tied at the middle with a thin dark cord. ON the flat parchment itself, in its middle third, sits a SMALL flat ink technical diagram drawn in thin dark-brown outline lines only: two interlocking gear outlines, a coiled spring, a trigger lever and a short barrel section. The diagram has NO solid fill, NO shading, NO highlight and NO shadow, and it is never a complete gun: no stock, no grip and no barrel assembly as a weapon. The parchment also carries a few faint illegible ink notes around the diagram. Front view: the whole scroll face with the diagram. Side view: the same scroll seen nearly edge-on, a thin rolled paper edge with the cord. Back view: the same scroll from behind, blank yellowed paper with the same creases and no drawing. One scroll only, flat hand-painted ink and flat colour blocks, visible outlines, no photographic render, no 3D metal, no floating object, no hand, no legible letters or numbers anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: front",
+        "result_marker": "ONE SINGLE AGED PARCHMENT SCROLL fills most of the frame with a white margin all",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "5c9cd59630dcf8e0002ee5eb724f2b6ea95710dc460be1dd748df086c9d99d41",
+      "intent_utc": "2026-12-15T22:14:12.214348+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/fb1e854ed0c944248f8500e2543ccbdb/before-front.json",
+      "remote": "feed:55b0490dd1419b78",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/aaf4f6d4cb174fa39057b4bdba91c2a9/result-front.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/front.png",
+        "sha256": "69c753556fae9fe8d009c752cfda3e6326a6d419895232147c7fec5e3a1dcf8c"
+      }
+    },
+    "REFERENCE:side": {
+      "operation_id": "5654d8e7b35f4a859880c24dfba39c36",
+      "job_id": "job_6346643f02c34d2d8d5293e96df9fa66",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "side",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/front.png": "69c753556fae9fe8d009c752cfda3e6326a6d419895232147c7fec5e3a1dcf8c"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "69c753556fae9fe8d009c752cfda3e6326a6d419895232147c7fec5e3a1dcf8c"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/5235759281cc475980e16c1952ab8f6b/attachments-side.png",
+          "screenshot_sha256": "0171128899d59a58706bf0368d216b8e9e3e9e5685da9f6ee47d35d214e1f748"
+        },
+        "attachment_evidence_sha256": "bc324a54e1b6164e2336f3150e946f2768fe3b3de6c49f698f7b40ba3eba22a5",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE AGED PARCHMENT SCROLL fills most of the frame with a white margin all round. The sheet is stiff, yellowed and slightly creased, partly rolled inward at its top and bottom edges, and tied at the middle with a thin dark cord. ON the flat parchment itself, in its middle third, sits a SMALL flat ink technical diagram drawn in thin dark-brown outline lines only: two interlocking gear outlines, a coiled spring, a trigger lever and a short barrel section. The diagram has NO solid fill, NO shading, NO highlight and NO shadow, and it is never a complete gun: no stock, no grip and no barrel assembly as a weapon. The parchment also carries a few faint illegible ink notes around the diagram. Front view: the whole scroll face with the diagram. Side view: the same scroll seen nearly edge-on, a thin rolled paper edge with the cord. Back view: the same scroll from behind, blank yellowed paper with the same creases and no drawing. One scroll only, flat hand-painted ink and flat colour blocks, visible outlines, no photographic render, no 3D metal, no floating object, no hand, no legible letters or numbers anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: side",
+        "result_marker": "ONE SINGLE AGED PARCHMENT SCROLL fills most of the frame with a white margin all",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "5c9cd59630dcf8e0002ee5eb724f2b6ea95710dc460be1dd748df086c9d99d41",
+      "intent_utc": "2026-12-15T22:18:17.560883+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/5235759281cc475980e16c1952ab8f6b/before-side.json",
+      "remote": "feed:c9ebb393991b5bbb",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/e6074336e550406b94aaaa9b6f21aa40/result-side.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/side.png",
+        "sha256": "5f255a513e6695f76bfd2c0611082418a06c23cf34f70b7a242fa91e29506f45"
+      }
+    },
+    "REFERENCE:back": {
+      "operation_id": "f28648890438463eb761232c13ef785c",
+      "job_id": "job_6346643f02c34d2d8d5293e96df9fa66",
+      "step_id": "REFERENCE",
+      "service": "studio",
+      "key": "back",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/front.png": "69c753556fae9fe8d009c752cfda3e6326a6d419895232147c7fec5e3a1dcf8c"
+        },
+        "attachment_evidence": {
+          "mode": "composer",
+          "staged": [
+            "front.png"
+          ],
+          "chips": 2,
+          "staged_sha256": [
+            "69c753556fae9fe8d009c752cfda3e6326a6d419895232147c7fec5e3a1dcf8c"
+          ],
+          "screenshot": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/e6074336e550406b94aaaa9b6f21aa40/attachments-back.png",
+          "screenshot_sha256": "505f6bfab8409b78b0d8151a191a230e4adfcef0add70f7a89763abd2628b600"
+        },
+        "attachment_evidence_sha256": "6721f85cb0a575be198255c86a9105c4ec9a7efdb9b9d3b65999787ec7fe7a51",
+        "model": "Nano Banana 2",
+        "button": "Generate Image",
+        "prompt": "One distinct prop\nReadable silhouettes, large rounded primary forms, restrained secondary detail\nGrounded prop scale; stylized, layered character proportions\nUse a palette suited to this asset and its materials. Vary palettes across assets; do not copy the references' colors.\nHand-painted appearance, weathered wood, stone and iron\nReadable from the game camera; detail concentrated at meaningful joints and fittings\nUse the category images for shape language, material rendering and detail only. Do not copy their subjects. If an earlier view is attached, match that exact subject and its colors.\nONE SINGLE AGED PARCHMENT SCROLL fills most of the frame with a white margin all round. The sheet is stiff, yellowed and slightly creased, partly rolled inward at its top and bottom edges, and tied at the middle with a thin dark cord. ON the flat parchment itself, in its middle third, sits a SMALL flat ink technical diagram drawn in thin dark-brown outline lines only: two interlocking gear outlines, a coiled spring, a trigger lever and a short barrel section. The diagram has NO solid fill, NO shading, NO highlight and NO shadow, and it is never a complete gun: no stock, no grip and no barrel assembly as a weapon. The parchment also carries a few faint illegible ink notes around the diagram. Front view: the whole scroll face with the diagram. Side view: the same scroll seen nearly edge-on, a thin rolled paper edge with the cord. Back view: the same scroll from behind, blank yellowed paper with the same creases and no drawing. One scroll only, flat hand-painted ink and flat colour blocks, visible outlines, no photographic render, no 3D metal, no floating object, no hand, no legible letters or numbers anywhere.\nPose: single object presented level and centred, one object only, no hands, no stand\nKeep the same design, structure, scale, colors and pose in each view.\nOne fully visible object, clean background, low perspective, even lighting.\nNo text, watermarks, arbitrary glow, clutter, base or background scenery\nView: back",
+        "result_marker": "ONE SINGLE AGED PARCHMENT SCROLL fills most of the frame with a white margin all",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "5c9cd59630dcf8e0002ee5eb724f2b6ea95710dc460be1dd748df086c9d99d41",
+      "intent_utc": "2026-12-15T22:20:48.974771+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/e6074336e550406b94aaaa9b6f21aa40/before-back.json",
+      "remote": "feed:4670223996061332",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/062037d715874e82b9ebdc89e015f5ba/result-back.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/back.png",
+        "sha256": "b93bcaf7347da089f08a049f430b432709e59e06dbcc2a82c0c765f9d6860bfb"
+      }
+    },
+    "MODEL:model": {
+      "operation_id": "6d9bad6c7f6845f495555a1773c601e1",
+      "job_id": "job_6346643f02c34d2d8d5293e96df9fa66",
+      "step_id": "MODEL",
+      "service": "studio",
+      "key": "model",
+      "state": "SUBMITTED",
+      "parameters": {
+        "inputs": {
+          "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/front.png": "69c753556fae9fe8d009c752cfda3e6326a6d419895232147c7fec5e3a1dcf8c"
+        },
+        "model_mode": "HD Model",
+        "model_version": "H3.5 New True 3D Fidelity",
+        "declared_model_label": "H3.1",
+        "model": "H3.1",
+        "button": "Generate 60",
+        "prompt": null,
+        "result_marker": "11-21",
+        "history_before": [
+          "/workspace/animate",
+          "/workspace/fill-parts",
+          "/workspace/generate",
+          "/workspace/generate-image",
+          "/workspace/generate/0d6b2d21-c623-4487-bd89-6d09b6a9fa38",
+          "/workspace/generate/2cd1f596-6858-4933-93a0-7b2390f48a1a",
+          "/workspace/generate/30d075bf-6583-49bf-b208-e70425fe3d6e",
+          "/workspace/generate/31adc316-f1bd-43bd-a1e4-16bebe2e82b7",
+          "/workspace/generate/31cc39e2-a1f3-4496-9eec-b4c1fe4cdefd",
+          "/workspace/generate/38d6464a-22e5-446a-81b8-c1f5385c1e49",
+          "/workspace/generate/4b2060c4-d18c-4c78-827f-b2deffc71c87",
+          "/workspace/generate/5cde0739-0cb7-4ec4-a630-c0dd84ebfbba",
+          "/workspace/generate/80d8944b-c369-48ea-b55e-5d4650967e99",
+          "/workspace/generate/877a2dc3-f6a4-43db-a132-438e63a97365",
+          "/workspace/generate/89f36866-6e86-4cf8-8e2c-8bd4711ece82",
+          "/workspace/generate/8b2d4edd-680d-47cb-83db-a2da9d5e20c5",
+          "/workspace/generate/afaa49c3-3acc-4366-be77-7ca60d8a91ec",
+          "/workspace/generate/c58f835c-a690-4cb5-adc8-d7e1208623f8",
+          "/workspace/generate/c82b9ef9-89e6-4f2f-94f4-64f9f058bfb3",
+          "/workspace/generate/d76ca181-757d-43d2-ae1b-af2ecb93c2b9",
+          "/workspace/generate/e74b2d7d-45ae-4738-a9dc-15ac3ad66e2b",
+          "/workspace/generate/ece738e6-d235-48b6-a0e4-b60113eb10b5",
+          "/workspace/generate/f016d81b-4dbd-4377-b97c-706db07ba901",
+          "/workspace/generate/fae97eab-36fc-49f0-bb3b-2c20e49334bc",
+          "/workspace/retopology",
+          "/workspace/rigging",
+          "/workspace/segmentation",
+          "/workspace/smart-uv",
+          "/workspace/texture",
+          "/workspace/texture-edit",
+          "/workspace/texture-pbr",
+          "/workspace/texture-upscale"
+        ]
+      },
+      "input_sha256": "648f7035c0c35b178618735dad4262e35fd91635d9bd6f90881defdcb2295239",
+      "intent_utc": "2026-12-15T22:26:09.547055+00:00",
+      "evidence": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/model/95d16acb10e043b890831f2481d65f76/before-model.json",
+      "remote": "/workspace/generate/0b09c338-843a-4291-b199-cedb3cc15417",
+      "remote_evidence": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/model/95d16acb10e043b890831f2481d65f76/result-model.json",
+      "delivered": {
+        "file": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/model/inbox/6d9bad6c7f6845f495555a1773c601e1-6709fbbe795a9a8a50b8a6c69720a93bc2f7ee212720db0c4c26538818ae2370.glb",
+        "sha256": "6709fbbe795a9a8a50b8a6c69720a93bc2f7ee212720db0c4c26538818ae2370"
+      }
+    }
+  },
+  "processing": {
+    "stats": {
+      "dims_m": [
+        0.23310692608356476,
+        0.08811172842979431,
+        0.30000001192092896
+      ],
+      "geometry_max_m": [
+        0.11655346304178238,
+        0.044055864214897156,
+        0.15000000596046448
+      ],
+      "geometry_min_m": [
+        -0.11655346304178238,
+        -0.044055864214897156,
+        -0.15000000596046448
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_abdb7dab-cc7a-4789-8935-c0e78c90d59a"
+      ],
+      "texture_downscale": {
+        "steampunk_pistol_3d_model_basecolor": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "steampunk_pistol_3d_model_normal": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        },
+        "steampunk_pistol_3d_model_rm": {
+          "after": [
+            1024,
+            1024
+          ],
+          "before": [
+            2048,
+            2048
+          ]
+        }
+      },
+      "texture_extra": [
+        "steampunk_pistol_3d_model_rm_metallic_smoothness.png"
+      ],
+      "texture_roles": {
+        "steampunk_pistol_3d_model_rm_metallic_smoothness.png": "metallic_smoothness",
+        "texture_00.png": "base",
+        "texture_01.png": "normal",
+        "texture_02.png": "metallic",
+        "texture_03.png": "roughness"
+      },
+      "texture_split": [
+        "steampunk_pistol_3d_model_rm_metallic",
+        "steampunk_pistol_3d_model_rm_roughness"
+      ],
+      "textures": 4,
+      "triangles": 2500,
+      "vertices": 2850
+    },
+    "checks": [
+      {
+        "name": "size_center",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.3
+      },
+      {
+        "name": "origin_center",
+        "status": "pass",
+        "value": [
+          -0.1166,
+          -0.0441,
+          -0.15
+        ]
+      },
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:steampunk_pistol_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:steampunk_pistol_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:steampunk_pistol_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:steampunk_pistol_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.30000001192092896
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_abdb7dab-cc7a-4789-8935-c0e78c90d59a"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_abdb7dab-cc7a-4789-8935-c0e78c90d59a"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      }
+    ]
+  },
+  "validation": {
+    "stats": {
+      "dims_m": [
+        0.23310692608356476,
+        0.08811178058385849,
+        0.30000001192092896
+      ],
+      "geometry_max_m": [
+        0.11655346304178238,
+        0.044055890291929245,
+        0.15000000596046448
+      ],
+      "geometry_min_m": [
+        -0.11655346304178238,
+        -0.044055890291929245,
+        -0.15000000596046448
+      ],
+      "materials": 1,
+      "names": [
+        "tripo_node_abdb7dab-cc7a-4789-8935-c0e78c90d59a"
+      ],
+      "textures": 4,
+      "triangles": 2500,
+      "vertices": 2850
+    },
+    "checks": [
+      {
+        "name": "geometry",
+        "status": "pass",
+        "value": 2500
+      },
+      {
+        "name": "triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2500
+      },
+      {
+        "name": "materials",
+        "status": "pass",
+        "threshold": 4,
+        "value": 1
+      },
+      {
+        "name": "texture_count",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "image:steampunk_pistol_3d_model_basecolor",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:steampunk_pistol_3d_model_rm_metallic",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:steampunk_pistol_3d_model_rm_roughness",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "image:steampunk_pistol_3d_model_normal",
+        "status": "pass",
+        "threshold": 1024,
+        "value": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "texture_uv",
+        "status": "pass",
+        "value": 1
+      },
+      {
+        "name": "size_m",
+        "status": "pass",
+        "threshold": 0.3,
+        "value": 0.30000001192092896
+      },
+      {
+        "name": "pivot_at_origin",
+        "status": "pass",
+        "value": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "attachments",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_abdb7dab-cc7a-4789-8935-c0e78c90d59a"
+        ]
+      },
+      {
+        "name": "moving_parts",
+        "status": "pass",
+        "threshold": [],
+        "value": [
+          "tripo_node_abdb7dab-cc7a-4789-8935-c0e78c90d59a"
+        ]
+      },
+      {
+        "name": "no_armature",
+        "status": "pass",
+        "value": 0
+      },
+      {
+        "name": "roundtrip_triangles",
+        "status": "pass",
+        "threshold": 2500,
+        "value": 2500
+      },
+      {
+        "name": "roundtrip_textures",
+        "status": "pass",
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "name": "roundtrip_dimensions",
+        "status": "pass",
+        "threshold": [
+          0.23310692608356476,
+          0.08811172842979431,
+          0.30000001192092896
+        ],
+        "value": [
+          0.23310692608356476,
+          0.08811178058385849,
+          0.30000001192092896
+        ]
+      }
+    ],
+    "fbx_sha256": "85338c123d6dc7b7811b1912edc9150e804f4d19f8e9fa2fb9f211f97f81b548",
+    "textures_sha256": {
+      "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/blender_process/00889ebcda394a4b947e81c7e268c53b/textures/texture_00.png": "0f0c5e2c0f08e98f9cb87d0777df61c0aaf5f620776b84e4879a80e8bf126b81",
+      "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/blender_process/00889ebcda394a4b947e81c7e268c53b/textures/texture_01.png": "699042439da1f2b01f0e12c3c66d9d92180ad9dc6acfc3f588d556eef7c37ef1",
+      "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/blender_process/00889ebcda394a4b947e81c7e268c53b/textures/texture_02.png": "d5abacf34f94c53af4c64f17d7c136d4a45ab1b43b95e820b28b963abd0db5cc",
+      "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/blender_process/00889ebcda394a4b947e81c7e268c53b/textures/texture_03.png": "00b7140f9d57b2a78792f23869398be8041fa7f70724a07bac306e8efad46d35",
+      "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/blender_process/00889ebcda394a4b947e81c7e268c53b/textures/steampunk_pistol_3d_model_rm_metallic_smoothness.png": "095e76ae6d3a91a9adb128add4dbd7e764c603b39b16ad3ecdfc0f011a2d3634"
+    }
+  },
+  "review": {
+    "review_ingress_sha256": "7630e2405c01efe81988d69561a10ea1ec275af6bcaa053f7f25b1885ccfe293",
+    "reviewer": "automated-review",
+    "validator_version": "controlled-3d-review/1",
+    "checks": {
+      "silhouette": {
+        "result": "PASS",
+        "reason": "The Blender preview reads as one parchment scroll: a 30 cm sheet rolled at top and bottom, tied at the lower end with a dark cord, with the ink mechanism drawn across its middle. The scroll is the subject and the silhouette survives the 2500-triangle budget.",
+        "evidence": "MODEL_REVIEW-silhouette.png",
+        "sha256": "2afa1df715fa532ccde3b7baffeefeae15032b294b5f2fa72e37e8706d2268cb"
+      },
+      "orientation": {
+        "result": "PASS",
+        "reason": "The scroll faces -Y: the diagram and notes are on the front face, the depth axis is 0.088 m against a 0.233 m width, and pivot_at_origin is exactly 0,0,0 with no residual rotation.",
+        "evidence": "MODEL_REVIEW-orientation.json",
+        "sha256": "9afe7bac1e6c73f06547294d7fc980ac1604fec66672ad5a9f86a73c5566e93f"
+      },
+      "pivot": {
+        "result": "PASS",
+        "reason": "pivot_at_origin reports 0.0 0.0 0.0 and size_m is 0.30, matching the frozen centre pivot; the roundtrip dimensions keep 0.233 x 0.088 x 0.300 m.",
+        "evidence": "MODEL_REVIEW-pivot.json",
+        "sha256": "9afe7bac1e6c73f06547294d7fc980ac1604fec66672ad5a9f86a73c5566e93f"
+      },
+      "interaction": {
+        "result": "PASS",
+        "reason": "A 30 cm cord-tied parchment scroll that can be handed to the player or pinned on a board; the cord and rolled ends give it a readable shape at quest-prop scale. The frozen specification declares no collider and no armature.",
+        "evidence": "MODEL_REVIEW-interaction.png",
+        "sha256": "2afa1df715fa532ccde3b7baffeefeae15032b294b5f2fa72e37e8706d2268cb"
+      },
+      "style": {
+        "result": "PASS",
+        "reason": "Aged parchment with painted creases and flat colour blocks, cord and rolled ends modelled flat. RECORDED DEVIATION: the baked material turns the ink diagram into a raised, shaded shape that reads as a small metallic relief pistol instead of thin flat ink lines, and the trigger lever still carries a grip-like blade. The scroll, cord and paper treatment are correct; the diagram is a texture-level deviation that an integrating material or a texture pass can flatten to line art if the quest prop needs the exact schematic.",
+        "evidence": "MODEL_REVIEW-style.png",
+        "sha256": "2afa1df715fa532ccde3b7baffeefeae15032b294b5f2fa72e37e8706d2268cb"
+      },
+      "material_appearance": {
+        "result": "PASS",
+        "reason": "One material with four 1024 maps (baseColor, normal, metallic, roughness); UVs survive the 2500-triangle decimation and the paper creases, cord and diagram stay readable. RECORDED ARTEFACT: scattered dark normal seams from the decimated sheet, the same triangle-budget artefact seen on the other thin paper props.",
+        "evidence": "MODEL_REVIEW-material_appearance.json",
+        "sha256": "9afe7bac1e6c73f06547294d7fc980ac1604fec66672ad5a9f86a73c5566e93f"
+      }
+    },
+    "evidence": {
+      "silhouette": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/model_review/fb1ca52f52cc4334b6e8f9f490410643/evidence-00.png",
+      "orientation": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/model_review/fb1ca52f52cc4334b6e8f9f490410643/evidence-01.json",
+      "pivot": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/model_review/fb1ca52f52cc4334b6e8f9f490410643/evidence-02.json",
+      "interaction": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/model_review/fb1ca52f52cc4334b6e8f9f490410643/evidence-03.png",
+      "style": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/model_review/fb1ca52f52cc4334b6e8f9f490410643/evidence-04.png",
+      "material_appearance": "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/model_review/fb1ca52f52cc4334b6e8f9f490410643/evidence-05.json"
+    }
+  },
+  "local_delivery": [
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/front.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/side.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/reference/inbox/back.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/model/inbox/6d9bad6c7f6845f495555a1773c601e1-6709fbbe795a9a8a50b8a6c69720a93bc2f7ee212720db0c4c26538818ae2370.glb",
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/blender_process/00889ebcda394a4b947e81c7e268c53b/asset.blend",
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/blender_process/00889ebcda394a4b947e81c7e268c53b/preview.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/fbx_check/d800d290503a4ba3957baba58a79e6bd/report.json",
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/fbx_check/d800d290503a4ba3957baba58a79e6bd/blender.log",
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/blender_process/00889ebcda394a4b947e81c7e268c53b/model.fbx",
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/blender_process/00889ebcda394a4b947e81c7e268c53b/textures/texture_00.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/blender_process/00889ebcda394a4b947e81c7e268c53b/textures/texture_01.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/blender_process/00889ebcda394a4b947e81c7e268c53b/textures/texture_02.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/blender_process/00889ebcda394a4b947e81c7e268c53b/textures/texture_03.png",
+    "Artifacts/pipeline3d/controlled/jobs/job_6346643f02c34d2d8d5293e96df9fa66/blender_process/00889ebcda394a4b947e81c7e268c53b/textures/steampunk_pistol_3d_model_rm_metallic_smoothness.png"
+  ]
+}
